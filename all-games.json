@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-22T23:15:55.008Z",
-  "total_soundtracks": 4329,
+  "generated_at": "2026-12-23T01:16:00.132Z",
+  "total_soundtracks": 4332,
   "games": [
     {
       "igdb_id": 292844,
@@ -618,20 +618,6 @@
     },
     {
       "igdb_id": 17376,
-      "game_name": "Abducted",
-      "game_url": "https://ostdb.net/games/abducted",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b27315563c7bd91f2176f067adc4",
-      "albums": [
-        {
-          "album_name": "Abducted (Original Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/2stqYSnNRhg2pdDtQejTiK",
-          "apple_music_url": "https://music.apple.com/us/album/abducted-original-soundtrack/1240026860",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 316440,
       "game_name": "Abducted",
       "game_url": "https://ostdb.net/games/abducted",
       "cover_url": "https://i.scdn.co/image/ab67616d0000b27315563c7bd91f2176f067adc4",
@@ -4830,20 +4816,6 @@
           "album_name": "Battlefield 1943 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0hyyXpgy4IjYbQnscX2CJg",
           "apple_music_url": "https://music.apple.com/us/album/battlefield-1943-original-soundtrack/1571192333",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 277,
-      "game_name": "Battlefield 2",
-      "game_url": "https://ostdb.net/games/battlefield-2",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f702beb756ffb55d0b156d8c",
-      "albums": [
-        {
-          "album_name": "Battlefield 2: Modern Combat (Original Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/4Tc9QcWRcZzSLnvqKzSIyn",
-          "apple_music_url": "https://music.apple.com/us/album/battlefield-2-modern-combat-original-soundtrack/1460183773",
           "album_link_url": ""
         }
       ]
@@ -10829,12 +10801,6 @@
           "spotify_url": "https://open.spotify.com/album/6gVwAQ633mVNRYpcAWKg4q",
           "apple_music_url": "https://music.apple.com/us/album/darkest-dungeon-the-butchers-circus-dlc-ep-official/1515188846",
           "album_link_url": ""
-        },
-        {
-          "album_name": "Dungeons & Dragons - Official Roleplaying Soundtrack",
-          "spotify_url": "https://open.spotify.com/album/4vlLjXLtpTqL3516bAWNHx",
-          "apple_music_url": "https://music.apple.com/us/album/dungeons-dragons-official-roleplaying-soundtrack/302437680",
-          "album_link_url": ""
         }
       ]
     },
@@ -12186,34 +12152,6 @@
           "album_name": "DEVICE 6 Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4NS2gyqfRuu66hWGkQqKVv",
           "apple_music_url": "https://music.apple.com/us/album/device-6-original-soundtrack/734886428",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 134,
-      "game_name": "Devil May Cry",
-      "game_url": "https://ostdb.net/games/devil-may-cry",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733f65bcd5def30931cc3c8604",
-      "albums": [
-        {
-          "album_name": "Devil May Cry (Original Game Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/1FKr0dY4TzPeJ0m3V5u76k",
-          "apple_music_url": "https://music.apple.com/us/album/devil-may-cry-original-game-soundtrack/1129246139",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 222654,
-      "game_name": "Devil May Cry",
-      "game_url": "https://ostdb.net/games/devil-may-cry",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733f65bcd5def30931cc3c8604",
-      "albums": [
-        {
-          "album_name": "Devil May Cry (Original Game Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/1FKr0dY4TzPeJ0m3V5u76k",
-          "apple_music_url": "https://music.apple.com/us/album/devil-may-cry-original-game-soundtrack/1129246139",
           "album_link_url": ""
         }
       ]
@@ -13888,20 +13826,6 @@
           "album_name": "Dungeon Clawler Original Game Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1GnR9FuYFU1SQRScxI09Vq",
           "apple_music_url": "https://music.apple.com/us/album/dungeon-clawler-original-game-soundtrack-original-game/1894836232",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 35,
-      "game_name": "Dungeon Keeper",
-      "game_url": "https://ostdb.net/games/dungeon-keeper",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739271d8cfc4dc7d9aab7a3cb4",
-      "albums": [
-        {
-          "album_name": "Dungeons & Dragons - Official Roleplaying Soundtrack",
-          "spotify_url": "https://open.spotify.com/album/4vlLjXLtpTqL3516bAWNHx",
-          "apple_music_url": "https://music.apple.com/us/album/dungeons-dragons-official-roleplaying-soundtrack/302437680",
           "album_link_url": ""
         }
       ]
@@ -16837,18 +16761,6 @@
           "spotify_url": "https://open.spotify.com/album/5GkUPRHDvq179CmE9zXh4g",
           "apple_music_url": null,
           "album_link_url": ""
-        },
-        {
-          "album_name": "FINAL FANTASY XIII-2 Original Soundtrack",
-          "spotify_url": "https://open.spotify.com/album/3VV4BLl2Eik6xVyHXlDjLK",
-          "apple_music_url": null,
-          "album_link_url": ""
-        },
-        {
-          "album_name": "LIGHTNING RETURNS:FINAL FANTASY XIII ORIGINAL SOUNDTRACK",
-          "spotify_url": "https://open.spotify.com/album/5AAlUHdWLoL1ih4vroqWSI",
-          "apple_music_url": "https://music.apple.com/us/album/lightning-returns-final-fantasy-xiii-original-soundtrack/739682128",
-          "album_link_url": ""
         }
       ]
     },
@@ -17219,20 +17131,6 @@
     {
       "igdb_id": 210625,
       "game_name": "Flock",
-      "game_url": "https://ostdb.net/games/flock",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f95f6a27337143d3374c6a68",
-      "albums": [
-        {
-          "album_name": "Flock (Original Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/0XpvYZjr8lHD04NdOEcN85",
-          "apple_music_url": "https://music.apple.com/us/album/flock-original-soundtrack/1760094679",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 14929,
-      "game_name": "Flock!",
       "game_url": "https://ostdb.net/games/flock",
       "cover_url": "https://i.scdn.co/image/ab67616d0000b273f95f6a27337143d3374c6a68",
       "albums": [
@@ -21311,6 +21209,26 @@
       ]
     },
     {
+      "igdb_id": 1279,
+      "game_name": "Hearthstone",
+      "game_url": "https://ostdb.net/games/hearthstone",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a5/e1/59/a5e159cd-27f4-2aec-4ff5-4d40f27adc2c/196388484195_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Hearthstone: Music From The Tavern (Volume 1)",
+          "spotify_url": "https://open.spotify.com/album/3rkS8Qom6Ni0405Ekyx3aA",
+          "apple_music_url": "https://music.apple.com/us/album/hearthstone-music-from-the-tavern-volume-1/1825331289",
+          "album_link_url": ""
+        },
+        {
+          "album_name": "Hearthstone: Music From The Tavern (Volume 2)",
+          "spotify_url": "https://open.spotify.com/album/4SHMfGasZAWxtvFpkBqvbS",
+          "apple_music_url": "https://music.apple.com/us/album/hearthstone-music-from-the-tavern-volume-2/1810409252",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 340595,
       "game_name": "Heartopia",
       "game_url": "https://ostdb.net/games/heartopia",
@@ -21623,35 +21541,7 @@
       ]
     },
     {
-      "igdb_id": 429314,
-      "game_name": "Hellevator",
-      "game_url": "https://ostdb.net/games/hellevator",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733a69af760ce2f7996ec0b8e6",
-      "albums": [
-        {
-          "album_name": "HELLEVATOR VOL. I (Original Game Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/4yBZOib4MiPnIOEBeMigws",
-          "apple_music_url": "https://music.apple.com/us/album/hellevator-vol-i-original-game-soundtrack/1789811028",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
       "igdb_id": 417429,
-      "game_name": "Hellevator",
-      "game_url": "https://ostdb.net/games/hellevator",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733a69af760ce2f7996ec0b8e6",
-      "albums": [
-        {
-          "album_name": "HELLEVATOR VOL. I (Original Game Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/4yBZOib4MiPnIOEBeMigws",
-          "apple_music_url": "https://music.apple.com/us/album/hellevator-vol-i-original-game-soundtrack/1789811028",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 398515,
       "game_name": "Hellevator",
       "game_url": "https://ostdb.net/games/hellevator",
       "cover_url": "https://i.scdn.co/image/ab67616d0000b2733a69af760ce2f7996ec0b8e6",
@@ -26411,6 +26301,20 @@
       ]
     },
     {
+      "igdb_id": 2449,
+      "game_name": "Lightning Returns: Final Fantasy XIII",
+      "game_url": "https://ostdb.net/games/lightning-returns-final-fantasy-xiii",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273aaf21befb5fac72ddac1f57b",
+      "albums": [
+        {
+          "album_name": "LIGHTNING RETURNS:FINAL FANTASY XIII ORIGINAL SOUNDTRACK",
+          "spotify_url": "https://open.spotify.com/album/5AAlUHdWLoL1ih4vroqWSI",
+          "apple_music_url": "https://music.apple.com/us/album/lightning-returns-final-fantasy-xiii-original-soundtrack/739682128",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 217597,
       "game_name": "Like a Dragon: Ishin!",
       "game_url": "https://ostdb.net/games/like-a-dragon-ishin",
@@ -28850,12 +28754,12 @@
       "igdb_id": 1985,
       "game_name": "Metal Gear Solid V: The Phantom Pain",
       "game_url": "https://ostdb.net/games/metal-gear-solid-v-the-phantom-pain",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b273a5f25a9bc55275bcf4c2d2b9",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/1b/14/61/1b14615f-e9fe-ba62-915b-faece17f7908/007528_4580204260265.jpg/600x600bb.jpg",
       "albums": [
         {
-          "album_name": "METAL GEAR SOLID Δ: SNAKE EATER (ORIGINAL SOUNDTRACK)",
-          "spotify_url": "https://open.spotify.com/album/1tSkLcMMxz6JRI6A3tLTRE",
-          "apple_music_url": "https://music.apple.com/us/album/metal-gear-solid-%CE%B4-snake-eater-original-soundtrack/1854695719",
+          "album_name": "Metal Gear Solid V Original Soundtrack Selection",
+          "spotify_url": "https://open.spotify.com/album/3QXJPlJ0gZZHMEKlgGfoWm",
+          "apple_music_url": "https://music.apple.com/us/album/metal-gear-solid-original-soundtrack-selection/1030637812",
           "album_link_url": ""
         }
       ]
@@ -38645,20 +38549,6 @@
       ]
     },
     {
-      "igdb_id": 235,
-      "game_name": "RollerCoaster Tycoon 3",
-      "game_url": "https://ostdb.net/games/rollercoaster-tycoon-3",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b2737df13c3effa3dd085cb7fe96",
-      "albums": [
-        {
-          "album_name": "Main Theme (From \"RollerCoaster Tycoon 2\")",
-          "spotify_url": "https://open.spotify.com/album/2JwrW0L5hTP5Zo5KcLDGOZ",
-          "apple_music_url": null,
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
       "igdb_id": 12846,
       "game_name": "Rolling Thunder",
       "game_url": "https://ostdb.net/games/rolling-thunder",
@@ -41771,20 +41661,6 @@
       ]
     },
     {
-      "igdb_id": 1367,
-      "game_name": "Sniper: Ghost Warrior",
-      "game_url": "https://ostdb.net/games/sniper-ghost-warrior",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b273fcf231ce09e850f7e0d1534f",
-      "albums": [
-        {
-          "album_name": "Sniper Ghost Warrior 3 (Original Game Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/1poBYbc3r8vZ6QmGYtItYA",
-          "apple_music_url": "https://music.apple.com/us/album/sniper-ghost-warrior-3-original-game-soundtrack/1219275192",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
       "igdb_id": 10964,
       "game_name": "Sniper: Ghost Warrior 3",
       "game_url": "https://ostdb.net/games/sniper-ghost-warrior-3",
@@ -43625,34 +43501,6 @@
       ]
     },
     {
-      "igdb_id": 141,
-      "game_name": "Star Wars: Battlefront",
-      "game_url": "https://ostdb.net/games/star-wars-battlefront",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b27320e47ed1e2e80184c5f8ce6e",
-      "albums": [
-        {
-          "album_name": "Star Wars: Battlefront (Original Video Game Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/3QSV1jMUUJ2baFCfq8YIgG",
-          "apple_music_url": "https://music.apple.com/us/album/star-wars-battlefront-original-video-game-soundtrack/1549747358",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 142,
-      "game_name": "Star Wars: Battlefront II",
-      "game_url": "https://ostdb.net/games/star-wars-battlefront-ii",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b273191b089dd90b2e84a8bd8fc4",
-      "albums": [
-        {
-          "album_name": "Star Wars: Battlefront II (Original Video Game Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/6qilh9K60vswro2eujBqwC",
-          "apple_music_url": "https://music.apple.com/us/album/star-wars-battlefront-ii-original-video-game-soundtrack/1550746439",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
       "igdb_id": 381248,
       "game_name": "Star Wars: Galactic Racer",
       "game_url": "https://ostdb.net/games/star-wars-galactic-racer",
@@ -43676,20 +43524,6 @@
           "album_name": "Star Wars: Hunters (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5uGX8I125qTzvzCMhuu5VB",
           "apple_music_url": "https://music.apple.com/us/album/star-wars-hunters-original-video-game-soundtrack/1750545925",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 116,
-      "game_name": "Star Wars: Knights of the Old Republic",
-      "game_url": "https://ostdb.net/games/star-wars-knights-of-the-old-republic",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b273cfa53143a42f9168fe29ee57",
-      "albums": [
-        {
-          "album_name": "Star Wars: Knights of the Old Republic II – The Sith Lords (Original Video Game Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/28A1rmPQ5b0VvysXWxnkLJ",
-          "apple_music_url": "https://music.apple.com/us/album/star-wars-knights-of-the-old-republic-ii-the/1627108656",
           "album_link_url": ""
         }
       ]
@@ -47041,33 +46875,15 @@
       ]
     },
     {
-      "igdb_id": 2132,
-      "game_name": "The Binding of Isaac",
-      "game_url": "https://ostdb.net/games/the-binding-of-isaac",
+      "igdb_id": 13177,
+      "game_name": "The Binding of Isaac: Afterbirth",
+      "game_url": "https://ostdb.net/games/the-binding-of-isaac-afterbirth",
       "cover_url": "https://i.scdn.co/image/ab67616d0000b27341893317955ea99b69b1e039",
       "albums": [
         {
           "album_name": "The Binding of Isaac: Afterbirth (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3eXltMcjg93gl5bNw13Sd7",
           "apple_music_url": "https://music.apple.com/us/album/the-binding-of-isaac-afterbirth-original-soundtrack/1057458407",
-          "album_link_url": ""
-        },
-        {
-          "album_name": "The Binding of Isaac: Afterbirth + (Original Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/4kpz0LIs7KqKyN8n6jqUQs",
-          "apple_music_url": "https://music.apple.com/us/album/the-binding-of-isaac-afterbirth-original-soundtrack-ep/1199690371",
-          "album_link_url": ""
-        },
-        {
-          "album_name": "The Binding of Isaac: Rebirth (Original Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/6xmFMdtFR9InDhMZFiCwCZ",
-          "apple_music_url": "https://music.apple.com/us/album/the-binding-of-isaac-rebirth-original-soundtrack/1018098635",
-          "album_link_url": ""
-        },
-        {
-          "album_name": "The Binding of Isaac: Repentance (Original Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/7mWeSocrNQ0OvsWauMDSHq",
-          "apple_music_url": "https://music.apple.com/us/album/the-binding-of-isaac-repentance-original-soundtrack/1563249045",
           "album_link_url": ""
         }
       ]
@@ -47076,8 +46892,14 @@
       "igdb_id": 7789,
       "game_name": "The Binding of Isaac: Rebirth",
       "game_url": "https://ostdb.net/games/the-binding-of-isaac-rebirth",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731bd82634d67d4e092963948d",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738fe8c1550b2cfb707fcfb07d",
       "albums": [
+        {
+          "album_name": "The Binding of Isaac: Afterbirth + (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4kpz0LIs7KqKyN8n6jqUQs",
+          "apple_music_url": "https://music.apple.com/us/album/the-binding-of-isaac-afterbirth-original-soundtrack-ep/1199690371",
+          "album_link_url": ""
+        },
         {
           "album_name": "The Binding of Isaac: Rebirth (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6xmFMdtFR9InDhMZFiCwCZ",
@@ -48530,20 +48352,6 @@
           "album_name": "The Last of Us - Vol. 2 (Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4NXjMFIEp6eJWM3ZRxWDoV",
           "apple_music_url": "https://music.apple.com/us/album/the-last-of-us-vol-2-video-game-soundtrack/813686936",
-          "album_link_url": ""
-        }
-      ]
-    },
-    {
-      "igdb_id": 404387,
-      "game_name": "The Last Show",
-      "game_url": "https://ostdb.net/games/the-last-show",
-      "cover_url": "https://i.scdn.co/image/ab67616d0000b27333dd06a7ff997677d457fa7f",
-      "albums": [
-        {
-          "album_name": "The Last Show (Original Game Soundtrack)",
-          "spotify_url": "https://open.spotify.com/album/7CI7xCw5Yx5pxvPI3rjNe7",
-          "apple_music_url": "https://music.apple.com/us/album/the-last-show-original-game-soundtrack/1810816474",
           "album_link_url": ""
         }
       ]
