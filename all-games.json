@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T10:36:00.153Z",
-  "total_soundtracks": 4352,
+  "generated_at": "2026-12-23T11:06:00.162Z",
+  "total_soundtracks": 4353,
   "games": [
     {
       "igdb_id": 292844,
@@ -3787,7 +3787,7 @@
         {
           "album_name": "Atomcraft (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7qttDTsGKZ6tFaNmJ73SCx",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/atomcraft-original-game-soundtrack/6788749795",
           "album_link_url": ""
         }
       ]
@@ -25340,6 +25340,20 @@
           "album_name": "Knights of Pen and Paper II (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0Zw1ZMzItlKCkkRkLq8M6c",
           "apple_music_url": "https://music.apple.com/us/album/knights-of-pen-and-paper-ii-original-game-soundtrack/1054045019",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 392061,
+      "game_name": "Knock Knock!",
+      "game_url": "https://ostdb.net/games/knock-knock",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273857f017c404b9b64a064fd27",
+      "albums": [
+        {
+          "album_name": "Knock-Knock (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/49AvrLXG3WQr0Zrqz0HCEw",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -52149,7 +52163,7 @@
         {
           "album_name": "Uktena 64 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5lqeymgEOQS4TMLc0NE8PB",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/uktena-64-original-game-soundtrack-ep/1561844441",
           "album_link_url": ""
         }
       ]
@@ -56663,7 +56677,7 @@
         {
           "album_name": "Zombie Assault : Resurgence (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0JYlDfLbjazgoEICU3SHhT",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/zombie-assault-resurgence-official-soundtrack/6821192822",
           "album_link_url": ""
         }
       ]
