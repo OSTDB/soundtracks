@@ -3351,6 +3351,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oops!!! I Slept With Your Mom | 109349 | [109349-oops-i-slept-with-your-mom.json](./109349-oops-i-slept-with-your-mom.json) |
 | Oops!!! Puzzles!!! | 116262 | [116262-oops-puzzles.json](./116262-oops-puzzles.json) |
 | Oopstacles | 174648 | [174648-oopstacles.json](./174648-oopstacles.json) |
+| Oopsy | 438137 | [438137-oopsy.json](./438137-oopsy.json) |
 | Oopz-Oofs | 310026 | [310026-oopz-oofs.json](./310026-oopz-oofs.json) |
 | Oort Online | 9551 | [9551-oort-online.json](./9551-oort-online.json) |
 | Ooshige! Momohana Hanten | 227376 | [227376-ooshige-momohana-hanten.json](./227376-ooshige-momohana-hanten.json) |
@@ -4482,6 +4483,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | OS: Memories | 188787 | [188787-os-memories.json](./188787-os-memories.json) |
 | OS:Memories | 203179 | [203179-os-memories.json](./203179-os-memories.json) |
 | OS95 Plus! | 389500 | [389500-os95-plus.json](./389500-os95-plus.json) |
+| Osad | 438136 | [438136-osad.json](./438136-osad.json) |
 | Osada | 63472 | [63472-osada.json](./63472-osada.json) |
 | Osaka's Dream | 325667 | [325667-osakas-dream.json](./325667-osakas-dream.json) |
 | Osakabe | 159144 | [159144-osakabe.json](./159144-osakabe.json) |
@@ -4499,6 +4501,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oscar the Ballonist & The Secrets of the Forest | 208889 | [208889-oscar-the-ballonist-and-the-secrets-of-the-forest.json](./208889-oscar-the-ballonist-and-the-secrets-of-the-forest.json) |
 | Oscar the Ballonist flies into the Mountains | 208890 | [208890-oscar-the-ballonist-flies-into-the-mountains.json](./208890-oscar-the-ballonist-flies-into-the-mountains.json) |
 | Oscar the Balloonist Discovers the Farm | 250604 | [250604-oscar-the-balloonist-discovers-the-farm.json](./250604-oscar-the-balloonist-discovers-the-farm.json) |
+| Oscar the Balloonist Discovers the Sea | 438004 | [438004-oscar-the-balloonist-discovers-the-sea.json](./438004-oscar-the-balloonist-discovers-the-sea.json) |
 | Oscar the Balloonist Dives into the Lake | 69948 | [69948-oscar-the-balloonist-dives-into-the-lake.json](./69948-oscar-the-balloonist-dives-into-the-lake.json) |
 | Oscar the Balloonist: Discovers the Farm | 208891 | [208891-oscar-the-balloonist-discovers-the-farm.json](./208891-oscar-the-balloonist-discovers-the-farm.json) |
 | Oscar the Balloonist: Drops Into the Country Side | 208888 | [208888-oscar-the-balloonist-drops-into-the-country-side.json](./208888-oscar-the-balloonist-drops-into-the-country-side.json) |
