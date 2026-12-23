@@ -25222,7 +25222,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | StackLands2 | 232248 | [232248-stacklands2.json](./232248-stacklands2.json) |
 | Stackmancy | 340000 | [340000-stackmancy.json](./340000-stackmancy.json) |
 | StackMatch 2: Treasure Hunter | 175513 | [175513-stackmatch-2-treasure-hunter.json](./175513-stackmatch-2-treasure-hunter.json) |
-| Stackmon | 389118 | [389118-stackmon.json](./389118-stackmon.json) |
 | Stackoban | 184351 | [184351-stackoban.json](./184351-stackoban.json) |
 | Stackopolis | 276778 | [276778-stackopolis.json](./276778-stackopolis.json) |
 | Stackronym | 360248 | [360248-stackronym.json](./360248-stackronym.json) |
