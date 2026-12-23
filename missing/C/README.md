@@ -6019,6 +6019,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chakra-kun no Omajinai Paradise | 66244 | [66244-chakra-kun-no-omajinai-paradise.json](./66244-chakra-kun-no-omajinai-paradise.json) |
 | Chakravyuh | 133981 | [133981-chakravyuh.json](./133981-chakravyuh.json) |
 | Chakusin Melody Damon | 283823 | [283823-chakusin-melody-damon.json](./283823-chakusin-melody-damon.json) |
+| Chalasmata | 437490 | [437490-chalasmata.json](./437490-chalasmata.json) |
 | Chalet | 350943 | [350943-chalet.json](./350943-chalet.json) |
 | Chalga Killer | 327691 | [327691-chalga-killer.json](./327691-chalga-killer.json) |
 | Chalice | 151274 | [151274-chalice.json](./151274-chalice.json) |
@@ -13870,6 +13871,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Common Grounds | 349618 | [349618-common-grounds.json](./349618-common-grounds.json) |
 | Common Hanzi Quiz: Simplified Chinese | 101360 | [101360-common-hanzi-quiz-simplified-chinese.json](./101360-common-hanzi-quiz-simplified-chinese.json) |
 | Common Man | 437179 | [437179-common-man.json](./437179-common-man.json) |
+| Common Roads | 437493 | [437493-common-roads.json](./437493-common-roads.json) |
 | Common Wealth | 294942 | [294942-common-wealth.json](./294942-common-wealth.json) |
 | Common'hood | 111600 | [111600-commonhood.json](./111600-commonhood.json) |
 | Commoners | 164038 | [164038-commoners.json](./164038-commoners.json) |
