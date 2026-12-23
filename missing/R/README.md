@@ -6195,7 +6195,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resttore | 285487 | [285487-resttore.json](./285487-resttore.json) |
 | Resttw | 235366 | [235366-resttw.json](./235366-resttw.json) |
 | Resuffer: Down the Rabbit Hole | 112504 | [112504-resuffer-down-the-rabbit-hole.json](./112504-resuffer-down-the-rabbit-hole.json) |
-| Resultare | 388784 | [388784-resultare.json](./388784-resultare.json) |
 | Resultarias | 145848 | [145848-resultarias.json](./145848-resultarias.json) |
 | Resurface.exe | 372834 | [372834-resurface-exe.json](./372834-resurface-exe.json) |
 | Resurgence | 138985 | [138985-resurgence.json](./138985-resurgence.json) |
