@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,329" src="https://img.shields.io/badge/soundtracks-4%2C329-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 3,838" src="https://img.shields.io/badge/games-3%2C838-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 342,720" src="https://img.shields.io/badge/missing-342%2C720-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 341,783" src="https://img.shields.io/badge/missing-341%2C783-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/crepe-master"><img src="https://i.scdn.co/image/ab67616d0000b273e5e47d798cd502b35c222bbf" width="120" height="120" alt="" /></a><br /><sub><b>Crepe Master!</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/remothered-red-nuns-legacy"><img src="https://i.scdn.co/image/ab67616d0000b273ee9c93cf263aee0d579bf7da" width="120" height="120" alt="" /></a><br /><sub><b>Remothered: Red Nun's Legacy</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rat-king"><img src="https://i.scdn.co/image/ab67616d0000b273df823ec2e5d50a4bae4f9351" width="120" height="120" alt="" /></a><br /><sub><b>Rat King</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/harvest-reaper"><img src="https://i.scdn.co/image/ab67616d0000b2736d6ae2ccec1d6ba12d6a0662" width="120" height="120" alt="" /></a><br /><sub><b>Harvest Reaper</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/step-theater"><img src="https://i.scdn.co/image/ab67616d0000b2730ddb2403cba7c37ac035439e" width="120" height="120" alt="" /></a><br /><sub><b>Step Theater</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lured-in"><img src="https://i.scdn.co/image/ab67616d0000b2738527598828f198f36ceea27f" width="120" height="120" alt="" /></a><br /><sub><b>Lured In</b></sub></td>
+</tr>
+<tr>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/azimuth"><img src="https://i.scdn.co/image/ab67616d0000b273f678012ac5993ee95816c43d" width="120" height="120" alt="" /></a><br /><sub><b>Azimuth</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/keyboard-warrior"><img src="https://i.scdn.co/image/ab67616d0000b2739e00a5318c14ccdf42650e5c" width="120" height="120" alt="" /></a><br /><sub><b>Keyboard Warrior</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/antlers"><img src="https://i.scdn.co/image/ab67616d0000b273e85dde754bfe0e5c5974d44f" width="120" height="120" alt="" /></a><br /><sub><b>Antlers</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/payday-aces-high"><img src="https://i.scdn.co/image/ab67616d0000b27344ba63bc7de006ce8faeab68" width="120" height="120" alt="" /></a><br /><sub><b>Payday: Aces High</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/run-shiba-run"><img src="https://i.scdn.co/image/ab67616d0000b2733fa3d88eaa574c7b4762b877" width="120" height="120" alt="" /></a><br /><sub><b>Run Shiba Run!</b></sub></td>
 <td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/echobreaker"><img src="https://i.scdn.co/image/ab67616d0000b273c4934260db190b9bac0f538d" width="120" height="120" alt="" /></a><br /><sub><b>Echobreaker</b></sub></td>
-</tr>
-<tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/resident-evil-3-nemesis"><img src="https://i.scdn.co/image/ab67616d0000b273efa85ee01345d442bd25cb0a" width="120" height="120" alt="" /></a><br /><sub><b>Resident Evil 3: Nemesis</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/project-lunky"><img src="https://i.scdn.co/image/ab67616d0000b2735c1181affee6443eaa77dc70" width="120" height="120" alt="" /></a><br /><sub><b>Project Lunky</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/frogblock"><img src="https://i.scdn.co/image/ab67616d0000b273cf28a7946599eb14b16a9323" width="120" height="120" alt="" /></a><br /><sub><b>Frogblock</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/blood-gauntlet"><img src="https://i.scdn.co/image/ab67616d0000b273fbe03a7c7e80b6ddf2b64482" width="120" height="120" alt="" /></a><br /><sub><b>Blood Gauntlet</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/home-invader"><img src="https://i.scdn.co/image/ab67616d0000b273e9250e376d5a810da6d2c9f1" width="120" height="120" alt="" /></a><br /><sub><b>Home Invader</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ufo-50-nonograms"><img src="https://i.scdn.co/image/ab67616d0000b273068213ecc5659b8492ec796c" width="120" height="120" alt="" /></a><br /><sub><b>UFO 50 Nonograms</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (342,720 games).
+More in **[missing/](missing/README.md)** (341,783 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -111,4 +111,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,329 soundtracks &middot; last updated 2026-12-22T23:15:49.100Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,329 soundtracks &middot; last updated 2026-12-23T00:41:08.143Z</sub>
