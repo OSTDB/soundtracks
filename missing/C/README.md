@@ -10915,6 +10915,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Click and Relax | 153420 | [153420-click-and-relax.json](./153420-click-and-relax.json) |
 | Click and Slay | 176679 | [176679-click-and-slay.json](./176679-click-and-slay.json) |
 | Click and Tower | 357826 | [357826-click-and-tower.json](./357826-click-and-tower.json) |
+| Click Army | 437357 | [437357-click-army.json](./437357-click-army.json) |
 | Click Bait | 420911 | [420911-click-bait.json](./420911-click-bait.json) |
 | Click Click Bomb | 335225 | [335225-click-click-bomb.json](./335225-click-click-bomb.json) |
 | Click Click Click | 369641 | [369641-click-click-click.json](./369641-click-click-click.json) |
@@ -20570,6 +20571,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cubiya | 164881 | [164881-cubiya.json](./164881-cubiya.json) |
 | Cublast HD | 28328 | [28328-cublast-hd.json](./28328-cublast-hd.json) |
 | Cubo | 346290 | [346290-cubo.json](./346290-cubo.json) |
+| Cubo | 437345 | [437345-cubo.json](./437345-cubo.json) |
 | Cubo ao Topo | 167348 | [167348-cubo-ao-topo.json](./167348-cubo-ao-topo.json) |
 | Cubob | 229006 | [229006-cubob.json](./229006-cubob.json) |
 | Cuboid | 23024 | [23024-cuboid.json](./23024-cuboid.json) |
