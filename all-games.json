@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T14:56:06.160Z",
-  "total_soundtracks": 4359,
+  "generated_at": "2026-12-23T15:25:56.830Z",
+  "total_soundtracks": 4360,
   "games": [
     {
       "igdb_id": 292844,
@@ -18073,6 +18073,20 @@
       ]
     },
     {
+      "igdb_id": 391230,
+      "game_name": "Frost Loop",
+      "game_url": "https://ostdb.net/games/frost-loop",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273174ee55d748bc243d63bc3b5",
+      "albums": [
+        {
+          "album_name": "Frost Loop Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5LPiJzs7P7WoguwumrFosA",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 23248,
       "game_name": "Frostpunk",
       "game_url": "https://ostdb.net/games/frostpunk",
@@ -35179,7 +35193,7 @@
         {
           "album_name": "Plush Parade (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7uxQHoPoHs1evBKdsF5qHH",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/plush-parade-original-game-soundtrack/6796388033",
           "album_link_url": ""
         }
       ]
