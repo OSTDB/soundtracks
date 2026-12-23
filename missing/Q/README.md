@@ -29,7 +29,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Q: Cue | 153738 | [153738-q-cue.json](./153738-q-cue.json) |
 | Q!Zone | 62367 | [62367-q-zone.json](./62367-q-zone.json) |
 | Q.U.B.E: Director's Cut | 19961 | [19961-q-u-b-e-directors-cut.json](./19961-q-u-b-e-directors-cut.json) |
-| Q.U.B.E: Incremental TD | 392576 | [392576-q-u-b-e-incremental-td.json](./392576-q-u-b-e-incremental-td.json) |
 | Q.U.B.E. | 5445 | [5445-q-u-b-e.json](./5445-q-u-b-e.json) |
 | Q.U.B.E. 10th Anniversary | 206756 | [206756-q-u-b-e-10th-anniversary.json](./206756-q-u-b-e-10th-anniversary.json) |
 | Q.U.B.E. 2 | 36766 | [36766-q-u-b-e-2.json](./36766-q-u-b-e-2.json) |
@@ -116,7 +115,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qian-Shan Village | 119626 | [119626-qian-shan-village.json](./119626-qian-shan-village.json) |
 | Qiánfú zhī Chìtú | 372775 | [372775-qianfu-zhi-chitu.json](./372775-qianfu-zhi-chitu.json) |
 | Qiángjūn | 98982 | [98982-qiangjun.json](./98982-qiangjun.json) |
-| Qianhu Miao Village in Guizhou Province | 392854 | [392854-qianhu-miao-village-in-guizhou-province.json](./392854-qianhu-miao-village-in-guizhou-province.json) |
 | Qianling Mainland | 220744 | [220744-qianling-mainland.json](./220744-qianling-mainland.json) |
 | Qika | 121143 | [121143-qika.json](./121143-qika.json) |
 | Qilich Izidan | 376422 | [376422-qilich-izidan.json](./376422-qilich-izidan.json) |
@@ -443,7 +441,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qualia: The Path of Promise | 234206 | [234206-qualia-the-path-of-promise.json](./234206-qualia-the-path-of-promise.json) |
 | Qualia's Sweets Craft | 165658 | [165658-qualias-sweets-craft.json](./165658-qualias-sweets-craft.json) |
 | Qualia/Delta | 242066 | [242066-qualia-delta.json](./242066-qualia-delta.json) |
-| Qualial Nature | 392940 | [392940-qualial-nature.json](./392940-qualial-nature.json) |
 | Qualification as Rogue | 238774 | [238774-qualification-as-rogue.json](./238774-qualification-as-rogue.json) |
 | Quality Control | 141357 | [141357-quality-control.json](./141357-quality-control.json) |
 | Quality Dreams, Reasonably Priced | 318478 | [318478-quality-dreams-reasonably-priced.json](./318478-quality-dreams-reasonably-priced.json) |
@@ -683,7 +680,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qubes | 348943 | [348943-qubes.json](./348943-qubes.json) |
 | QubeTown | 114414 | [114414-qubetown.json](./114414-qubetown.json) |
 | Qubic | 388284 | [388284-qubic.json](./388284-qubic.json) |
-| Qubic 2025 Bestsellers | 393051 | [393051-qubic-2025-bestsellers.json](./393051-qubic-2025-bestsellers.json) |
 | Qubica | 381414 | [381414-qubica.json](./381414-qubica.json) |
 | Qubicks | 346599 | [346599-qubicks.json](./346599-qubicks.json) |
 | Qubie: Invader of Worlds | 169865 | [169865-qubie-invader-of-worlds.json](./169865-qubie-invader-of-worlds.json) |
@@ -744,7 +740,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Queen of Succubus | 82751 | [82751-queen-of-succubus.json](./82751-queen-of-succubus.json) |
 | Queen of Tactics | 272259 | [272259-queen-of-tactics.json](./272259-queen-of-tactics.json) |
 | Queen of Tenshindo 95 | 94657 | [94657-queen-of-tenshindo-95.json](./94657-queen-of-tenshindo-95.json) |
-| Queen of the Community | 392199 | [392199-queen-of-the-community.json](./392199-queen-of-the-community.json) |
 | Queen of the Court | 209749 | [209749-queen-of-the-court.json](./209749-queen-of-the-court.json) |
 | Queen of the Flies | 367326 | [367326-queen-of-the-flies.json](./367326-queen-of-the-flies.json) |
 | Queen of The Hill | 306061 | [306061-queen-of-the-hill.json](./306061-queen-of-the-hill.json) |
@@ -851,7 +846,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quest for Camelot: Dragon Games | 320992 | [320992-quest-for-camelot-dragon-games.json](./320992-quest-for-camelot-dragon-games.json) |
 | Quest for Cathay Kingdom Mah Jong | 367446 | [367446-quest-for-cathay-kingdom-mah-jong.json](./367446-quest-for-cathay-kingdom-mah-jong.json) |
 | Quest for Cathrinite | 157288 | [157288-quest-for-cathrinite.json](./157288-quest-for-cathrinite.json) |
-| Quest for Choices: Ivan's Tale - Chapter 0+1 | 392393 | [392393-quest-for-choices-ivans-tale-chapter-0-1.json](./392393-quest-for-choices-ivans-tale-chapter-0-1.json) |
 | Quest for Cinema | 326016 | [326016-quest-for-cinema.json](./326016-quest-for-cinema.json) |
 | Quest for Conquest | 123728 | [123728-quest-for-conquest.json](./123728-quest-for-conquest.json) |
 | Quest For Corgi Butts | 328050 | [328050-quest-for-corgi-butts.json](./328050-quest-for-corgi-butts.json) |
@@ -1337,7 +1331,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quo | 206237 | [206237-quo.json](./206237-quo.json) |
 | Quo Vadis | 25828 | [25828-quo-vadis.json](./25828-quo-vadis.json) |
 | Quoala | 181475 | [181475-quoala.json](./181475-quoala.json) |
-| Quod | 392690 | [392690-quod.json](./392690-quod.json) |
 | Quod: Episode 1 | 288185 | [288185-quod-episode-1.json](./288185-quod-episode-1.json) |
 | Quodan: Treachery on the Arheid | 333137 | [333137-quodan-treachery-on-the-arheid.json](./333137-quodan-treachery-on-the-arheid.json) |
 | Quoin | 216380 | [216380-quoin.json](./216380-quoin.json) |
