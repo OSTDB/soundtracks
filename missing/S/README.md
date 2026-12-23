@@ -3839,6 +3839,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scraper | 105731 | [105731-scraper.json](./105731-scraper.json) |
 | Scrapland Remastered | 185732 | [185732-scrapland-remastered.json](./185732-scrapland-remastered.json) |
 | Scraplers | 156963 | [156963-scraplers.json](./156963-scraplers.json) |
+| Scrapline: Desktop Outpost | 438066 | [438066-scrapline-desktop-outpost.json](./438066-scrapline-desktop-outpost.json) |
 | Scrapmetalship | 183007 | [183007-scrapmetalship.json](./183007-scrapmetalship.json) |
 | Scrapnaut | 138388 | [138388-scrapnaut.json](./138388-scrapnaut.json) |
 | Scrapocalypse | 350478 | [350478-scrapocalypse.json](./350478-scrapocalypse.json) |
@@ -8219,6 +8220,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shattered Lands | 346660 | [346660-shattered-lands.json](./346660-shattered-lands.json) |
 | Shattered Lands: Towers of Perdition | 228386 | [228386-shattered-lands-towers-of-perdition.json](./228386-shattered-lands-towers-of-perdition.json) |
 | Shattered Legacy | 255297 | [255297-shattered-legacy.json](./255297-shattered-legacy.json) |
+| Shattered Legacy | 438038 | [438038-shattered-legacy.json](./438038-shattered-legacy.json) |
 | Shattered Legion | 180108 | [180108-shattered-legion.json](./180108-shattered-legion.json) |
 | Shattered Light | 73869 | [73869-shattered-light.json](./73869-shattered-light.json) |
 | Shattered Lights | 118800 | [118800-shattered-lights.json](./118800-shattered-lights.json) |
@@ -15379,6 +15381,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smart-Attack! | 369446 | [369446-smart-attack.json](./369446-smart-attack.json) |
 | SmartBoy | 86556 | [86556-smartboy.json](./86556-smartboy.json) |
 | Smarter Than You | 257225 | [257225-smarter-than-you.json](./257225-smarter-than-you.json) |
+| Smartest Country | 438058 | [438058-smartest-country.json](./438058-smartest-country.json) |
 | Smarties: Meltdown | 43670 | [43670-smarties-meltdown.json](./43670-smarties-meltdown.json) |
 | Smartphone Tycoon 2 | 335809 | [335809-smartphone-tycoon-2.json](./335809-smartphone-tycoon-2.json) |
 | Smartplant | 336752 | [336752-smartplant.json](./336752-smartplant.json) |
@@ -24676,6 +24679,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spud Customs | 324090 | [324090-spud-customs.json](./324090-spud-customs.json) |
 | Spud! | 35649 | [35649-spud.json](./35649-spud.json) |
 | Spud's Adventure | 48970 | [48970-spuds-adventure.json](./48970-spuds-adventure.json) |
+| Spudcade | 438019 | [438019-spudcade.json](./438019-spudcade.json) |
 | SpudFall | 436249 | [436249-spudfall.json](./436249-spudfall.json) |
 | Spuds | 54421 | [54421-spuds.json](./54421-spuds.json) |
 | Spuds Unearthed | 113161 | [113161-spuds-unearthed.json](./113161-spuds-unearthed.json) |
@@ -29332,6 +29336,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Story About Times | 113009 | [113009-story-about-times.json](./113009-story-about-times.json) |
 | Story City | 228518 | [228518-story-city.json](./228518-story-city.json) |
 | Story Craft | 270729 | [270729-story-craft.json](./270729-story-craft.json) |
+| Story Dream | 438049 | [438049-story-dream.json](./438049-story-dream.json) |
 | Story Hour Adventures | 50713 | [50713-story-hour-adventures.json](./50713-story-hour-adventures.json) |
 | Story Hour: Adventure | 9754 | [9754-story-hour-adventure.json](./9754-story-hour-adventure.json) |
 | Story Hour: Fairy Tales | 9756 | [9756-story-hour-fairy-tales.json](./9756-story-hour-fairy-tales.json) |
@@ -38289,6 +38294,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swordia | 309882 | [309882-swordia.json](./309882-swordia.json) |
 | Swordian Hero | 155679 | [155679-swordian-hero.json](./155679-swordian-hero.json) |
 | Swordigo | 19286 | [19286-swordigo.json](./19286-swordigo.json) |
+| Swordmaiden's Elegy | 438012 | [438012-swordmaidens-elegy.json](./438012-swordmaidens-elegy.json) |
 | Swordmancy | 373562 | [373562-swordmancy.json](./373562-swordmancy.json) |
 | Swordplay: Karakuri - Strange Tale | 266801 | [266801-swordplay-karakuri-strange-tale.json](./266801-swordplay-karakuri-strange-tale.json) |
 | SwordQuest: AirWorld | 67334 | [67334-swordquest-airworld.json](./67334-swordquest-airworld.json) |
