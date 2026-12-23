@@ -6522,6 +6522,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Noboru | 177164 | [177164-noboru.json](./177164-noboru.json) |
 | Nobu Jump | 383934 | [383934-nobu-jump.json](./383934-nobu-jump.json) |
 | Nobu: Fat Revenge! | 60720 | [60720-nobu-fat-revenge.json](./60720-nobu-fat-revenge.json) |
+| Nobunaga Arena | 437255 | [437255-nobunaga-arena.json](./437255-nobunaga-arena.json) |
 | Nobunaga Hiroku: Geten no Yume | 112560 | [112560-nobunaga-hiroku-geten-no-yume.json](./112560-nobunaga-hiroku-geten-no-yume.json) |
 | Nobunaga Ibun | 49746 | [49746-nobunaga-ibun.json](./49746-nobunaga-ibun.json) |
 | Nobunaga Mahjong | 133794 | [133794-nobunaga-mahjong.json](./133794-nobunaga-mahjong.json) |
