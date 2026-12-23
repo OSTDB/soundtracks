@@ -935,6 +935,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kapsyljakt med Anki & Pytte | 225648 | [225648-kapsyljakt-med-anki-and-pytte.json](./225648-kapsyljakt-med-anki-and-pytte.json) |
 | Käpt'n Blaubär: Bannig auf Zack | 98216 | [98216-kaptn-blaubar-bannig-auf-zack.json](./98216-kaptn-blaubar-bannig-auf-zack.json) |
 | Käpt'n Blaubär: Die Verrückte Schatzsuche | 86070 | [86070-kaptn-blaubar-die-verruckte-schatzsuche.json](./86070-kaptn-blaubar-die-verruckte-schatzsuche.json) |
+| Käpt’n Krabbenkopp: Eine Handvoll Seemannsgarn | 437361 | [437361-kapt-n-krabbenkopp-eine-handvoll-seemannsgarn.json](./437361-kapt-n-krabbenkopp-eine-handvoll-seemannsgarn.json) |
 | Kaptain Brawe: A Brawe New World | 10480 | [10480-kaptain-brawe-a-brawe-new-world.json](./10480-kaptain-brawe-a-brawe-new-world.json) |
 | Kaptajn Kaper | 112044 | [112044-kaptajn-kaper.json](./112044-kaptajn-kaper.json) |
 | Kaptein Sabeltann og Skatten i Lama Rama | 114623 | [114623-kaptein-sabeltann-og-skatten-i-lama-rama.json](./114623-kaptein-sabeltann-og-skatten-i-lama-rama.json) |
@@ -5823,6 +5824,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Koro Koro Puzzle: Happy Panecchu! | 6496 | [6496-koro-koro-puzzle-happy-panecchu.json](./6496-koro-koro-puzzle-happy-panecchu.json) |
 | Koro Koro Quest | 40226 | [40226-koro-koro-quest.json](./40226-koro-koro-quest.json) |
 | Koro Pata | 91385 | [91385-koro-pata.json](./91385-koro-pata.json) |
+| Koro-koro Karakuri | 437346 | [437346-koro-koro-karakuri.json](./437346-koro-koro-karakuri.json) |
 | Koro-koro Reimu | 255678 | [255678-koro-koro-reimu.json](./255678-koro-koro-reimu.json) |
 | Koro-koro Reimu 2 | 255799 | [255799-koro-koro-reimu-2.json](./255799-koro-koro-reimu-2.json) |
 | Koro-san's Home Wan! Derby | 354414 | [354414-koro-sans-home-wan-derby.json](./354414-koro-sans-home-wan-derby.json) |
