@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T19:25:58.110Z",
-  "total_soundtracks": 4364,
+  "generated_at": "2026-12-23T19:56:08.425Z",
+  "total_soundtracks": 4367,
   "games": [
     {
       "igdb_id": 292844,
@@ -30305,6 +30305,20 @@
       ]
     },
     {
+      "igdb_id": 390370,
+      "game_name": "Moorage",
+      "game_url": "https://ostdb.net/games/moorage",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273655deef3fa330b9efe848f01",
+      "albums": [
+        {
+          "album_name": "Moorage (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1mlGs1YLR3Q1CW1LLTKxwr",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 180956,
       "game_name": "Morbid Metal",
       "game_url": "https://ostdb.net/games/morbid-metal",
@@ -30804,6 +30818,20 @@
           "album_name": "My Time at Sandrock (Original Videogame Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1Y0EqA4Y65ntD55oMapRws",
           "apple_music_url": "https://music.apple.com/us/album/my-time-at-sandrock-original-videogame-soundtrack/1634266253",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 390385,
+      "game_name": "My Wish To You",
+      "game_url": "https://ostdb.net/games/my-wish-to-you",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735ad1ce533aae893f832940b8",
+      "albums": [
+        {
+          "album_name": "My Wish to You (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5nKSxP4mYIG3M0vZBIGPGM",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -41111,7 +41139,7 @@
         {
           "album_name": "Sidyq (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6qM1scoAldB8l3otZiQWBI",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/sidyq-original-game-soundtrack/1849852143",
           "album_link_url": ""
         }
       ]
@@ -54942,6 +54970,20 @@
           "album_name": "What Remains of Edith Finch (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0dI3DcRX27ovAqUgSkyxlJ",
           "apple_music_url": "https://music.apple.com/us/album/what-remains-of-edith-finch-original-soundtrack/1340518871",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 390367,
+      "game_name": "What Surrounds Us",
+      "game_url": "https://ostdb.net/games/what-surrounds-us",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733703c63d5952a5c5c31e5f55",
+      "albums": [
+        {
+          "album_name": "What Surrounds Us (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3upO8bvBR2h8SlaRR0gHMd",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
