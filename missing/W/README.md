@@ -5254,7 +5254,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wicked! | 297463 | [297463-wicked.json](./297463-wicked.json) |
 | WickedWhims | 259219 | [259219-wickedwhims.json](./259219-wickedwhims.json) |
 | Wicket Cricket Manager | 243977 | [243977-wicket-cricket-manager.json](./243977-wicket-cricket-manager.json) |
+| Wickie und die starken Männer: Der schreckliche Sven | 437969 | [437969-wickie-und-die-starken-manner-der-schreckliche-sven.json](./437969-wickie-und-die-starken-manner-der-schreckliche-sven.json) |
 | Wickie und die starken Männer: Die Mutprobe | 250603 | [250603-wickie-und-die-starken-manner-die-mutprobe.json](./250603-wickie-und-die-starken-manner-die-mutprobe.json) |
+| Wickie und die starken Männer: Ylvi ist entführt | 437972 | [437972-wickie-und-die-starken-manner-ylvi-ist-entfuhrt.json](./437972-wickie-und-die-starken-manner-ylvi-ist-entfuhrt.json) |
 | Wickland | 9367 | [9367-wickland.json](./9367-wickland.json) |
 | Wickshore | 436642 | [436642-wickshore.json](./436642-wickshore.json) |
 | Wickwise | 436809 | [436809-wickwise.json](./436809-wickwise.json) |
@@ -6939,6 +6941,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Without a Dawn | 333551 | [333551-without-a-dawn.json](./333551-without-a-dawn.json) |
 | Without A Hitch | 381168 | [381168-without-a-hitch.json](./381168-without-a-hitch.json) |
 | Without A Roof (W.A.R.) | 108637 | [108637-without-a-roof-w-a-r.json](./108637-without-a-roof-w-a-r.json) |
+| Without a Trace | 438178 | [438178-without-a-trace.json](./438178-without-a-trace.json) |
 | Without A Voice | 131833 | [131833-without-a-voice.json](./131833-without-a-voice.json) |
 | Without a Voice: Blooming Edition | 300541 | [300541-without-a-voice-blooming-edition.json](./300541-without-a-voice-blooming-edition.json) |
 | Without End | 213842 | [213842-without-end.json](./213842-without-end.json) |
@@ -9128,6 +9131,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World's Worst Handyman | 155675 | [155675-worlds-worst-handyman.json](./155675-worlds-worst-handyman.json) |
 | World2D Re | 262282 | [262282-world2d-re.json](./262282-world2d-re.json) |
 | WorldBox | 126489 | [126489-worldbox.json](./126489-worldbox.json) |
+| WorldClaim | 437981 | [437981-worldclaim.json](./437981-worldclaim.json) |
 | Worldcraft | 83653 | [83653-worldcraft.json](./83653-worldcraft.json) |
 | WorldCricketChampionship | 92012 | [92012-worldcricketchampionship.json](./92012-worldcricketchampionship.json) |
 | Worldcrusher | 270817 | [270817-worldcrusher.json](./270817-worldcrusher.json) |
