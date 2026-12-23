@@ -234,8 +234,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 0 = 0 = 0 | 249535 | [249535-0-0-0.json](./249535-0-0-0.json) |
 | 0 Day | 30555 | [30555-0-day.json](./30555-0-day.json) |
 | 0 Day Attack on Earth | 6172 | [6172-0-day-attack-on-earth.json](./6172-0-day-attack-on-earth.json) |
-| 0 Day Attack on Earth: London Map Pack | 395130 | [395130-0-day-attack-on-earth-london-map-pack.json](./395130-0-day-attack-on-earth-london-map-pack.json) |
-| 0 Day Attack on Earth: Night Missions Map Pack | 395131 | [395131-0-day-attack-on-earth-night-missions-map-pack.json](./395131-0-day-attack-on-earth-night-missions-map-pack.json) |
 | 0 de Waru Kinou | 376633 | [376633-0-de-waru-kinou.json](./376633-0-de-waru-kinou.json) |
 | 0 Degrees | 148083 | [148083-0-degrees.json](./148083-0-degrees.json) |
 | 0 Gravity Y3030 | 59721 | [59721-0-gravity-y3030.json](./59721-0-gravity-y3030.json) |
@@ -289,7 +287,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 03.04 | 113188 | [113188-03-04.json](./113188-03-04.json) |
 | 07Gorillas | 325492 | [325492-07gorillas.json](./325492-07gorillas.json) |
 | 07th Theater | 258995 | [258995-07th-theater.json](./258995-07th-theater.json) |
-| 08:46 | 394948 | [394948-08-46.json](./394948-08-46.json) |
 | 0927 | 316429 | [316429-0927.json](./316429-0927.json) |
 | 0Gravity | 120001 | [120001-0gravity.json](./120001-0gravity.json) |
 | 0h h1 | 135741 | [135741-0h-h1.json](./135741-0h-h1.json) |
@@ -351,7 +348,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1 vs. 100 | 220070 | [220070-1-vs-100.json](./220070-1-vs-100.json) |
 | 1 vs. 100 | 74406 | [74406-1-vs-100.json](./74406-1-vs-100.json) |
 | 1-0 Soccer Manager | 92875 | [92875-1-0-soccer-manager.json](./92875-1-0-soccer-manager.json) |
-| 1-2 in Rich District | 395191 | [395191-1-2-in-rich-district.json](./395191-1-2-in-rich-district.json) |
 | 1-2-3 Bumblebee | 329489 | [329489-1-2-3-bumblebee.json](./329489-1-2-3-bumblebee.json) |
 | 1-2-3 or 4-5-6 | 342215 | [342215-1-2-3-or-4-5-6.json](./342215-1-2-3-or-4-5-6.json) |
 | 1-2-Exquisite Word Search! | 370593 | [370593-1-2-exquisite-word-search.json](./370593-1-2-exquisite-word-search.json) |
@@ -1874,7 +1870,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2020! | 261523 | [261523-2020.json](./261523-2020.json) |
 | 2021: Moon Escape | 246869 | [246869-2021-moon-escape.json](./246869-2021-moon-escape.json) |
 | 2022 A Doom Odyssey | 258889 | [258889-2022-a-doom-odyssey.json](./258889-2022-a-doom-odyssey.json) |
-| 2022 SURVIVAL GUIDE | 394422 | [394422-2022-survival-guide.json](./394422-2022-survival-guide.json) |
 | 2023: Alien Bugs Invade Earth | 367716 | [367716-2023-alien-bugs-invade-earth.json](./367716-2023-alien-bugs-invade-earth.json) |
 | 2024 U.S. Election Simulator | 263869 | [263869-2024-u-s-election-simulator.json](./263869-2024-u-s-election-simulator.json) |
 | 2024: Aliens Are Coming | 328160 | [328160-2024-aliens-are-coming.json](./328160-2024-aliens-are-coming.json) |
@@ -2012,14 +2007,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 21-en | 85744 | [85744-21-en.json](./85744-21-en.json) |
 | 21: Blackjack | 65554 | [65554-21-blackjack.json](./65554-21-blackjack.json) |
 | 21: Two One | 283250 | [283250-21-two-one.json](./283250-21-two-one.json) |
-| 21: Two One | 394433 | [394433-21-two-one.json](./394433-21-two-one.json) |
 | 2100 | 114446 | [114446-2100.json](./114446-2100.json) |
 | 2112 AD | 13265 | [13265-2112-ad.json](./13265-2112-ad.json) |
 | 2112: A Field Trip | 71870 | [71870-2112-a-field-trip.json](./71870-2112-a-field-trip.json) |
 | 2112TD: Tower Defense Survival | 135256 | [135256-2112td-tower-defense-survival.json](./135256-2112td-tower-defense-survival.json) |
 | 2115 | 327891 | [327891-2115.json](./327891-2115.json) |
 | 2121 AD | 308295 | [308295-2121-ad.json](./308295-2121-ad.json) |
-| 2152: Pizza Pocket | 394544 | [394544-2152-pizza-pocket.json](./394544-2152-pizza-pocket.json) |
 | 2176 Supernova Storm | 92620 | [92620-2176-supernova-storm.json](./92620-2176-supernova-storm.json) |
 | 2184 | 316433 | [316433-2184.json](./316433-2184.json) |
 | 21Pirates Card Game | 308941 | [308941-21pirates-card-game.json](./308941-21pirates-card-game.json) |
@@ -2050,7 +2043,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 24 Hour Crime Scene: Travel Edition | 176826 | [176826-24-hour-crime-scene-travel-edition.json](./176826-24-hour-crime-scene-travel-edition.json) |
 | 24 Hours | 308346 | [308346-24-hours.json](./308346-24-hours.json) |
 | 24 Hours 'til Rescue | 33491 | [33491-24-hours-til-rescue.json](./33491-24-hours-til-rescue.json) |
-| 24 Jingles to Bell | 394832 | [394832-24-jingles-to-bell.json](./394832-24-jingles-to-bell.json) |
 | 24 Killers | 141454 | [141454-24-killers.json](./141454-24-killers.json) |
 | 24 Levels | 200104 | [200104-24-levels.json](./200104-24-levels.json) |
 | 24 Locks | 58470 | [58470-24-locks.json](./58470-24-locks.json) |
@@ -2135,7 +2127,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2D Platformer Game (Toy Factory) | 184282 | [184282-2d-platformer-game-toy-factory.json](./184282-2d-platformer-game-toy-factory.json) |
 | 2D Solomonar's Apprentice | 298543 | [298543-2d-solomonars-apprentice.json](./298543-2d-solomonars-apprentice.json) |
 | 2D Top Racing | 304445 | [304445-2d-top-racing.json](./304445-2d-top-racing.json) |
-| 2D Ver. Mega Man Legends 3: The Prologue! | 394414 | [394414-2d-ver-mega-man-legends-3-the-prologue.json](./394414-2d-ver-mega-man-legends-3-the-prologue.json) |
 | 2D Zombie Survival | 115044 | [115044-2d-zombie-survival.json](./115044-2d-zombie-survival.json) |
 | 2D?! | 288399 | [288399-2d.json](./288399-2d.json) |
 | 2Dark | 26847 | [26847-2dark.json](./26847-2dark.json) |
@@ -2920,7 +2911,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 4 In 1 Indie Bundle | 118738 | [118738-4-in-1-indie-bundle.json](./118738-4-in-1-indie-bundle.json) |
 | 4 in 1 Row | 41534 | [41534-4-in-1-row.json](./41534-4-in-1-row.json) |
 | 4 in 1 Sports Bundle Vol. 2 | 385144 | [385144-4-in-1-sports-bundle-vol-2.json](./385144-4-in-1-sports-bundle-vol-2.json) |
-| 4 in 1 Sports Bundle Vol. 3 | 395222 | [395222-4-in-1-sports-bundle-vol-3.json](./395222-4-in-1-sports-bundle-vol-3.json) |
 | 4 In 1 Super CD | 37602 | [37602-4-in-1-super-cd.json](./37602-4-in-1-super-cd.json) |
 | 4 in 1 Vol.17 | 138695 | [138695-4-in-1-vol-17.json](./138695-4-in-1-vol-17.json) |
 | 4 in 1: Hudson | 293738 | [293738-4-in-1-hudson.json](./293738-4-in-1-hudson.json) |
@@ -3406,7 +3396,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 666: El día del portal | 303116 | [303116-666-el-dia-del-portal.json](./303116-666-el-dia-del-portal.json) |
 | 67 | 372820 | [372820-67.json](./372820-67.json) |
 | 67 | 388231 | [388231-67.json](./388231-67.json) |
-| 67 Game Online | 395009 | [395009-67-game-online.json](./395009-67-game-online.json) |
 | 67 Minutes in Heaven | 399325 | [399325-67-minutes-in-heaven.json](./399325-67-minutes-in-heaven.json) |
 | 688 Attack Sub | 5338 | [5338-688-attack-sub.json](./5338-688-attack-sub.json) |
 | 688(I) Hunter/Killer | 585 | [585-688-i-hunter-killer.json](./585-688-i-hunter-killer.json) |
@@ -3673,7 +3662,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 8-in-1 Games | 247011 | [247011-8-in-1-games.json](./247011-8-in-1-games.json) |
 | 8-man Iriguchi | 316664 | [316664-8-man-iriguchi.json](./316664-8-man-iriguchi.json) |
 | 8-Second Records | 379077 | [379077-8-second-records.json](./379077-8-second-records.json) |
-| 8:00 AM: Still Morning | 394616 | [394616-8-00-am-still-morning.json](./394616-8-00-am-still-morning.json) |
 | 8:11 | 186427 | [186427-8-11.json](./186427-8-11.json) |
 | 8/8/88 Needle AL | 199699 | [199699-8-8-88-needle-al.json](./199699-8-8-88-needle-al.json) |
 | 80 Clicks | 109115 | [109115-80-clicks.json](./109115-80-clicks.json) |
