@@ -5951,6 +5951,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BeatShips | 117241 | [117241-beatships.json](./117241-beatships.json) |
 | BeatShooter | 309736 | [309736-beatshooter.json](./309736-beatshooter.json) |
 | BeatShot | 244448 | [244448-beatshot.json](./244448-beatshot.json) |
+| Beatspan | 437341 | [437341-beatspan.json](./437341-beatspan.json) |
 | Beatstar | 166521 | [166521-beatstar.json](./166521-beatstar.json) |
 | Beatstar: Ariana Grande, Zedd - "Break Free" | 358768 | [358768-beatstar-ariana-grande-zedd-break-free.json](./358768-beatstar-ariana-grande-zedd-break-free.json) |
 | Beatstar: Backstreet Boys - "Everybody (Backstreet's Back)" | 358776 | [358776-beatstar-backstreet-boys-everybody-backstreets-back.json](./358776-beatstar-backstreet-boys-everybody-backstreets-back.json) |
@@ -9367,6 +9368,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bitorpito Deluxe | 321328 | [321328-bitorpito-deluxe.json](./321328-bitorpito-deluxe.json) |
 | Bitosphere | 284004 | [284004-bitosphere.json](./284004-bitosphere.json) |
 | Bitpunky | 149473 | [149473-bitpunky.json](./149473-bitpunky.json) |
+| Bitrask | 437342 | [437342-bitrask.json](./437342-bitrask.json) |
 | BitRick's Venture | 333173 | [333173-bitricks-venture.json](./333173-bitricks-venture.json) |
 | Bitroom | 148925 | [148925-bitroom.json](./148925-bitroom.json) |
 | Bits & Bops | 202135 | [202135-bits-and-bops.json](./202135-bits-and-bops.json) |
