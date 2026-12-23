@@ -20800,7 +20800,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Their Majesties' Pleasure | 250993 | [250993-their-majesties-pleasure.json](./250993-their-majesties-pleasure.json) |
 | Their Navy Is Their Doom | 319138 | [319138-their-navy-is-their-doom.json](./319138-their-navy-is-their-doom.json) |
 | Their Radiance | 155939 | [155939-their-radiance.json](./155939-their-radiance.json) |
-| Thekku Island | 389376 | [389376-thekku-island.json](./389376-thekku-island.json) |
 | TheLast.io | 125984 | [125984-thelast-io.json](./125984-thelast-io.json) |
 | Theldrow | 171249 | [171249-theldrow.json](./171249-theldrow.json) |
 | Thelma Fantastic | 389165 | [389165-thelma-fantastic.json](./389165-thelma-fantastic.json) |
