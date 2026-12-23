@@ -1728,6 +1728,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Happy Easter | 311383 | [311383-happy-easter.json](./311383-happy-easter.json) |
 | Happy Empire - The Marriage Voyage | 105650 | [105650-happy-empire-the-marriage-voyage.json](./105650-happy-empire-the-marriage-voyage.json) |
 | Happy Empire 2: The Lost Relic | 105989 | [105989-happy-empire-2-the-lost-relic.json](./105989-happy-empire-2-the-lost-relic.json) |
+| Happy Ending Simulator | 436807 | [436807-happy-ending-simulator.json](./436807-happy-ending-simulator.json) |
 | Happy Endings | 82209 | [82209-happy-endings.json](./82209-happy-endings.json) |
 | Happy Engine | 392529 | [392529-happy-engine.json](./392529-happy-engine.json) |
 | Happy Fall | 274388 | [274388-happy-fall.json](./274388-happy-fall.json) |
@@ -3714,6 +3715,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hearthstone: Whispers of Old Gods | 19162 | [19162-hearthstone-whispers-of-old-gods.json](./19162-hearthstone-whispers-of-old-gods.json) |
 | Hearthstone: Whizbang's Workshop | 297259 | [297259-hearthstone-whizbangs-workshop.json](./297259-hearthstone-whizbangs-workshop.json) |
 | Hearthstorm | 307635 | [307635-hearthstorm.json](./307635-hearthstorm.json) |
+| Hearthvale | 436670 | [436670-hearthvale.json](./436670-hearthvale.json) |
 | Heartium | 265197 | [265197-heartium.json](./265197-heartium.json) |
 | Heartland | 180725 | [180725-heartland.json](./180725-heartland.json) |
 | Heartland | 197813 | [197813-heartland.json](./197813-heartland.json) |
@@ -10107,7 +10109,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Homestead Arcana | 217635 | [217635-homestead-arcana.json](./217635-homestead-arcana.json) |
 | Homestead Online | 337668 | [337668-homestead-online.json](./337668-homestead-online.json) |
 | Homesteader | 62660 | [62660-homesteader.json](./62660-homesteader.json) |
-| Homestuck: Strife Project | 392326 | [392326-homestuck-strife-project.json](./392326-homestuck-strife-project.json) |
 | Hometopia | 205732 | [205732-hometopia.json](./205732-hometopia.json) |
 | Hometown Farm | 208191 | [208191-hometown-farm.json](./208191-hometown-farm.json) |
 | Hometown Hero | 212015 | [212015-hometown-hero.json](./212015-hometown-hero.json) |
@@ -10553,6 +10554,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoover Dam | 272923 | [272923-hoover-dam.json](./272923-hoover-dam.json) |
 | Hoover Heroes | 329963 | [329963-hoover-heroes.json](./329963-hoover-heroes.json) |
 | Hoovernauts | 149248 | [149248-hoovernauts.json](./149248-hoovernauts.json) |
+| Hooves of Thunder! | 436397 | [436397-hooves-of-thunder.json](./436397-hooves-of-thunder.json) |
 | Hoozuki no Yakusai | 376674 | [376674-hoozuki-no-yakusai.json](./376674-hoozuki-no-yakusai.json) |
 | Hop 'n' Marty | 310323 | [310323-hop-n-marty.json](./310323-hop-n-marty.json) |
 | Hop 'N' Stack | 311665 | [311665-hop-n-stack.json](./311665-hop-n-stack.json) |
