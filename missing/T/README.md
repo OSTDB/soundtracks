@@ -22407,7 +22407,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiebreaker | 93017 | [93017-tiebreaker.json](./93017-tiebreaker.json) |
 | Tied By Numbers | 386153 | [386153-tied-by-numbers.json](./386153-tied-by-numbers.json) |
 | Tied by your Red | 189838 | [189838-tied-by-your-red.json](./189838-tied-by-your-red.json) |
-| Tied to the Beat | 391039 | [391039-tied-to-the-beat.json](./391039-tied-to-the-beat.json) |
 | Tied Together | 106849 | [106849-tied-together.json](./106849-tied-together.json) |
 | Tien Len: Killer 13 | 175422 | [175422-tien-len-killer-13.json](./175422-tien-len-killer-13.json) |
 | Tier 1 | 30204 | [30204-tier-1.json](./30204-tier-1.json) |
