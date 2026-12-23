@@ -1027,7 +1027,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Icarus: Everbark Outpost | 262459 | [262459-icarus-everbark-outpost.json](./262459-icarus-everbark-outpost.json) |
 | Icarus: Great Hunts | 348301 | [348301-icarus-great-hunts.json](./348301-icarus-great-hunts.json) |
 | Icarus: Holdfast Outpost | 262456 | [262456-icarus-holdfast-outpost.json](./262456-icarus-holdfast-outpost.json) |
-| Icarus: Homestead Content Pack | 392438 | [392438-icarus-homestead-content-pack.json](./392438-icarus-homestead-content-pack.json) |
 | Icarus: Iceholm Outpost | 262457 | [262457-icarus-iceholm-outpost.json](./262457-icarus-iceholm-outpost.json) |
 | Icarus: Industrial Furniture Pack | 276206 | [276206-icarus-industrial-furniture-pack.json](./276206-icarus-industrial-furniture-pack.json) |
 | Icarus: Interior Decorations Pack | 262877 | [262877-icarus-interior-decorations-pack.json](./262877-icarus-interior-decorations-pack.json) |
@@ -1355,7 +1354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idili | 318972 | [318972-idili.json](./318972-idili.json) |
 | Idinaloq | 237300 | [237300-idinaloq.json](./237300-idinaloq.json) |
 | Idioctopus | 30072 | [30072-idioctopus.json](./30072-idioctopus.json) |
-| Idiom Royale | 392929 | [392929-idiom-royale.json](./392929-idiom-royale.json) |
 | Idiot | 158656 | [158656-idiot.json](./158656-idiot.json) |
 | Idiot Brain Evolution | 368013 | [368013-idiot-brain-evolution.json](./368013-idiot-brain-evolution.json) |
 | Idiot Maiden | 249619 | [249619-idiot-maiden.json](./249619-idiot-maiden.json) |
@@ -1548,7 +1546,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Dunk Masters | 106663 | [106663-idle-dunk-masters.json](./106663-idle-dunk-masters.json) |
 | Idle Dyson Swarm | 313189 | [313189-idle-dyson-swarm.json](./313189-idle-dyson-swarm.json) |
 | Idle Electro Mage: Item frenzy | 216026 | [216026-idle-electro-mage-item-frenzy.json](./216026-idle-electro-mage-item-frenzy.json) |
-| Idle Elemental | 392446 | [392446-idle-elemental.json](./392446-idle-elemental.json) |
 | Idle Empire 3 | 101712 | [101712-idle-empire-3.json](./101712-idle-empire-3.json) |
 | Idle Empires | 372697 | [372697-idle-empires.json](./372697-idle-empires.json) |
 | Idle Empires | 99913 | [99913-idle-empires.json](./99913-idle-empires.json) |
@@ -1565,7 +1562,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Fields | 189873 | [189873-idle-fields.json](./189873-idle-fields.json) |
 | Idle Fishing | 280117 | [280117-idle-fishing.json](./280117-idle-fishing.json) |
 | Idle Fishing Tycoon | 212517 | [212517-idle-fishing-tycoon.json](./212517-idle-fishing-tycoon.json) |
-| Idle Fitness Gym Tycoon | 392447 | [392447-idle-fitness-gym-tycoon.json](./392447-idle-fitness-gym-tycoon.json) |
 | Idle Food Empire Tycoon | 219268 | [219268-idle-food-empire-tycoon.json](./219268-idle-food-empire-tycoon.json) |
 | Idle Frontier | 348573 | [348573-idle-frontier.json](./348573-idle-frontier.json) |
 | Idle Frontier: Tap Town Tycoon | 134287 | [134287-idle-frontier-tap-town-tycoon.json](./134287-idle-frontier-tap-town-tycoon.json) |
@@ -1801,7 +1797,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Weaponshop | 261756 | [261756-idle-weaponshop.json](./261756-idle-weaponshop.json) |
 | Idle Web Tycoon | 134316 | [134316-idle-web-tycoon.json](./134316-idle-web-tycoon.json) |
 | Idle Wizard | 101773 | [101773-idle-wizard.json](./101773-idle-wizard.json) |
-| Idle World | 392449 | [392449-idle-world.json](./392449-idle-world.json) |
 | Idle Worlds | 257059 | [257059-idle-worlds.json](./257059-idle-worlds.json) |
 | Idle Zombie Shelter | 200729 | [200729-idle-zombie-shelter.json](./200729-idle-zombie-shelter.json) |
 | Idle Zombie Wave: Survivors | 345381 | [345381-idle-zombie-wave-survivors.json](./345381-idle-zombie-wave-survivors.json) |
@@ -2690,7 +2685,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Imola Grand Prix | 387457 | [387457-imola-grand-prix.json](./387457-imola-grand-prix.json) |
 | Imomushi | 270856 | [270856-imomushi.json](./270856-imomushi.json) |
 | Imoto | 174051 | [174051-imoto.json](./174051-imoto.json) |
-| Imoto No Yume | 392522 | [392522-imoto-no-yume.json](./392522-imoto-no-yume.json) |
 | Imouto Daisakusen: Project i-mote | 97398 | [97398-imouto-daisakusen-project-i-mote.json](./97398-imouto-daisakusen-project-i-mote.json) |
 | Imouto Ikenie | 108125 | [108125-imouto-ikenie.json](./108125-imouto-ikenie.json) |
 | Imouto no Seiiki | 59880 | [59880-imouto-no-seiiki.json](./59880-imouto-no-seiiki.json) |
@@ -4772,7 +4766,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inscrutable Fortress | 337890 | [337890-inscrutable-fortress.json](./337890-inscrutable-fortress.json) |
 | Inscryption: Kaycee's Mod | 186306 | [186306-inscryption-kaycees-mod.json](./186306-inscryption-kaycees-mod.json) |
 | Insect | 152139 | [152139-insect.json](./152139-insect.json) |
-| Insect | 392232 | [392232-insect.json](./392232-insect.json) |
 | Insect Adventure | 140373 | [140373-insect-adventure.json](./140373-insect-adventure.json) |
 | Insect Dude! Underground Roots | 346531 | [346531-insect-dude-underground-roots.json](./346531-insect-dude-underground-roots.json) |
 | Insect Empires | 333428 | [333428-insect-empires.json](./333428-insect-empires.json) |
@@ -5131,9 +5124,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Interactive Beckett Inversions | 128783 | [128783-interactive-beckett-inversions.json](./128783-interactive-beckett-inversions.json) |
 | Interactive Buddy | 136397 | [136397-interactive-buddy.json](./136397-interactive-buddy.json) |
 | Interactive Buddy for Mobile | 356030 | [356030-interactive-buddy-for-mobile.json](./356030-interactive-buddy-for-mobile.json) |
-| Interactive Empathy | 392802 | [392802-interactive-empathy.json](./392802-interactive-empathy.json) |
 | Interactive Horror Stories | 126218 | [126218-interactive-horror-stories.json](./126218-interactive-horror-stories.json) |
-| Interactive Manual For Employees of Pippi-integrated Companies | 392442 | [392442-interactive-manual-for-employees-of-pippi-integrated-companies.json](./392442-interactive-manual-for-employees-of-pippi-integrated-companies.json) |
 | Interactive meadow 64 | 178022 | [178022-interactive-meadow-64.json](./178022-interactive-meadow-64.json) |
 | Interactive Portraits: Trans People in Japan | 134988 | [134988-interactive-portraits-trans-people-in-japan.json](./134988-interactive-portraits-trans-people-in-japan.json) |
 | Interactive Sailing | 143543 | [143543-interactive-sailing.json](./143543-interactive-sailing.json) |
@@ -6383,7 +6374,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Irrational Exuberance | 33518 | [33518-irrational-exuberance.json](./33518-irrational-exuberance.json) |
 | Irrational Karate | 177584 | [177584-irrational-karate.json](./177584-irrational-karate.json) |
 | Irrelevance V | 137302 | [137302-irrelevance-v.json](./137302-irrelevance-v.json) |
-| Irreminiscence | 392479 | [392479-irreminiscence.json](./392479-irreminiscence.json) |
 | Irresistible Love | 340764 | [340764-irresistible-love.json](./340764-irresistible-love.json) |
 | Irresistible Mistakes | 212630 | [212630-irresistible-mistakes.json](./212630-irresistible-mistakes.json) |
 | Irreversible | 290737 | [290737-irreversible.json](./290737-irreversible.json) |
@@ -6461,7 +6451,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isaki Shuugorou no Keiba Hisshou Gaku | 48752 | [48752-isaki-shuugorou-no-keiba-hisshou-gaku.json](./48752-isaki-shuugorou-no-keiba-hisshou-gaku.json) |
 | Isane Insects: The Inception | 53255 | [53255-isane-insects-the-inception.json](./53255-isane-insects-the-inception.json) |
 | iSays - Simon Says Classic Color Switch Memory Game | 89733 | [89733-isays-simon-says-classic-color-switch-memory-game.json](./89733-isays-simon-says-classic-color-switch-memory-game.json) |
-| Iscoot | 392153 | [392153-iscoot.json](./392153-iscoot.json) |
 | iScopaX | 100737 | [100737-iscopax.json](./100737-iscopax.json) |
 | IScream | 111137 | [111137-iscream.json](./111137-iscream.json) |
 | ISDDS: Drone VR Simulator | 163919 | [163919-isdds-drone-vr-simulator.json](./163919-isdds-drone-vr-simulator.json) |
@@ -6668,7 +6657,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Island Raiders: War of Legends | 323150 | [323150-island-raiders-war-of-legends.json](./323150-island-raiders-war-of-legends.json) |
 | Island Realms | 54118 | [54118-island-realms.json](./54118-island-realms.json) |
 | Island Rescue | 335548 | [335548-island-rescue.json](./335548-island-rescue.json) |
-| Island Restoration | 392569 | [392569-island-restoration.json](./392569-island-restoration.json) |
 | Island Rise | 287816 | [287816-island-rise.json](./287816-island-rise.json) |
 | Island Robot Farm | 344883 | [344883-island-robot-farm.json](./344883-island-robot-farm.json) |
 | Island Rush | 274053 | [274053-island-rush.json](./274053-island-rush.json) |
@@ -6684,7 +6672,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Island Supermarket Simulator | 348465 | [348465-island-supermarket-simulator.json](./348465-island-supermarket-simulator.json) |
 | Island Survival | 110172 | [110172-island-survival.json](./110172-island-survival.json) |
 | Island Survival | 382161 | [382161-island-survival.json](./382161-island-survival.json) |
-| Island Survival 2026: Craft, Build, Grow | 393047 | [393047-island-survival-2026-craft-build-grow.json](./393047-island-survival-2026-craft-build-grow.json) |
 | Island Survival: Craft, Build, Grow | 314858 | [314858-island-survival-craft-build-grow.json](./314858-island-survival-craft-build-grow.json) |
 | Island Survival: Craft, Build, Grow & Zombie Harvest: Survival Farming Simulator Bundle Collection | 345723 | [345723-island-survival-craft-build-grow-and-zombie-harvest-survival-farming-simulator-bundle-collection.json](./345723-island-survival-craft-build-grow-and-zombie-harvest-survival-farming-simulator-bundle-collection.json) |
 | Island Time VR | 88301 | [88301-island-time-vr.json](./88301-island-time-vr.json) |
@@ -7016,7 +7003,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It Was Raining That Night | 278960 | [278960-it-was-raining-that-night.json](./278960-it-was-raining-that-night.json) |
 | It Was That Summer | 391531 | [391531-it-was-that-summer.json](./391531-it-was-that-summer.json) |
 | It Was You | 333019 | [333019-it-was-you.json](./333019-it-was-you.json) |
-| It Watches | 392324 | [392324-it-watches.json](./392324-it-watches.json) |
 | It Weighs You Down | 177221 | [177221-it-weighs-you-down.json](./177221-it-weighs-you-down.json) |
 | It Will Find You | 124207 | [124207-it-will-find-you.json](./124207-it-will-find-you.json) |
 | It Works: Electronics Repair Simulator | 352231 | [352231-it-works-electronics-repair-simulator.json](./352231-it-works-electronics-repair-simulator.json) |
