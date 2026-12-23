@@ -7072,6 +7072,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It's Hard Being a Meatball | 132808 | [132808-its-hard-being-a-meatball.json](./132808-its-hard-being-a-meatball.json) |
 | It's Harvest Time! | 169595 | [169595-its-harvest-time.json](./169595-its-harvest-time.json) |
 | It's Hasegawa-san!? | 370474 | [370474-its-hasegawa-san.json](./370474-its-hasegawa-san.json) |
+| It's Here Somewhere! | 437821 | [437821-its-here-somewhere.json](./437821-its-here-somewhere.json) |
 | It’s High Noon | 434566 | [434566-it-s-high-noon.json](./434566-it-s-high-noon.json) |
 | It's Hot Pot Time! | 264935 | [264935-its-hot-pot-time.json](./264935-its-hot-pot-time.json) |
 | It's John's House | 371773 | [371773-its-johns-house.json](./371773-its-johns-house.json) |
