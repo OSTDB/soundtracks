@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T21:56:00.686Z",
-  "total_soundtracks": 4373,
+  "generated_at": "2026-12-23T22:16:08.644Z",
+  "total_soundtracks": 4376,
   "games": [
     {
       "igdb_id": 292844,
@@ -9459,6 +9459,20 @@
       ]
     },
     {
+      "igdb_id": 388661,
+      "game_name": "Content King",
+      "game_url": "https://ostdb.net/games/content-king",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273bf1a46f71a41a7b932848a83",
+      "albums": [
+        {
+          "album_name": "Content King (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4DIHXGHCUCsoKXlaxs9g54",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 103329,
       "game_name": "Control",
       "game_url": "https://ostdb.net/games/control",
@@ -12960,6 +12974,20 @@
           "album_name": "Dolphin Spirit, Ocean Mission (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0Ux7kJYRQSK53Yh7BkVtYb",
           "apple_music_url": "https://music.apple.com/us/album/dolphin-spirit-ocean-mission-original-game-soundtrack/1839822367",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 388704,
+      "game_name": "Don Memo",
+      "game_url": "https://ostdb.net/games/don-memo",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2c/b9/a4/2cb9a450-a30a-f1d7-8fad-0e1af59fb006/991061655486.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Don Memo (Original Video Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/don-memo-original-video-game-soundtrack/6825410465",
           "album_link_url": ""
         }
       ]
@@ -48650,6 +48678,20 @@
           "album_name": "The Language of Love (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1vwKIzqZ8hjXLUIbo8puOu",
           "apple_music_url": "https://music.apple.com/us/album/the-language-of-love-original-game-soundtrack/1535225366",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 388671,
+      "game_name": "The Last Cat in the Universe",
+      "game_url": "https://ostdb.net/games/the-last-cat-in-the-universe",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ab6918ab3d1ec6980ec091e0",
+      "albums": [
+        {
+          "album_name": "The Last Cat in the Universe (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/00l7mn6kc7YuKhOsHnVoSS",
+          "apple_music_url": "https://music.apple.com/us/album/the-last-cat-in-the-universe-original-soundtrack/1893937119",
           "album_link_url": ""
         }
       ]
