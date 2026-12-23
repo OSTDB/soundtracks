@@ -6866,6 +6866,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mazement | 33800 | [33800-mazement.json](./33800-mazement.json) |
 | Mazemerizzz | 285072 | [285072-mazemerizzz.json](./285072-mazemerizzz.json) |
 | Mazemerizzz II | 389997 | [389997-mazemerizzz-ii.json](./389997-mazemerizzz-ii.json) |
+| MazeParty | 437816 | [437816-mazeparty.json](./437816-mazeparty.json) |
 | Mazepocalypse | 264580 | [264580-mazepocalypse.json](./264580-mazepocalypse.json) |
 | MazeQuest | 175517 | [175517-mazequest.json](./175517-mazequest.json) |
 | MazeQuest 2 | 109641 | [109641-mazequest-2.json](./109641-mazequest-2.json) |
@@ -10575,6 +10576,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Metal Max: Fireworks | 75850 | [75850-metal-max-fireworks.json](./75850-metal-max-fireworks.json) |
 | Metal Max: Wild West | 123900 | [123900-metal-max-wild-west.json](./123900-metal-max-wild-west.json) |
 | Metal Mech: Man & Machine | 48082 | [48082-metal-mech-man-and-machine.json](./48082-metal-mech-man-and-machine.json) |
+| Metal Melee | 437830 | [437830-metal-melee.json](./437830-metal-melee.json) |
 | Metal Mind | 126226 | [126226-metal-mind.json](./126226-metal-mind.json) |
 | Metal Miners | 212680 | [212680-metal-miners.json](./212680-metal-miners.json) |
 | Metal Mission 2015: Dino Island | 259567 | [259567-metal-mission-2015-dino-island.json](./259567-metal-mission-2015-dino-island.json) |
@@ -17798,6 +17800,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moon Flight | 84340 | [84340-moon-flight.json](./84340-moon-flight.json) |
 | Moon Garden Optimizer | 362589 | [362589-moon-garden-optimizer.json](./362589-moon-garden-optimizer.json) |
 | Moon Ghost | 310525 | [310525-moon-ghost.json](./310525-moon-ghost.json) |
+| Moon Hollow | 437908 | [437908-moon-hollow.json](./437908-moon-hollow.json) |
 | Moon Hopper | 73067 | [73067-moon-hopper.json](./73067-moon-hopper.json) |
 | Moon Hunters | 18263 | [18263-moon-hunters.json](./18263-moon-hunters.json) |
 | Moon Intern | 63547 | [63547-moon-intern.json](./63547-moon-intern.json) |
