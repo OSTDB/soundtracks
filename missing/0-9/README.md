@@ -519,7 +519,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Amsterdam Cats | 351683 | [351683-100-amsterdam-cats.json](./351683-100-amsterdam-cats.json) |
 | 100 Animalease | 236902 | [236902-100-animalease.json](./236902-100-animalease.json) |
 | 100 Animals on an Island | 325501 | [325501-100-animals-on-an-island.json](./325501-100-animals-on-an-island.json) |
-| 100 Archeology Cats | 393728 | [393728-100-archeology-cats.json](./393728-100-archeology-cats.json) |
 | 100 Artroom Cats | 376182 | [376182-100-artroom-cats.json](./376182-100-artroom-cats.json) |
 | 100 Asian Cats | 274380 | [274380-100-asian-cats.json](./274380-100-asian-cats.json) |
 | 100 Asian Cats: Extra Content | 283046 | [283046-100-asian-cats-extra-content.json](./283046-100-asian-cats-extra-content.json) |
@@ -708,16 +707,13 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Manri no Winning Post | 57801 | [57801-100-manri-no-winning-post.json](./57801-100-manri-no-winning-post.json) |
 | 100 March Cats | 288728 | [288728-100-march-cats.json](./288728-100-march-cats.json) |
 | 100 March Cats: Extra Content | 289333 | [289333-100-march-cats-extra-content.json](./289333-100-march-cats-extra-content.json) |
-| 100 Marshmallow Cats | 393730 | [393730-100-marshmallow-cats.json](./393730-100-marshmallow-cats.json) |
 | 100 Men vs 1 Gorilla | 349879 | [349879-100-men-vs-1-gorilla.json](./349879-100-men-vs-1-gorilla.json) |
 | 100 Men Vs Gorilla | 344649 | [344649-100-men-vs-gorilla.json](./344649-100-men-vs-gorilla.json) |
 | 100 Meter | 247051 | [247051-100-meter.json](./247051-100-meter.json) |
 | 100 Miami Cats | 334126 | [334126-100-miami-cats.json](./334126-100-miami-cats.json) |
 | 100 Mind Game | 104235 | [104235-100-mind-game.json](./104235-100-mind-game.json) |
 | 100 Minutes of /vr/ | 300030 | [300030-100-minutes-of-vr.json](./300030-100-minutes-of-vr.json) |
-| 100 Mushroom Cats | 393731 | [393731-100-mushroom-cats.json](./393731-100-mushroom-cats.json) |
 | 100 Mystery Buttons | 220155 | [220155-100-mystery-buttons.json](./220155-100-mystery-buttons.json) |
-| 100 Mystic Cats | 393727 | [393727-100-mystic-cats.json](./393727-100-mystic-cats.json) |
 | 100 Nature Cats | 387778 | [387778-100-nature-cats.json](./387778-100-nature-cats.json) |
 | 100 New Year Cats | 324238 | [324238-100-new-year-cats.json](./324238-100-new-year-cats.json) |
 | 100 New Year Cats: Extra Content | 325506 | [325506-100-new-year-cats-extra-content.json](./325506-100-new-year-cats-extra-content.json) |
@@ -766,7 +762,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Tokyo Cats: Extra Content | 274585 | [274585-100-tokyo-cats-extra-content.json](./274585-100-tokyo-cats-extra-content.json) |
 | 100 Trials | 22854 | [22854-100-trials.json](./22854-100-trials.json) |
 | 100 Trials | 355069 | [355069-100-trials.json](./355069-100-trials.json) |
-| 100 Undersea Cats | 393726 | [393726-100-undersea-cats.json](./393726-100-undersea-cats.json) |
 | 100 Vacas | 138729 | [138729-100-vacas.json](./138729-100-vacas.json) |
 | 100 Vampire Cats | 347754 | [347754-100-vampire-cats.json](./347754-100-vampire-cats.json) |
 | 100 Waiting Cats | 306017 | [306017-100-waiting-cats.json](./306017-100-waiting-cats.json) |
@@ -1246,7 +1241,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 125 Balls | 265416 | [265416-125-balls.json](./265416-125-balls.json) |
 | 125 Monkey Games | 203204 | [203204-125-monkey-games.json](./203204-125-monkey-games.json) |
 | 128 Linedefs, 64 Things | 260890 | [260890-128-linedefs-64-things.json](./260890-128-linedefs-64-things.json) |
-| 128k | 393844 | [393844-128k.json](./393844-128k.json) |
 | 12am | 212754 | [212754-12am.json](./212754-12am.json) |
 | 12Gems | 292786 | [292786-12gems.json](./292786-12gems.json) |
 | 12nin no Onna Kyoushi | 98423 | [98423-12nin-no-onna-kyoushi.json](./98423-12nin-no-onna-kyoushi.json) |
@@ -2727,7 +2721,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3D Puzzle: Wood House | 192241 | [192241-3d-puzzle-wood-house.json](./192241-3d-puzzle-wood-house.json) |
 | 3D Puzzle: World War II | 278174 | [278174-3d-puzzle-world-war-ii.json](./278174-3d-puzzle-world-war-ii.json) |
 | 3D Quasars | 12356 | [12356-3d-quasars.json](./12356-3d-quasars.json) |
-| 3D Race Game | 393185 | [393185-3d-race-game.json](./393185-3d-race-game.json) |
 | 3D Raid River | 368952 | [368952-3d-raid-river.json](./368952-3d-raid-river.json) |
 | 3D Rally Racing | 175178 | [175178-3d-rally-racing.json](./175178-3d-rally-racing.json) |
 | 3D Realms Anthology | 172419 | [172419-3d-realms-anthology.json](./172419-3d-realms-anthology.json) |
@@ -3371,7 +3364,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 60FPS Kitten | 252549 | [252549-60fps-kitten.json](./252549-60fps-kitten.json) |
 | 61 Days | 121088 | [121088-61-days.json](./121088-61-days.json) |
 | 6120 | 117257 | [117257-6120.json](./117257-6120.json) |
-| 615≠0 Repost Request | 394069 | [394069-615-0-repost-request.json](./394069-615-0-repost-request.json) |
 | 6180 The Moon | 11435 | [11435-6180-the-moon.json](./11435-6180-the-moon.json) |
 | 625 Sandwich Stacker | 133765 | [133765-625-sandwich-stacker.json](./133765-625-sandwich-stacker.json) |
 | 63 Days | 296541 | [296541-63-days.json](./296541-63-days.json) |
@@ -3948,8 +3940,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ämäränth: The Last Day of My Adolescence | 337821 | [337821-amaranth-the-last-day-of-my-adolescence.json](./337821-amaranth-the-last-day-of-my-adolescence.json) |
 | Ánima | 295839 | [295839-anima.json](./295839-anima.json) |
 | Ānquán Jiàoyù | 102177 | [102177-anquan-jiaoyu.json](./102177-anquan-jiaoyu.json) |
-| Ànyán no Shénzú Ove: Fēng zhī Zhāng | 394202 | [394202-anyan-no-shenzu-ove-feng-zhi-zhang.json](./394202-anyan-no-shenzu-ove-feng-zhi-zhang.json) |
-| Ànyán Shénzú: Chénshuì de Sùmìng | 394204 | [394204-anyan-shenzu-chenshui-de-suming.json](./394204-anyan-shenzu-chenshui-de-suming.json) |
 | Ảo Mộng Tru Tiên | 380388 | [380388-ao-mong-tru-tien.json](./380388-ao-mong-tru-tien.json) |
 | Àohuáng Yì Jiànjué | 114337 | [114337-aohuang-yi-jianjue.json](./114337-aohuang-yi-jianjue.json) |
 | Àojiàn Qíngyuán | 148618 | [148618-aojian-qingyuan.json](./148618-aojian-qingyuan.json) |
