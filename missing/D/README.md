@@ -13335,7 +13335,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Go Maki-chan | 82715 | [82715-dont-go-maki-chan.json](./82715-dont-go-maki-chan.json) |
 | Don't Go Out | 350300 | [350300-dont-go-out.json](./350300-dont-go-out.json) |
 | Don't Go to Sleep | 437263 | [437263-dont-go-to-sleep.json](./437263-dont-go-to-sleep.json) |
-| Don't Go Up There | 387546 | [387546-dont-go-up-there.json](./387546-dont-go-up-there.json) |
 | Don't Go, Pikachu! | 250496 | [250496-dont-go-pikachu.json](./250496-dont-go-pikachu.json) |
 | Don't Grind | 96894 | [96894-dont-grind.json](./96894-dont-grind.json) |
 | Don't Hate Me | 174055 | [174055-dont-hate-me.json](./174055-dont-hate-me.json) |
