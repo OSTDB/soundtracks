@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T02:35:55.302Z",
-  "total_soundtracks": 4336,
+  "generated_at": "2026-12-23T03:05:58.199Z",
+  "total_soundtracks": 4338,
   "games": [
     {
       "igdb_id": 292844,
@@ -14943,7 +14943,7 @@
         {
           "album_name": "Erebound (Original Game Soundtrack) Demo Edition",
           "spotify_url": "https://open.spotify.com/album/7wxrMOTH9OK4FOQGgDNE8v",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/erebound-original-game-soundtrack-demo-edition/1850279762",
           "album_link_url": ""
         }
       ]
@@ -24981,6 +24981,20 @@
       ]
     },
     {
+      "igdb_id": 393742,
+      "game_name": "Kingdom Hearts",
+      "game_url": "https://ostdb.net/games/kingdom-hearts",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731171e1c3999edf37c33aa19c",
+      "albums": [
+        {
+          "album_name": "Kingdom Hearts Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2A44NPIa2UyG4yGacOcXGX",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 7356,
       "game_name": "Kingdom Hearts HD 1.5 Remix",
       "game_url": "https://ostdb.net/games/kingdom-hearts-hd-1-5-remix",
@@ -27132,6 +27146,20 @@
           "album_name": "Luckslinger Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1n5QXIHcfpNEmCRdpKEIcj",
           "apple_music_url": "https://music.apple.com/us/album/luckslinger-original-soundtrack/6775567791",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 393748,
+      "game_name": "Luhor's Memory",
+      "game_url": "https://ostdb.net/games/luhors-memory",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273aeaeed7e437c7dcd3477cdfe",
+      "albums": [
+        {
+          "album_name": "Luhor's Memory (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5yJfXbgDkgGkBeKV8bbEMo",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
