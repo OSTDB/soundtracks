@@ -1616,6 +1616,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YouTD 2 | 383589 | [383589-youtd-2.json](./383589-youtd-2.json) |
 | Youth Academy | 377031 | [377031-youth-academy.json](./377031-youth-academy.json) |
 | Youth Feather | 121705 | [121705-youth-feather.json](./121705-youth-feather.json) |
+| Youth Motive | 438032 | [438032-youth-motive.json](./438032-youth-motive.json) |
 | Youth Northbound | 312491 | [312491-youth-northbound.json](./312491-youth-northbound.json) |
 | Youthink? | 102775 | [102775-youthink.json](./102775-youthink.json) |
 | Youtooz Presents: Five Nights at Freddy's | 265061 | [265061-youtooz-presents-five-nights-at-freddys.json](./265061-youtooz-presents-five-nights-at-freddys.json) |
