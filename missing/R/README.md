@@ -1727,6 +1727,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RAM 1982 | 349953 | [349953-ram-1982.json](./349953-ram-1982.json) |
 | Ram Boe | 33216 | [33216-ram-boe.json](./33216-ram-boe.json) |
 | RAM Downloader | 384225 | [384225-ram-downloader.json](./384225-ram-downloader.json) |
+| RAM Forces | 437396 | [437396-ram-forces.json](./437396-ram-forces.json) |
 | RAM Ghost | 171540 | [171540-ram-ghost.json](./171540-ram-ghost.json) |
 | Ram It | 18581 | [18581-ram-it.json](./18581-ram-it.json) |
 | RAM Pressure | 110109 | [110109-ram-pressure.json](./110109-ram-pressure.json) |
@@ -12585,6 +12586,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rugby World Cup 95 | 50809 | [50809-rugby-world-cup-95.json](./50809-rugby-world-cup-95.json) |
 | Rugby: The World Cup | 12926 | [12926-rugby-the-world-cup.json](./12926-rugby-the-world-cup.json) |
 | Ruger Rumble | 133643 | [133643-ruger-rumble.json](./133643-ruger-rumble.json) |
+| Rugged | 437422 | [437422-rugged.json](./437422-rugged.json) |
 | Rugged Rovers | 380548 | [380548-rugged-rovers.json](./380548-rugged-rovers.json) |
 | Ruggnar | 164177 | [164177-ruggnar.json](./164177-ruggnar.json) |
 | Rugida | 169384 | [169384-rugida.json](./169384-rugida.json) |
