@@ -8392,6 +8392,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Cursed Legacy | 287312 | [287312-the-cursed-legacy.json](./287312-the-cursed-legacy.json) |
 | The Cursed Legacy | 350353 | [350353-the-cursed-legacy.json](./350353-the-cursed-legacy.json) |
 | The Cursed love | 105297 | [105297-the-cursed-love.json](./105297-the-cursed-love.json) |
+| The Cursed Mansion | 438006 | [438006-the-cursed-mansion.json](./438006-the-cursed-mansion.json) |
 | The Cursed Moon: The Girl Trapped in the Haunted House | 383986 | [383986-the-cursed-moon-the-girl-trapped-in-the-haunted-house.json](./383986-the-cursed-moon-the-girl-trapped-in-the-haunted-house.json) |
 | The Cursed Oasis | 253607 | [253607-the-cursed-oasis.json](./253607-the-cursed-oasis.json) |
 | The Cursed Revenant | 169110 | [169110-the-cursed-revenant.json](./169110-the-cursed-revenant.json) |
@@ -22422,6 +22423,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tideborne | 378363 | [378363-tideborne.json](./378363-tideborne.json) |
 | Tidebound | 282041 | [282041-tidebound.json](./282041-tidebound.json) |
 | Tidebreaker | 373568 | [373568-tidebreaker.json](./373568-tidebreaker.json) |
+| Tidebuilt | 438008 | [438008-tidebuilt.json](./438008-tidebuilt.json) |
 | Tidehaven: Ale & Trade | 349078 | [349078-tidehaven-ale-and-trade.json](./349078-tidehaven-ale-and-trade.json) |
 | Tidekeeper | 318345 | [318345-tidekeeper.json](./318345-tidekeeper.json) |
 | Tides Odyssey | 315777 | [315777-tides-odyssey.json](./315777-tides-odyssey.json) |
@@ -22448,6 +22450,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tidy Up Christmas Shop | 434539 | [434539-tidy-up-christmas-shop.json](./434539-tidy-up-christmas-shop.json) |
 | Tidy Up Me Eggs! | 436458 | [436458-tidy-up-me-eggs.json](./436458-tidy-up-me-eggs.json) |
 | Tidy Up the Christmas Market | 435650 | [435650-tidy-up-the-christmas-market.json](./435650-tidy-up-the-christmas-market.json) |
+| Tidy Up the Wonderlands of Mirad | 438062 | [438062-tidy-up-the-wonderlands-of-mirad.json](./438062-tidy-up-the-wonderlands-of-mirad.json) |
 | Tidy Up: Street Market | 436036 | [436036-tidy-up-street-market.json](./436036-tidy-up-street-market.json) |
 | Tidy Your Room Simulator | 89604 | [89604-tidy-your-room-simulator.json](./89604-tidy-your-room-simulator.json) |
 | Tie Break | 95491 | [95491-tie-break.json](./95491-tie-break.json) |
@@ -32394,6 +32397,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trash | 156925 | [156925-trash.json](./156925-trash.json) |
 | Trash | 94319 | [94319-trash.json](./94319-trash.json) |
 | Trash & Fists | 244093 | [244093-trash-and-fists.json](./244093-trash-and-fists.json) |
+| Trash Bag Tomb | 438041 | [438041-trash-bag-tomb.json](./438041-trash-bag-tomb.json) |
 | Trash Bandits | 125430 | [125430-trash-bandits.json](./125430-trash-bandits.json) |
 | Trash Battle | 369795 | [369795-trash-battle.json](./369795-trash-battle.json) |
 | Trash Bomber | 208541 | [208541-trash-bomber.json](./208541-trash-bomber.json) |
