@@ -10687,6 +10687,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ploko | 258282 | [258282-ploko.json](./258282-ploko.json) |
 | Plokoth | 133315 | [133315-plokoth.json](./133315-plokoth.json) |
 | Plong | 258190 | [258190-plong.json](./258190-plong.json) |
+| Plop Pool | 437368 | [437368-plop-pool.json](./437368-plop-pool.json) |
 | Plop Saga | 207478 | [207478-plop-saga.json](./207478-plop-saga.json) |
 | Plop, Fizz, Boom! | 297418 | [297418-plop-fizz-boom.json](./297418-plop-fizz-boom.json) |
 | Ploppy Pairs | 197245 | [197245-ploppy-pairs.json](./197245-ploppy-pairs.json) |
