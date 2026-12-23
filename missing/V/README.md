@@ -278,6 +278,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valdis | 377296 | [377296-valdis.json](./377296-valdis.json) |
 | Vale | 263012 | [263012-vale.json](./263012-vale.json) |
 | Vale | 304641 | [304641-vale.json](./304641-vale.json) |
+| Vale Wardens | 436852 | [436852-vale-wardens.json](./436852-vale-wardens.json) |
 | Vale's Echo | 373588 | [373588-vales-echo.json](./373588-vales-echo.json) |
 | Valefor | 291685 | [291685-valefor.json](./291685-valefor.json) |
 | ValeGuard | 97901 | [97901-valeguard.json](./97901-valeguard.json) |
