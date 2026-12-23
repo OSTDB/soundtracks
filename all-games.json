@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T05:15:55.872Z",
-  "total_soundtracks": 4342,
+  "generated_at": "2026-12-23T06:25:54.011Z",
+  "total_soundtracks": 4343,
   "games": [
     {
       "igdb_id": 292844,
@@ -21231,7 +21231,7 @@
         {
           "album_name": "Health Audit Simulator (Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4u3sFTJEYXC9MJAKG9g5x5",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/health-audit-simulator-video-game-soundtrack/1883160302",
           "album_link_url": ""
         }
       ]
@@ -45811,7 +45811,7 @@
         {
           "album_name": "Takeover 2 (Original Soundtrack) Steam Demo",
           "spotify_url": "https://open.spotify.com/album/4y0hQa1QfZct6qbtdmF0Dq",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/takeover-2-original-soundtrack-steam-demo/6791900980",
           "album_link_url": ""
         }
       ]
@@ -54026,6 +54026,20 @@
           "album_name": "Warhammer 40,000: Rogue Trader (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6QBpYCAAYh8RmPvch8lIgK",
           "apple_music_url": "https://music.apple.com/us/album/warhammer-40-000-rogue-trader-original-soundtrack/1745069111",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 393038,
+      "game_name": "Warhammer 40,000: Rogue Trader - The Infinite Museion",
+      "game_url": "https://ostdb.net/games/warhammer-40-000-rogue-trader-the-infinite-museion",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731d83a0f7efc94e68ee978824",
+      "albums": [
+        {
+          "album_name": "Warhammer 40,000: Rogue Trader - The Infinite Museion (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6KgDrWpoCgfJzUyDhASMJn",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
