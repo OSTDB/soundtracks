@@ -316,7 +316,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uh Oh Airlines | 340986 | [340986-uh-oh-airlines.json](./340986-uh-oh-airlines.json) |
 | Uh Oh Bartender | 122297 | [122297-uh-oh-bartender.json](./122297-uh-oh-bartender.json) |
 | Uh Oh Calico! | 273411 | [273411-uh-oh-calico.json](./273411-uh-oh-calico.json) |
-| Uh Oh, AI! | 393935 | [393935-uh-oh-ai.json](./393935-uh-oh-ai.json) |
 | Uh Oh, UFO! | 232020 | [232020-uh-oh-ufo.json](./232020-uh-oh-ufo.json) |
 | Uh Oh! | 381653 | [381653-uh-oh.json](./381653-uh-oh.json) |
 | Uh-Oh! | 223950 | [223950-uh-oh.json](./223950-uh-oh.json) |
@@ -1072,7 +1071,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultraman: The Ultimate Fighting | 64213 | [64213-ultraman-the-ultimate-fighting.json](./64213-ultraman-the-ultimate-fighting.json) |
 | Ultraman: Ultraman Chinou UP Dai Sakusen | 63941 | [63941-ultraman-ultraman-chinou-up-dai-sakusen.json](./63941-ultraman-ultraman-chinou-up-dai-sakusen.json) |
 | Ultramarine | 270843 | [270843-ultramarine.json](./270843-ultramarine.json) |
-| Ultramarine | 393561 | [393561-ultramarine.json](./393561-ultramarine.json) |
 | Ultramassive | 263978 | [263978-ultramassive.json](./263978-ultramassive.json) |
 | Ultramegon | 30563 | [30563-ultramegon.json](./30563-ultramegon.json) |
 | Ultranatural | 337447 | [337447-ultranatural.json](./337447-ultranatural.json) |
@@ -1331,7 +1329,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unannounced Survival Game | 125919 | [125919-unannounced-survival-game.json](./125919-unannounced-survival-game.json) |
 | Unarmed Area | 191153 | [191153-unarmed-area.json](./191153-unarmed-area.json) |
 | Unattached: City of Shadows | 372440 | [372440-unattached-city-of-shadows.json](./372440-unattached-city-of-shadows.json) |
-| Unauthorised | 393570 | [393570-unauthorised.json](./393570-unauthorised.json) |
 | Unavailed | 268940 | [268940-unavailed.json](./268940-unavailed.json) |
 | Unavowed | 27867 | [27867-unavowed.json](./27867-unavowed.json) |
 | Unawake | 173247 | [173247-unawake.json](./173247-unawake.json) |
@@ -1483,7 +1480,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncle Albert's Fabulous Voyage | 25916 | [25916-uncle-alberts-fabulous-voyage.json](./25916-uncle-alberts-fabulous-voyage.json) |
 | Uncle Albert's Magical Album | 147321 | [147321-uncle-alberts-magical-album.json](./147321-uncle-alberts-magical-album.json) |
 | Uncle and Cat Super: Miracle Puzzle | 193925 | [193925-uncle-and-cat-super-miracle-puzzle.json](./193925-uncle-and-cat-super-miracle-puzzle.json) |
-| Uncle and His Friend | 393612 | [393612-uncle-and-his-friend.json](./393612-uncle-and-his-friend.json) |
 | Uncle Buddy's Phantom Funhouse | 172063 | [172063-uncle-buddys-phantom-funhouse.json](./172063-uncle-buddys-phantom-funhouse.json) |
 | Uncle Chop's Rocket Shop | 214710 | [214710-uncle-chops-rocket-shop.json](./214710-uncle-chops-rocket-shop.json) |
 | Uncle Chop's Rocket Shop: Deluxe Edition | 327460 | [327460-uncle-chops-rocket-shop-deluxe-edition.json](./327460-uncle-chops-rocket-shop-deluxe-edition.json) |
@@ -2168,7 +2164,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unepic | 3018 | [3018-unepic.json](./3018-unepic.json) |
 | UnEpic: Collector's Edition | 166178 | [166178-unepic-collectors-edition.json](./166178-unepic-collectors-edition.json) |
 | Uneven Dream | 141411 | [141411-uneven-dream.json](./141411-uneven-dream.json) |
-| UnExist: Yume Kanawanu Douketachi | 393298 | [393298-unexist-yume-kanawanu-douketachi.json](./393298-unexist-yume-kanawanu-douketachi.json) |
 | Unexpected Circumstances | 108007 | [108007-unexpected-circumstances.json](./108007-unexpected-circumstances.json) |
 | Unexpected Consequences | 268218 | [268218-unexpected-consequences.json](./268218-unexpected-consequences.json) |
 | Unexpected End | 75807 | [75807-unexpected-end.json](./75807-unexpected-end.json) |
@@ -2368,7 +2363,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unimersiv | 51918 | [51918-unimersiv.json](./51918-unimersiv.json) |
 | Unimime: Unicycle Madness | 251594 | [251594-unimime-unicycle-madness.json](./251594-unimime-unicycle-madness.json) |
 | Uninhabited Island Story - Another World | 127123 | [127123-uninhabited-island-story-another-world.json](./127123-uninhabited-island-story-another-world.json) |
-| Uninstall Simulator | 393234 | [393234-uninstall-simulator.json](./393234-uninstall-simulator.json) |
 | Uninvited | 378744 | [378744-uninvited.json](./378744-uninvited.json) |
 | Uninvited | 378908 | [378908-uninvited.json](./378908-uninvited.json) |
 | Uninvited | 378909 | [378909-uninvited.json](./378909-uninvited.json) |
@@ -2604,7 +2598,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unknown Surge | 129047 | [129047-unknown-surge.json](./129047-unknown-surge.json) |
 | Unknown Survival battleground | 92197 | [92197-unknown-survival-battleground.json](./92197-unknown-survival-battleground.json) |
 | Unknown Tank Game | 286948 | [286948-unknown-tank-game.json](./286948-unknown-tank-game.json) |
-| Unknown Terminal | 393826 | [393826-unknown-terminal.json](./393826-unknown-terminal.json) |
 | Unknown Variable 2: Raven's Ridge | 278222 | [278222-unknown-variable-2-ravens-ridge.json](./278222-unknown-variable-2-ravens-ridge.json) |
 | Unknown Ways | 132364 | [132364-unknown-ways.json](./132364-unknown-ways.json) |
 | Unknown Woods | 148458 | [148458-unknown-woods.json](./148458-unknown-woods.json) |
@@ -3283,7 +3276,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Up Until the End | 133472 | [133472-up-until-the-end.json](./133472-up-until-the-end.json) |
 | Up Up & Down! | 312324 | [312324-up-up-and-down.json](./312324-up-up-and-down.json) |
 | Up Up Bot | 101426 | [101426-up-up-bot.json](./101426-up-up-bot.json) |
-| Up Up Up | 393836 | [393836-up-up-up.json](./393836-up-up-up.json) |
 | Up With A Fish! | 259692 | [259692-up-with-a-fish.json](./259692-up-with-a-fish.json) |
 | Up With Doznik | 312569 | [312569-up-with-doznik.json](./312569-up-with-doznik.json) |
 | Up Words | 200370 | [200370-up-words.json](./200370-up-words.json) |
