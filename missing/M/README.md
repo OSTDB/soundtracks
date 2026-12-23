@@ -11063,6 +11063,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mexican High School Simulator | 257355 | [257355-mexican-high-school-simulator.json](./257355-mexican-high-school-simulator.json) |
 | Mexican Motor Mafia | 70496 | [70496-mexican-motor-mafia.json](./70496-mexican-motor-mafia.json) |
 | Mexican Smashoff | 212221 | [212221-mexican-smashoff.json](./212221-mexican-smashoff.json) |
+| Mexican Train Dominoes | 436841 | [436841-mexican-train-dominoes.json](./436841-mexican-train-dominoes.json) |
 | Mexican Train Dominoes 2 | 106070 | [106070-mexican-train-dominoes-2.json](./106070-mexican-train-dominoes-2.json) |
 | Mexican Train Dominoes Gold | 147732 | [147732-mexican-train-dominoes-gold.json](./147732-mexican-train-dominoes-gold.json) |
 | Mexicana: Deadly Holiday | 53326 | [53326-mexicana-deadly-holiday.json](./53326-mexicana-deadly-holiday.json) |
@@ -12558,6 +12559,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mile High Taxi | 217387 | [217387-mile-high-taxi.json](./217387-mile-high-taxi.json) |
 | Mile High Taxi: Race Mode | 260931 | [260931-mile-high-taxi-race-mode.json](./260931-mile-high-taxi-race-mode.json) |
 | Mile's Legacy | 330462 | [330462-miles-legacy.json](./330462-miles-legacy.json) |
+| Milehollow | 436836 | [436836-milehollow.json](./436836-milehollow.json) |
 | Milena's manor house | 165817 | [165817-milenas-manor-house.json](./165817-milenas-manor-house.json) |
 | Milenay | 369323 | [369323-milenay.json](./369323-milenay.json) |
 | Miles & Kilo | 76041 | [76041-miles-and-kilo.json](./76041-miles-and-kilo.json) |
@@ -17294,7 +17296,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monster Tower Quest | 234516 | [234516-monster-tower-quest.json](./234516-monster-tower-quest.json) |
 | Monster Town Defense | 314754 | [314754-monster-town-defense.json](./314754-monster-town-defense.json) |
 | Monster Train | 129483 | [129483-monster-train.json](./129483-monster-train.json) |
-| Monster Train 2: Destiny of the Railforged | 387479 | [387479-monster-train-2-destiny-of-the-railforged.json](./387479-monster-train-2-destiny-of-the-railforged.json) |
 | Monster Train Collection | 346010 | [346010-monster-train-collection.json](./346010-monster-train-collection.json) |
 | Monster Train: First Class | 163698 | [163698-monster-train-first-class.json](./163698-monster-train-first-class.json) |
 | Monster Train: The Last Divinity | 148116 | [148116-monster-train-the-last-divinity.json](./148116-monster-train-the-last-divinity.json) |
@@ -17977,6 +17978,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moonstone: A Hard Days Knight | 5507 | [5507-moonstone-a-hard-days-knight.json](./5507-moonstone-a-hard-days-knight.json) |
 | MoonStrike | 108725 | [108725-moonstrike.json](./108725-moonstrike.json) |
 | Moonstuck | 195152 | [195152-moonstuck.json](./195152-moonstuck.json) |
+| Moonsway | 436831 | [436831-moonsway.json](./436831-moonsway.json) |
 | Moonsweeper | 18670 | [18670-moonsweeper.json](./18670-moonsweeper.json) |
 | Moonsworn | 433839 | [433839-moonsworn.json](./433839-moonsworn.json) |
 | Moontales Picbook | 359999 | [359999-moontales-picbook.json](./359999-moontales-picbook.json) |
