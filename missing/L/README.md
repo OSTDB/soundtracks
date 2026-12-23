@@ -3902,6 +3902,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Let Them Come: Onslaught | 257928 | [257928-let-them-come-onslaught.json](./257928-let-them-come-onslaught.json) |
 | Let Them Fall | 265509 | [265509-let-them-fall.json](./265509-let-them-fall.json) |
 | Let Them Fight | 262841 | [262841-let-them-fight.json](./262841-let-them-fight.json) |
+| Let Them Flow | 437391 | [437391-let-them-flow.json](./437391-let-them-flow.json) |
 | Let Them Trade | 137703 | [137703-let-them-trade.json](./137703-let-them-trade.json) |
 | Let There Be Cat! | 183539 | [183539-let-there-be-cat.json](./183539-let-there-be-cat.json) |
 | Let There Be Light | 197025 | [197025-let-there-be-light.json](./197025-let-there-be-light.json) |
@@ -6991,6 +6992,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lixing's Picross World | 351507 | [351507-lixings-picross-world.json](./351507-lixings-picross-world.json) |
 | Liyf | 275349 | [275349-liyf.json](./275349-liyf.json) |
 | Liyla and the Shadows of War | 74505 | [74505-liyla-and-the-shadows-of-war.json](./74505-liyla-and-the-shadows-of-war.json) |
+| Liz & Laz: The Control Cubes | 437385 | [437385-liz-and-laz-the-control-cubes.json](./437385-liz-and-laz-the-control-cubes.json) |
 | Liz and Rose's Alchemy Factory | 337806 | [337806-liz-and-roses-alchemy-factory.json](./337806-liz-and-roses-alchemy-factory.json) |
 | Liz: Before the Plague | 94874 | [94874-liz-before-the-plague.json](./94874-liz-before-the-plague.json) |
 | Liz: The Tower and the Grimoire | 118415 | [118415-liz-the-tower-and-the-grimoire.json](./118415-liz-the-tower-and-the-grimoire.json) |
