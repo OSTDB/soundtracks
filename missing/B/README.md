@@ -1901,6 +1901,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bamboo | 276407 | [276407-bamboo.json](./276407-bamboo.json) |
 | Bamboo Blade: Sorekara no Chousen | 67705 | [67705-bamboo-blade-sorekara-no-chousen.json](./67705-bamboo-blade-sorekara-no-chousen.json) |
 | Bamboo Bushido | 333145 | [333145-bamboo-bushido.json](./333145-bamboo-bushido.json) |
+| Bamboo Cutter | 437900 | [437900-bamboo-cutter.json](./437900-bamboo-cutter.json) |
 | Bamboo Forest | 161397 | [161397-bamboo-forest.json](./161397-bamboo-forest.json) |
 | Bamboo Panda | 355121 | [355121-bamboo-panda.json](./355121-bamboo-panda.json) |
 | Bamboo Retro Run | 322439 | [322439-bamboo-retro-run.json](./322439-bamboo-retro-run.json) |
@@ -3229,6 +3230,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Basilisk! | 297782 | [297782-basilisk.json](./297782-basilisk.json) |
 | Basilisk's Isles | 381663 | [381663-basilisks-isles.json](./381663-basilisks-isles.json) |
 | Basingstoke | 77535 | [77535-basingstoke.json](./77535-basingstoke.json) |
+| Basis Factory | 437901 | [437901-basis-factory.json](./437901-basis-factory.json) |
 | Basis Labs | 424289 | [424289-basis-labs.json](./424289-basis-labs.json) |
 | Bask: The Alchemist Frog | 338195 | [338195-bask-the-alchemist-frog.json](./338195-bask-the-alchemist-frog.json) |
 | Baskelian | 175120 | [175120-baskelian.json](./175120-baskelian.json) |
@@ -9265,6 +9267,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bit Pong | 182172 | [182172-bit-pong.json](./182172-bit-pong.json) |
 | Bit Rat: Singularity | 134485 | [134485-bit-rat-singularity.json](./134485-bit-rat-singularity.json) |
 | Bit Reverse | 256665 | [256665-bit-reverse.json](./256665-bit-reverse.json) |
+| Bit Rot | 437842 | [437842-bit-rot.json](./437842-bit-rot.json) |
 | Bit Shifter | 34699 | [34699-bit-shifter.json](./34699-bit-shifter.json) |
 | Bit Siege | 60679 | [60679-bit-siege.json](./60679-bit-siege.json) |
 | Bit Storm VR: First Loop | 74192 | [74192-bit-storm-vr-first-loop.json](./74192-bit-storm-vr-first-loop.json) |
