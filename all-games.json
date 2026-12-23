@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T06:25:54.011Z",
-  "total_soundtracks": 4343,
+  "generated_at": "2026-12-23T08:05:55.072Z",
+  "total_soundtracks": 4344,
   "games": [
     {
       "igdb_id": 292844,
@@ -14574,6 +14574,20 @@
           "album_name": "Elsinore (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6hIuy1V93a0j51srQmiNq6",
           "apple_music_url": "https://music.apple.com/us/album/elsinore-original-game-soundtrack/6813286015",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 392684,
+      "game_name": "Embers of Mana",
+      "game_url": "https://ostdb.net/games/embers-of-mana",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739edf5d15c272b76c0e421a09",
+      "albums": [
+        {
+          "album_name": "Embers of Mana (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7hE2Dp9p2UWY9JdaibOuSb",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -54039,7 +54053,7 @@
         {
           "album_name": "Warhammer 40,000: Rogue Trader - The Infinite Museion (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6KgDrWpoCgfJzUyDhASMJn",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/warhammer-40-000-rogue-trader-the-infinite-museion/6785609056",
           "album_link_url": ""
         }
       ]
