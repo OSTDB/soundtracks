@@ -310,7 +310,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1 Billion Cows | 436681 | [436681-1-billion-cows.json](./436681-1-billion-cows.json) |
 | 1 Bit Survivor | 233992 | [233992-1-bit-survivor.json](./233992-1-bit-survivor.json) |
 | 1 Bit, 2 Bit, 3 Bit, Four. | 178703 | [178703-1-bit-2-bit-3-bit-four.json](./178703-1-bit-2-bit-3-bit-four.json) |
-| 1 CatLine | 391649 | [391649-1-catline.json](./391649-1-catline.json) |
 | 1 Date Danger | 255815 | [255815-1-date-danger.json](./255815-1-date-danger.json) |
 | 1 Day a Mosquito | 308198 | [308198-1-day-a-mosquito.json](./308198-1-day-a-mosquito.json) |
 | 1 Day Later: Escape Zombie Hospital | 228162 | [228162-1-day-later-escape-zombie-hospital.json](./228162-1-day-later-escape-zombie-hospital.json) |
@@ -1572,7 +1571,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1HourPet | 180347 | [180347-1hourpet.json](./180347-1hourpet.json) |
 | 1K Games | 319533 | [319533-1k-games.json](./319533-1k-games.json) |
 | 1K Othello | 83130 | [83130-1k-othello.json](./83130-1k-othello.json) |
-| 1K ZX Chess | 391019 | [391019-1k-zx-chess.json](./391019-1k-zx-chess.json) |
 | 1Kanoid | 83131 | [83131-1kanoid.json](./83131-1kanoid.json) |
 | 1Key Minigolf | 93236 | [93236-1key-minigolf.json](./93236-1key-minigolf.json) |
 | 1Key Rocket Launcher | 70099 | [70099-1key-rocket-launcher.json](./70099-1key-rocket-launcher.json) |
@@ -1824,7 +1822,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 2003 Toshi Kaimaku: Ganbare Kyuukaiou | 269318 | [269318-2003-toshi-kaimaku-ganbare-kyuukaiou.json](./269318-2003-toshi-kaimaku-ganbare-kyuukaiou.json) |
 | 2004 | 288145 | [288145-2004.json](./288145-2004.json) |
 | 2004 Real Soccer | 116344 | [116344-2004-real-soccer.json](./116344-2004-real-soccer.json) |
-| 2004: Space Becherovka | 391035 | [391035-2004-space-becherovka.json](./391035-2004-space-becherovka.json) |
 | 2004Scape | 331042 | [331042-2004scape.json](./331042-2004scape.json) |
 | 2005 Minigame Multicart | 40792 | [40792-2005-minigame-multicart.json](./40792-2005-minigame-multicart.json) |
 | 2005 Real Soccer | 116345 | [116345-2005-real-soccer.json](./116345-2005-real-soccer.json) |
@@ -2230,7 +2227,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 3 in 1: Solitaire, Mahjong, & Tangram | 98626 | [98626-3-in-1-solitaire-mahjong-and-tangram.json](./98626-3-in-1-solitaire-mahjong-and-tangram.json) |
 | 3 In 1: Sudoku, Mahjong, MineSweeper | 263396 | [263396-3-in-1-sudoku-mahjong-minesweeper.json](./263396-3-in-1-sudoku-mahjong-minesweeper.json) |
 | 3 In Three | 86059 | [86059-3-in-three.json](./86059-3-in-three.json) |
-| 3 in1 Racing Collection | 391258 | [391258-3-in1-racing-collection.json](./391258-3-in1-racing-collection.json) |
 | 3 Islands of Shells | 312238 | [312238-3-islands-of-shells.json](./312238-3-islands-of-shells.json) |
 | 3 Kingdoms | 57277 | [57277-3-kingdoms.json](./57277-3-kingdoms.json) |
 | 3 Kings | 305270 | [305270-3-kings.json](./305270-3-kings.json) |
@@ -2356,7 +2352,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 30 Floors of Madness | 308952 | [308952-30-floors-of-madness.json](./308952-30-floors-of-madness.json) |
 | 30 Games | 380343 | [380343-30-games.json](./380343-30-games.json) |
 | 30 Impossible Levels | 33054 | [33054-30-impossible-levels.json](./33054-30-impossible-levels.json) |
-| 30 in 1 Family Games Mega Collection | 391259 | [391259-30-in-1-family-games-mega-collection.json](./391259-30-in-1-family-games-mega-collection.json) |
 | 30 in 1 Game Collection Vol.1 | 135976 | [135976-30-in-1-game-collection-vol-1.json](./135976-30-in-1-game-collection-vol-1.json) |
 | 30 Millions D'amis | 145700 | [145700-30-millions-damis.json](./145700-30-millions-damis.json) |
 | 30 Minutes to Die | 214691 | [214691-30-minutes-to-die.json](./214691-30-minutes-to-die.json) |
@@ -2998,7 +2993,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 404 Knight | 277397 | [277397-404-knight.json](./277397-404-knight.json) |
 | 404 Missing Page Detective Agency | 182768 | [182768-404-missing-page-detective-agency.json](./182768-404-missing-page-detective-agency.json) |
 | 404 Shinigami | 176753 | [176753-404-shinigami.json](./176753-404-shinigami.json) |
-| 404 Survivor | 390894 | [390894-404-survivor.json](./390894-404-survivor.json) |
 | 404: Game Not Found | 379456 | [379456-404-game-not-found.json](./379456-404-game-not-found.json) |
 | 408: The Forbidden Room | 166865 | [166865-408-the-forbidden-room.json](./166865-408-the-forbidden-room.json) |
 | 4089: Ghost Within | 11433 | [11433-4089-ghost-within.json](./11433-4089-ghost-within.json) |
