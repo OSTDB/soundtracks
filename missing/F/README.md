@@ -293,6 +293,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fable Anniversary | 7658 | [7658-fable-anniversary.json](./7658-fable-anniversary.json) |
 | Fable Anniversary: Heroes and Villains Content Pack | 226844 | [226844-fable-anniversary-heroes-and-villains-content-pack.json](./226844-fable-anniversary-heroes-and-villains-content-pack.json) |
 | Fable Anniversary: Scythe Content Pack | 226845 | [226845-fable-anniversary-scythe-content-pack.json](./226845-fable-anniversary-scythe-content-pack.json) |
+| Fable Clash | 437915 | [437915-fable-clash.json](./437915-fable-clash.json) |
 | Fable Clinic | 56768 | [56768-fable-clinic.json](./56768-fable-clinic.json) |
 | Fable For Two | 121239 | [121239-fable-for-two.json](./121239-fable-for-two.json) |
 | Fable Forts! | 261883 | [261883-fable-forts.json](./261883-fable-forts.json) |
@@ -1259,6 +1260,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fallen Sanctum | 26886 | [26886-fallen-sanctum.json](./26886-fallen-sanctum.json) |
 | Fallen Seeds | 270112 | [270112-fallen-seeds.json](./270112-fallen-seeds.json) |
 | Fallen Seeds II | 372171 | [372171-fallen-seeds-ii.json](./372171-fallen-seeds-ii.json) |
+| Fallen Sequence 111 | 437838 | [437838-fallen-sequence-111.json](./437838-fallen-sequence-111.json) |
 | Fallen Shadows | 60779 | [60779-fallen-shadows.json](./60779-fallen-shadows.json) |
 | Fallen Sky Online | 110655 | [110655-fallen-sky-online.json](./110655-fallen-sky-online.json) |
 | Fallen Soldier | 169511 | [169511-fallen-soldier.json](./169511-fallen-soldier.json) |
@@ -3084,6 +3086,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fashion Girls: Super Edition | 272407 | [272407-fashion-girls-super-edition.json](./272407-fashion-girls-super-edition.json) |
 | Fashion Holiday: A Game of Texas Hold 'Em | 252246 | [252246-fashion-holiday-a-game-of-texas-hold-em.json](./252246-fashion-holiday-a-game-of-texas-hold-em.json) |
 | Fashion Icon | 64592 | [64592-fashion-icon.json](./64592-fashion-icon.json) |
+| Fashion Kid: From School to Cool | 437831 | [437831-fashion-kid-from-school-to-cool.json](./437831-fashion-kid-from-school-to-cool.json) |
 | Fashion Model Story | 133713 | [133713-fashion-model-story.json](./133713-fashion-model-story.json) |
 | Fashion Passion Puzzle | 347382 | [347382-fashion-passion-puzzle.json](./347382-fashion-passion-puzzle.json) |
 | Fashion Police Squad | 140801 | [140801-fashion-police-squad.json](./140801-fashion-police-squad.json) |
@@ -4794,6 +4797,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fifth World | 272769 | [272769-fifth-world.json](./272769-fifth-world.json) |
 | Fifth-Stage Decay | 434677 | [434677-fifth-stage-decay.json](./434677-fifth-stage-decay.json) |
 | Fifty Words by Powgi | 123311 | [123311-fifty-words-by-powgi.json](./123311-fifty-words-by-powgi.json) |
+| Fifty-Fifty | 437827 | [437827-fifty-fifty.json](./437827-fifty-fifty.json) |
 | Fig and Totems | 386093 | [386093-fig-and-totems.json](./386093-fig-and-totems.json) |
 | Fig. | 212617 | [212617-fig.json](./212617-fig.json) |
 | Figaro | 364631 | [364631-figaro.json](./364631-figaro.json) |
@@ -8784,6 +8788,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flora Corner | 336654 | [336654-flora-corner.json](./336654-flora-corner.json) |
 | Flora Domina | 247426 | [247426-flora-domina.json](./247426-flora-domina.json) |
 | Flora Learns to Sing! | 321332 | [321332-flora-learns-to-sing.json](./321332-flora-learns-to-sing.json) |
+| Flora Protocol | 437902 | [437902-flora-protocol.json](./437902-flora-protocol.json) |
 | Floracide | 386977 | [386977-floracide.json](./386977-floracide.json) |
 | Floragram | 186585 | [186585-floragram.json](./186585-floragram.json) |
 | Floral Aroma in the Shrine | 107699 | [107699-floral-aroma-in-the-shrine.json](./107699-floral-aroma-in-the-shrine.json) |
@@ -9581,6 +9586,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Followers of Krow | 346866 | [346866-followers-of-krow.json](./346866-followers-of-krow.json) |
 | Following Seas | 293686 | [293686-following-seas.json](./293686-following-seas.json) |
 | Following Spandaramet | 330468 | [330468-following-spandaramet.json](./330468-following-spandaramet.json) |
+| Following the Shadow | 437812 | [437812-following-the-shadow.json](./437812-following-the-shadow.json) |
 | Folly Of The Wizards | 253946 | [253946-folly-of-the-wizards.json](./253946-folly-of-the-wizards.json) |
 | Fomalhaut Flowers | 159714 | [159714-fomalhaut-flowers.json](./159714-fomalhaut-flowers.json) |
 | FoMO | 272771 | [272771-fomo.json](./272771-fomo.json) |
@@ -12660,6 +12666,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fret Smasher | 139272 | [139272-fret-smasher.json](./139272-fret-smasher.json) |
 | Fret's Quest | 389037 | [389037-frets-quest.json](./389037-frets-quest.json) |
 | Frets on Fire | 19283 | [19283-frets-on-fire.json](./19283-frets-on-fire.json) |
+| Fretwork: Guitar Shop Simulator | 437845 | [437845-fretwork-guitar-shop-simulator.json](./437845-fretwork-guitar-shop-simulator.json) |
 | Freud's Bones: The Game | 146392 | [146392-freuds-bones-the-game.json](./146392-freuds-bones-the-game.json) |
 | Freudian Slipgate | 313031 | [313031-freudian-slipgate.json](./313031-freudian-slipgate.json) |
 | Freudian Slipgate 2 | 313032 | [313032-freudian-slipgate-2.json](./313032-freudian-slipgate-2.json) |
