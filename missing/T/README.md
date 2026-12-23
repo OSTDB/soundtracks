@@ -12698,7 +12698,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Case of Benedict Fox: Definitive Edition | 292897 | [292897-the-last-case-of-benedict-fox-definitive-edition.json](./292897-the-last-case-of-benedict-fox-definitive-edition.json) |
 | The Last Case of John Morley | 366598 | [366598-the-last-case-of-john-morley.json](./366598-the-last-case-of-john-morley.json) |
 | The Last Castle | 244418 | [244418-the-last-castle.json](./244418-the-last-castle.json) |
-| The Last Cat in the Universe | 388671 | [388671-the-last-cat-in-the-universe.json](./388671-the-last-cat-in-the-universe.json) |
 | The Last Catalyst | 277613 | [277613-the-last-catalyst.json](./277613-the-last-catalyst.json) |
 | The Last Cell | 181020 | [181020-the-last-cell.json](./181020-the-last-cell.json) |
 | The Last Chance | 357116 | [357116-the-last-chance.json](./357116-the-last-chance.json) |
