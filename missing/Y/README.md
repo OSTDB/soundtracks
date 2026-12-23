@@ -44,6 +44,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yachoukitan | 321818 | [321818-yachoukitan.json](./321818-yachoukitan.json) |
 | Yacht | 201986 | [201986-yacht.json](./201986-yacht.json) |
 | Yacht | 376676 | [376676-yacht.json](./376676-yacht.json) |
+| Yacht | 436811 | [436811-yacht.json](./436811-yacht.json) |
 | Yacht Dice | 173341 | [173341-yacht-dice.json](./173341-yacht-dice.json) |
 | Yacht Dice Family | 360497 | [360497-yacht-dice-family.json](./360497-yacht-dice-family.json) |
 | Yacht Dice: Global League | 187262 | [187262-yacht-dice-global-league.json](./187262-yacht-dice-global-league.json) |
@@ -228,7 +229,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yami Fuku Natsu: Teito Monogatari Futatabi | 147956 | [147956-yami-fuku-natsu-teito-monogatari-futatabi.json](./147956-yami-fuku-natsu-teito-monogatari-futatabi.json) |
 | Yami Ghost of Paper | 437885 | [437885-yami-ghost-of-paper.json](./437885-yami-ghost-of-paper.json) |
 | Yami Kids | 365969 | [365969-yami-kids.json](./365969-yami-kids.json) |
-| Yami Mura | 392945 | [392945-yami-mura.json](./392945-yami-mura.json) |
 | Yami no Ketsuzoku | 112035 | [112035-yami-no-ketsuzoku.json](./112035-yami-no-ketsuzoku.json) |
 | Yami no Ketsuzoku Special | 112037 | [112037-yami-no-ketsuzoku-special.json](./112037-yami-no-ketsuzoku-special.json) |
 | Yami no Ketsuzoku: Haruka Naru Kioku | 112038 | [112038-yami-no-ketsuzoku-haruka-naru-kioku.json](./112038-yami-no-ketsuzoku-haruka-naru-kioku.json) |
@@ -323,7 +323,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yaoyoro Zoo | 356299 | [356299-yaoyoro-zoo.json](./356299-yaoyoro-zoo.json) |
 | Yap Wizards Tower Defence | 367502 | [367502-yap-wizards-tower-defence.json](./367502-yap-wizards-tower-defence.json) |
 | YAPG | 315424 | [315424-yapg.json](./315424-yapg.json) |
-| Yapori Advance | 392747 | [392747-yapori-advance.json](./392747-yapori-advance.json) |
 | Yapori Minigames | 302772 | [302772-yapori-minigames.json](./302772-yapori-minigames.json) |
 | YAPP: Yet Another Puzzle Platformer | 75273 | [75273-yapp-yet-another-puzzle-platformer.json](./75273-yapp-yet-another-puzzle-platformer.json) |
 | YAPP2: Yet Another Pushing Puzzler 2 | 105195 | [105195-yapp2-yet-another-pushing-puzzler-2.json](./105195-yapp2-yet-another-pushing-puzzler-2.json) |
@@ -526,7 +525,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yellow Trouble | 324941 | [324941-yellow-trouble.json](./324941-yellow-trouble.json) |
 | Yellow: The Yellow Artifact | 32437 | [32437-yellow-the-yellow-artifact.json](./32437-yellow-the-yellow-artifact.json) |
 | Yellow*Demon | 358556 | [358556-yellow-demon.json](./358556-yellow-demon.json) |
-| Yellowcreek Stories: The Cabin Watcher | 392567 | [392567-yellowcreek-stories-the-cabin-watcher.json](./392567-yellowcreek-stories-the-cabin-watcher.json) |
 | YellowDream | 134484 | [134484-yellowdream.json](./134484-yellowdream.json) |
 | Yellowlooper | 167521 | [167521-yellowlooper.json](./167521-yellowlooper.json) |
 | YellowPips | 384185 | [384185-yellowpips.json](./384185-yellowpips.json) |
