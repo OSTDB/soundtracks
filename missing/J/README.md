@@ -851,6 +851,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jarheads | 55510 | [55510-jarheads.json](./55510-jarheads.json) |
 | Jarinko Chie | 346029 | [346029-jarinko-chie.json](./346029-jarinko-chie.json) |
 | Jarinko Chie: Bakudan Musume no Shiawase Sagashi | 48453 | [48453-jarinko-chie-bakudan-musume-no-shiawase-sagashi.json](./48453-jarinko-chie-bakudan-musume-no-shiawase-sagashi.json) |
+| Jarlg | 436588 | [436588-jarlg.json](./436588-jarlg.json) |
 | Jaro Adventures | 305927 | [305927-jaro-adventures.json](./305927-jaro-adventures.json) |
 | Jaro TCG | 339874 | [339874-jaro-tcg.json](./339874-jaro-tcg.json) |
 | Jarokn Cricket | 78255 | [78255-jarokn-cricket.json](./78255-jarokn-cricket.json) |
@@ -1141,7 +1142,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JellyKing : Rule The World | 312650 | [312650-jellyking-rule-the-world.json](./312650-jellyking-rule-the-world.json) |
 | JellyMen | 196775 | [196775-jellymen.json](./196775-jellymen.json) |
 | Jellyphant escape | 115974 | [115974-jellyphant-escape.json](./115974-jellyphant-escape.json) |
-| JellyStar | 392090 | [392090-jellystar.json](./392090-jellystar.json) |
 | Jellyx | 120164 | [120164-jellyx.json](./120164-jellyx.json) |
 | Jen Burger Restaurant | 104364 | [104364-jen-burger-restaurant.json](./104364-jen-burger-restaurant.json) |
 | Jen Saves Ben | 223704 | [223704-jen-saves-ben.json](./223704-jen-saves-ben.json) |
@@ -1297,7 +1297,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jesus of Nazareth | 69739 | [69739-jesus-of-nazareth.json](./69739-jesus-of-nazareth.json) |
 | Jesus Pang | 61266 | [61266-jesus-pang.json](./61266-jesus-pang.json) |
 | Jesus Puzzle | 109801 | [109801-jesus-puzzle.json](./109801-jesus-puzzle.json) |
-| Jesus Sacred Heart | 392792 | [392792-jesus-sacred-heart.json](./392792-jesus-sacred-heart.json) |
 | Jesus Simulator | 387742 | [387742-jesus-simulator.json](./387742-jesus-simulator.json) |
 | Jesus vs. Muhammad | 100530 | [100530-jesus-vs-muhammad.json](./100530-jesus-vs-muhammad.json) |
 | Jesús y Compañía | 323069 | [323069-jesus-y-compania.json](./323069-jesus-y-compania.json) |
@@ -3015,7 +3014,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Journey to the Wand | 279515 | [279515-journey-to-the-wand.json](./279515-journey-to-the-wand.json) |
 | Journey to the West | 195043 | [195043-journey-to-the-west.json](./195043-journey-to-the-west.json) |
 | Journey to the West | 274550 | [274550-journey-to-the-west.json](./274550-journey-to-the-west.json) |
-| Journey to the West | 392222 | [392222-journey-to-the-west.json](./392222-journey-to-the-west.json) |
 | Journey to the West | 46927 | [46927-journey-to-the-west.json](./46927-journey-to-the-west.json) |
 | Journey to the West Survivor | 253654 | [253654-journey-to-the-west-survivor.json](./253654-journey-to-the-west-survivor.json) |
 | Journey to the West: A Super Mario Bros. ROM Hack | 198467 | [198467-journey-to-the-west-a-super-mario-bros-rom-hack.json](./198467-journey-to-the-west-a-super-mario-bros-rom-hack.json) |
@@ -3253,7 +3251,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Juggle | 246463 | [246463-juggle.json](./246463-juggle.json) |
 | Juggle Head | 241574 | [241574-juggle-head.json](./241574-juggle-head.json) |
 | Juggle Panic | 105546 | [105546-juggle-panic.json](./105546-juggle-panic.json) |
-| Juggle Star DX | 392117 | [392117-juggle-star-dx.json](./392117-juggle-star-dx.json) |
 | Juggle Struggle | 250659 | [250659-juggle-struggle.json](./250659-juggle-struggle.json) |
 | Juggle! | 91904 | [91904-juggle.json](./91904-juggle.json) |
 | Jugglenoid | 319132 | [319132-jugglenoid.json](./319132-jugglenoid.json) |
@@ -3529,7 +3526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jump to Die!! | 29758 | [29758-jump-to-die.json](./29758-jump-to-die.json) |
 | Jump to Space | 338985 | [338985-jump-to-space.json](./338985-jump-to-space.json) |
 | Jump To Stratos | 376567 | [376567-jump-to-stratos.json](./376567-jump-to-stratos.json) |
-| Jump To Success | 392341 | [392341-jump-to-success.json](./392341-jump-to-success.json) |
 | Jump to Survive 2 | 389240 | [389240-jump-to-survive-2.json](./389240-jump-to-survive-2.json) |
 | Jump to the circle | 81657 | [81657-jump-to-the-circle.json](./81657-jump-to-the-circle.json) |
 | Jump To The Milky Way | 247315 | [247315-jump-to-the-milky-way.json](./247315-jump-to-the-milky-way.json) |
@@ -3994,7 +3990,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Junkyard Builder Simulator | 390537 | [390537-junkyard-builder-simulator.json](./390537-junkyard-builder-simulator.json) |
 | Junkyard Dive | 260932 | [260932-junkyard-dive.json](./260932-junkyard-dive.json) |
 | Junkyard Empire Simulator | 334378 | [334378-junkyard-empire-simulator.json](./334378-junkyard-empire-simulator.json) |
-| Junkyard File | 392683 | [392683-junkyard-file.json](./392683-junkyard-file.json) |
 | Junkyard Frog | 334742 | [334742-junkyard-frog.json](./334742-junkyard-frog.json) |
 | Junkyard Fury | 173024 | [173024-junkyard-fury.json](./173024-junkyard-fury.json) |
 | Junkyard Fury 2 | 211613 | [211613-junkyard-fury-2.json](./211613-junkyard-fury-2.json) |
