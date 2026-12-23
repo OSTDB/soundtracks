@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T10:15:57.290Z",
-  "total_soundtracks": 4348,
+  "generated_at": "2026-12-23T10:25:59.449Z",
+  "total_soundtracks": 4350,
   "games": [
     {
       "igdb_id": 292844,
@@ -3774,6 +3774,20 @@
           "album_name": "Atmocity (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/51kOwU8bVPi6KRfI7Bio13",
           "apple_music_url": "https://music.apple.com/us/album/atmocity-original-soundtrack/1676410785",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 392209,
+      "game_name": "Atomcraft",
+      "game_url": "https://ostdb.net/games/atomcraft",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732b1310e3fbe5047f49d1de1e",
+      "albums": [
+        {
+          "album_name": "Atomcraft (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7qttDTsGKZ6tFaNmJ73SCx",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -22679,7 +22693,7 @@
         {
           "album_name": "Hurling Herman (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1dTUmo6SjhQISmNnG3sWNP",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/hurling-herman-original-game-soundtrack/1807750758",
           "album_link_url": ""
         }
       ]
@@ -39893,7 +39907,7 @@
         {
           "album_name": "Second Saga (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4kRoEPQzNiDPkFr9og7C6h",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/second-saga-original-video-game-soundtrack/6833799983",
           "album_link_url": ""
         }
       ]
@@ -44023,7 +44037,7 @@
         {
           "album_name": "Starship Crafter (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3qdG8ZwAz2m1XoBGNB696r",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/starship-crafter-original-game-soundtrack-ep/6776977773",
           "album_link_url": ""
         }
       ]
@@ -56608,6 +56622,20 @@
           "album_name": "Zombie Army 4: Dead War (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3CqXiVrkvWxbjhddXWz4jn",
           "apple_music_url": "https://music.apple.com/us/album/zombie-army-4-dead-war-original-game-soundtrack/1645628343",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 392214,
+      "game_name": "Zombie Assault: Resurgence",
+      "game_url": "https://ostdb.net/games/zombie-assault-resurgence",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273dea8f0cd2fbcc9d7da1eb047",
+      "albums": [
+        {
+          "album_name": "Zombie Assault : Resurgence (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0JYlDfLbjazgoEICU3SHhT",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
