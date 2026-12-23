@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T19:56:08.425Z",
-  "total_soundtracks": 4367,
+  "generated_at": "2026-12-23T21:06:03.479Z",
+  "total_soundtracks": 4369,
   "games": [
     {
       "igdb_id": 292844,
@@ -8558,6 +8558,20 @@
           "album_name": "Choice Chamber (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1eZVlZyJThq5spO0dOrAeO",
           "apple_music_url": "https://music.apple.com/us/album/choice-chamber-original-game-soundtrack/1556926444",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 390183,
+      "game_name": "Choice of Life: Floors",
+      "game_url": "https://ostdb.net/games/choice-of-life-floors",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ebd7005ece0eb816b583d8c2",
+      "albums": [
+        {
+          "album_name": "Choice of Life: Floors (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4avZqFoX8OXwKoAQd90kf8",
+          "apple_music_url": "https://music.apple.com/us/album/choice-of-life-floors-original-video-game-soundtrack/6814756119",
           "album_link_url": ""
         }
       ]
@@ -19368,6 +19382,20 @@
           "album_name": "Godbreakers (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3B4ecSAoa2V0wLm7E8rG7J",
           "apple_music_url": "https://music.apple.com/us/album/godbreakers-original-soundtrack/1847069338",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 390170,
+      "game_name": "Goddess of Strategy",
+      "game_url": "https://ostdb.net/games/goddess-of-strategy",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e3098469a435a4d19a276bbe",
+      "albums": [
+        {
+          "album_name": "Goddess of Strategy (Original Soundtrack Trailer)",
+          "spotify_url": "https://open.spotify.com/album/6widWJsr6lo0e4fsZTJKjy",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -30313,7 +30341,7 @@
         {
           "album_name": "Moorage (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1mlGs1YLR3Q1CW1LLTKxwr",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/moorage-original-game-soundtrack/6807300163",
           "album_link_url": ""
         }
       ]
@@ -30831,7 +30859,7 @@
         {
           "album_name": "My Wish to You (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5nKSxP4mYIG3M0vZBIGPGM",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/my-wish-to-you-original-soundtrack/1888557408",
           "album_link_url": ""
         }
       ]
@@ -54983,7 +55011,7 @@
         {
           "album_name": "What Surrounds Us (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3upO8bvBR2h8SlaRR0gHMd",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/what-surrounds-us-original-game-soundtrack/6837315259",
           "album_link_url": ""
         }
       ]
