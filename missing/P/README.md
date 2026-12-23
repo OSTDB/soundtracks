@@ -5613,7 +5613,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Phantom | 319419 | [319419-phantom.json](./319419-phantom.json) |
 | Phantom | 47147 | [47147-phantom.json](./47147-phantom.json) |
 | Phantom 2040 | 19713 | [19713-phantom-2040.json](./19713-phantom-2040.json) |
-| Phantom 3D | 387492 | [387492-phantom-3d.json](./387492-phantom-3d.json) |
 | Phantom Abyss | 147021 | [147021-phantom-abyss.json](./147021-phantom-abyss.json) |
 | Phantom Air Mission | 49041 | [49041-phantom-air-mission.json](./49041-phantom-air-mission.json) |
 | Phantom Alchemy: Silvia's Dynamic Urban Planning | 213515 | [213515-phantom-alchemy-silvias-dynamic-urban-planning.json](./213515-phantom-alchemy-silvias-dynamic-urban-planning.json) |
