@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T07:56:24.155Z",
-  "total_soundtracks": 4471,
+  "generated_at": "2026-12-24T08:05:58.708Z",
+  "total_soundtracks": 4472,
   "games": [
     {
       "igdb_id": 292844,
@@ -24049,6 +24049,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/industries-of-titan-official-soundtrack/1669069296?uo=4",
           "album_link_url": "https://album.link/i/1669069296"
+        }
+      ]
+    },
+    {
+      "igdb_id": 377561,
+      "game_name": "Inertia",
+      "game_url": "https://ostdb.net/games/inertia",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273bb800a35f7fecb7e3e953396",
+      "albums": [
+        {
+          "album_name": "iNERTiA (Official Demo Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/34puPETzi3Fbvd0z09XApL",
+          "apple_music_url": "https://music.apple.com/us/album/inertia-official-demo-soundtrack/1877771953",
+          "album_link_url": ""
         }
       ]
     },
