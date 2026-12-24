@@ -5137,6 +5137,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tetroon | 234594 | [234594-tetroon.json](./234594-tetroon.json) |
 | TetrotronVR | 114971 | [114971-tetrotronvr.json](./114971-tetrotronvr.json) |
 | TetroVox: Blitz | 433999 | [433999-tetrovox-blitz.json](./433999-tetrovox-blitz.json) |
+| Tetrush | 437605 | [437605-tetrush.json](./437605-tetrush.json) |
 | Tetsoidea Eternal | 52074 | [52074-tetsoidea-eternal.json](./52074-tetsoidea-eternal.json) |
 | Tetsu 1: Densha de Battle! | 265849 | [265849-tetsu-1-densha-de-battle.json](./265849-tetsu-1-densha-de-battle.json) |
 | Tetsu Ikuzawa Kanshuu Meisha Retsuden: Greatest 70's | 57833 | [57833-tetsu-ikuzawa-kanshuu-meisha-retsuden-greatest-70s.json](./57833-tetsu-ikuzawa-kanshuu-meisha-retsuden-greatest-70s.json) |
@@ -7640,6 +7641,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Complex Tragedy | 284923 | [284923-the-complex-tragedy.json](./284923-the-complex-tragedy.json) |
 | The Complex: Expedition | 223188 | [223188-the-complex-expedition.json](./223188-the-complex-expedition.json) |
 | The Complex: Found Footage | 197192 | [197192-the-complex-found-footage.json](./197192-the-complex-found-footage.json) |
+| The Compliant | 437592 | [437592-the-compliant.json](./437592-the-compliant.json) |
 | The Compunaut & the Meaning of Life | 347294 | [347294-the-compunaut-and-the-meaning-of-life.json](./347294-the-compunaut-and-the-meaning-of-life.json) |
 | The Computer Edition of Risk: The World Conquest Game | 70720 | [70720-the-computer-edition-of-risk-the-world-conquest-game.json](./70720-the-computer-edition-of-risk-the-world-conquest-game.json) |
 | The Computer Quiz | 78999 | [78999-the-computer-quiz.json](./78999-the-computer-quiz.json) |
@@ -13669,6 +13671,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Lucid Dreamer Bundle | 201012 | [201012-the-lucid-dreamer-bundle.json](./201012-the-lucid-dreamer-bundle.json) |
 | The Luckiest in the Megaverse | 285594 | [285594-the-luckiest-in-the-megaverse.json](./285594-the-luckiest-in-the-megaverse.json) |
 | The Lucky Dime Caper Starring Donald Duck | 12910 | [12910-the-lucky-dime-caper-starring-donald-duck.json](./12910-the-lucky-dime-caper-starring-donald-duck.json) |
+| The Ludic Wound | 437593 | [437593-the-ludic-wound.json](./437593-the-ludic-wound.json) |
 | The Luffeltera Renovator | 151771 | [151771-the-luffeltera-renovator.json](./151771-the-luffeltera-renovator.json) |
 | The Lullaby of Life | 138907 | [138907-the-lullaby-of-life.json](./138907-the-lullaby-of-life.json) |
 | The Lullaby Weaver | 346316 | [346316-the-lullaby-weaver.json](./346316-the-lullaby-weaver.json) |
@@ -24188,6 +24191,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Onion Knight | 226157 | [226157-tiny-onion-knight.json](./226157-tiny-onion-knight.json) |
 | Tiny Passengers | 175247 | [175247-tiny-passengers.json](./175247-tiny-passengers.json) |
 | Tiny Pasture | 322923 | [322923-tiny-pasture.json](./322923-tiny-pasture.json) |
+| Tiny Patch | 437604 | [437604-tiny-patch.json](./437604-tiny-patch.json) |
 | Tiny Paws, Big Shadows | 435728 | [435728-tiny-paws-big-shadows.json](./435728-tiny-paws-big-shadows.json) |
 | Tiny Pharaoh: Pixel Strategy | 264011 | [264011-tiny-pharaoh-pixel-strategy.json](./264011-tiny-pharaoh-pixel-strategy.json) |
 | Tiny Pirate Ship | 255044 | [255044-tiny-pirate-ship.json](./255044-tiny-pirate-ship.json) |
@@ -24332,6 +24336,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Troopers: Global Ops - Digital Deluxe Edition | 241358 | [241358-tiny-troopers-global-ops-digital-deluxe-edition.json](./241358-tiny-troopers-global-ops-digital-deluxe-edition.json) |
 | Tiny Troopers: Joint Ops | 21320 | [21320-tiny-troopers-joint-ops.json](./21320-tiny-troopers-joint-ops.json) |
 | Tiny Troops | 79041 | [79041-tiny-troops.json](./79041-tiny-troops.json) |
+| Tiny Trouble | 437587 | [437587-tiny-trouble.json](./437587-tiny-trouble.json) |
 | Tiny Turnip | 340853 | [340853-tiny-turnip.json](./340853-tiny-turnip.json) |
 | Tiny Tycoons | 63671 | [63671-tiny-tycoons.json](./63671-tiny-tycoons.json) |
 | Tiny Vending Machines | 349068 | [349068-tiny-vending-machines.json](./349068-tiny-vending-machines.json) |
@@ -26598,6 +26603,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Torque | 179604 | [179604-torque.json](./179604-torque.json) |
 | Torque Drift | 95835 | [95835-torque-drift.json](./95835-torque-drift.json) |
 | Torque Drift 2 | 271277 | [271277-torque-drift-2.json](./271277-torque-drift-2.json) |
+| Torque Trails: Beyond Limits | 437595 | [437595-torque-trails-beyond-limits.json](./437595-torque-trails-beyond-limits.json) |
 | Torque: Simulation Begins | 90266 | [90266-torque-simulation-begins.json](./90266-torque-simulation-begins.json) |
 | Torqued Up Legends | 141879 | [141879-torqued-up-legends.json](./141879-torqued-up-legends.json) |
 | TorqueL | 16654 | [16654-torquel.json](./16654-torquel.json) |
