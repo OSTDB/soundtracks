@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T08:15:55.720Z",
-  "total_soundtracks": 4473,
+  "generated_at": "2026-12-24T08:36:00.915Z",
+  "total_soundtracks": 4474,
   "games": [
     {
       "igdb_id": 292844,
@@ -2502,6 +2502,20 @@
           "album_name": "Another Eden Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1cok5Cjtq8Jqd3wpzM7IMR",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 377102,
+      "game_name": "Another Nightmare",
+      "game_url": "https://ostdb.net/games/another-nightmare",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b8de7b3a8f2c652441528d82",
+      "albums": [
+        {
+          "album_name": "Another Nightmare (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4h0WfwFgpxzOjJgYw6rbZV",
+          "apple_music_url": "https://music.apple.com/us/album/another-nightmare-original-game-soundtrack-ep/1777293734",
           "album_link_url": ""
         }
       ]
