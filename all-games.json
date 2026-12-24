@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T09:16:04.765Z",
-  "total_soundtracks": 4481,
+  "generated_at": "2026-12-24T09:26:05.278Z",
+  "total_soundtracks": 4484,
   "games": [
     {
       "igdb_id": 292844,
@@ -13329,6 +13329,20 @@
       ]
     },
     {
+      "igdb_id": 375820,
+      "game_name": "Don't Look at Grandma",
+      "game_url": "https://ostdb.net/games/dont-look-at-grandma",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27368e779d5f1c89f48a57c07aa",
+      "albums": [
+        {
+          "album_name": "Don't Look At Grandma (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2sqTd2nIK1wk2ofNELk4kY",
+          "apple_music_url": "https://music.apple.com/us/album/dont-look-at-grandma-original-video-game-soundtrack/1850172550",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 29302,
       "game_name": "Don't Look Back",
       "game_url": "https://ostdb.net/games/dont-look-back",
@@ -19732,6 +19746,20 @@
           "album_name": "GO VACATION ORIGINAL SOUNDTRACK",
           "spotify_url": "https://open.spotify.com/album/7ArbYpw1qT8YamS2mlzZS9",
           "apple_music_url": "https://music.apple.com/us/album/go-vacation-original-soundtrack/1719908395",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 375840,
+      "game_name": "Goblin Goopmaxxing",
+      "game_url": "https://ostdb.net/games/goblin-goopmaxxing",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27341c4002ec287479e5184fe47",
+      "albums": [
+        {
+          "album_name": "Goblin Goopmaxxing Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1KcAw7IJyk4CaJeILDJwHW",
+          "apple_music_url": "https://music.apple.com/us/album/goblin-goopmaxxing-original-soundtrack/1852942488",
           "album_link_url": ""
         }
       ]
@@ -38396,6 +38424,20 @@
           "album_name": "REINCARNAGE (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1JbWITE1ixCcc2YQysAWLz",
           "apple_music_url": "https://music.apple.com/us/album/reincarnage-original-game-soundtrack/6815005165",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 376100,
+      "game_name": "Relapse",
+      "game_url": "https://ostdb.net/games/relapse",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/63/cb/b163cb62-710b-93e6-7c10-875e98ad8cdf/713400018789.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Relapse (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/relapse-original-soundtrack/6839351111",
           "album_link_url": ""
         }
       ]
