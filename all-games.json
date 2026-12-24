@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T00:46:07.640Z",
-  "total_soundtracks": 4400,
+  "generated_at": "2026-12-24T01:06:03.631Z",
+  "total_soundtracks": 4403,
   "games": [
     {
       "igdb_id": 292844,
@@ -17395,6 +17395,20 @@
       ]
     },
     {
+      "igdb_id": 385681,
+      "game_name": "Flock of the Seraphim",
+      "game_url": "https://ostdb.net/games/flock-of-the-seraphim",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27362756101e06ffc837d539f60",
+      "albums": [
+        {
+          "album_name": "FLOCK OF THE SERAPHIM (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4EwhCQ5WkDTQ1XY6YWGwOJ",
+          "apple_music_url": "https://music.apple.com/us/album/flock-of-the-seraphim-original-soundtrack/6800756677",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 55196,
       "game_name": "Floor Kids",
       "game_url": "https://ostdb.net/games/floor-kids",
@@ -25681,6 +25695,20 @@
       ]
     },
     {
+      "igdb_id": 386003,
+      "game_name": "Kuru",
+      "game_url": "https://ostdb.net/games/kuru",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/c7/b4/b1c7b4d6-a41d-ced8-abc8-3e3a7799c906/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "KURU (Original Video Game Soundtrack) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/kuru-original-video-game-soundtrack-ep/1790339198",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 56026,
       "game_name": "Kynseed",
       "game_url": "https://ostdb.net/games/kynseed",
@@ -29068,6 +29096,20 @@
           "album_name": "Mercenary Kings (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1KyAlUjuJzb3xM4MYsYoJs",
           "apple_music_url": "https://music.apple.com/us/album/mercenary-kings-original-soundtrack/1477917098",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 386008,
+      "game_name": "Merchant Guilds",
+      "game_url": "https://ostdb.net/games/merchant-guilds",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738118c4d0082dffa4691a33bb",
+      "albums": [
+        {
+          "album_name": "Merchant Guilds (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1orBGSe3tPwgOR71zkHGlc",
+          "apple_music_url": "https://music.apple.com/us/album/merchant-guilds-original-game-soundtrack-ep/1775827681",
           "album_link_url": ""
         }
       ]
