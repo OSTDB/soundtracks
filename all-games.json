@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T08:55:56.813Z",
-  "total_soundtracks": 4477,
+  "generated_at": "2026-12-24T09:06:00.775Z",
+  "total_soundtracks": 4479,
   "games": [
     {
       "igdb_id": 292844,
@@ -18507,6 +18507,20 @@
       ]
     },
     {
+      "igdb_id": 376511,
+      "game_name": "Fright Train",
+      "game_url": "https://ostdb.net/games/fright-train",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ef6e03a4ddeae213b03e61ab",
+      "albums": [
+        {
+          "album_name": "Fright Train (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2gWiXU66862EDYWjMszLbx",
+          "apple_music_url": "https://music.apple.com/us/album/fright-train-original-soundtrack/6817176634",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 396830,
       "game_name": "Frogblock",
       "game_url": "https://ostdb.net/games/frogblock",
@@ -23114,6 +23128,20 @@
           "album_name": "Horse Tales: Emerald Valley Ranch (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0EClwz9AV65prrJScsuOqm",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 376483,
+      "game_name": "Horses of Hoofprint Bay",
+      "game_url": "https://ostdb.net/games/horses-of-hoofprint-bay",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273bf2006af28ba59fe6b91a2b1",
+      "albums": [
+        {
+          "album_name": "Horses of Hoofprint Bay (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3e52uhehFK8wP9rqm3X8tX",
+          "apple_music_url": "https://music.apple.com/us/album/horses-of-hoofprint-bay-original-soundtrack/6834078556",
           "album_link_url": ""
         }
       ]
