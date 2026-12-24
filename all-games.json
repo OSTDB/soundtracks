@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T05:06:06.776Z",
-  "total_soundtracks": 4433,
+  "generated_at": "2026-12-24T05:16:21.164Z",
+  "total_soundtracks": 4436,
   "games": [
     {
       "igdb_id": 292844,
@@ -348,6 +348,20 @@
           "album_name": "A Certain Incremental Exoplanet (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/20RfU61YP13reEutn8CVgM",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 380972,
+      "game_name": "A Date with Death 2: Remnants",
+      "game_url": "https://ostdb.net/games/a-date-with-death-2-remnants",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273504af350934eb5f4adf23a57",
+      "albums": [
+        {
+          "album_name": "A Date with Death 2: REMNANTS Soundtrack Vol.1",
+          "spotify_url": "https://open.spotify.com/album/0y53P0OZE0RLMh8jdjP3xt",
+          "apple_music_url": "https://music.apple.com/us/album/a-date-with-death-2-remnants-soundtrack-vol-1-ep/1891261964",
           "album_link_url": ""
         }
       ]
@@ -9294,6 +9308,20 @@
           "album_name": "Coloratura (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/38Oe0p0uNB2St1N3GMQAHV",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 381060,
+      "game_name": "Combo Critters",
+      "game_url": "https://ostdb.net/games/combo-critters",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2737b46873e92cd85d2a11b0751",
+      "albums": [
+        {
+          "album_name": "Combo Critters (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6JmIODGAab1oxrstftdpUK",
+          "apple_music_url": "https://music.apple.com/us/album/combo-critters-original-soundtrack/1327047800",
           "album_link_url": ""
         }
       ]
@@ -51420,6 +51448,20 @@
           "album_name": "ThreadSpace: Hyperbol (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/48XrcqaGb27WylmzrXHi42",
           "apple_music_url": "https://music.apple.com/us/album/threadspace-hyperbol-official-soundtrack/1410518676",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 380953,
+      "game_name": "Thrifty Business",
+      "game_url": "https://ostdb.net/games/thrifty-business",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e0f30540b7d11c43ba3798cf",
+      "albums": [
+        {
+          "album_name": "Thrifty Business (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0e863zSytDnfqCdPNqBHNW",
+          "apple_music_url": "https://music.apple.com/us/album/thrifty-business-original-game-soundtrack/1895309506",
           "album_link_url": ""
         }
       ]
