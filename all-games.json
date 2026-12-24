@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T09:46:00.515Z",
-  "total_soundtracks": 4490,
+  "generated_at": "2026-12-24T09:56:06.839Z",
+  "total_soundtracks": 4493,
   "games": [
     {
       "igdb_id": 292844,
@@ -19367,6 +19367,20 @@
       ]
     },
     {
+      "igdb_id": 375131,
+      "game_name": "Gensou Yumegokochi Illusion: Dreamlike",
+      "game_url": "https://ostdb.net/games/gensou-yumegokochi-illusion-dreamlike",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27347dc35dd4dc3a625ef6d5236",
+      "albums": [
+        {
+          "album_name": "Gensou -Yumegokochi- (Illusion-Dreamlike-) Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7Iiy5Wi1ykyJvZm3mxWYqS",
+          "apple_music_url": "https://music.apple.com/us/album/gensou-yumegokochi-illusion-dreamlike-original-soundtrack/1740717782",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 11642,
       "game_name": "Geometry Dash",
       "game_url": "https://ostdb.net/games/geometry-dash",
@@ -38679,6 +38693,20 @@
       ]
     },
     {
+      "igdb_id": 374837,
+      "game_name": "Repeater",
+      "game_url": "https://ostdb.net/games/repeater",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e7ab640b5a9bfc777aa1bbad",
+      "albums": [
+        {
+          "album_name": "REPEATER (Selected Sounds from the Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2dVWKYTxhrBj8gECbRyirl",
+          "apple_music_url": "https://music.apple.com/us/album/repeater-selected-sounds-from-the-original-soundtrack/1862467522",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 152244,
       "game_name": "Replaced",
       "game_url": "https://ostdb.net/games/replaced",
@@ -43140,6 +43168,20 @@
           "album_name": "Sleeping Dogs (Original Motion Picture Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5EtvSNRBjcMAAaalUMYprz",
           "apple_music_url": "https://music.apple.com/us/album/sleeping-dogs-original-motion-picture-soundtrack/1736226871",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 374808,
+      "game_name": "Sleepover: Rewake",
+      "game_url": "https://ostdb.net/games/sleepover-rewake",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273945cd277c3086efbbcb5776e",
+      "albums": [
+        {
+          "album_name": "Sleepover: reWake (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4BWH0R6g9mdPyMoO8V8DYA",
+          "apple_music_url": "https://music.apple.com/us/album/sleepover-rewake-original-game-soundtrack/1843312653",
           "album_link_url": ""
         }
       ]
