@@ -18353,7 +18353,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cringegolf | 296386 | [296386-cringegolf.json](./296386-cringegolf.json) |
 | Crion World | 62591 | [62591-crion-world.json](./62591-crion-world.json) |
 | Criptotamagothic Lite | 250500 | [250500-criptotamagothic-lite.json](./250500-criptotamagothic-lite.json) |
-| Crisálida | 381284 | [381284-crisalida.json](./381284-crisalida.json) |
 | Crisis | 183191 | [183191-crisis.json](./183191-crisis.json) |
 | Crisis Action | 86093 | [86093-crisis-action.json](./86093-crisis-action.json) |
 | Crisis Action VR | 51500 | [51500-crisis-action-vr.json](./51500-crisis-action-vr.json) |
