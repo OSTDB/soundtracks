@@ -9552,6 +9552,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Meowter Space | 239607 | [239607-meowter-space.json](./239607-meowter-space.json) |
 | Meowth's Party | 255838 | [255838-meowths-party.json](./255838-meowths-party.json) |
 | Meowtopia: Expedition | 202437 | [202437-meowtopia-expedition.json](./202437-meowtopia-expedition.json) |
+| Meowward | 437944 | [437944-meowward.json](./437944-meowward.json) |
 | MeowWare | 344511 | [344511-meowware.json](./344511-meowware.json) |
 | Mephisto | 133692 | [133692-mephisto.json](./133692-mephisto.json) |
 | Mephisto Genius 2 | 151913 | [151913-mephisto-genius-2.json](./151913-mephisto-genius-2.json) |
@@ -11728,6 +11729,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Midnight Shift | 177272 | [177272-midnight-shift.json](./177272-midnight-shift.json) |
 | Midnight Shift | 337663 | [337663-midnight-shift.json](./337663-midnight-shift.json) |
 | Midnight Shift Remake | 229767 | [229767-midnight-shift-remake.json](./229767-midnight-shift-remake.json) |
+| Midnight Sleigh | 437946 | [437946-midnight-sleigh.json](./437946-midnight-sleigh.json) |
 | Midnight Snack | 324920 | [324920-midnight-snack.json](./324920-midnight-snack.json) |
 | Midnight Snack | 339894 | [339894-midnight-snack.json](./339894-midnight-snack.json) |
 | Midnight Snack | 342248 | [342248-midnight-snack.json](./342248-midnight-snack.json) |
