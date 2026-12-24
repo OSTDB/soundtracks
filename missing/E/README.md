@@ -5990,7 +5990,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eschalon: Book III | 8208 | [8208-eschalon-book-iii.json](./8208-eschalon-book-iii.json) |
 | Eschatology | 273485 | [273485-eschatology.json](./273485-eschatology.json) |
 | Eschaton | 199310 | [199310-eschaton.json](./199310-eschaton.json) |
-| Eschaton: Battle for Eternity | 385298 | [385298-eschaton-battle-for-eternity.json](./385298-eschaton-battle-for-eternity.json) |
 | Eschatos | 35021 | [35021-eschatos.json](./35021-eschatos.json) |
 | Escherion | 155502 | [155502-escherion.json](./155502-escherion.json) |
 | Eschew | 202441 | [202441-eschew.json](./202441-eschew.json) |
