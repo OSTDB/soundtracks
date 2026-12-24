@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T06:46:01.680Z",
-  "total_soundtracks": 4451,
+  "generated_at": "2026-12-24T06:56:06.770Z",
+  "total_soundtracks": 4454,
   "games": [
     {
       "igdb_id": 292844,
@@ -176,6 +176,20 @@
           "album_name": "198X (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5IZTJ3YqV2O2TXJCIH8jZx",
           "apple_music_url": "https://music.apple.com/us/album/198x-original-soundtrack/1518372304",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 379250,
+      "game_name": "1999Tokoyo Building",
+      "game_url": "https://ostdb.net/games/1999tokoyo-building",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ba/f7/30/baf730ed-5c39-34c5-f7b0-b66a8c1319dd/4550796434351_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "1999 Tokoyo Building Original Soundtrack",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/1999-tokoyo-building-original-soundtrack/6832165044",
           "album_link_url": ""
         }
       ]
@@ -1492,6 +1506,20 @@
           "album_name": "AIR ORIGINAL SOUNDTRACK",
           "spotify_url": "https://open.spotify.com/album/3pNbDt65RVYgmuexc6Ai43",
           "apple_music_url": "https://music.apple.com/us/album/air-original-soundtrack/818439884",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 379164,
+      "game_name": "Air Defender",
+      "game_url": "https://ostdb.net/games/air-defender",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27313bcd4d3c965980b57addb9b",
+      "albums": [
+        {
+          "album_name": "Air Defender (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5XNNRsCMyNi0jJUCDguOxh",
+          "apple_music_url": "https://music.apple.com/us/album/air-defender-original-soundtrack/6815966079",
           "album_link_url": ""
         }
       ]
@@ -22750,6 +22778,20 @@
           "album_name": "Hollow Knight: Silksong (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2mvEK1s3lpArLiUVRkqoD5",
           "apple_music_url": "https://music.apple.com/us/album/hollow-knight-silksong-original-soundtrack/1838949732",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 379245,
+      "game_name": "HoloVillage: Our Cozy Days",
+      "game_url": "https://ostdb.net/games/holovillage-our-cozy-days",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f8c483ba61d336eb67dd8b13",
+      "albums": [
+        {
+          "album_name": "HoloVillage: Our Cozy Days (Selections from the Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1Nn6lKOvgYvZWFYS061KHI",
+          "apple_music_url": "https://music.apple.com/us/album/holovillage-our-cozy-days-selections-from-the/1895865917",
           "album_link_url": ""
         }
       ]
