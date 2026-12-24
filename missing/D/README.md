@@ -7478,6 +7478,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deskdragora | 436520 | [436520-deskdragora.json](./436520-deskdragora.json) |
 | Deskeroes | 348424 | [348424-deskeroes.json](./348424-deskeroes.json) |
 | Deskmate Girl | 161485 | [161485-deskmate-girl.json](./161485-deskmate-girl.json) |
+| Deskpocalypse: Idle ARPG | 437576 | [437576-deskpocalypse-idle-arpg.json](./437576-deskpocalypse-idle-arpg.json) |
 | Desktop Agents: Covid-999 | 264449 | [264449-desktop-agents-covid-999.json](./264449-desktop-agents-covid-999.json) |
 | Desktop Aquarium | 348834 | [348834-desktop-aquarium.json](./348834-desktop-aquarium.json) |
 | Desktop Baseball | 119525 | [119525-desktop-baseball.json](./119525-desktop-baseball.json) |
@@ -14198,6 +14199,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Double Eagle: Tricky Hole | 98260 | [98260-double-eagle-tricky-hole.json](./98260-double-eagle-tricky-hole.json) |
 | Double Edged | 199250 | [199250-double-edged.json](./199250-double-edged.json) |
 | Double Elf Fantasy | 241663 | [241663-double-elf-fantasy.json](./241663-double-elf-fantasy.json) |
+| Double Empty Device | 437581 | [437581-double-empty-device.json](./437581-double-empty-device.json) |
 | Double Essence | 98440 | [98440-double-essence.json](./98440-double-essence.json) |
 | Double Exposure | 134115 | [134115-double-exposure.json](./134115-double-exposure.json) |
 | Double Feature Solitaire | 93350 | [93350-double-feature-solitaire.json](./93350-double-feature-solitaire.json) |
@@ -15457,6 +15459,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dragon Mix | 42173 | [42173-dragon-mix.json](./42173-dragon-mix.json) |
 | Dragon Money | 246247 | [246247-dragon-money.json](./246247-dragon-money.json) |
 | Dragon Must Die | 215917 | [215917-dragon-must-die.json](./215917-dragon-must-die.json) |
+| Dragon Myth | 437567 | [437567-dragon-myth.json](./437567-dragon-myth.json) |
 | Dragon Nest | 23921 | [23921-dragon-nest.json](./23921-dragon-nest.json) |
 | Dragon Nest 2 | 193839 | [193839-dragon-nest-2.json](./193839-dragon-nest-2.json) |
 | Dragon Nest Classic | 339146 | [339146-dragon-nest-classic.json](./339146-dragon-nest-classic.json) |
