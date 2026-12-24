@@ -6344,7 +6344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Artifactory | 334179 | [334179-the-artifactory.json](./334179-the-artifactory.json) |
 | The Artifacts | 117369 | [117369-the-artifacts.json](./117369-the-artifacts.json) |
 | The Artifacts of Marvelous Birds | 278627 | [278627-the-artifacts-of-marvelous-birds.json](./278627-the-artifacts-of-marvelous-birds.json) |
-| The Artisan of Glimmith | 383145 | [383145-the-artisan-of-glimmith.json](./383145-the-artisan-of-glimmith.json) |
 | The Artist | 29554 | [29554-the-artist.json](./29554-the-artist.json) |
 | The Artist Colors | 280630 | [280630-the-artist-colors.json](./280630-the-artist-colors.json) |
 | The Artist: Act One | 245732 | [245732-the-artist-act-one.json](./245732-the-artist-act-one.json) |
