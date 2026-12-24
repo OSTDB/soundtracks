@@ -9413,6 +9413,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fallen Grid | 434257 | [434257-the-fallen-grid.json](./434257-the-fallen-grid.json) |
 | The Fallen Kingdom | 324298 | [324298-the-fallen-kingdom.json](./324298-the-fallen-kingdom.json) |
 | The Fallen Kingdoms | 297935 | [297935-the-fallen-kingdoms.json](./297935-the-fallen-kingdoms.json) |
+| The Fallen Merman | 438282 | [438282-the-fallen-merman.json](./438282-the-fallen-merman.json) |
 | The Fallen Night | 236198 | [236198-the-fallen-night.json](./236198-the-fallen-night.json) |
 | The Fallen of the Blaze Empire | 117363 | [117363-the-fallen-of-the-blaze-empire.json](./117363-the-fallen-of-the-blaze-empire.json) |
 | The Fallen Ones | 58100 | [58100-the-fallen-ones.json](./58100-the-fallen-ones.json) |
@@ -20686,6 +20687,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thorn for the Villain: Reincarnated as an Extra in an Otome Game?! | 255770 | [255770-thorn-for-the-villain-reincarnated-as-an-extra-in-an-otome-game.json](./255770-thorn-for-the-villain-reincarnated-as-an-extra-in-an-otome-game.json) |
 | Thorn: Knight of the Fifteenth City | 336331 | [336331-thorn-knight-of-the-fifteenth-city.json](./336331-thorn-knight-of-the-fifteenth-city.json) |
 | Thornado | 356307 | [356307-thornado.json](./356307-thornado.json) |
+| Thornfire | 438327 | [438327-thornfire.json](./438327-thornfire.json) |
 | Thornguard: Chronicles of Thalvane | 433216 | [433216-thornguard-chronicles-of-thalvane.json](./433216-thornguard-chronicles-of-thalvane.json) |
 | Thorns & Spells | 47299 | [47299-thorns-and-spells.json](./47299-thorns-and-spells.json) |
 | Thorns: Adlia | 301067 | [301067-thorns-adlia.json](./301067-thorns-adlia.json) |
@@ -26080,6 +26082,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Too Many Cooks | 250700 | [250700-too-many-cooks.json](./250700-too-many-cooks.json) |
 | Too Many Crates! | 436139 | [436139-too-many-crates.json](./436139-too-many-crates.json) |
 | Too many Geckos! | 148127 | [148127-too-many-geckos.json](./148127-too-many-geckos.json) |
+| Too Many Gulls | 438296 | [438296-too-many-gulls.json](./438296-too-many-gulls.json) |
 | Too Many Humans | 181014 | [181014-too-many-humans.json](./181014-too-many-humans.json) |
 | Too Many Jellies | 436221 | [436221-too-many-jellies.json](./436221-too-many-jellies.json) |
 | Too Many Kittens | 269839 | [269839-too-many-kittens.json](./269839-too-many-kittens.json) |
