@@ -1211,6 +1211,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kassei: Road Cycling | 320651 | [320651-kassei-road-cycling.json](./320651-kassei-road-cycling.json) |
 | Kassei: Road Cycling 2025 | 357207 | [357207-kassei-road-cycling-2025.json](./357207-kassei-road-cycling-2025.json) |
 | Kasshoku no Sei Senshi Aisha | 108119 | [108119-kasshoku-no-sei-senshi-aisha.json](./108119-kasshoku-no-sei-senshi-aisha.json) |
+| Kaster Clash | 438098 | [438098-kaster-clash.json](./438098-kaster-clash.json) |
 | Kastle Krush | 123718 | [123718-kastle-krush.json](./123718-kastle-krush.json) |
 | Kasumi | 285383 | [285383-kasumi.json](./285383-kasumi.json) |
 | Kasumi Ninja | 40798 | [40798-kasumi-ninja.json](./40798-kasumi-ninja.json) |
