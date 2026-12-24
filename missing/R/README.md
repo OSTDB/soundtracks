@@ -4913,7 +4913,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Relapse | 183746 | [183746-relapse.json](./183746-relapse.json) |
 | Relapse | 208585 | [208585-relapse.json](./208585-relapse.json) |
 | Relapse | 342849 | [342849-relapse.json](./342849-relapse.json) |
-| Relapse | 376100 | [376100-relapse.json](./376100-relapse.json) |
 | Relapse | 58908 | [58908-relapse.json](./58908-relapse.json) |
 | Relapse: Resistance | 68411 | [68411-relapse-resistance.json](./68411-relapse-resistance.json) |
 | Relash | 169647 | [169647-relash.json](./169647-relash.json) |
