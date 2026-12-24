@@ -10320,6 +10320,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ForRace GT2D | 275680 | [275680-forrace-gt2d.json](./275680-forrace-gt2d.json) |
 | Forrader Hero | 210920 | [210920-forrader-hero.json](./210920-forrader-hero.json) |
 | Forradia Forever | 102054 | [102054-forradia-forever.json](./102054-forradia-forever.json) |
+| Forrådt | 438311 | [438311-forradt.json](./438311-forradt.json) |
 | Forrest Byrnes: Up in Smoke | 151970 | [151970-forrest-byrnes-up-in-smoke.json](./151970-forrest-byrnes-up-in-smoke.json) |
 | Forrest Gump: Match 3 Game | 208389 | [208389-forrest-gump-match-3-game.json](./208389-forrest-gump-match-3-game.json) |
 | Fors Magika | 437476 | [437476-fors-magika.json](./437476-fors-magika.json) |
