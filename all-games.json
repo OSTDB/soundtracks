@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T02:45:58.261Z",
-  "total_soundtracks": 4412,
+  "generated_at": "2026-12-24T03:06:18.292Z",
+  "total_soundtracks": 4416,
   "games": [
     {
       "igdb_id": 292844,
@@ -36827,6 +36827,20 @@
       ]
     },
     {
+      "igdb_id": 383228,
+      "game_name": "Radiant Sword",
+      "game_url": "https://ostdb.net/games/radiant-sword",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b9b7c78bdf570f7207178635",
+      "albums": [
+        {
+          "album_name": "Radiant Sword (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1HaJrkTwmPZfOvTrw1Btwt",
+          "apple_music_url": "https://music.apple.com/us/album/radiant-sword-original-soundtrack/6807198931",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 27082,
       "game_name": "Raft",
       "game_url": "https://ostdb.net/games/raft",
@@ -41907,6 +41921,20 @@
       ]
     },
     {
+      "igdb_id": 383129,
+      "game_name": "Sister Other Paranoia",
+      "game_url": "https://ostdb.net/games/sister-other-paranoia",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27313828e60726d03579c780b82",
+      "albums": [
+        {
+          "album_name": "Sister Other Paranoia Official SoundTrack",
+          "spotify_url": "https://open.spotify.com/album/4GWHVODs2ec9NaHhTdlW57",
+          "apple_music_url": "https://music.apple.com/us/album/sister-other-paranoia-official-soundtrack/6817057217",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 139605,
       "game_name": "Sizeable",
       "game_url": "https://ostdb.net/games/sizeable",
@@ -45071,6 +45099,20 @@
       ]
     },
     {
+      "igdb_id": 383135,
+      "game_name": "Storyteller",
+      "game_url": "https://ostdb.net/games/storyteller",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e4323bbc81c2777cae149813",
+      "albums": [
+        {
+          "album_name": "Storyteller (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1175AmFgPOhxCQKXcBz9Nf",
+          "apple_music_url": "https://music.apple.com/us/album/storyteller-original-soundtrack/1679702713",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 8751,
       "game_name": "Stranded Deep",
       "game_url": "https://ostdb.net/games/stranded-deep",
@@ -47652,6 +47694,20 @@
           "album_name": "The Artful Escape (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1D3nnNOHSUnzizbcOZJkZ2",
           "apple_music_url": "https://music.apple.com/us/album/the-artful-escape-original-soundtrack/1583023942",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 383145,
+      "game_name": "The Artisan of Glimmith",
+      "game_url": "https://ostdb.net/games/the-artisan-of-glimmith",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27344cf191912354a3b82195394",
+      "albums": [
+        {
+          "album_name": "The Artisan of Glimmith (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4F2CmrXWte8TODk7akivOx",
+          "apple_music_url": "https://music.apple.com/us/album/the-artisan-of-glimmith-original-game-soundtrack/6838688698",
           "album_link_url": ""
         }
       ]
