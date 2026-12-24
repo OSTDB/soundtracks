@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T05:25:55.470Z",
-  "total_soundtracks": 4437,
+  "generated_at": "2026-12-24T05:46:16.282Z",
+  "total_soundtracks": 4442,
   "games": [
     {
       "igdb_id": 292844,
@@ -12583,6 +12583,20 @@
       ]
     },
     {
+      "igdb_id": 380263,
+      "game_name": "Dice or Die",
+      "game_url": "https://ostdb.net/games/dice-or-die",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273aa224b64d72c5e9feeb6fb54",
+      "albums": [
+        {
+          "album_name": "Dice or DIe (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2vnl5RdbvRsvFB3vqeqFGN",
+          "apple_music_url": "https://music.apple.com/us/album/dice-or-die-original-game-soundtrack/1636518057",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 251938,
       "game_name": "Dicefolk",
       "game_url": "https://ostdb.net/games/dicefolk",
@@ -16639,6 +16653,20 @@
       ]
     },
     {
+      "igdb_id": 380632,
+      "game_name": "Final Fantasy",
+      "game_url": "https://ostdb.net/games/final-fantasy",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m04/d26/h18/s05.cogoubfi.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "FINAL FANTASY (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/final-fantasy-original-soundtrack/61049814",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 158981,
       "game_name": "Final Fantasy II",
       "game_url": "https://ostdb.net/games/final-fantasy-ii",
@@ -19152,6 +19180,20 @@
           "album_name": "Get-A-Grip Chip (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5UcUOFrXLpCRNNAScBxH4A",
           "apple_music_url": "https://music.apple.com/us/album/get-a-grip-chip-original-game-soundtrack/1528090528",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 380495,
+      "game_name": "Get'Trump'ed Trivia",
+      "game_url": "https://ostdb.net/games/gettrumped-trivia",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27374360a174f9dd252432d6bc1",
+      "albums": [
+        {
+          "album_name": "Get`TRUMP'ed Trivia (Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/44958jB27TqFuM9rAFiNrD",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -28202,6 +28244,20 @@
           "album_name": "Manifest 99 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/65Z1okop0rSdJtoBOwdMge",
           "apple_music_url": "https://music.apple.com/us/album/manifest-99-original-soundtrack/1309289389",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 380600,
+      "game_name": "Manipulation",
+      "game_url": "https://ostdb.net/games/manipulation",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273dbacdfd4e7857a386e7143c0",
+      "albums": [
+        {
+          "album_name": "Manipulation (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7mJa9X5IGs3VFi70QdWbJi",
+          "apple_music_url": "https://music.apple.com/us/album/manipulation-original-soundtrack-ep/1858235186",
           "album_link_url": ""
         }
       ]
@@ -53270,6 +53326,20 @@
           "album_name": "Ultra Space Battle Brawl (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7vNJQpW2Iy8uAeGqs1uFkI",
           "apple_music_url": "https://music.apple.com/us/album/ultra-space-battle-brawl-original-soundtrack/1387255122",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 380523,
+      "game_name": "Ultrapool",
+      "game_url": "https://ostdb.net/games/ultrapool",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f36a6204786fe6bdc5d96e90",
+      "albums": [
+        {
+          "album_name": "Ultrapool (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2jTCmzadUcHgN66fscnkTk",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
