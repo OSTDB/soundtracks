@@ -694,7 +694,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Madman | 272280 | [272280-madman.json](./272280-madman.json) |
 | MadMan | 193053 | [193053-madman.json](./193053-madman.json) |
 | Madman Catcher | 204116 | [204116-madman-catcher.json](./204116-madman-catcher.json) |
-| Madman's Dice | 374801 | [374801-madmans-dice.json](./374801-madmans-dice.json) |
 | Madman's Maze | 351521 | [351521-madmans-maze.json](./351521-madmans-maze.json) |
 | Madness | 30519 | [30519-madness.json](./30519-madness.json) |
 | Madness | 309846 | [309846-madness.json](./309846-madness.json) |
@@ -2318,7 +2317,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maid Moving Boxes | 376447 | [376447-maid-moving-boxes.json](./376447-maid-moving-boxes.json) |
 | Maid of Salvation | 369620 | [369620-maid-of-salvation.json](./369620-maid-of-salvation.json) |
 | Maid of the Dead | 284495 | [284495-maid-of-the-dead.json](./284495-maid-of-the-dead.json) |
-| Maid of Venia | 374803 | [374803-maid-of-venia.json](./374803-maid-of-venia.json) |
 | Maid PizzaHub | 201252 | [201252-maid-pizzahub.json](./201252-maid-pizzahub.json) |
 | Maid Sisters' Service | 271594 | [271594-maid-sisters-service.json](./271594-maid-sisters-service.json) |
 | Maid Slaves & Golden Dungeon | 260328 | [260328-maid-slaves-and-golden-dungeon.json](./260328-maid-slaves-and-golden-dungeon.json) |
