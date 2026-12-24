@@ -20544,7 +20544,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Inversion Puzzle | 255720 | [255720-space-inversion-puzzle.json](./255720-space-inversion-puzzle.json) |
 | Space is Hard | 198296 | [198296-space-is-hard.json](./198296-space-is-hard.json) |
 | Space is Key | 243107 | [243107-space-is-key.json](./243107-space-is-key.json) |
-| Space is Key 2 | 378508 | [378508-space-is-key-2.json](./378508-space-is-key-2.json) |
 | Space is Key Hell | 378509 | [378509-space-is-key-hell.json](./378509-space-is-key-hell.json) |
 | Space Is Limited | 184374 | [184374-space-is-limited.json](./184374-space-is-limited.json) |
 | Space is Red | 128573 | [128573-space-is-red.json](./128573-space-is-red.json) |
