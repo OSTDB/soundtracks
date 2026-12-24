@@ -6216,7 +6216,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Anomaly 3: Tower | 280893 | [280893-the-anomaly-3-tower.json](./280893-the-anomaly-3-tower.json) |
 | The Anomaly Demo | 111208 | [111208-the-anomaly-demo.json](./111208-the-anomaly-demo.json) |
 | The Anomaly Experiment | 342048 | [342048-the-anomaly-experiment.json](./342048-the-anomaly-experiment.json) |
-| The Anomaly Manor | 386320 | [386320-the-anomaly-manor.json](./386320-the-anomaly-manor.json) |
 | The Anomaly Project | 312378 | [312378-the-anomaly-project.json](./312378-the-anomaly-project.json) |
 | The Anomaly Protocol | 348663 | [348663-the-anomaly-protocol.json](./348663-the-anomaly-protocol.json) |
 | The Answer | 65431 | [65431-the-answer.json](./65431-the-answer.json) |
