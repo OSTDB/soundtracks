@@ -3374,6 +3374,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empty | 229384 | [229384-empty.json](./229384-empty.json) |
 | Empty Bottle | 139083 | [139083-empty-bottle.json](./139083-empty-bottle.json) |
 | Empty Box | 361755 | [361755-empty-box.json](./361755-empty-box.json) |
+| Empty Cups | 437603 | [437603-empty-cups.json](./437603-empty-cups.json) |
 | Empty Epsilon | 125379 | [125379-empty-epsilon.json](./125379-empty-epsilon.json) |
 | Empty Handed | 54858 | [54858-empty-handed.json](./54858-empty-handed.json) |
 | Empty Head | 229291 | [229291-empty-head.json](./229291-empty-head.json) |
