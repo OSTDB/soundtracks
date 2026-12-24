@@ -11739,6 +11739,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blu-dude in the Quest of Reality in Time | 346480 | [346480-blu-dude-in-the-quest-of-reality-in-time.json](./346480-blu-dude-in-the-quest-of-reality-in-time.json) |
 | Blu: Chronicles of Talpa | 142512 | [142512-blu-chronicles-of-talpa.json](./142512-blu-chronicles-of-talpa.json) |
 | Blub | 274497 | [274497-blub.json](./274497-blub.json) |
+| Blub Club | 438316 | [438316-blub-club.json](./438316-blub-club.json) |
 | Blub Emporium | 158418 | [158418-blub-emporium.json](./158418-blub-emporium.json) |
 | Blubber | 312582 | [312582-blubber.json](./312582-blubber.json) |
 | BlubBlub: Quest of the Blob | 102338 | [102338-blubblub-quest-of-the-blob.json](./102338-blubblub-quest-of-the-blob.json) |
@@ -18020,6 +18021,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bureau 13 | 47012 | [47012-bureau-13.json](./47012-bureau-13.json) |
 | Bureau of Contacts | 288669 | [288669-bureau-of-contacts.json](./288669-bureau-of-contacts.json) |
 | Bureau of Contacts: Mansion | 338452 | [338452-bureau-of-contacts-mansion.json](./338452-bureau-of-contacts-mansion.json) |
+| Bureau of Lives | 438289 | [438289-bureau-of-lives.json](./438289-bureau-of-lives.json) |
 | Bureaucracy | 12618 | [12618-bureaucracy.json](./12618-bureaucracy.json) |
 | Burg | 208562 | [208562-burg.json](./208562-burg.json) |
 | Burg Battle | 153391 | [153391-burg-battle.json](./153391-burg-battle.json) |
@@ -18526,6 +18528,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bust a Move Online | 64298 | [64298-bust-a-move-online.json](./64298-bust-a-move-online.json) |
 | Bust Evolution: Bunnygirl VIP Paizuri! | 437033 | [437033-bust-evolution-bunnygirl-vip-paizuri.json](./437033-bust-evolution-bunnygirl-vip-paizuri.json) |
 | Bust Hillary 3D | 227689 | [227689-bust-hillary-3d.json](./227689-bust-hillary-3d.json) |
+| Bust Knight 21 | 438288 | [438288-bust-knight-21.json](./438288-bust-knight-21.json) |
 | Bust Out | 174878 | [174878-bust-out.json](./174878-bust-out.json) |
 | Bust Up | 262622 | [262622-bust-up.json](./262622-bust-up.json) |
 | Bust-A-Bloc | 43509 | [43509-bust-a-bloc.json](./43509-bust-a-bloc.json) |
