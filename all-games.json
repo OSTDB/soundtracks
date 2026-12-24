@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-23T23:56:03.102Z",
-  "total_soundtracks": 4388,
+  "generated_at": "2026-12-24T00:05:58.855Z",
+  "total_soundtracks": 4390,
   "games": [
     {
       "igdb_id": 292844,
@@ -21153,6 +21153,20 @@
       ]
     },
     {
+      "igdb_id": 387278,
+      "game_name": "Hamish",
+      "game_url": "https://ostdb.net/games/hamish",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273cde05956ee52de4b95860acc",
+      "albums": [
+        {
+          "album_name": "HAMISH (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/10pZuijBZyrv6uJk3Z37an",
+          "apple_music_url": "https://music.apple.com/us/album/hamish-original-game-soundtrack/6812897338",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 47136,
       "game_name": "HammerHelm",
       "game_url": "https://ostdb.net/games/hammerhelm",
@@ -35544,6 +35558,20 @@
           "album_name": "Pokémon X : Ten Years Of Pokémon (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6JFJzQffuXf7wxKgXEjeRK",
           "apple_music_url": "https://music.apple.com/us/album/pok%C3%A9mon-x-ten-years-of-pok%C3%A9mon-original-soundtrack/1833899277",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 386921,
+      "game_name": "Polar Jump",
+      "game_url": "https://ostdb.net/games/polar-jump",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2737750d3c40bda760c292c3a19",
+      "albums": [
+        {
+          "album_name": "Polar Jump (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2VzWA0ANzEwo7PyFYg5NMH",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
