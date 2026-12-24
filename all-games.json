@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T00:05:58.855Z",
-  "total_soundtracks": 4390,
+  "generated_at": "2026-12-24T00:15:59.946Z",
+  "total_soundtracks": 4392,
   "games": [
     {
       "igdb_id": 292844,
@@ -48753,6 +48753,20 @@
       ]
     },
     {
+      "igdb_id": 386699,
+      "game_name": "The Joy of Putting",
+      "game_url": "https://ostdb.net/games/the-joy-of-putting",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738243c7a43cb0ac1a8bf8d68f",
+      "albums": [
+        {
+          "album_name": "The Joy of Putting (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2M8gAedYguzqpPv8oqc9NY",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 36254,
       "game_name": "The Keep",
       "game_url": "https://ostdb.net/games/the-keep",
@@ -56846,6 +56860,20 @@
           "album_name": "Yi and the Thousand Moons (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4OoKgr1HXDsrzNedEMQrUY",
           "apple_music_url": "https://music.apple.com/us/album/yi-and-the-thousand-moons-original-soundtrack/1310845914",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 386997,
+      "game_name": "Yoko no Hanashi",
+      "game_url": "https://ostdb.net/games/yoko-no-hanashi",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c2c28ce517e115d45da8f1a4",
+      "albums": [
+        {
+          "album_name": "Yoko no Hanashi (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1oyrBLI0XjA41cWZyhpXR2",
+          "apple_music_url": "https://music.apple.com/us/album/yoko-no-hanashi-original-soundtrack/6785265259",
           "album_link_url": ""
         }
       ]
