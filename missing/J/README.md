@@ -1452,6 +1452,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JetSet Secrets | 64262 | [64262-jetset-secrets.json](./64262-jetset-secrets.json) |
 | Jetsoccer | 435064 | [435064-jetsoccer.json](./435064-jetsoccer.json) |
 | Jetsons: The Computer Game | 15233 | [15233-jetsons-the-computer-game.json](./15233-jetsons-the-computer-game.json) |
+| Jetspeed | 438097 | [438097-jetspeed.json](./438097-jetspeed.json) |
 | Jetstrike | 37108 | [37108-jetstrike.json](./37108-jetstrike.json) |
 | Jett Rider | 260657 | [260657-jett-rider.json](./260657-jett-rider.json) |
 | Jett Rocket | 50722 | [50722-jett-rocket.json](./50722-jett-rocket.json) |
@@ -1678,6 +1679,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | JiangHu Record of Another World | 120707 | [120707-jianghu-record-of-another-world.json](./120707-jianghu-record-of-another-world.json) |
 | Jianghu Simulator | 194062 | [194062-jianghu-simulator.json](./194062-jianghu-simulator.json) |
 | Jianghu Survivor | 230589 | [230589-jianghu-survivor.json](./230589-jianghu-survivor.json) |
+| Jianghu Tower Defense 2 | 437941 | [437941-jianghu-tower-defense-2.json](./437941-jianghu-tower-defense-2.json) |
 | Jiānghú Xíng | 154763 | [154763-jianghu-xing.json](./154763-jianghu-xing.json) |
 | Jiangshi x Daoshi | 135880 | [135880-jiangshi-x-daoshi.json](./135880-jiangshi-x-daoshi.json) |
 | Jiangshi x Daoshi: Episode III - Lady Hexers | 170576 | [170576-jiangshi-x-daoshi-episode-iii-lady-hexers.json](./170576-jiangshi-x-daoshi-episode-iii-lady-hexers.json) |
