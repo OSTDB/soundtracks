@@ -9001,7 +9001,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel's Hallows Eve | 139209 | [139209-pixels-hallows-eve.json](./139209-pixels-hallows-eve.json) |
 | Pixel's Time Paradox | 254264 | [254264-pixels-time-paradox.json](./254264-pixels-time-paradox.json) |
 | Pixel54 | 335021 | [335021-pixel54.json](./335021-pixel54.json) |
-| Pixelance | 382883 | [382883-pixelance.json](./382883-pixelance.json) |
 | Pixelated Jigsaw | 103987 | [103987-pixelated-jigsaw.json](./103987-pixelated-jigsaw.json) |
 | Pixelated Jigsaw | 91309 | [91309-pixelated-jigsaw.json](./91309-pixelated-jigsaw.json) |
 | Pixelbator | 112625 | [112625-pixelbator.json](./112625-pixelbator.json) |
