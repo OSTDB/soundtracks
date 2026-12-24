@@ -13656,7 +13656,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Loop VR | 97919 | [97919-the-loop-vr.json](./97919-the-loop-vr.json) |
 | The Looper | 437984 | [437984-the-looper.json](./437984-the-looper.json) |
 | The Loopholes Chronicles | 124185 | [124185-the-loopholes-chronicles.json](./124185-the-loopholes-chronicles.json) |
-| The Loopler | 377087 | [377087-the-loopler.json](./377087-the-loopler.json) |
 | The Looter | 126817 | [126817-the-looter.json](./126817-the-looter.json) |
 | The Lorax: Truffula Shuffula | 271068 | [271068-the-lorax-truffula-shuffula.json](./271068-the-lorax-truffula-shuffula.json) |
 | The Lord of Darkness: The Awakening of the Light | 285658 | [285658-the-lord-of-darkness-the-awakening-of-the-light.json](./285658-the-lord-of-darkness-the-awakening-of-the-light.json) |
