@@ -20548,7 +20548,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space is Key Hell | 378509 | [378509-space-is-key-hell.json](./378509-space-is-key-hell.json) |
 | Space Is Limited | 184374 | [184374-space-is-limited.json](./184374-space-is-limited.json) |
 | Space is Red | 128573 | [128573-space-is-red.json](./128573-space-is-red.json) |
-| Space Is Red | 379341 | [379341-space-is-red.json](./379341-space-is-red.json) |
 | Space Jack | 60598 | [60598-space-jack.json](./60598-space-jack.json) |
 | Space Jam | 46096 | [46096-space-jam.json](./46096-space-jam.json) |
 | Space Jam: A New Legacy - Full Court Pinball | 227827 | [227827-space-jam-a-new-legacy-full-court-pinball.json](./227827-space-jam-a-new-legacy-full-court-pinball.json) |
