@@ -1986,7 +1986,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Underwater: Stay Alive | 114194 | [114194-underwater-stay-alive.json](./114194-underwater-stay-alive.json) |
 | Underway | 211069 | [211069-underway.json](./211069-underway.json) |
 | UnderWay | 201482 | [201482-underway.json](./201482-underway.json) |
-| Underway Remastered | 375488 | [375488-underway-remastered.json](./375488-underway-remastered.json) |
 | Underwheels | 355073 | [355073-underwheels.json](./355073-underwheels.json) |
 | Underworld | 174107 | [174107-underworld.json](./174107-underworld.json) |
 | Underworld | 343436 | [343436-underworld.json](./343436-underworld.json) |
