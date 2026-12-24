@@ -24389,6 +24389,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Chaser | 243326 | [243326-star-chaser.json](./243326-star-chaser.json) |
 | Star Chaser in Sea World | 154073 | [154073-star-chaser-in-sea-world.json](./154073-star-chaser-in-sea-world.json) |
 | Star Chasers | 109260 | [109260-star-chasers.json](./109260-star-chasers.json) |
+| Star Chasers | 438276 | [438276-star-chasers.json](./438276-star-chasers.json) |
 | Star Chef 2: Cooking Game | 153999 | [153999-star-chef-2-cooking-game.json](./153999-star-chef-2-cooking-game.json) |
 | Star Chef Simulator | 300639 | [300639-star-chef-simulator.json](./300639-star-chef-simulator.json) |
 | Star Chef: Cooking & Restaurant Game | 116485 | [116485-star-chef-cooking-and-restaurant-game.json](./116485-star-chef-cooking-and-restaurant-game.json) |
@@ -26305,6 +26306,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | StarWinds | 276601 | [276601-starwinds.json](./276601-starwinds.json) |
 | Starwing Paradox | 86272 | [86272-starwing-paradox.json](./86272-starwing-paradox.json) |
 | Starwisp Hyperdrive | 217023 | [217023-starwisp-hyperdrive.json](./217023-starwisp-hyperdrive.json) |
+| Starwright | 438328 | [438328-starwright.json](./438328-starwright.json) |
 | Starwulf: Seeker of Secret Space | 254969 | [254969-starwulf-seeker-of-secret-space.json](./254969-starwulf-seeker-of-secret-space.json) |
 | Starxia | 297353 | [297353-starxia.json](./297353-starxia.json) |
 | Starxium 20XX | 114569 | [114569-starxium-20xx.json](./114569-starxium-20xx.json) |
@@ -28086,6 +28088,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Strain | 226909 | [226909-strain.json](./226909-strain.json) |
 | Strain | 237351 | [237351-strain.json](./237351-strain.json) |
 | Strain | 260826 | [260826-strain.json](./260826-strain.json) |
+| Strainfall | 438286 | [438286-strainfall.json](./438286-strainfall.json) |
 | Strainge | 151703 | [151703-strainge.json](./151703-strainge.json) |
 | StrainZ-1: Elimination | 74246 | [74246-strainz-1-elimination.json](./74246-strainz-1-elimination.json) |
 | Strand | 320715 | [320715-strand.json](./320715-strand.json) |
@@ -32517,6 +32520,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Mario Bros. Peach's Adventure | 142383 | [142383-super-mario-bros-peachs-adventure.json](./142383-super-mario-bros-peachs-adventure.json) |
 | Super Mario Bros. Plus | 268362 | [268362-super-mario-bros-plus.json](./268362-super-mario-bros-plus.json) |
 | Super Mario Bros. R | 268363 | [268363-super-mario-bros-r.json](./268363-super-mario-bros-r.json) |
+| Super Mario Bros. Recomp | 438319 | [438319-super-mario-bros-recomp.json](./438319-super-mario-bros-recomp.json) |
 | Super Mario Bros. Remastered | 358244 | [358244-super-mario-bros-remastered.json](./358244-super-mario-bros-remastered.json) |
 | Super Mario Bros. RMX | 316533 | [316533-super-mario-bros-rmx.json](./316533-super-mario-bros-rmx.json) |
 | Super Mario Bros. S | 313430 | [313430-super-mario-bros-s.json](./313430-super-mario-bros-s.json) |
