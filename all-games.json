@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T03:36:15.099Z",
-  "total_soundtracks": 4423,
+  "generated_at": "2026-12-24T04:15:55.866Z",
+  "total_soundtracks": 4424,
   "games": [
     {
       "igdb_id": 292844,
@@ -2795,6 +2795,20 @@
           "spotify_url": "https://open.spotify.com/album/5eS6gmIYNgKqxAM7eYk8Y0",
           "apple_music_url": "https://music.apple.com/us/album/ark-ii-single/1545547574?uo=4",
           "album_link_url": "https://album.link/i/1545547574"
+        }
+      ]
+    },
+    {
+      "igdb_id": 382572,
+      "game_name": "Ark: Lost Colony",
+      "game_url": "https://ostdb.net/games/ark-lost-colony",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732a3e549fa2820a2cec846248",
+      "albums": [
+        {
+          "album_name": "ARK: Lost Colony (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6WvGA3wSOQYWMENU44Dckx",
+          "apple_music_url": "https://music.apple.com/us/album/ark-lost-colony-original-game-soundtrack/6813218603",
+          "album_link_url": ""
         }
       ]
     },
