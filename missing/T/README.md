@@ -12014,7 +12014,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Keepers of Pages: Chevengur | 111663 | [111663-the-keepers-of-pages-chevengur.json](./111663-the-keepers-of-pages-chevengur.json) |
 | The Keepers: Lost Progeny - Collector's Edition | 22087 | [22087-the-keepers-lost-progeny-collectors-edition.json](./22087-the-keepers-lost-progeny-collectors-edition.json) |
 | The Keisatsu 24-ji | 365665 | [365665-the-keisatsu-24-ji.json](./365665-the-keisatsu-24-ji.json) |
-| The Kepler Experiment | 376527 | [376527-the-kepler-experiment.json](./376527-the-kepler-experiment.json) |
 | The Ketchup Story | 188204 | [188204-the-ketchup-story.json](./188204-the-ketchup-story.json) |
 | The Key | 183213 | [183213-the-key.json](./183213-the-key.json) |
 | The Key | 276988 | [276988-the-key.json](./276988-the-key.json) |
