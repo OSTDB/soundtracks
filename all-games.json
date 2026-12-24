@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T04:35:55.470Z",
-  "total_soundtracks": 4427,
+  "generated_at": "2026-12-24T04:56:07.511Z",
+  "total_soundtracks": 4430,
   "games": [
     {
       "igdb_id": 292844,
@@ -5473,6 +5473,20 @@
         {
           "album_name": "Bendy and the Ink Machine (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/79RrM0HdEe2NIh2OjlQciN",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 381488,
+      "game_name": "Beneath the Quiet: Where It Ends",
+      "game_url": "https://ostdb.net/games/beneath-the-quiet-where-it-ends",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738af873fdb6815e8903264bcc",
+      "albums": [
+        {
+          "album_name": "Beneath the Quiet: Where It Ends (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1ENBiUsIMRtjaM4F2MyLa4",
           "apple_music_url": "",
           "album_link_url": ""
         }
@@ -28703,6 +28717,20 @@
       ]
     },
     {
+      "igdb_id": 381449,
+      "game_name": "Mass of Consumption",
+      "game_url": "https://ostdb.net/games/mass-of-consumption",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2736a51847eeabad9bfc9504b7b",
+      "albums": [
+        {
+          "album_name": "Mass of Consumption (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6nCcZMHV0Ceztvocmpn9nk",
+          "apple_music_url": "https://music.apple.com/us/album/mass-of-consumption-original-game-soundtrack-ep/1868071812",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 15861,
       "game_name": "Massive Chalice",
       "game_url": "https://ostdb.net/games/massive-chalice",
@@ -29633,6 +29661,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/the-gravewalker-from-middle-earth-shadow-of-mordor/946042331?uo=4",
           "album_link_url": "https://album.link/i/946042331"
+        }
+      ]
+    },
+    {
+      "igdb_id": 381447,
+      "game_name": "Midnight Hoops",
+      "game_url": "https://ostdb.net/games/midnight-hoops",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273459b41490f30443f29bd05b4",
+      "albums": [
+        {
+          "album_name": "Midnight Hoops (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2kaBBeICVWlT8igpex3oDw",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
