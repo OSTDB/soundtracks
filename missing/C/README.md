@@ -7915,7 +7915,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chloe's Requiem | 124639 | [124639-chloes-requiem.json](./124639-chloes-requiem.json) |
 | Chloe’s Requiem: Encore | 250285 | [250285-chloe-s-requiem-encore.json](./250285-chloe-s-requiem-encore.json) |
 | Chlorofell | 334156 | [334156-chlorofell.json](./334156-chlorofell.json) |
-| ChloroLink | 374061 | [374061-chlorolink.json](./374061-chlorolink.json) |
 | Chlorophos | 119742 | [119742-chlorophos.json](./119742-chlorophos.json) |
 | Chlorophyll | 58697 | [58697-chlorophyll.json](./58697-chlorophyll.json) |
 | Cho Aniki Collection | 329447 | [329447-cho-aniki-collection.json](./329447-cho-aniki-collection.json) |
