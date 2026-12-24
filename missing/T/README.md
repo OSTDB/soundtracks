@@ -32572,7 +32572,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Treelogy | 176173 | [176173-treelogy.json](./176173-treelogy.json) |
 | Treepury | 303802 | [303802-treepury.json](./303802-treepury.json) |
 | Trees and Jellyfish | 338610 | [338610-trees-and-jellyfish.json](./338610-trees-and-jellyfish.json) |
-| Trees Hate You | 382400 | [382400-trees-hate-you.json](./382400-trees-hate-you.json) |
 | TreeTale | 347347 | [347347-treetale.json](./347347-treetale.json) |
 | Treetopians | 380978 | [380978-treetopians.json](./380978-treetopians.json) |
 | Treeverse | 336064 | [336064-treeverse.json](./336064-treeverse.json) |
