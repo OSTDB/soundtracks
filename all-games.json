@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T03:06:18.292Z",
-  "total_soundtracks": 4416,
+  "generated_at": "2026-12-24T03:16:01.181Z",
+  "total_soundtracks": 4418,
   "games": [
     {
       "igdb_id": 292844,
@@ -8938,6 +8938,20 @@
           "album_name": "Clockwillows Voy Quest (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3eWV6ga4W15Iy6CK0GCSLX",
           "apple_music_url": "https://music.apple.com/us/album/clockwillows-voy-quest-original-game-soundtrack/6778733936",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 382941,
+      "game_name": "Clockwork Cleanup",
+      "game_url": "https://ostdb.net/games/clockwork-cleanup",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273a892b28e53ab1616aed9ef52",
+      "albums": [
+        {
+          "album_name": "Clockwork Cleanup (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5mtEn03SbjaUIooS5vpEo6",
+          "apple_music_url": "https://music.apple.com/us/album/clockwork-cleanup-original-game-soundtrack/1871382277",
           "album_link_url": ""
         }
       ]
@@ -35292,6 +35306,20 @@
           "album_name": "Pixel Ripped 1995 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7uVl05PEcyrgyTp2FCsKN7",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 382883,
+      "game_name": "Pixelance",
+      "game_url": "https://ostdb.net/games/pixelance",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732ac80ab83f8d119902b74f8c",
+      "albums": [
+        {
+          "album_name": "Pixelance (Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4lh8qzMjTR8pmuOe5aj2KR",
+          "apple_music_url": "https://music.apple.com/us/album/pixelance-game-soundtrack/1815556156",
           "album_link_url": ""
         }
       ]
