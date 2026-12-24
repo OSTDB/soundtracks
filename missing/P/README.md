@@ -10344,6 +10344,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plushie Defense | 136523 | [136523-plushie-defense.json](./136523-plushie-defense.json) |
 | Plushie Dungeon | 157335 | [157335-plushie-dungeon.json](./157335-plushie-dungeon.json) |
 | Plushie from the Sky | 168705 | [168705-plushie-from-the-sky.json](./168705-plushie-from-the-sky.json) |
+| Plushie Ops | 438278 | [438278-plushie-ops.json](./438278-plushie-ops.json) |
 | Plushiemon | 344009 | [344009-plushiemon.json](./344009-plushiemon.json) |
 | Plushies Restaurant | 143226 | [143226-plushies-restaurant.json](./143226-plushies-restaurant.json) |
 | Plusris | 316074 | [316074-plusris.json](./316074-plusris.json) |
@@ -17185,6 +17186,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Psycho-unstable Journey | 180792 | [180792-psycho-unstable-journey.json](./180792-psycho-unstable-journey.json) |
 | Psychoballs | 89401 | [89401-psychoballs.json](./89401-psychoballs.json) |
 | Psychobouldering | 328974 | [328974-psychobouldering.json](./328974-psychobouldering.json) |
+| Psychobyl | 438303 | [438303-psychobyl.json](./438303-psychobyl.json) |
 | Psychocat: The Answer | 33811 | [33811-psychocat-the-answer.json](./33811-psychocat-the-answer.json) |
 | Psychocat: The Door | 139670 | [139670-psychocat-the-door.json](./139670-psychocat-the-door.json) |
 | PsychoCudgel | 316641 | [316641-psychocudgel.json](./316641-psychocudgel.json) |
