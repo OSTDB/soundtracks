@@ -5313,6 +5313,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Celestial Kingdom | 313407 | [313407-celestial-kingdom.json](./313407-celestial-kingdom.json) |
 | Celestial Links | 186251 | [186251-celestial-links.json](./186251-celestial-links.json) |
 | Celestial Mechanica | 25351 | [25351-celestial-mechanica.json](./25351-celestial-mechanica.json) |
+| Celestial Oath | 437565 | [437565-celestial-oath.json](./437565-celestial-oath.json) |
 | Celestial Orbiter Auranova: Those Who Denounce God | 325643 | [325643-celestial-orbiter-auranova-those-who-denounce-god.json](./325643-celestial-orbiter-auranova-those-who-denounce-god.json) |
 | Celestial Project | 189149 | [189149-celestial-project.json](./189149-celestial-project.json) |
 | Celestial Raider | 243588 | [243588-celestial-raider.json](./243588-celestial-raider.json) |
@@ -5622,6 +5623,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cestos | 21417 | [21417-cestos.json](./21417-cestos.json) |
 | Ceteris Paribus | 244136 | [244136-ceteris-paribus.json](./244136-ceteris-paribus.json) |
 | Cetetorius | 121965 | [121965-cetetorius.json](./121965-cetetorius.json) |
+| Ceti Break | 437580 | [437580-ceti-break.json](./437580-ceti-break.json) |
 | Ceville | 8394 | [8394-ceville.json](./8394-ceville.json) |
 | CFG: Combat for General | 235478 | [235478-cfg-combat-for-general.json](./235478-cfg-combat-for-general.json) |
 | CFL Football '99 | 78671 | [78671-cfl-football-99.json](./78671-cfl-football-99.json) |
@@ -9391,6 +9393,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Citron World Forward: Zero | 260330 | [260330-citron-world-forward-zero.json](./260330-citron-world-forward-zero.json) |
 | CitronRapide | 146071 | [146071-citronrapide.json](./146071-citronrapide.json) |
 | Citrus | 104440 | [104440-citrus.json](./104440-citrus.json) |
+| Citrus & Stone | 437583 | [437583-citrus-and-stone.json](./437583-citrus-and-stone.json) |
 | Citrus Rampage | 189073 | [189073-citrus-rampage.json](./189073-citrus-rampage.json) |
 | Citrus Trance | 206425 | [206425-citrus-trance.json](./206425-citrus-trance.json) |
 | CitrusBall | 355162 | [355162-citrusball.json](./355162-citrusball.json) |
@@ -9899,6 +9902,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clash of Clans: Egypt Season | 317327 | [317327-clash-of-clans-egypt-season.json](./317327-clash-of-clans-egypt-season.json) |
 | Clash of Clans: The North Season | 317335 | [317335-clash-of-clans-the-north-season.json](./317335-clash-of-clans-the-north-season.json) |
 | Clash of Clones: kill birds like a ninja | 197744 | [197744-clash-of-clones-kill-birds-like-a-ninja.json](./197744-clash-of-clones-kill-birds-like-a-ninja.json) |
+| Clash of Cogs | 437591 | [437591-clash-of-cogs.json](./437591-clash-of-cogs.json) |
 | Clash of Coins | 135029 | [135029-clash-of-coins.json](./135029-clash-of-coins.json) |
 | Clash of Command: Campaign of 1863 | 151485 | [151485-clash-of-command-campaign-of-1863.json](./151485-clash-of-command-campaign-of-1863.json) |
 | Clash of Digital: Rumble Smash | 241666 | [241666-clash-of-digital-rumble-smash.json](./241666-clash-of-digital-rumble-smash.json) |
@@ -11745,6 +11749,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Còi to cho Vượt | 131238 | [131238-coi-to-cho-vuot.json](./131238-coi-to-cho-vuot.json) |
 | Coil | 92635 | [92635-coil.json](./92635-coil.json) |
 | Coil's Containment | 338916 | [338916-coils-containment.json](./338916-coils-containment.json) |
+| Coilbound | 437594 | [437594-coilbound.json](./437594-coilbound.json) |
 | Coilbreaker | 434559 | [434559-coilbreaker.json](./434559-coilbreaker.json) |
 | Coiled Up Together | 358620 | [358620-coiled-up-together.json](./358620-coiled-up-together.json) |
 | Coin | 314310 | [314310-coin.json](./314310-coin.json) |
@@ -17760,6 +17765,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crisis Brigade 2: Reloaded | 223144 | [223144-crisis-brigade-2-reloaded.json](./223144-crisis-brigade-2-reloaded.json) |
 | Crisis Brigade 3: Revolutions | 433868 | [433868-crisis-brigade-3-revolutions.json](./433868-crisis-brigade-3-revolutions.json) |
 | Crisis Bullet | 296446 | [296446-crisis-bullet.json](./296446-crisis-bullet.json) |
+| Crisis Cabinet | 437598 | [437598-crisis-cabinet.json](./437598-crisis-cabinet.json) |
 | Crisis City | 43784 | [43784-crisis-city.json](./43784-crisis-city.json) |
 | Crisis Command | 329301 | [329301-crisis-command.json](./329301-crisis-command.json) |
 | Crisis Control | 263072 | [263072-crisis-control.json](./263072-crisis-control.json) |
@@ -18374,6 +18380,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crown of Zephyr | 230727 | [230727-crown-of-zephyr.json](./230727-crown-of-zephyr.json) |
 | Crown Simulator: Royal Life simulation | 326455 | [326455-crown-simulator-royal-life-simulation.json](./326455-crown-simulator-royal-life-simulation.json) |
 | Crown Solitaire: Card Game | 96714 | [96714-crown-solitaire-card-game.json](./96714-crown-solitaire-card-game.json) |
+| Crown Tactics | 437566 | [437566-crown-tactics.json](./437566-crown-tactics.json) |
 | Crown Trick | 113689 | [113689-crown-trick.json](./113689-crown-trick.json) |
 | Crown Trick: Limited Edition | 173112 | [173112-crown-trick-limited-edition.json](./173112-crown-trick-limited-edition.json) |
 | Crown Trick: Requiem of Elements | 171718 | [171718-crown-trick-requiem-of-elements.json](./171718-crown-trick-requiem-of-elements.json) |
