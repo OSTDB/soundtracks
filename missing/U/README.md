@@ -308,6 +308,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uh Oh Calico! | 273411 | [273411-uh-oh-calico.json](./273411-uh-oh-calico.json) |
 | Uh Oh, UFO! | 232020 | [232020-uh-oh-ufo.json](./232020-uh-oh-ufo.json) |
 | Uh-Oh! | 223950 | [223950-uh-oh.json](./223950-uh-oh.json) |
+| Uh!Ilant | 438101 | [438101-uh-ilant.json](./438101-uh-ilant.json) |
 | Uhilant | 337294 | [337294-uhilant.json](./337294-uhilant.json) |
 | UHR-Warlords | 175526 | [175526-uhr-warlords.json](./175526-uhr-warlords.json) |
 | UIM | 261711 | [261711-uim.json](./261711-uim.json) |
@@ -2487,6 +2488,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unlanded | 133122 | [133122-unlanded.json](./133122-unlanded.json) |
 | Unlasting Horror | 29243 | [29243-unlasting-horror.json](./29243-unlasting-horror.json) |
 | Unleash Hell | 119643 | [119643-unleash-hell.json](./119643-unleash-hell.json) |
+| Unleash the Witch | 438109 | [438109-unleash-the-witch.json](./438109-unleash-the-witch.json) |
 | Unleashed | 334938 | [334938-unleashed.json](./334938-unleashed.json) |
 | Unleashed | 80858 | [80858-unleashed.json](./80858-unleashed.json) |
 | Unleashed Project | 145130 | [145130-unleashed-project.json](./145130-unleashed-project.json) |
