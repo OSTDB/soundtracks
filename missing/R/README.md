@@ -7059,6 +7059,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Riboud and Fairies | 234518 | [234518-riboud-and-fairies.json](./234518-riboud-and-fairies.json) |
 | Ricave | 322095 | [322095-ricave.json](./322095-ricave.json) |
 | Rice & Rest | 346581 | [346581-rice-and-rest.json](./346581-rice-and-rest.json) |
+| Rice Bowl | 438093 | [438093-rice-bowl.json](./438093-rice-bowl.json) |
 | Rice Bowl Restaurant | 253221 | [253221-rice-bowl-restaurant.json](./253221-rice-bowl-restaurant.json) |
 | RICE: Repetitive Indie Combat Experience | 233692 | [233692-rice-repetitive-indie-combat-experience.json](./233692-rice-repetitive-indie-combat-experience.json) |
 | RiceCakers | 106164 | [106164-ricecakers.json](./106164-ricecakers.json) |
@@ -8267,6 +8268,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rival: Crimson x Chaos | 90713 | [90713-rival-crimson-x-chaos.json](./90713-rival-crimson-x-chaos.json) |
 | Rivalhearts | 321342 | [321342-rivalhearts.json](./321342-rivalhearts.json) |
 | Rivalia: Dungeon Raiders | 211670 | [211670-rivalia-dungeon-raiders.json](./211670-rivalia-dungeon-raiders.json) |
+| Rivalock | 438070 | [438070-rivalock.json](./438070-rivalock.json) |
 | Rivalry | 33817 | [33817-rivalry.json](./33817-rivalry.json) |
 | Rivalry warlord Sengoku | 202462 | [202462-rivalry-warlord-sengoku.json](./202462-rivalry-warlord-sengoku.json) |
 | Rivals | 139007 | [139007-rivals.json](./139007-rivals.json) |
@@ -10323,6 +10325,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roiders | 302340 | [302340-roiders.json](./302340-roiders.json) |
 | Roidrekt | 114954 | [114954-roidrekt.json](./114954-roidrekt.json) |
 | Roids | 264564 | [264564-roids.json](./264564-roids.json) |
+| Roills: The Hunt and Chase | 438069 | [438069-roills-the-hunt-and-chase.json](./438069-roills-the-hunt-and-chase.json) |
 | Rojiura Glory Hole | 193264 | [193264-rojiura-glory-hole.json](./193264-rojiura-glory-hole.json) |
 | Rojiura Satsuki: Chapter Heroine Sanctuary | 225654 | [225654-rojiura-satsuki-chapter-heroine-sanctuary.json](./225654-rojiura-satsuki-chapter-heroine-sanctuary.json) |
 | Rojo Ninja | 53522 | [53522-rojo-ninja.json](./53522-rojo-ninja.json) |
