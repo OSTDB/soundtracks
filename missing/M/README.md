@@ -9881,6 +9881,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Merv Griffin's Crosswords | 50945 | [50945-merv-griffins-crosswords.json](./50945-merv-griffins-crosswords.json) |
 | Merv Liberation | 112495 | [112495-merv-liberation.json](./112495-merv-liberation.json) |
 | Merv Reborn | 74594 | [74594-merv-reborn.json](./74594-merv-reborn.json) |
+| Mervaryn 2900 | 437602 | [437602-mervaryn-2900.json](./437602-mervaryn-2900.json) |
 | Mervils: A VR Adventure | 27385 | [27385-mervils-a-vr-adventure.json](./27385-mervils-a-vr-adventure.json) |
 | Mervin and the Wicked Station | 95246 | [95246-mervin-and-the-wicked-station.json](./95246-mervin-and-the-wicked-station.json) |
 | Meryll wants a Cookie | 183273 | [183273-meryll-wants-a-cookie.json](./183273-meryll-wants-a-cookie.json) |
