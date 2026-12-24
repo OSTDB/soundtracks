@@ -6144,7 +6144,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beer! | 57091 | [57091-beer.json](./57091-beer.json) |
 | Beer! | 83796 | [83796-beer.json](./83796-beer.json) |
 | Beer'em Up | 111341 | [111341-beerem-up.json](./111341-beerem-up.json) |
-| Beercrush | 378590 | [378590-beercrush.json](./378590-beercrush.json) |
 | Beerd leaver | 103082 | [103082-beerd-leaver.json](./103082-beerd-leaver.json) |
 | Beerjeweled | 138036 | [138036-beerjeweled.json](./138036-beerjeweled.json) |
 | BeerLeague Superstar | 154916 | [154916-beerleague-superstar.json](./154916-beerleague-superstar.json) |
