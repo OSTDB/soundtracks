@@ -12510,7 +12510,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Polar Golfer | 142030 | [142030-polar-golfer.json](./142030-polar-golfer.json) |
 | Polar Golfer: Pineapple Cup | 83298 | [83298-polar-golfer-pineapple-cup.json](./83298-polar-golfer-pineapple-cup.json) |
 | Polar Jump | 120592 | [120592-polar-jump.json](./120592-polar-jump.json) |
-| Polar Jump | 386921 | [386921-polar-jump.json](./386921-polar-jump.json) |
 | Polar Panic | 275603 | [275603-polar-panic.json](./275603-polar-panic.json) |
 | Polar Paradise | 216342 | [216342-polar-paradise.json](./216342-polar-paradise.json) |
 | Polar Pathways | 295386 | [295386-polar-pathways.json](./295386-polar-pathways.json) |
