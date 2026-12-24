@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T07:26:15.291Z",
-  "total_soundtracks": 4462,
+  "generated_at": "2026-12-24T07:36:03.700Z",
+  "total_soundtracks": 4464,
   "games": [
     {
       "igdb_id": 292844,
@@ -5404,6 +5404,34 @@
           "album_name": "BEERCRUSH Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/70Ezoyuforw1tVxWWsDIbc",
           "apple_music_url": "https://music.apple.com/us/album/beercrush-original-soundtrack/6774857093",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 378305,
+      "game_name": "Before Exit: Gas Station - Daylight DLC",
+      "game_url": "https://ostdb.net/games/before-exit-gas-station-daylight-dlc",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735a6e74a3b486eb7249bdc3e3",
+      "albums": [
+        {
+          "album_name": "Before Exit: Gas Station - Daylight Dlc (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0BJUJ3bR3DT8P38VLiAKdR",
+          "apple_music_url": "https://music.apple.com/us/album/before-exit-gas-station-daylight-dlc-original-video/6770552245",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 378304,
+      "game_name": "Before Exit: Gas Station - Midnight DLC",
+      "game_url": "https://ostdb.net/games/before-exit-gas-station-midnight-dlc",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e242607cfcfe0216c2b768bb",
+      "albums": [
+        {
+          "album_name": "Before Exit: Gas Station - Midnight Dlc (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5Uj68VNd4WIhuAQ7hwoWxw",
+          "apple_music_url": "https://music.apple.com/us/album/before-exit-gas-station-midnight-dlc-original-soundtrack/6766944796",
           "album_link_url": ""
         }
       ]
