@@ -15773,7 +15773,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arubarea no Otome | 94628 | [94628-arubarea-no-otome.json](./94628-arubarea-no-otome.json) |
 | Arugisu no Tsubasa | 255828 | [255828-arugisu-no-tsubasa.json](./255828-arugisu-no-tsubasa.json) |
 | Aruku Rush | 307458 | [307458-aruku-rush.json](./307458-aruku-rush.json) |
-| Aruma Ketera | 382787 | [382787-aruma-ketera.json](./382787-aruma-ketera.json) |
 | Aruna | 167889 | [167889-aruna.json](./167889-aruna.json) |
 | Aruna's Adventure | 138954 | [138954-arunas-adventure.json](./138954-arunas-adventure.json) |
 | ARunner | 344687 | [344687-arunner.json](./344687-arunner.json) |
