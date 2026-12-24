@@ -2822,10 +2822,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scarlet Grains | 94529 | [94529-scarlet-grains.json](./94529-scarlet-grains.json) |
 | Scarlet Hollow | 139194 | [139194-scarlet-hollow.json](./139194-scarlet-hollow.json) |
 | Scarlet Hollow: Episode 1 | 170219 | [170219-scarlet-hollow-episode-1.json](./170219-scarlet-hollow-episode-1.json) |
-| Scarlet Hollow: Episode 2 | 377867 | [377867-scarlet-hollow-episode-2.json](./377867-scarlet-hollow-episode-2.json) |
-| Scarlet Hollow: Episode 3 | 377872 | [377872-scarlet-hollow-episode-3.json](./377872-scarlet-hollow-episode-3.json) |
-| Scarlet Hollow: Episode 4 | 377877 | [377877-scarlet-hollow-episode-4.json](./377877-scarlet-hollow-episode-4.json) |
-| Scarlet Hollow: Episode 5 | 377878 | [377878-scarlet-hollow-episode-5.json](./377878-scarlet-hollow-episode-5.json) |
 | Scarlet Hood and the Wicked Wood | 143814 | [143814-scarlet-hood-and-the-wicked-wood.json](./143814-scarlet-hood-and-the-wicked-wood.json) |
 | Scarlet Hood and the Wicked Wood: Deluxe Edition | 154546 | [154546-scarlet-hood-and-the-wicked-wood-deluxe-edition.json](./154546-scarlet-hood-and-the-wicked-wood-deluxe-edition.json) |
 | Scarlet Hunt | 346285 | [346285-scarlet-hunt.json](./346285-scarlet-hunt.json) |
