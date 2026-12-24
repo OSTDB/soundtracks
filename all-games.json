@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T05:46:16.282Z",
-  "total_soundtracks": 4442,
+  "generated_at": "2026-12-24T05:56:08.875Z",
+  "total_soundtracks": 4445,
   "games": [
     {
       "igdb_id": 292844,
@@ -13736,6 +13736,20 @@
           "album_name": "Dread Templar (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1haVawi5MHtni5WrCIWoiY",
           "apple_music_url": "https://music.apple.com/us/album/dread-templar-original-game-soundtrack/1666924931",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 380288,
+      "game_name": "Dream Chaser",
+      "game_url": "https://ostdb.net/games/dream-chaser",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c15792b5e25c07d922942edd",
+      "albums": [
+        {
+          "album_name": "Dream Chaser (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6Zx7QNBVzQzLY72HBuGnGv",
+          "apple_music_url": "https://music.apple.com/us/album/dream-chaser-original-game-soundtrack/1548877680",
           "album_link_url": ""
         }
       ]
@@ -49187,6 +49201,20 @@
       ]
     },
     {
+      "igdb_id": 380426,
+      "game_name": "The House of Hikmah",
+      "game_url": "https://ostdb.net/games/the-house-of-hikmah",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731e18de18a670898c75aaddff",
+      "albums": [
+        {
+          "album_name": "The House of Hikmah (Original Soundtrack Album)",
+          "spotify_url": "https://open.spotify.com/album/1WxlxoQFKHppWPRIsdivFJ",
+          "apple_music_url": "https://music.apple.com/us/album/the-house-of-hikmah-original-soundtrack-album/1891814710",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 306153,
       "game_name": "The Hundred Line: Last Defense Academy",
       "game_url": "https://ostdb.net/games/the-hundred-line-last-defense-academy",
@@ -55114,6 +55142,20 @@
           "album_name": "Warcraft I: Orcs & Humans: Sound Blaster 16 OPL3 (Original Game Soundtrack, Gregory Alper Official Edition)",
           "spotify_url": "https://open.spotify.com/album/3fdZSd7rT2uioPiTBJk7Xl",
           "apple_music_url": "https://music.apple.com/us/album/warcraft-i-orcs-humans-sound-blaster-16-opl3-original/1805244025",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 380420,
+      "game_name": "Wardrum",
+      "game_url": "https://ostdb.net/games/wardrum",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2739949297a12800e5b51c012db",
+      "albums": [
+        {
+          "album_name": "Wardrum (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4aKTnd2JBC228vr4OpLL43",
+          "apple_music_url": "https://music.apple.com/us/album/wardrum-original-videogame-soundtrack/6834104445",
           "album_link_url": ""
         }
       ]
