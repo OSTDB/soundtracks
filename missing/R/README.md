@@ -4422,7 +4422,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Redhill Manor | 185303 | [185303-redhill-manor.json](./185303-redhill-manor.json) |
 | Redhook's Revenge | 68885 | [68885-redhooks-revenge.json](./68885-redhooks-revenge.json) |
 | Redhot Rabbit | 212952 | [212952-redhot-rabbit.json](./212952-redhot-rabbit.json) |
-| Redhowl | 382862 | [382862-redhowl.json](./382862-redhowl.json) |
 | Redial:Conundrum | 273444 | [273444-redial-conundrum.json](./273444-redial-conundrum.json) |
 | Redie | 25954 | [25954-redie.json](./25954-redie.json) |
 | Redirection | 25576 | [25576-redirection.json](./25576-redirection.json) |
