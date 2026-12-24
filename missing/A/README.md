@@ -14770,7 +14770,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ark: Extinction Ascended | 338826 | [338826-ark-extinction-ascended.json](./338826-ark-extinction-ascended.json) |
 | Ark: Fantastic Tames - Pyromane | 304377 | [304377-ark-fantastic-tames-pyromane.json](./304377-ark-fantastic-tames-pyromane.json) |
 | Ark: Genesis | 131698 | [131698-ark-genesis.json](./131698-ark-genesis.json) |
-| Ark: Lost Colony | 382572 | [382572-ark-lost-colony.json](./382572-ark-lost-colony.json) |
 | Ark: Ragnarok | 238148 | [238148-ark-ragnarok.json](./238148-ark-ragnarok.json) |
 | Ark: Ragnarok Ascended | 350531 | [350531-ark-ragnarok-ascended.json](./350531-ark-ragnarok-ascended.json) |
 | Ark: Scorched Earth | 103514 | [103514-ark-scorched-earth.json](./103514-ark-scorched-earth.json) |
