@@ -10060,7 +10060,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shroomscape Zone | 192465 | [192465-shroomscape-zone.json](./192465-shroomscape-zone.json) |
 | Shroomtopia | 286092 | [286092-shroomtopia.json](./286092-shroomtopia.json) |
 | Shrot | 291382 | [291382-shrot.json](./291382-shrot.json) |
-| Shrot | 377185 | [377185-shrot.json](./377185-shrot.json) |
 | Shroud | 295999 | [295999-shroud.json](./295999-shroud.json) |
 | Shroud | 311454 | [311454-shroud.json](./311454-shroud.json) |
 | Shroud of Gloom | 322028 | [322028-shroud-of-gloom.json](./322028-shroud-of-gloom.json) |
