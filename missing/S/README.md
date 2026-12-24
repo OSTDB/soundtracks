@@ -30302,7 +30302,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stuart Little: The Journey Home | 49884 | [49884-stuart-little-the-journey-home.json](./49884-stuart-little-the-journey-home.json) |
 | Stuart Smith's Adventure Construction Set | 2416 | [2416-stuart-smiths-adventure-construction-set.json](./2416-stuart-smiths-adventure-construction-set.json) |
 | Stub Game | 277700 | [277700-stub-game.json](./277700-stub-game.json) |
-| Stubborn Shibas | 382408 | [382408-stubborn-shibas.json](./382408-stubborn-shibas.json) |
 | Stubbs the Zombie in Rebel Without a Pulse | 79 | [79-stubbs-the-zombie-in-rebel-without-a-pulse.json](./79-stubbs-the-zombie-in-rebel-without-a-pulse.json) |
 | Stuck at Home | 355845 | [355845-stuck-at-home.json](./355845-stuck-at-home.json) |
 | Stuck at Home | 71004 | [71004-stuck-at-home.json](./71004-stuck-at-home.json) |
