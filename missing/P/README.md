@@ -344,7 +344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pacar | 6122 | [6122-pacar.json](./6122-pacar.json) |
 | Pacar Animal | 106479 | [106479-pacar-animal.json](./106479-pacar-animal.json) |
 | PaCc and Bomber: Maze Blast | 302971 | [302971-pacc-and-bomber-maze-blast.json](./302971-pacc-and-bomber-maze-blast.json) |
-| Paccarat | 378250 | [378250-paccarat.json](./378250-paccarat.json) |
 | Paccie | 241879 | [241879-paccie.json](./241879-paccie.json) |
 | Paccie | 58945 | [58945-paccie.json](./58945-paccie.json) |
 | PacDoom III: Halloween Party | 71857 | [71857-pacdoom-iii-halloween-party.json](./71857-pacdoom-iii-halloween-party.json) |
