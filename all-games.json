@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T04:15:55.866Z",
-  "total_soundtracks": 4424,
+  "generated_at": "2026-12-24T04:26:02.536Z",
+  "total_soundtracks": 4426,
   "games": [
     {
       "igdb_id": 292844,
@@ -45617,6 +45617,20 @@
       ]
     },
     {
+      "igdb_id": 382408,
+      "game_name": "Stubborn Shibas",
+      "game_url": "https://ostdb.net/games/stubborn-shibas",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27347d40b637f01e02252cc819e",
+      "albums": [
+        {
+          "album_name": "Stubborn Shibas Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7cG1g1vwYAq1rEy5MgeDEs",
+          "apple_music_url": "https://music.apple.com/us/album/stubborn-shibas-original-soundtrack/1895186184",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 142391,
       "game_name": "Stumble Guys",
       "game_url": "https://ostdb.net/games/stumble-guys",
@@ -52594,6 +52608,20 @@
           "album_name": "Trauma Team Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/3hio1S11X8DuVXc86Zz77Z",
           "apple_music_url": "https://music.apple.com/us/album/trauma-team-original-soundtrack/1858490891",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 382400,
+      "game_name": "Trees Hate You",
+      "game_url": "https://ostdb.net/games/trees-hate-you",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c05a08dd716d6e7b8312a9b9",
+      "albums": [
+        {
+          "album_name": "Trees Hate You (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0j23KxEVteJtBq86GhMdnF",
+          "apple_music_url": "https://music.apple.com/us/album/trees-hate-you-original-game-soundtrack/6833423217",
           "album_link_url": ""
         }
       ]
