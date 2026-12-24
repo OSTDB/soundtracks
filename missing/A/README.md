@@ -5256,7 +5256,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Age of Zalmoxis: Rise of the Fallen | 271676 | [271676-age-of-zalmoxis-rise-of-the-fallen.json](./271676-age-of-zalmoxis-rise-of-the-fallen.json) |
 | Age of Zombies | 8628 | [8628-age-of-zombies.json](./8628-age-of-zombies.json) |
 | Age-age the Zero-Yon Shinya | 122955 | [122955-age-age-the-zero-yon-shinya.json](./122955-age-age-the-zero-yon-shinya.json) |
-| Agebringer | 379513 | [379513-agebringer.json](./379513-agebringer.json) |
 | Agecraft | 362933 | [362933-agecraft.json](./362933-agecraft.json) |
 | Agefield High: Rock the School | 356188 | [356188-agefield-high-rock-the-school.json](./356188-agefield-high-rock-the-school.json) |
 | Agelast | 223484 | [223484-agelast.json](./223484-agelast.json) |
