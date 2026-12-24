@@ -3474,6 +3474,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Teenage Mutant Ninja Turtles: Splintered Fate - Alopex Character DLC | 395233 | [395233-teenage-mutant-ninja-turtles-splintered-fate-alopex-character-dlc.json](./395233-teenage-mutant-ninja-turtles-splintered-fate-alopex-character-dlc.json) |
 | Teenage Mutant Ninja Turtles: Splintered Fate - Casey Jones & the Junkyard Jam | 329839 | [329839-teenage-mutant-ninja-turtles-splintered-fate-casey-jones-and-the-junkyard-jam.json](./329839-teenage-mutant-ninja-turtles-splintered-fate-casey-jones-and-the-junkyard-jam.json) |
 | Teenage Mutant Ninja Turtles: Splintered Fate - Deluxe Edition | 351134 | [351134-teenage-mutant-ninja-turtles-splintered-fate-deluxe-edition.json](./351134-teenage-mutant-ninja-turtles-splintered-fate-deluxe-edition.json) |
+| Teenage Mutant Ninja Turtles: Splintered Fate - Legendary Edition | 438159 | [438159-teenage-mutant-ninja-turtles-splintered-fate-legendary-edition.json](./438159-teenage-mutant-ninja-turtles-splintered-fate-legendary-edition.json) |
 | Teenage Mutant Ninja Turtles: Tactical Takedown | 324571 | [324571-teenage-mutant-ninja-turtles-tactical-takedown.json](./324571-teenage-mutant-ninja-turtles-tactical-takedown.json) |
 | Teenage Mutant Ninja Turtles: The Cowabunga Collection | 194206 | [194206-teenage-mutant-ninja-turtles-the-cowabunga-collection.json](./194206-teenage-mutant-ninja-turtles-the-cowabunga-collection.json) |
 | Teenage Mutant Ninja Turtles: The Cowabunga Collection - Limited Edition | 198397 | [198397-teenage-mutant-ninja-turtles-the-cowabunga-collection-limited-edition.json](./198397-teenage-mutant-ninja-turtles-the-cowabunga-collection-limited-edition.json) |
@@ -13562,6 +13563,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Lost King of Avallon | 149406 | [149406-the-lost-king-of-avallon.json](./149406-the-lost-king-of-avallon.json) |
 | The Lost Kingdom | 96537 | [96537-the-lost-kingdom.json](./96537-the-lost-kingdom.json) |
 | The Lost Kingdom Prophecy | 200581 | [200581-the-lost-kingdom-prophecy.json](./200581-the-lost-kingdom-prophecy.json) |
+| The Lost Kingdom: Stranger Out of Time | 438079 | [438079-the-lost-kingdom-stranger-out-of-time.json](./438079-the-lost-kingdom-stranger-out-of-time.json) |
 | The Lost Labyrinth | 166712 | [166712-the-lost-labyrinth.json](./166712-the-lost-labyrinth.json) |
 | The Lost Lands: Dinosaur Hunter | 208006 | [208006-the-lost-lands-dinosaur-hunter.json](./208006-the-lost-lands-dinosaur-hunter.json) |
 | The Lost Legends of Redwall : The Miner | 83016 | [83016-the-lost-legends-of-redwall-the-miner.json](./83016-the-lost-legends-of-redwall-the-miner.json) |
@@ -19927,6 +19929,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TheHunter: Call of the Wild - Salzwiesen Park | 343575 | [343575-thehunter-call-of-the-wild-salzwiesen-park.json](./343575-thehunter-call-of-the-wild-salzwiesen-park.json) |
 | TheHunter: Call of the Wild - Saseka Safari Trophy Lodge | 206798 | [206798-thehunter-call-of-the-wild-saseka-safari-trophy-lodge.json](./206798-thehunter-call-of-the-wild-saseka-safari-trophy-lodge.json) |
 | TheHunter: Call of the Wild - Scopes and Crosshairs Pack | 331918 | [331918-thehunter-call-of-the-wild-scopes-and-crosshairs-pack.json](./331918-thehunter-call-of-the-wild-scopes-and-crosshairs-pack.json) |
+| TheHunter: Call of the Wild - Scotland Hunting Reserve | 438111 | [438111-thehunter-call-of-the-wild-scotland-hunting-reserve.json](./438111-thehunter-call-of-the-wild-scotland-hunting-reserve.json) |
 | TheHunter: Call of the Wild - Seasoned Hunter Bundle | 227452 | [227452-thehunter-call-of-the-wild-seasoned-hunter-bundle.json](./227452-thehunter-call-of-the-wild-seasoned-hunter-bundle.json) |
 | TheHunter: Call of the Wild - Shooting Range | 206821 | [206821-thehunter-call-of-the-wild-shooting-range.json](./206821-thehunter-call-of-the-wild-shooting-range.json) |
 | TheHunter: Call of the Wild - Silver Ridge Peaks | 154339 | [154339-thehunter-call-of-the-wild-silver-ridge-peaks.json](./154339-thehunter-call-of-the-wild-silver-ridge-peaks.json) |
@@ -27988,6 +27991,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Towerbolt | 265269 | [265269-towerbolt.json](./265269-towerbolt.json) |
 | Towerborne | 252839 | [252839-towerborne.json](./252839-towerborne.json) |
 | Towerbots | 148172 | [148172-towerbots.json](./148172-towerbots.json) |
+| Towerbound | 438120 | [438120-towerbound.json](./438120-towerbound.json) |
 | Towercore: Survivors | 272898 | [272898-towercore-survivors.json](./272898-towercore-survivors.json) |
 | TowerDefenceDesigner | 296648 | [296648-towerdefencedesigner.json](./296648-towerdefencedesigner.json) |
 | Towerdefense Blobsmash | 344730 | [344730-towerdefense-blobsmash.json](./344730-towerdefense-blobsmash.json) |
