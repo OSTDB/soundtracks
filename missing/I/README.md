@@ -906,7 +906,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ia Scatter City | 258949 | [258949-ia-scatter-city.json](./258949-ia-scatter-city.json) |
 | IA/VT Colorful | 26994 | [26994-ia-vt-colorful.json](./26994-ia-vt-colorful.json) |
 | Iactura | 31736 | [31736-iactura.json](./31736-iactura.json) |
-| Iago | 377876 | [377876-iago.json](./377876-iago.json) |
 | IAH: Internet War | 371911 | [371911-iah-internet-war.json](./371911-iah-internet-war.json) |
 | Iai | 196885 | [196885-iai.json](./196885-iai.json) |
 | IAI | 358896 | [358896-iai.json](./358896-iai.json) |
