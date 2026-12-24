@@ -39,7 +39,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X Virus | 190742 | [190742-x-virus.json](./190742-x-virus.json) |
 | X Wars Deluxe | 121554 | [121554-x-wars-deluxe.json](./121554-x-wars-deluxe.json) |
 | X_Purrsonline_X | 176734 | [176734-x-purrsonline-x.json](./176734-x-purrsonline-x.json) |
-| X-1 | 375353 | [375353-x-1.json](./375353-x-1.json) |
 | X-15 Alpha Mission | 40934 | [40934-x-15-alpha-mission.json](./40934-x-15-alpha-mission.json) |
 | X-Blades | 7256 | [7256-x-blades.json](./7256-x-blades.json) |
 | X-Blades HD | 230804 | [230804-x-blades-hd.json](./230804-x-blades-hd.json) |
@@ -67,11 +66,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Drive | 277055 | [277055-x-drive.json](./277055-x-drive.json) |
 | X-Files: Resist or Serve | 24136 | [24136-x-files-resist-or-serve.json](./24136-x-files-resist-or-serve.json) |
 | X-Force Genesis | 165652 | [165652-x-force-genesis.json](./165652-x-force-genesis.json) |
-| X-Force Genesis: Definitive Edition | 373982 | [373982-x-force-genesis-definitive-edition.json](./373982-x-force-genesis-definitive-edition.json) |
 | X-Force Under Attack | 251694 | [251694-x-force-under-attack.json](./251694-x-force-under-attack.json) |
 | X-Games: Pro Boarder | 44844 | [44844-x-games-pro-boarder.json](./44844-x-games-pro-boarder.json) |
 | X-Girl: Cyber Punk Adventure | 52331 | [52331-x-girl-cyber-punk-adventure.json](./52331-x-girl-cyber-punk-adventure.json) |
-| X-Gravity | 374265 | [374265-x-gravity.json](./374265-x-gravity.json) |
 | X-It | 38833 | [38833-x-it.json](./38833-x-it.json) |
 | X-Kaliber 2097 | 38406 | [38406-x-kaliber-2097.json](./38406-x-kaliber-2097.json) |
 | X-Man | 79301 | [79301-x-man.json](./79301-x-man.json) |
@@ -487,7 +484,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xak II: Rising of the Redmoon | 41768 | [41768-xak-ii-rising-of-the-redmoon.json](./41768-xak-ii-rising-of-the-redmoon.json) |
 | Xak III: The Eternal Recurrence | 37606 | [37606-xak-iii-the-eternal-recurrence.json](./37606-xak-iii-the-eternal-recurrence.json) |
 | Xak Precious Package: The Tower of Gazzel | 41775 | [41775-xak-precious-package-the-tower-of-gazzel.json](./41775-xak-precious-package-the-tower-of-gazzel.json) |
-| Xak: The Art of Visual Stage | 377091 | [377091-xak-the-art-of-visual-stage.json](./377091-xak-the-art-of-visual-stage.json) |
 | Xak: The Art of Visual Stage | 41769 | [41769-xak-the-art-of-visual-stage.json](./41769-xak-the-art-of-visual-stage.json) |
 | Xala'noth: Part 1 | 271576 | [271576-xalanoth-part-1.json](./271576-xalanoth-part-1.json) |
 | Xalabaias Adventure | 249549 | [249549-xalabaias-adventure.json](./249549-xalabaias-adventure.json) |
@@ -517,7 +513,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xaphan: Battle Simulator | 265120 | [265120-xaphan-battle-simulator.json](./265120-xaphan-battle-simulator.json) |
 | Xardion | 38407 | [38407-xardion.json](./38407-xardion.json) |
 | Xargon | 70129 | [70129-xargon.json](./70129-xargon.json) |
-| Xargon Remake Ep.1 | 372213 | [372213-xargon-remake-ep-1.json](./372213-xargon-remake-ep-1.json) |
 | Xargon Remake Ep.3 | 253436 | [253436-xargon-remake-ep-3.json](./253436-xargon-remake-ep-3.json) |
 | Xargon: Remake Ep. 2 | 302410 | [302410-xargon-remake-ep-2.json](./302410-xargon-remake-ep-2.json) |
 | Xargon's Revenge | 133668 | [133668-xargons-revenge.json](./133668-xargons-revenge.json) |
@@ -672,7 +667,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XenoGrove | 113555 | [113555-xenogrove.json](./113555-xenogrove.json) |
 | Xenogunner | 98587 | [98587-xenogunner.json](./98587-xenogunner.json) |
 | Xenogunner Returns: Rule of Chaos | 316693 | [316693-xenogunner-returns-rule-of-chaos.json](./316693-xenogunner-returns-rule-of-chaos.json) |
-| XenoHaven | 374869 | [374869-xenohaven.json](./374869-xenohaven.json) |
 | Xenoids | 191203 | [191203-xenoids.json](./191203-xenoids.json) |
 | Xenomare | 168624 | [168624-xenomare.json](./168624-xenomare.json) |
 | Xenomia | 57308 | [57308-xenomia.json](./57308-xenomia.json) |
@@ -813,7 +807,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xiákè Yīngxióng Zhuán | 86019 | [86019-xiake-yingxiong-zhuan.json](./86019-xiake-yingxiong-zhuan.json) |
 | Xialuo: Kill All Flowers | 284613 | [284613-xialuo-kill-all-flowers.json](./284613-xialuo-kill-all-flowers.json) |
 | Xiama | 69813 | [69813-xiama.json](./69813-xiama.json) |
-| Xiān Lǚ Yì Wén Lù | 373697 | [373697-xian-lu-yi-wen-lu.json](./373697-xian-lu-yi-wen-lu.json) |
 | Xián Shàng Huíyīn | 304027 | [304027-xian-shang-huiyin.json](./304027-xian-shang-huiyin.json) |
 | Xián Yán Suìyǔ | 367468 | [367468-xian-yan-suiyu.json](./367468-xian-yan-suiyu.json) |
 | Xiáng de Duòluò Rénshēng | 115982 | [115982-xiang-de-duoluo-rensheng.json](./115982-xiang-de-duoluo-rensheng.json) |
@@ -879,7 +872,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xin Juedai Shuangjiao: Qianzhuan | 85754 | [85754-xin-juedai-shuangjiao-qianzhuan.json](./85754-xin-juedai-shuangjiao-qianzhuan.json) |
 | Xīn Qīngguó zhī Nù | 165777 | [165777-xin-qingguo-zhi-nu.json](./165777-xin-qingguo-zhi-nu.json) |
 | Xīn Shéndiāo Xiálǚ zhī Wánjiépiān | 295240 | [295240-xin-shendiao-xialu-zhi-wanjiepian.json](./295240-xin-shendiao-xialu-zhi-wanjiepian.json) |
-| Xīn Suǒ Xiàngwǎng de Běijíxīng | 375426 | [375426-xin-suo-xiangwang-de-beijixing.json](./375426-xin-suo-xiangwang-de-beijixing.json) |
 | Xin Yi Tian Tu Long Ji | 314545 | [314545-xin-yi-tian-tu-long-ji.json](./314545-xin-yi-tian-tu-long-ji.json) |
 | Xin Yuejian Hen | 78919 | [78919-xin-yuejian-hen.json](./78919-xin-yuejian-hen.json) |
 | Xīn zhī Kǎn | 111379 | [111379-xin-zhi-kan.json](./111379-xin-zhi-kan.json) |
@@ -918,7 +910,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xmas Jam 2017 | 271230 | [271230-xmas-jam-2017.json](./271230-xmas-jam-2017.json) |
 | Xmas Lemmings | 213867 | [213867-xmas-lemmings.json](./213867-xmas-lemmings.json) |
 | Xmas Lemmings | 70466 | [70466-xmas-lemmings.json](./70466-xmas-lemmings.json) |
-| Xmas Problem | 376515 | [376515-xmas-problem.json](./376515-xmas-problem.json) |
 | Xmas Puzzle | 62036 | [62036-xmas-puzzle.json](./62036-xmas-puzzle.json) |
 | Xmas Santa Mad Sleigh Run | 232082 | [232082-xmas-santa-mad-sleigh-run.json](./232082-xmas-santa-mad-sleigh-run.json) |
 | Xmas Shooting: Scramble!! | 26594 | [26594-xmas-shooting-scramble.json](./26594-xmas-shooting-scramble.json) |
@@ -1065,7 +1056,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xtreme Sports | 262320 | [262320-xtreme-sports.json](./262320-xtreme-sports.json) |
 | Xtreme Sports | 49869 | [49869-xtreme-sports.json](./49869-xtreme-sports.json) |
 | Xtreme Sports Arcade: Summer Edition | 205808 | [205808-xtreme-sports-arcade-summer-edition.json](./205808-xtreme-sports-arcade-summer-edition.json) |
-| Xtreme Sports Bundle 2 in 1 | 378839 | [378839-xtreme-sports-bundle-2-in-1.json](./378839-xtreme-sports-bundle-2-in-1.json) |
 | Xtreme Tankz Madness II | 71831 | [71831-xtreme-tankz-madness-ii.json](./71831-xtreme-tankz-madness-ii.json) |
 | Xtreme Typing | 150660 | [150660-xtreme-typing.json](./150660-xtreme-typing.json) |
 | Xtreme Wheels | 175475 | [175475-xtreme-wheels.json](./175475-xtreme-wheels.json) |
