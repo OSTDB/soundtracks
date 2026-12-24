@@ -3621,6 +3621,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scrap Games | 219622 | [219622-scrap-games.json](./219622-scrap-games.json) |
 | Scrap Garden | 20340 | [20340-scrap-garden.json](./20340-scrap-garden.json) |
 | Scrap Garden: The Day Before | 31926 | [31926-scrap-garden-the-day-before.json](./31926-scrap-garden-the-day-before.json) |
+| Scrap Horizon | 437609 | [437609-scrap-horizon.json](./437609-scrap-horizon.json) |
 | Scrap Hunters | 433785 | [433785-scrap-hunters.json](./433785-scrap-hunters.json) |
 | Scrap Kings | 181898 | [181898-scrap-kings.json](./181898-scrap-kings.json) |
 | Scrap Magic | 273788 | [273788-scrap-magic.json](./273788-scrap-magic.json) |
@@ -4651,6 +4652,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Secret Number Simulator | 312433 | [312433-secret-number-simulator.json](./312433-secret-number-simulator.json) |
 | Secret Odyssey: Orb of Eternity | 291680 | [291680-secret-odyssey-orb-of-eternity.json](./291680-secret-odyssey-orb-of-eternity.json) |
 | Secret of a Dream | 370065 | [370065-secret-of-a-dream.json](./370065-secret-of-a-dream.json) |
+| Secret of Circadia | 437570 | [437570-secret-of-circadia.json](./437570-secret-of-circadia.json) |
 | Secret of Dungeon | 158515 | [158515-secret-of-dungeon.json](./158515-secret-of-dungeon.json) |
 | Secret of Evangelion | 61670 | [61670-secret-of-evangelion.json](./61670-secret-of-evangelion.json) |
 | Secret of Evermore | 1359 | [1359-secret-of-evermore.json](./1359-secret-of-evermore.json) |
@@ -5810,6 +5812,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Senya and Oscar 2 | 281276 | [281276-senya-and-oscar-2.json](./281276-senya-and-oscar-2.json) |
 | Senzu: A Fantasy Farming Space Odyssey | 293499 | [293499-senzu-a-fantasy-farming-space-odyssey.json](./293499-senzu-a-fantasy-farming-space-odyssey.json) |
 | Seoirye | 257680 | [257680-seoirye.json](./257680-seoirye.json) |
+| Seolhwa Dungeon | 437599 | [437599-seolhwa-dungeon.json](./437599-seolhwa-dungeon.json) |
 | Seonbi: Scholar of Joseon | 247949 | [247949-seonbi-scholar-of-joseon.json](./247949-seonbi-scholar-of-joseon.json) |
 | Seoul 2033 | 215092 | [215092-seoul-2033.json](./215092-seoul-2033.json) |
 | Seoul 2033: Shelter | 316038 | [316038-seoul-2033-shelter.json](./316038-seoul-2033-shelter.json) |
@@ -14045,6 +14048,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slimekoban | 179306 | [179306-slimekoban.json](./179306-slimekoban.json) |
 | SlimeLabs | 152083 | [152083-slimelabs.json](./152083-slimelabs.json) |
 | Slimelon | 300786 | [300786-slimelon.json](./300786-slimelon.json) |
+| SlimeMan | 437611 | [437611-slimeman.json](./437611-slimeman.json) |
 | Slimenator | 331577 | [331577-slimenator.json](./331577-slimenator.json) |
 | Slimepocalypse | 340362 | [340362-slimepocalypse.json](./340362-slimepocalypse.json) |
 | Slimer | 184489 | [184489-slimer.json](./184489-slimer.json) |
@@ -14255,6 +14259,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sloth Story | 178891 | [178891-sloth-story.json](./178891-sloth-story.json) |
 | Sloth Tales | 149813 | [149813-sloth-tales.json](./149813-sloth-tales.json) |
 | Slothtopia | 251908 | [251908-slothtopia.json](./251908-slothtopia.json) |
+| Slotline: Slot Car Incremental | 437584 | [437584-slotline-slot-car-incremental.json](./437584-slotline-slot-car-incremental.json) |
 | Slotpark | 360765 | [360765-slotpark.json](./360765-slotpark.json) |
 | Slotracers VR | 144007 | [144007-slotracers-vr.json](./144007-slotracers-vr.json) |
 | Slots | 287558 | [287558-slots.json](./287558-slots.json) |
@@ -16745,6 +16750,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sold Out | 253337 | [253337-sold-out.json](./253337-sold-out.json) |
 | Sold Out | 62861 | [62861-sold-out.json](./62861-sold-out.json) |
 | Sold Soul | 261437 | [261437-sold-soul.json](./261437-sold-soul.json) |
+| Soldagen | 437575 | [437575-soldagen.json](./437575-soldagen.json) |
 | Soldam | 78225 | [78225-soldam.json](./78225-soldam.json) |
 | Soldam: Drop, Connect, Erase | 36816 | [36816-soldam-drop-connect-erase.json](./36816-soldam-drop-connect-erase.json) |
 | Soldat 2 | 129499 | [129499-soldat-2.json](./129499-soldat-2.json) |
@@ -35651,6 +35657,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swarmed: Nuts & Bolts | 219559 | [219559-swarmed-nuts-and-bolts.json](./219559-swarmed-nuts-and-bolts.json) |
 | Swarmhunters | 276607 | [276607-swarmhunters.json](./276607-swarmhunters.json) |
 | Swarming Planet | 146099 | [146099-swarming-planet.json](./146099-swarming-planet.json) |
+| Swarmkeeper | 437608 | [437608-swarmkeeper.json](./437608-swarmkeeper.json) |
 | Swarmsign | 304904 | [304904-swarmsign.json](./304904-swarmsign.json) |
 | SwarmsurgE | 258411 | [258411-swarmsurge.json](./258411-swarmsurge.json) |
 | Swarmtide | 433330 | [433330-swarmtide.json](./433330-swarmtide.json) |
