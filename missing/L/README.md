@@ -712,6 +712,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lamplight | 427312 | [427312-lamplight.json](./427312-lamplight.json) |
 | Lamplight City mobile | 175316 | [175316-lamplight-city-mobile.json](./175316-lamplight-city-mobile.json) |
 | Lamplight Station | 76682 | [76682-lamplight-station.json](./76682-lamplight-station.json) |
+| Lamplight Yard | 437588 | [437588-lamplight-yard.json](./437588-lamplight-yard.json) |
 | Lamplighter | 150417 | [150417-lamplighter.json](./150417-lamplighter.json) |
 | LampMan | 317421 | [317421-lampman.json](./317421-lampman.json) |
 | Lamprey | 277380 | [277380-lamprey.json](./277380-lamprey.json) |
@@ -4871,6 +4872,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Light House | 57746 | [57746-light-house.json](./57746-light-house.json) |
 | Light House Puzzle | 110969 | [110969-light-house-puzzle.json](./110969-light-house-puzzle.json) |
 | Light Hunters: Battalion of Darkness | 126515 | [126515-light-hunters-battalion-of-darkness.json](./126515-light-hunters-battalion-of-darkness.json) |
+| Light Hunters: Journey | 437601 | [437601-light-hunters-journey.json](./437601-light-hunters-journey.json) |
 | Light Ignite | 165240 | [165240-light-ignite.json](./165240-light-ignite.json) |
 | Light In Blood | 277003 | [277003-light-in-blood.json](./277003-light-in-blood.json) |
 | Light in the Dark | 21684 | [21684-light-in-the-dark.json](./21684-light-in-the-dark.json) |
@@ -6192,6 +6194,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Master: Niji Iro no Maseki | 42372 | [42372-little-master-niji-iro-no-maseki.json](./42372-little-master-niji-iro-no-maseki.json) |
 | Little Master: Niji-iro no Maseki | 77085 | [77085-little-master-niji-iro-no-maseki.json](./77085-little-master-niji-iro-no-maseki.json) |
 | Little Master: Raikuban no Densetsu | 176002 | [176002-little-master-raikuban-no-densetsu.json](./176002-little-master-raikuban-no-densetsu.json) |
+| Little Meadow | 437564 | [437564-little-meadow.json](./437564-little-meadow.json) |
 | Little Medusa | 106984 | [106984-little-medusa.json](./106984-little-medusa.json) |
 | Little Memories | 109741 | [109741-little-memories.json](./109741-little-memories.json) |
 | Little Memory | 93025 | [93025-little-memory.json](./93025-little-memory.json) |
