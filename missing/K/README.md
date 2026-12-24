@@ -1790,6 +1790,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kemono Mahjong | 96534 | [96534-kemono-mahjong.json](./96534-kemono-mahjong.json) |
 | Kemono Naki Yoru no Ori nite | 370555 | [370555-kemono-naki-yoru-no-ori-nite.json](./370555-kemono-naki-yoru-no-ori-nite.json) |
 | Kemono Patrol | 334850 | [334850-kemono-patrol.json](./334850-kemono-patrol.json) |
+| Kemono School Days | 437596 | [437596-kemono-school-days.json](./437596-kemono-school-days.json) |
 | Kemonomichi 2 | 86476 | [86476-kemonomichi-2.json](./86476-kemonomichi-2.json) |
 | Kemonomichi Girlish Square | 299178 | [299178-kemonomichi-girlish-square.json](./299178-kemonomichi-girlish-square.json) |
 | Kemonomichi-White Moment- | 100111 | [100111-kemonomichi-white-moment.json](./100111-kemonomichi-white-moment.json) |
@@ -4815,6 +4816,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Knighventure | 352318 | [352318-knighventure.json](./352318-knighventure.json) |
 | Knit-Wit | 254207 | [254207-knit-wit.json](./254207-knit-wit.json) |
 | Knither Special | 41730 | [41730-knither-special.json](./41730-knither-special.json) |
+| Knitstead | 437571 | [437571-knitstead.json](./437571-knitstead.json) |
 | Knitted and Inflatable | 155666 | [155666-knitted-and-inflatable.json](./155666-knitted-and-inflatable.json) |
 | Knittens | 210763 | [210763-knittens.json](./210763-knittens.json) |
 | Knives Out | 77776 | [77776-knives-out.json](./77776-knives-out.json) |
