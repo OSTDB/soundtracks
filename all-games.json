@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T01:06:03.631Z",
-  "total_soundtracks": 4403,
+  "generated_at": "2026-12-24T01:16:00.363Z",
+  "total_soundtracks": 4405,
   "games": [
     {
       "igdb_id": 292844,
@@ -36603,6 +36603,20 @@
       ]
     },
     {
+      "igdb_id": 385776,
+      "game_name": "Quantum Curse",
+      "game_url": "https://ostdb.net/games/quantum-curse",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27378c39beebe23817a36f9aa30",
+      "albums": [
+        {
+          "album_name": "Quantum Curse Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/51sipP4mftQXQSCvJCciOw",
+          "apple_music_url": "https://music.apple.com/us/album/quantum-curse-original-soundtrack/6777728681",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 102119,
       "game_name": "Quarantine Circular",
       "game_url": "https://ostdb.net/games/quarantine-circular",
@@ -49892,6 +49906,20 @@
           "album_name": "The Precinct (Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0WtrTNBnJiyVfjEkXqRVqd",
           "apple_music_url": "https://music.apple.com/us/album/the-precinct-game-soundtrack-ep/1809442053",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 385452,
+      "game_name": "The Princess Factory",
+      "game_url": "https://ostdb.net/games/the-princess-factory",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ebb8e82c5d9bfb4f6689c81b",
+      "albums": [
+        {
+          "album_name": "The Princess Factory (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0IbSaNE6WR93i0N81ZS0Zw",
+          "apple_music_url": "https://music.apple.com/us/album/the-princess-factory-original-soundtrack-ep/1885646073",
           "album_link_url": ""
         }
       ]
