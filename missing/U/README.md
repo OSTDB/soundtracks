@@ -1062,7 +1062,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ultranium3D | 99824 | [99824-ultranium3d.json](./99824-ultranium3d.json) |
 | UltraNothing | 277832 | [277832-ultranothing.json](./277832-ultranothing.json) |
 | Ultranova | 248025 | [248025-ultranova.json](./248025-ultranova.json) |
-| Ultrapool | 380523 | [380523-ultrapool.json](./380523-ultrapool.json) |
 | Ultrarush | 201661 | [201661-ultrarush.json](./201661-ultrarush.json) |
 | Ultras - Beer & Brawls | 109995 | [109995-ultras-beer-and-brawls.json](./109995-ultras-beer-and-brawls.json) |
 | Ultrasclash V | 211002 | [211002-ultrasclash-v.json](./211002-ultrasclash-v.json) |
