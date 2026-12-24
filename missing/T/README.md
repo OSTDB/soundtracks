@@ -29100,7 +29100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trailmakers: Decals - Expression Pack | 308437 | [308437-trailmakers-decals-expression-pack.json](./308437-trailmakers-decals-expression-pack.json) |
 | Trailmakers: Deluxe Edition | 187896 | [187896-trailmakers-deluxe-edition.json](./187896-trailmakers-deluxe-edition.json) |
 | Trailmakers: Deluxe Edition | 314151 | [314151-trailmakers-deluxe-edition.json](./314151-trailmakers-deluxe-edition.json) |
-| Trailmakers: Frozen Tracks | 378217 | [378217-trailmakers-frozen-tracks.json](./378217-trailmakers-frozen-tracks.json) |
 | Trailmakers: High Seas Expansion | 193221 | [193221-trailmakers-high-seas-expansion.json](./193221-trailmakers-high-seas-expansion.json) |
 | Trailmakers: Motorhead Pack | 317323 | [317323-trailmakers-motorhead-pack.json](./317323-trailmakers-motorhead-pack.json) |
 | Trailmakers: Rescue Bundle | 301763 | [301763-trailmakers-rescue-bundle.json](./301763-trailmakers-rescue-bundle.json) |
