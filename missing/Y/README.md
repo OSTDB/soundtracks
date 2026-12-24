@@ -896,7 +896,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yoko | 277754 | [277754-yoko.json](./277754-yoko.json) |
 | Yoko | 435822 | [435822-yoko.json](./435822-yoko.json) |
 | Yoko & Yuki: Dr. Rat's Revenge | 147271 | [147271-yoko-and-yuki-dr-rats-revenge.json](./147271-yoko-and-yuki-dr-rats-revenge.json) |
-| Yoko no Hanashi | 386997 | [386997-yoko-no-hanashi.json](./386997-yoko-no-hanashi.json) |
 | Yoko Redux | 185449 | [185449-yoko-redux.json](./185449-yoko-redux.json) |
 | Yoko Redux: Dreams of a Blue Planet | 191240 | [191240-yoko-redux-dreams-of-a-blue-planet.json](./191240-yoko-redux-dreams-of-a-blue-planet.json) |
 | Yokoi-san Warp | 183022 | [183022-yokoi-san-warp.json](./183022-yokoi-san-warp.json) |
