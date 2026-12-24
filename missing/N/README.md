@@ -2681,6 +2681,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeoNomicon | 37005 | [37005-neonomicon.json](./37005-neonomicon.json) |
 | Neonova | 313646 | [313646-neonova.json](./313646-neonova.json) |
 | Neonova Puzzle: Blue | 436052 | [436052-neonova-puzzle-blue.json](./436052-neonova-puzzle-blue.json) |
+| Neonovista | 437586 | [437586-neonovista.json](./437586-neonovista.json) |
 | NeonPlat | 61930 | [61930-neonplat.json](./61930-neonplat.json) |
 | NeonPlat Adventures | 61929 | [61929-neonplat-adventures.json](./61929-neonplat-adventures.json) |
 | NeonPlat Extreme | 61951 | [61951-neonplat-extreme.json](./61951-neonplat-extreme.json) |
@@ -7379,6 +7380,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Now Open! Horror House | 293485 | [293485-now-open-horror-house.json](./293485-now-open-horror-house.json) |
 | Now Sing 2016 | 42903 | [42903-now-sing-2016.json](./42903-now-sing-2016.json) |
 | Now Streaming | 122351 | [122351-now-streaming.json](./122351-now-streaming.json) |
+| Now Sweeping | 437612 | [437612-now-sweeping.json](./437612-now-sweeping.json) |
 | Now Testing: 407 | 148885 | [148885-now-testing-407.json](./148885-now-testing-407.json) |
 | Now That's Sport! | 184179 | [184179-now-thats-sport.json](./184179-now-thats-sport.json) |
 | Now That's What I Call Games | 131874 | [131874-now-thats-what-i-call-games.json](./131874-now-thats-what-i-call-games.json) |
