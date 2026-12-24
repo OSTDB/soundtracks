@@ -3593,7 +3593,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Inertia | 193455 | [193455-inertia.json](./193455-inertia.json) |
 | Inertia | 261311 | [261311-inertia.json](./261311-inertia.json) |
 | Inertia | 295969 | [295969-inertia.json](./295969-inertia.json) |
-| Inertia | 377561 | [377561-inertia.json](./377561-inertia.json) |
 | Inertia | 411978 | [411978-inertia.json](./411978-inertia.json) |
 | Inertia | 54694 | [54694-inertia.json](./54694-inertia.json) |
 | Inertia 2 | 276128 | [276128-inertia-2.json](./276128-inertia-2.json) |
