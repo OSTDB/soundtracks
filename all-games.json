@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T03:16:01.181Z",
-  "total_soundtracks": 4418,
+  "generated_at": "2026-12-24T03:25:57.101Z",
+  "total_soundtracks": 4419,
   "games": [
     {
       "igdb_id": 292844,
@@ -30510,6 +30510,20 @@
           "album_name": "Monster Train 2: Destiny of the Railforged (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7zNpKk0Q6z0v5QzPEkF5v5",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 382763,
+      "game_name": "Monstro Maestro",
+      "game_url": "https://ostdb.net/games/monstro-maestro",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d686c1c735d9b88d9e20f8a3",
+      "albums": [
+        {
+          "album_name": "Monstro Maestro Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4n6wNZWutFfaa51wgeHNTq",
+          "apple_music_url": "https://music.apple.com/us/album/monstro-maestro-original-soundtrack/1836829372",
           "album_link_url": ""
         }
       ]
