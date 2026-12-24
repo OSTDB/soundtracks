@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T00:15:59.946Z",
-  "total_soundtracks": 4392,
+  "generated_at": "2026-12-24T00:25:55.518Z",
+  "total_soundtracks": 4393,
   "games": [
     {
       "igdb_id": 292844,
@@ -50114,6 +50114,20 @@
           "album_name": "The Sims: Vacation (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1B464scEXJFyzjSbVYufgL",
           "apple_music_url": "https://music.apple.com/us/album/the-sims-vacation-original-soundtrack/1516371953",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 386539,
+      "game_name": "The Skin Stapler",
+      "game_url": "https://ostdb.net/games/the-skin-stapler",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735e7b4778017145eb84d844fe",
+      "albums": [
+        {
+          "album_name": "The Skin Stapler Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0rdqdBrJGfT4G9B0PeB5AE",
+          "apple_music_url": "https://music.apple.com/us/album/the-skin-stapler-original-soundtrack/6797558405",
           "album_link_url": ""
         }
       ]
