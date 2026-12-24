@@ -13072,7 +13072,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Lie Pack 2 | 256069 | [256069-dont-lie-pack-2.json](./256069-dont-lie-pack-2.json) |
 | Don't Look | 156708 | [156708-dont-look.json](./156708-dont-look.json) |
 | Don't Look | 177547 | [177547-dont-look.json](./177547-dont-look.json) |
-| Don't Look at Grandma | 375820 | [375820-dont-look-at-grandma.json](./375820-dont-look-at-grandma.json) |
 | Don't Look at Him | 291891 | [291891-dont-look-at-him.json](./291891-dont-look-at-him.json) |
 | Don't Look At Me | 184952 | [184952-dont-look-at-me.json](./184952-dont-look-at-me.json) |
 | Don't Look Away | 221188 | [221188-dont-look-away.json](./221188-dont-look-away.json) |
