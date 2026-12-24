@@ -6810,7 +6810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beneath the Mountain | 173299 | [173299-beneath-the-mountain.json](./173299-beneath-the-mountain.json) |
 | Beneath the Nexus | 152610 | [152610-beneath-the-nexus.json](./152610-beneath-the-nexus.json) |
 | Beneath the Pyramids | 280883 | [280883-beneath-the-pyramids.json](./280883-beneath-the-pyramids.json) |
-| Beneath the Quiet: Where It Ends | 381488 | [381488-beneath-the-quiet-where-it-ends.json](./381488-beneath-the-quiet-where-it-ends.json) |
 | Beneath The Rooftop Sky | 337696 | [337696-beneath-the-rooftop-sky.json](./337696-beneath-the-rooftop-sky.json) |
 | Beneath the shadows | 178377 | [178377-beneath-the-shadows.json](./178377-beneath-the-shadows.json) |
 | Beneath The Six | 360474 | [360474-beneath-the-six.json](./360474-beneath-the-six.json) |
