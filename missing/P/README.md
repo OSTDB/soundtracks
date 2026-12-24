@@ -1847,7 +1847,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paper.io 2 | 108159 | [108159-paper-io-2.json](./108159-paper-io-2.json) |
 | Paper.io 3D | 257127 | [257127-paper-io-3d.json](./257127-paper-io-3d.json) |
 | Paper.io 4 | 257133 | [257133-paper-io-4.json](./257133-paper-io-4.json) |
-| Paper.Void | 375068 | [375068-paper-void.json](./375068-paper-void.json) |
 | Paperama | 83225 | [83225-paperama.json](./83225-paperama.json) |
 | Paperback Adventures | 220621 | [220621-paperback-adventures.json](./220621-paperback-adventures.json) |
 | Paperback Vol. 2 | 207271 | [207271-paperback-vol-2.json](./207271-paperback-vol-2.json) |
