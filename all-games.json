@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T07:06:02.623Z",
-  "total_soundtracks": 4456,
+  "generated_at": "2026-12-24T07:16:07.623Z",
+  "total_soundtracks": 4459,
   "games": [
     {
       "igdb_id": 292844,
@@ -6451,6 +6451,20 @@
       ]
     },
     {
+      "igdb_id": 378479,
+      "game_name": "Bloons Blitz",
+      "game_url": "https://ostdb.net/games/bloons-blitz",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b8fed2cef9e9e5e3518355ab",
+      "albums": [
+        {
+          "album_name": "Bloons Blitz (Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3SLihqKseGxoU4k1Wvy8jQ",
+          "apple_music_url": "https://music.apple.com/us/album/bloons-blitz-video-game-soundtrack/6807502998",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 103380,
       "game_name": "Bloons TD 6",
       "game_url": "https://ostdb.net/games/bloons-td-6",
@@ -7930,6 +7944,20 @@
           "album_name": "Card City Nights Forever (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5PL2vq6zdJAulNyURgMzKY",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 378441,
+      "game_name": "Cardaire: Eternal Aces",
+      "game_url": "https://ostdb.net/games/cardaire-eternal-aces",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c0c38060fdecc0d60d502725",
+      "albums": [
+        {
+          "album_name": "Cardaire: Eternal Aces (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6jbVUqwX2IW3FyHH7uk7Tn",
+          "apple_music_url": "https://music.apple.com/us/album/cardaire-eternal-aces-original-videogame-soundtrack/6810173897",
           "album_link_url": ""
         }
       ]
@@ -43850,6 +43878,20 @@
           "album_name": "Space Hulk: Tactics (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7Cehl4TrXO7JZJO66Ytz7F",
           "apple_music_url": "https://music.apple.com/us/album/space-hulk-tactics-original-soundtrack/1745069386",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 378508,
+      "game_name": "Space is Key 2",
+      "game_url": "https://ostdb.net/games/space-is-key-2",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738f4b2c028fd93b0a289a9666",
+      "albums": [
+        {
+          "album_name": "Space Is Key 2 (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3SLPeV2yPjPyrSvenLQ2tW",
+          "apple_music_url": "https://music.apple.com/us/album/space-is-key-2-official-game-soundtrack-ep/1657821817",
           "album_link_url": ""
         }
       ]
