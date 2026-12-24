@@ -14722,7 +14722,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slobbish Dragon Princess Love + Plus | 153460 | [153460-slobbish-dragon-princess-love-plus.json](./153460-slobbish-dragon-princess-love-plus.json) |
 | Slonderman | 288119 | [288119-slonderman.json](./288119-slonderman.json) |
 | Sloomy | 251658 | [251658-sloomy.json](./251658-sloomy.json) |
-| Sloop | 384032 | [384032-sloop.json](./384032-sloop.json) |
 | Slop Fest | 382696 | [382696-slop-fest.json](./382696-slop-fest.json) |
 | Slope | 101945 | [101945-slope.json](./101945-slope.json) |
 | Slope | 264867 | [264867-slope.json](./264867-slope.json) |
