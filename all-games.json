@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T08:46:00.378Z",
-  "total_soundtracks": 4476,
+  "generated_at": "2026-12-24T08:55:56.813Z",
+  "total_soundtracks": 4477,
   "games": [
     {
       "igdb_id": 292844,
@@ -50214,6 +50214,20 @@
           "album_name": "The Long Return (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5mgueXtRu8PGOrEeQTD5Eh",
           "apple_music_url": "https://music.apple.com/us/album/the-long-return-original-game-soundtrack/1634050612",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 377087,
+      "game_name": "The Loopler",
+      "game_url": "https://ostdb.net/games/the-loopler",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730fe3dadc555e101e5794d26c",
+      "albums": [
+        {
+          "album_name": "The Loopler (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/75BVPcFecjyTdu8ngcFO4f",
+          "apple_music_url": "https://music.apple.com/us/album/the-loopler-original-game-soundtrack/6812253126",
           "album_link_url": ""
         }
       ]
