@@ -7447,6 +7447,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Long Nardy | 264362 | [264362-long-nardy.json](./264362-long-nardy.json) |
 | Long Nights | 177732 | [177732-long-nights.json](./177732-long-nights.json) |
 | Long Nose Dog | 239425 | [239425-long-nose-dog.json](./239425-long-nose-dog.json) |
+| Long Popgoes Maker | 438305 | [438305-long-popgoes-maker.json](./438305-long-popgoes-maker.json) |
 | Long Puppy | 340855 | [340855-long-puppy.json](./340855-long-puppy.json) |
 | Long Road | 108233 | [108233-long-road.json](./108233-long-road.json) |
 | Long Road | 148914 | [148914-long-road.json](./148914-long-road.json) |
