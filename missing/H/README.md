@@ -12939,6 +12939,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hyperide | 131423 | [131423-hyperide.json](./131423-hyperide.json) |
 | Hyperide VR | 75024 | [75024-hyperide-vr.json](./75024-hyperide-vr.json) |
 | Hyperide: Vector Raid | 112815 | [112815-hyperide-vector-raid.json](./112815-hyperide-vector-raid.json) |
+| Hyperinflation | 437582 | [437582-hyperinflation.json](./437582-hyperinflation.json) |
 | Hyperion | 382134 | [382134-hyperion.json](./382134-hyperion.json) |
 | Hyperion | 92718 | [92718-hyperion.json](./92718-hyperion.json) |
 | Hyperjustice | 189815 | [189815-hyperjustice.json](./189815-hyperjustice.json) |
