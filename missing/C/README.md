@@ -8228,6 +8228,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Defence | 112774 | [112774-christmas-defence.json](./112774-christmas-defence.json) |
 | Christmas Delivery | 82512 | [82512-christmas-delivery.json](./82512-christmas-delivery.json) |
 | Christmas Dentist | 107086 | [107086-christmas-dentist.json](./107086-christmas-dentist.json) |
+| Christmas Dogs | 438330 | [438330-christmas-dogs.json](./438330-christmas-dogs.json) |
 | Christmas Drift: Delivery Simulator | 325716 | [325716-christmas-drift-delivery-simulator.json](./325716-christmas-drift-delivery-simulator.json) |
 | Christmas Dropini | 352341 | [352341-christmas-dropini.json](./352341-christmas-dropini.json) |
 | Christmas Drops | 106727 | [106727-christmas-drops.json](./106727-christmas-drops.json) |
@@ -10618,6 +10619,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clinton vs. Trump: Head Soccer Challenge | 261526 | [261526-clinton-vs-trump-head-soccer-challenge.json](./261526-clinton-vs-trump-head-soccer-challenge.json) |
 | Clione's Bomb-Bomb Sweeper | 369050 | [369050-cliones-bomb-bomb-sweeper.json](./369050-cliones-bomb-bomb-sweeper.json) |
 | Clioneko | 150188 | [150188-clioneko.json](./150188-clioneko.json) |
+| Clip Cricket | 438325 | [438325-clip-cricket.json](./438325-clip-cricket.json) |
 | Clip Grip Power | 110014 | [110014-clip-grip-power.json](./110014-clip-grip-power.json) |
 | Clipped | 132588 | [132588-clipped.json](./132588-clipped.json) |
 | Clippy Commando | 364757 | [364757-clippy-commando.json](./364757-clippy-commando.json) |
@@ -10718,6 +10720,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clockwork Tales: Of Glass and Ink | 17141 | [17141-clockwork-tales-of-glass-and-ink.json](./17141-clockwork-tales-of-glass-and-ink.json) |
 | Clockworld: Aroll's Legacy | 195358 | [195358-clockworld-arolls-legacy.json](./195358-clockworld-arolls-legacy.json) |
 | Clodhoppers | 117586 | [117586-clodhoppers.json](./117586-clodhoppers.json) |
+| Clogfather | 438279 | [438279-clogfather.json](./438279-clogfather.json) |
 | Clogged Up | 79033 | [79033-clogged-up.json](./79033-clogged-up.json) |
 | Cloisterfuck | 271296 | [271296-cloisterfuck.json](./271296-cloisterfuck.json) |
 | Clomper | 249826 | [249826-clomper.json](./249826-clomper.json) |
@@ -11856,6 +11859,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cold House | 190092 | [190092-cold-house.json](./190092-cold-house.json) |
 | Cold Ice Remastered | 229223 | [229223-cold-ice-remastered.json](./229223-cold-ice-remastered.json) |
 | Cold in the Dark | 180062 | [180062-cold-in-the-dark.json](./180062-cold-in-the-dark.json) |
+| Cold Intercept | 438293 | [438293-cold-intercept.json](./438293-cold-intercept.json) |
 | Cold Iron | 60199 | [60199-cold-iron.json](./60199-cold-iron.json) |
 | Cold Iron: Quick Draw Western Duels | 30768 | [30768-cold-iron-quick-draw-western-duels.json](./30768-cold-iron-quick-draw-western-duels.json) |
 | Cold Land | 201371 | [201371-cold-land.json](./201371-cold-land.json) |
@@ -17950,6 +17954,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crop Circles | 234688 | [234688-crop-circles.json](./234688-crop-circles.json) |
 | Crop Circles 2 | 234691 | [234691-crop-circles-2.json](./234691-crop-circles-2.json) |
 | Crop Circles: Escape from Planet 3 | 73705 | [73705-crop-circles-escape-from-planet-3.json](./73705-crop-circles-escape-from-planet-3.json) |
+| Crop Cousins: Giant Harvest | 438294 | [438294-crop-cousins-giant-harvest.json](./438294-crop-cousins-giant-harvest.json) |
 | Crop Crusade | 303436 | [303436-crop-crusade.json](./303436-crop-crusade.json) |
 | Crop Crusaders | 332987 | [332987-crop-crusaders.json](./332987-crop-crusaders.json) |
 | Crop Dusta | 125757 | [125757-crop-dusta.json](./125757-crop-dusta.json) |
@@ -18343,6 +18348,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crown of Arthain | 129812 | [129812-crown-of-arthain.json](./129812-crown-of-arthain.json) |
 | Crown of Ashes and Flames | 319113 | [319113-crown-of-ashes-and-flames.json](./319113-crown-of-ashes-and-flames.json) |
 | Crown of Chaos | 335382 | [335382-crown-of-chaos.json](./335382-crown-of-chaos.json) |
+| Crown of Dice | 438299 | [438299-crown-of-dice.json](./438299-crown-of-dice.json) |
 | Crown of Empire | 224068 | [224068-crown-of-empire.json](./224068-crown-of-empire.json) |
 | Crown of Exile | 328346 | [328346-crown-of-exile.json](./328346-crown-of-exile.json) |
 | Crown of Glory: Europe in the Age of Napoleon | 63996 | [63996-crown-of-glory-europe-in-the-age-of-napoleon.json](./63996-crown-of-glory-europe-in-the-age-of-napoleon.json) |
@@ -20550,6 +20556,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cyber Engine | 206305 | [206305-cyber-engine.json](./206305-cyber-engine.json) |
 | Cyber Escape | 93793 | [93793-cyber-escape.json](./93793-cyber-escape.json) |
 | Cyber Evolution | 359865 | [359865-cyber-evolution.json](./359865-cyber-evolution.json) |
+| Cyber Exodus | 438290 | [438290-cyber-exodus.json](./438290-cyber-exodus.json) |
 | Cyber Factories | 156006 | [156006-cyber-factories.json](./156006-cyber-factories.json) |
 | Cyber Farmer | 346875 | [346875-cyber-farmer.json](./346875-cyber-farmer.json) |
 | Cyber Fight | 194916 | [194916-cyber-fight.json](./194916-cyber-fight.json) |
@@ -20785,6 +20792,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cyberflow | 61679 | [61679-cyberflow.json](./61679-cyberflow.json) |
 | Cyberforge: First Light | 151340 | [151340-cyberforge-first-light.json](./151340-cyberforge-first-light.json) |
 | Cyberfrags '69 | 185885 | [185885-cyberfrags-69.json](./185885-cyberfrags-69.json) |
+| Cyberframe Eden | 438329 | [438329-cyberframe-eden.json](./438329-cyberframe-eden.json) |
 | CyberFuck 2069 | 216401 | [216401-cyberfuck-2069.json](./216401-cyberfuck-2069.json) |
 | Cybergeist | 156537 | [156537-cybergeist.json](./156537-cybergeist.json) |
 | Cybergenic Ranger: Secret of the 7th Planet | 74000 | [74000-cybergenic-ranger-secret-of-the-7th-planet.json](./74000-cybergenic-ranger-secret-of-the-7th-planet.json) |
