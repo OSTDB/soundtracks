@@ -1057,6 +1057,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cambrian QTS: Kaseki ni Natte mo | 269394 | [269394-cambrian-qts-kaseki-ni-natte-mo.json](./269394-cambrian-qts-kaseki-ni-natte-mo.json) |
 | Camega | 202808 | [202808-camega.json](./202808-camega.json) |
 | Camel | 169914 | [169914-camel.json](./169914-camel.json) |
+| Camel Mazayen | 438083 | [438083-camel-mazayen.json](./438083-camel-mazayen.json) |
 | Camel Up | 197715 | [197715-camel-up.json](./197715-camel-up.json) |
 | Camelbirds | 318978 | [318978-camelbirds.json](./318978-camelbirds.json) |
 | Camelia | 125144 | [125144-camelia.json](./125144-camelia.json) |
@@ -3275,6 +3276,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Carved Brink | 356881 | [356881-carved-brink.json](./356881-carved-brink.json) |
 | Carved In Stone | 321351 | [321351-carved-in-stone.json](./321351-carved-in-stone.json) |
 | Carved Out | 251724 | [251724-carved-out.json](./251724-carved-out.json) |
+| CarveLight | 438075 | [438075-carvelight.json](./438075-carvelight.json) |
 | Carving Fate to Valhalla | 132485 | [132485-carving-fate-to-valhalla.json](./132485-carving-fate-to-valhalla.json) |
 | Carvival | 271650 | [271650-carvival.json](./271650-carvival.json) |
 | CarVup | 11993 | [11993-carvup.json](./11993-carvup.json) |
@@ -4669,6 +4671,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catoise | 190250 | [190250-catoise.json](./190250-catoise.json) |
 | Catolonizer | 363325 | [363325-catolonizer.json](./363325-catolonizer.json) |
 | Catomic | 27432 | [27432-catomic.json](./27432-catomic.json) |
+| Catomino | 438091 | [438091-catomino.json](./438091-catomino.json) |
 | Catonium: Out of Chaos | 302856 | [302856-catonium-out-of-chaos.json](./302856-catonium-out-of-chaos.json) |
 | Catopia: Rush | 152070 | [152070-catopia-rush.json](./152070-catopia-rush.json) |
 | Catopy | 336652 | [336652-catopy.json](./336652-catopy.json) |
@@ -6947,6 +6950,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chess Quarto | 274287 | [274287-chess-quarto.json](./274287-chess-quarto.json) |
 | Chess Quest: From Pawn to Master | 356962 | [356962-chess-quest-from-pawn-to-master.json](./356962-chess-quest-from-pawn-to-master.json) |
 | Chess Remix | 259293 | [259293-chess-remix.json](./259293-chess-remix.json) |
+| Chess Rituel Élégance | 438071 | [438071-chess-rituel-elegance.json](./438071-chess-rituel-elegance.json) |
 | Chess Royal | 142699 | [142699-chess-royal.json](./142699-chess-royal.json) |
 | Chess Royale | 226010 | [226010-chess-royale.json](./226010-chess-royale.json) |
 | Chess Royale | 330918 | [330918-chess-royale.json](./330918-chess-royale.json) |
@@ -10577,6 +10581,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Climb The Backrooms | 354740 | [354740-climb-the-backrooms.json](./354740-climb-the-backrooms.json) |
 | Climb the Tower | 157208 | [157208-climb-the-tower.json](./157208-climb-the-tower.json) |
 | Climb the Tower | 268185 | [268185-climb-the-tower.json](./268185-climb-the-tower.json) |
+| Climb to the King | 438076 | [438076-climb-to-the-king.json](./438076-climb-to-the-king.json) |
 | Climb to the Top of the Castle | 65117 | [65117-climb-to-the-top-of-the-castle.json](./65117-climb-to-the-top-of-the-castle.json) |
 | Climb Up the Down | 158498 | [158498-climb-up-the-down.json](./158498-climb-up-the-down.json) |
 | Climb Up To The Sky | 303417 | [303417-climb-up-to-the-sky.json](./303417-climb-up-to-the-sky.json) |
@@ -11158,6 +11163,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ClusterPuck 99 | 24626 | [24626-clusterpuck-99.json](./24626-clusterpuck-99.json) |
 | Clustertruck: Collector's Edition | 52799 | [52799-clustertruck-collectors-edition.json](./52799-clustertruck-collectors-edition.json) |
 | Clutch | 16049 | [16049-clutch.json](./16049-clutch.json) |
+| Clutch Blocks | 437947 | [437947-clutch-blocks.json](./437947-clutch-blocks.json) |
 | Clutch Hitter | 369246 | [369246-clutch-hitter.json](./369246-clutch-hitter.json) |
 | Clutch Hitter | 369247 | [369247-clutch-hitter.json](./369247-clutch-hitter.json) |
 | Clutch Hitter | 39902 | [39902-clutch-hitter.json](./39902-clutch-hitter.json) |
@@ -18345,6 +18351,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crown Gambit | 258015 | [258015-crown-gambit.json](./258015-crown-gambit.json) |
 | Crown Jewelz | 297103 | [297103-crown-jewelz.json](./297103-crown-jewelz.json) |
 | Crown Land | 159844 | [159844-crown-land.json](./159844-crown-land.json) |
+| Crown Me Again | 438080 | [438080-crown-me-again.json](./438080-crown-me-again.json) |
 | Crown of Arthain | 129812 | [129812-crown-of-arthain.json](./129812-crown-of-arthain.json) |
 | Crown of Ashes and Flames | 319113 | [319113-crown-of-ashes-and-flames.json](./319113-crown-of-ashes-and-flames.json) |
 | Crown of Chaos | 335382 | [335382-crown-of-chaos.json](./335382-crown-of-chaos.json) |
