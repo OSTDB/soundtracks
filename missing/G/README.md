@@ -5102,7 +5102,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glitch Hero | 323247 | [323247-glitch-hero.json](./323247-glitch-hero.json) |
 | Glitch Hunt | 211033 | [211033-glitch-hunt.json](./211033-glitch-hunt.json) |
 | Glitch in the System | 236809 | [236809-glitch-in-the-system.json](./236809-glitch-in-the-system.json) |
-| Glitch Karts | 377783 | [377783-glitch-karts.json](./377783-glitch-karts.json) |
 | Glitch Maze.exe | 293074 | [293074-glitch-maze-exe.json](./293074-glitch-maze-exe.json) |
 | Glitch Moba | 263798 | [263798-glitch-moba.json](./263798-glitch-moba.json) |
 | Glitch of The Game | 309401 | [309401-glitch-of-the-game.json](./309401-glitch-of-the-game.json) |
