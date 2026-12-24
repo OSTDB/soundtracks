@@ -2613,7 +2613,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Card'em All! | 346201 | [346201-cardem-all.json](./346201-cardem-all.json) |
 | Cardaclysm | 133093 | [133093-cardaclysm.json](./133093-cardaclysm.json) |
 | Cardaire | 319691 | [319691-cardaire.json](./319691-cardaire.json) |
-| Cardaire: Eternal Aces | 378441 | [378441-cardaire-eternal-aces.json](./378441-cardaire-eternal-aces.json) |
 | Cardalaxy | 333334 | [333334-cardalaxy.json](./333334-cardalaxy.json) |
 | Cardamom | 361262 | [361262-cardamom.json](./361262-cardamom.json) |
 | Cardangels | 135161 | [135161-cardangels.json](./135161-cardangels.json) |
