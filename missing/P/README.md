@@ -866,6 +866,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paintings | 207963 | [207963-paintings.json](./207963-paintings.json) |
 | Paintings Jigsaw Puzzles | 160112 | [160112-paintings-jigsaw-puzzles.json](./160112-paintings-jigsaw-puzzles.json) |
 | Paintings Restoration | 329576 | [329576-paintings-restoration.json](./329576-paintings-restoration.json) |
+| PaintMan Go! | 437572 | [437572-paintman-go.json](./437572-paintman-go.json) |
 | PaintOut! | 150202 | [150202-paintout.json](./150202-paintout.json) |
 | PaintPool | 334754 | [334754-paintpool.json](./334754-paintpool.json) |
 | Painturio | 188609 | [188609-painturio.json](./188609-painturio.json) |
@@ -3430,6 +3431,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pawndemonium | 194412 | [194412-pawndemonium.json](./194412-pawndemonium.json) |
 | Pawnholm | 292302 | [292302-pawnholm.json](./292302-pawnholm.json) |
 | Pawns of War | 341589 | [341589-pawns-of-war.json](./341589-pawns-of-war.json) |
+| Pawns Revenge | 437610 | [437610-pawns-revenge.json](./437610-pawns-revenge.json) |
 | PawnShop Simulator | 325525 | [325525-pawnshop-simulator.json](./325525-pawnshop-simulator.json) |
 | Pawnshop Tycoon | 128177 | [128177-pawnshop-tycoon.json](./128177-pawnshop-tycoon.json) |
 | Pawperty Damage | 238571 | [238571-pawperty-damage.json](./238571-pawperty-damage.json) |
@@ -16823,6 +16825,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Protect Your Fool | 126936 | [126936-protect-your-fool.json](./126936-protect-your-fool.json) |
 | Protect Your Gold From Barack Obama | 313343 | [313343-protect-your-gold-from-barack-obama.json](./313343-protect-your-gold-from-barack-obama.json) |
 | Protect your planet | 74663 | [74663-protect-your-planet.json](./74663-protect-your-planet.json) |
+| Protect Your Postcode: Rockmen From Mars | 437579 | [437579-protect-your-postcode-rockmen-from-mars.json](./437579-protect-your-postcode-rockmen-from-mars.json) |
 | Protect Your Soul | 199246 | [199246-protect-your-soul.json](./199246-protect-your-soul.json) |
 | Protect Zoey from the Zombies | 98595 | [98595-protect-zoey-from-the-zombies.json](./98595-protect-zoey-from-the-zombies.json) |
 | ProtectHeart | 286036 | [286036-protectheart.json](./286036-protectheart.json) |
