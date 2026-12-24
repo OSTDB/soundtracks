@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T10:16:02.253Z",
-  "total_soundtracks": 4496,
+  "generated_at": "2026-12-24T10:26:17.473Z",
+  "total_soundtracks": 4501,
   "games": [
     {
       "igdb_id": 292844,
@@ -3188,6 +3188,20 @@
           "album_name": "As I Began To Dream (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0d1z8X3ae4HXkFqc8Pjhsp",
           "apple_music_url": "https://music.apple.com/us/album/as-i-began-to-dream-original-game-soundtrack/6785940787",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 374310,
+      "game_name": "Ascend From Nine Mountains",
+      "game_url": "https://ostdb.net/games/ascend-from-nine-mountains",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273056b95fb0da9ea060fd9ac4f",
+      "albums": [
+        {
+          "album_name": "Ascend from Nine Mountains (Game Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3N3P4MEEwRBUKFcDbAcv5H",
+          "apple_music_url": "https://music.apple.com/us/album/ascend-from-nine-mountains-game-original-soundtrack/6787673045",
           "album_link_url": ""
         }
       ]
@@ -37331,6 +37345,20 @@
       ]
     },
     {
+      "igdb_id": 374317,
+      "game_name": "Pyromaniac",
+      "game_url": "https://ostdb.net/games/pyromaniac",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e8e3b184ef18545a506de25c",
+      "albums": [
+        {
+          "album_name": "Pyromaniac: Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5LDn2mrGyM49fGU6h0iljs",
+          "apple_music_url": "https://music.apple.com/us/album/pyromaniac-original-soundtrack/1871509647",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 10746,
       "game_name": "Qbeh-1: The Atlas Cube",
       "game_url": "https://ostdb.net/games/qbeh-1-the-atlas-cube",
@@ -39921,6 +39949,20 @@
       ]
     },
     {
+      "igdb_id": 374282,
+      "game_name": "Roar Rampage",
+      "game_url": "https://ostdb.net/games/roar-rampage",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738e02c6c324e20e2438044823",
+      "albums": [
+        {
+          "album_name": "Roar Rampage (Complete Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7fY2amS5qesnlzVsASoKRv",
+          "apple_music_url": "https://music.apple.com/us/album/roar-rampage-complete-soundtrack/1441213688",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 11180,
       "game_name": "Robinson: The Journey",
       "game_url": "https://ostdb.net/games/robinson-the-journey",
@@ -40476,6 +40518,20 @@
           "album_name": "Runner3 (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0gVplqNRAywBQcO50EECrk",
           "apple_music_url": "https://music.apple.com/us/album/runner3-official-soundtrack/1375096378",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 374575,
+      "game_name": "Running Fable Petite Party",
+      "game_url": "https://ostdb.net/games/running-fable-petite-party",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f16a9f475fbdee0eeee08427",
+      "albums": [
+        {
+          "album_name": "Running Fable Petite Party (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6kuQGig8audnApgAvrPtlI",
+          "apple_music_url": "https://music.apple.com/us/album/running-fable-petite-party-original-game-soundtrack/1853830589",
           "album_link_url": ""
         }
       ]
@@ -55926,6 +55982,20 @@
           "album_name": "Warframe: The Shadowgrapher (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1lgyUMUuz1hBHJHgl3y5I0",
           "apple_music_url": "https://music.apple.com/us/album/warframe-the-shadowgrapher-official-soundtrack-ep/1888190353",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 374217,
+      "game_name": "Warframe: The Vallis Undermind",
+      "game_url": "https://ostdb.net/games/warframe-the-vallis-undermind",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27351b5a17eb0b426afb98b3b62",
+      "albums": [
+        {
+          "album_name": "Warframe: The Vallis Undermind (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7kGjrVVBxeICr2MhoeIVmq",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
