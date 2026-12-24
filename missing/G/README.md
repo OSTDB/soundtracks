@@ -7483,6 +7483,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goshzilla Is In Love | 319540 | [319540-goshzilla-is-in-love.json](./319540-goshzilla-is-in-love.json) |
 | Gosick Rogue | 341909 | [341909-gosick-rogue.json](./341909-gosick-rogue.json) |
 | GoSickRogue | 260591 | [260591-gosickrogue.json](./260591-gosickrogue.json) |
+| Gosiwon: The 3cm Gap | 437568 | [437568-gosiwon-the-3cm-gap.json](./437568-gosiwon-the-3cm-gap.json) |
 | Gospel of Abaddon | 148789 | [148789-gospel-of-abaddon.json](./148789-gospel-of-abaddon.json) |
 | Gospel of Eve | 225268 | [225268-gospel-of-eve.json](./225268-gospel-of-eve.json) |
 | Gospel of Steel | 437888 | [437888-gospel-of-steel.json](./437888-gospel-of-steel.json) |
@@ -11125,6 +11126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gunducky Industries | 54455 | [54455-gunducky-industries.json](./54455-gunducky-industries.json) |
 | Gunducky Industries++ | 146426 | [146426-gunducky-industries.json](./146426-gunducky-industries.json) |
 | Gundy | 141903 | [141903-gundy.json](./141903-gundy.json) |
+| Gunfetti | 437589 | [437589-gunfetti.json](./437589-gunfetti.json) |
 | Gunfield | 245876 | [245876-gunfield.json](./245876-gunfield.json) |
 | Gunfight | 251307 | [251307-gunfight.json](./251307-gunfight.json) |
 | Gunfight | 40656 | [40656-gunfight.json](./40656-gunfight.json) |
