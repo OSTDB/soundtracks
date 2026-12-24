@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T03:25:57.101Z",
-  "total_soundtracks": 4419,
+  "generated_at": "2026-12-24T03:36:15.099Z",
+  "total_soundtracks": 4423,
   "games": [
     {
       "igdb_id": 292844,
@@ -3020,6 +3020,20 @@
           "album_name": "Artizens (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1mNwAVf1C7Fgyh8f9S3B82",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 382787,
+      "game_name": "Aruma Ketera",
+      "game_url": "https://ostdb.net/games/aruma-ketera",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/34/82/273482dc-8438-eeff-c03b-5d0a68746e8c/5063893128744_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Aruma Ketera (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/aruma-ketera-original-game-soundtrack/1882806102",
           "album_link_url": ""
         }
       ]
@@ -19340,6 +19354,20 @@
           "album_name": "Globulous (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/29W7F0I2d3MBneclOrO0mH",
           "apple_music_url": "https://music.apple.com/us/album/globulous-original-soundtrack/540532562",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 382469,
+      "game_name": "Glue Blocks",
+      "game_url": "https://ostdb.net/games/glue-blocks",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2732a2d488cc5a8e885ccc98909",
+      "albums": [
+        {
+          "album_name": "Glue Blocks (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/76DsgReqjtOaWegPJ74Dng",
+          "apple_music_url": "https://music.apple.com/us/album/glue-blocks-original-game-soundtrack/6824225879",
           "album_link_url": ""
         }
       ]
@@ -37729,6 +37757,20 @@
       ]
     },
     {
+      "igdb_id": 382862,
+      "game_name": "Redhowl",
+      "game_url": "https://ostdb.net/games/redhowl",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f52bc4c88d2e1b82a9213df9",
+      "albums": [
+        {
+          "album_name": "Redhowl (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6HZj2fDMxiKPvV7kHSxBCz",
+          "apple_music_url": "https://music.apple.com/us/album/redhowl-original-video-game-soundtrack/6809746591",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 8681,
       "game_name": "Redline",
       "game_url": "https://ostdb.net/games/redline",
@@ -41762,6 +41804,20 @@
           "album_name": "SILENT HILL: The Short Message ORIGINAL SOUNDTRACK",
           "spotify_url": "https://open.spotify.com/album/0a1JBUSmKoQvCJdu2ETjwP",
           "apple_music_url": "https://music.apple.com/us/album/silent-hill-the-short-message-original-soundtrack/6795846474",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 382829,
+      "game_name": "Silicon Scars",
+      "game_url": "https://ostdb.net/games/silicon-scars",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730633aa981036dab4eecb8bec",
+      "albums": [
+        {
+          "album_name": "Silicon Scars (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3r5oTSSIUKi3FcxGI6ZdBV",
+          "apple_music_url": "https://music.apple.com/us/album/silicon-scars-original-game-soundtrack/6788239264",
           "album_link_url": ""
         }
       ]
