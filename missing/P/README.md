@@ -2555,7 +2555,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Parking Expert! | 307762 | [307762-parking-expert.json](./307762-parking-expert.json) |
 | Parking Frenzy | 343786 | [343786-parking-frenzy.json](./343786-parking-frenzy.json) |
 | Parking Garage Anomaly | 365907 | [365907-parking-garage-anomaly.json](./365907-parking-garage-anomaly.json) |
-| Parking Garage Rally Circuit: European Tour | 377852 | [377852-parking-garage-rally-circuit-european-tour.json](./377852-parking-garage-rally-circuit-european-tour.json) |
 | Parking Garage Simulator | 374602 | [374602-parking-garage-simulator.json](./374602-parking-garage-simulator.json) |
 | Parking in Tight Spaces | 350472 | [350472-parking-in-tight-spaces.json](./350472-parking-in-tight-spaces.json) |
 | Parking Jam | 313138 | [313138-parking-jam.json](./313138-parking-jam.json) |
