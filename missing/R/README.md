@@ -5378,7 +5378,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Repeat the Ending | 275602 | [275602-repeat-the-ending.json](./275602-repeat-the-ending.json) |
 | Repeat the image: Animals | 106425 | [106425-repeat-the-image-animals.json](./106425-repeat-the-image-animals.json) |
 | Repeat: A Memory Game | 252554 | [252554-repeat-a-memory-game.json](./252554-repeat-a-memory-game.json) |
-| Repeater | 374837 | [374837-repeater.json](./374837-repeater.json) |
 | RepeatyBots | 58498 | [58498-repeatybots.json](./58498-repeatybots.json) |
 | Repel Aliens 3D | 114938 | [114938-repel-aliens-3d.json](./114938-repel-aliens-3d.json) |
 | Repel the Rifts | 367719 | [367719-repel-the-rifts.json](./367719-repel-the-rifts.json) |
