@@ -5024,6 +5024,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Age of Japan 2 | 25348 | [25348-age-of-japan-2.json](./25348-age-of-japan-2.json) |
 | Age of Jura | 169803 | [169803-age-of-jura.json](./169803-age-of-jura.json) |
 | Age of Kita | 208205 | [208205-age-of-kita.json](./208205-age-of-kita.json) |
+| Age of Kittens | 437597 | [437597-age-of-kittens.json](./437597-age-of-kittens.json) |
 | Age of Legion | 148968 | [148968-age-of-legion.json](./148968-age-of-legion.json) |
 | Age of Luigi | 316027 | [316027-age-of-luigi.json](./316027-age-of-luigi.json) |
 | Age of Mage | 176191 | [176191-age-of-mage.json](./176191-age-of-mage.json) |
@@ -15378,6 +15379,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ash of Gods: The Way - Deluxe Edition | 248233 | [248233-ash-of-gods-the-way-deluxe-edition.json](./248233-ash-of-gods-the-way-deluxe-edition.json) |
 | Ash of Gods: Universe Bundle | 257096 | [257096-ash-of-gods-universe-bundle.json](./257096-ash-of-gods-universe-bundle.json) |
 | Ash of Legends | 133096 | [133096-ash-of-legends.json](./133096-ash-of-legends.json) |
+| Ash of the Covenant | 437607 | [437607-ash-of-the-covenant.json](./437607-ash-of-the-covenant.json) |
 | Ash of War | 109684 | [109684-ash-of-war.json](./109684-ash-of-war.json) |
 | Ash of War: Operation Sundown | 174157 | [174157-ash-of-war-operation-sundown.json](./174157-ash-of-war-operation-sundown.json) |
 | Ash Pines: The Motel | 361695 | [361695-ash-pines-the-motel.json](./361695-ash-pines-the-motel.json) |
