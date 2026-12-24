@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T09:26:05.278Z",
-  "total_soundtracks": 4484,
+  "generated_at": "2026-12-24T09:36:10.064Z",
+  "total_soundtracks": 4488,
   "games": [
     {
       "igdb_id": 292844,
@@ -2160,6 +2160,20 @@
           "album_name": "An Alt Girl for Skoof: Soundtrack",
           "spotify_url": "https://open.spotify.com/album/58OjIbKo126HR2jpFFfvgb",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 375298,
+      "game_name": "An Easter to Remember",
+      "game_url": "https://ostdb.net/games/an-easter-to-remember",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ff80df752fa56b74a968b169",
+      "albums": [
+        {
+          "album_name": "An Easter to Remember (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6zXZ7j9Iqh5IoLgab39X7h",
+          "apple_music_url": "https://music.apple.com/us/album/an-easter-to-remember-original-soundtrack-ep/1891396828",
           "album_link_url": ""
         }
       ]
@@ -5128,6 +5142,20 @@
           "album_name": "Battlefleet Gothic: Armada 2 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/40q3wet1XAJvQQ9NHSMnaE",
           "apple_music_url": "https://music.apple.com/us/album/battlefleet-gothic-armada-2-original-soundtrack/1745072372",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 375578,
+      "game_name": "Battleplan",
+      "game_url": "https://ostdb.net/games/battleplan",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273638b2b82711a26523a963880",
+      "albums": [
+        {
+          "album_name": "Battleplan (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4Gn27pni2hueBdPnpqgPT3",
+          "apple_music_url": "https://music.apple.com/us/album/battleplan-original-video-game-soundtrack-ep/6834228850",
           "album_link_url": ""
         }
       ]
@@ -17516,6 +17544,20 @@
           "album_name": "Fish out of Water (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4d8CmSIYD2OROVOpptSUDK",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 375583,
+      "game_name": "Fishing at the Lake Full of Cats",
+      "game_url": "https://ostdb.net/games/fishing-at-the-lake-full-of-cats",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c9bd842814cc430925801695",
+      "albums": [
+        {
+          "album_name": "Fishing at the Lake Full of Cats (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2uobrkVLxzpEQk2uX8q3az",
+          "apple_music_url": "https://music.apple.com/us/album/fishing-at-the-lake-full-of-cats-original-soundtrack/6831468288",
           "album_link_url": ""
         }
       ]
@@ -54242,6 +54284,20 @@
           "album_name": "UNDERTALE Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2M2Ae2SvZe3fmzUtlVOV5Z",
           "apple_music_url": "https://music.apple.com/us/album/undertale-soundtrack/6813342945",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 375488,
+      "game_name": "Underway Remastered",
+      "game_url": "https://ostdb.net/games/underway-remastered",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273dfd7ae6a8dfe2b5d0e2adf48",
+      "albums": [
+        {
+          "album_name": "Underway (Remastered) Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/67ovMjjHOjuxJG4r9SjUGk",
+          "apple_music_url": "https://music.apple.com/us/album/underway-remastered-original-soundtrack/1789337651",
           "album_link_url": ""
         }
       ]
