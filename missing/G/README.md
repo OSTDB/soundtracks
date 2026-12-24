@@ -3267,7 +3267,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gensou Skydrift | 125591 | [125591-gensou-skydrift.json](./125591-gensou-skydrift.json) |
 | Gensou Tairiku Aurelia | 79293 | [79293-gensou-tairiku-aurelia.json](./79293-gensou-tairiku-aurelia.json) |
 | Gensou Tansaku Nitroid! | 204379 | [204379-gensou-tansaku-nitroid.json](./204379-gensou-tansaku-nitroid.json) |
-| Gensou Yumegokochi Illusion: Dreamlike | 375131 | [375131-gensou-yumegokochi-illusion-dreamlike.json](./375131-gensou-yumegokochi-illusion-dreamlike.json) |
 | Gensou: Yumegogochi | 288429 | [288429-gensou-yumegogochi.json](./288429-gensou-yumegogochi.json) |
 | Gensouband | 252734 | [252734-gensouband.json](./252734-gensouband.json) |
 | Gensoumaden Saiyuuki: Sabaku no Shikami | 281456 | [281456-gensoumaden-saiyuuki-sabaku-no-shikami.json](./281456-gensoumaden-saiyuuki-sabaku-no-shikami.json) |
