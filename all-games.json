@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T10:26:17.473Z",
-  "total_soundtracks": 4501,
+  "generated_at": "2026-12-24T10:35:56.487Z",
+  "total_soundtracks": 4502,
   "games": [
     {
       "igdb_id": 292844,
@@ -8782,6 +8782,20 @@
           "album_name": "Chivalware (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4959XteIVdRXEKhvFT1DfM",
           "apple_music_url": "https://music.apple.com/us/album/chivalware-original-game-soundtrack/6827210406",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 374061,
+      "game_name": "ChloroLink",
+      "game_url": "https://ostdb.net/games/chlorolink",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27393bef382f53a57a5a9a4b2cf",
+      "albums": [
+        {
+          "album_name": "Chlorolink (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4Yf32FFlAZ2gZZUrga5HKK",
+          "apple_music_url": "https://music.apple.com/us/album/chlorolink-original-video-game-soundtrack-ep/1889169677",
           "album_link_url": ""
         }
       ]
