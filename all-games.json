@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T06:05:57.642Z",
-  "total_soundtracks": 4446,
+  "generated_at": "2026-12-24T06:16:04.284Z",
+  "total_soundtracks": 4448,
   "games": [
     {
       "igdb_id": 292844,
@@ -18984,6 +18984,20 @@
           "album_name": "Geist Heist (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5Sp6H9yDaV84K6xi9g9PIn",
           "apple_music_url": "https://music.apple.com/us/album/geist-heist-original-game-soundtrack/6766325361",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 379860,
+      "game_name": "Gem Beasts",
+      "game_url": "https://ostdb.net/games/gem-beasts",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273084f5376af588d75fdecc78e",
+      "albums": [
+        {
+          "album_name": "Gem Beasts (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2MuABnofphQqKDobGqpRnC",
+          "apple_music_url": "https://music.apple.com/us/album/gem-beasts-official-game-soundtrack/6842957471",
           "album_link_url": ""
         }
       ]
@@ -56167,6 +56181,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/%E9%A2%A8%E8%B5%B7%E4%B9%8B%E6%99%82-%E7%87%95%E9%9B%B2%E5%8D%81%E5%85%AD%E8%81%B2-%E9%81%8A%E6%88%B2%E5%8E%9F%E8%81%B2%E9%9F%B3%E6%A8%82%E8%BC%AF-%E6%B8%85%E6%B2%B3%E5%8D%B7/1849127993?uo=4",
           "album_link_url": "https://album.link/i/1849127993"
+        }
+      ]
+    },
+    {
+      "igdb_id": 379866,
+      "game_name": "Which hand?",
+      "game_url": "https://ostdb.net/games/which-hand",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273c3c33ce85448f340d15e3418",
+      "albums": [
+        {
+          "album_name": "Which hand? (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0OQ3i0mSLBCas6boTr4gi5",
+          "apple_music_url": "https://music.apple.com/us/album/which-hand-original-game-soundtrack/6773641582",
+          "album_link_url": ""
         }
       ]
     },
