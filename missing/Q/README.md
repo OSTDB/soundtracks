@@ -957,6 +957,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quetzalcoatl | 97758 | [97758-quetzalcoatl.json](./97758-quetzalcoatl.json) |
 | Quetzi | 300816 | [300816-quetzi.json](./300816-quetzi.json) |
 | Queue | 180255 | [180255-queue.json](./180255-queue.json) |
+| Queue Crew: A Co-op Theme Park Game | 438298 | [438298-queue-crew-a-co-op-theme-park-game.json](./438298-queue-crew-a-co-op-theme-park-game.json) |
 | Queue Simulator | 183629 | [183629-queue-simulator.json](./183629-queue-simulator.json) |
 | Queue Simulator | 276715 | [276715-queue-simulator.json](./276715-queue-simulator.json) |
 | Queued | 256538 | [256538-queued.json](./256538-queued.json) |
