@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T07:16:07.623Z",
-  "total_soundtracks": 4459,
+  "generated_at": "2026-12-24T07:26:15.291Z",
+  "total_soundtracks": 4462,
   "games": [
     {
       "igdb_id": 292844,
@@ -5390,6 +5390,20 @@
           "album_name": "Bee Simulator (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5L2uctqhgpo49KdO3goZb7",
           "apple_music_url": "https://music.apple.com/us/album/bee-simulator-original-game-soundtrack/6813298660",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 378590,
+      "game_name": "Beercrush",
+      "game_url": "https://ostdb.net/games/beercrush",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738099828f18b36c1b1816b789",
+      "albums": [
+        {
+          "album_name": "BEERCRUSH Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/70Ezoyuforw1tVxWWsDIbc",
+          "apple_music_url": "https://music.apple.com/us/album/beercrush-original-soundtrack/6774857093",
           "album_link_url": ""
         }
       ]
@@ -34439,6 +34453,20 @@
       ]
     },
     {
+      "igdb_id": 378250,
+      "game_name": "Paccarat",
+      "game_url": "https://ostdb.net/games/paccarat",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27345b7d648b98d05d11bd85367",
+      "albums": [
+        {
+          "album_name": "Paccarat (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1i4SWHr2MyTXCxpk45wTB0",
+          "apple_music_url": "https://music.apple.com/us/album/paccarat-original-video-game-soundtrack/6844258213",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 217592,
       "game_name": "Pacific Drive",
       "game_url": "https://ostdb.net/games/pacific-drive",
@@ -52784,6 +52812,20 @@
           "album_name": "Trackmania (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3uerx7kbjtZTnNz0YVIkli",
           "apple_music_url": "https://music.apple.com/us/album/trackmania-original-game-soundtrack/1597477081",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 378217,
+      "game_name": "Trailmakers: Frozen Tracks",
+      "game_url": "https://ostdb.net/games/trailmakers-frozen-tracks",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2733e3dd72f60e1d91a7a4ac04f",
+      "albums": [
+        {
+          "album_name": "Trailmakers: Frozen Tracks (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6vRnyfvO2CnQJwwN1NIAU6",
+          "apple_music_url": "https://music.apple.com/us/album/trailmakers-frozen-tracks-original-game-soundtrack/1851649655",
           "album_link_url": ""
         }
       ]
