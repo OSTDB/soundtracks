@@ -1040,6 +1040,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raiden Fighters Aces | 7153 | [7153-raiden-fighters-aces.json](./7153-raiden-fighters-aces.json) |
 | Raiden Fighters Jet | 8860 | [8860-raiden-fighters-jet.json](./8860-raiden-fighters-jet.json) |
 | Raiden Fighters Remix Collection | 393026 | [393026-raiden-fighters-remix-collection.json](./393026-raiden-fighters-remix-collection.json) |
+| Raiden I・II・DX Collection | 438315 | [438315-raiden-i-ii-dx-collection.json](./438315-raiden-i-ii-dx-collection.json) |
 | Raiden II | 8855 | [8855-raiden-ii.json](./8855-raiden-ii.json) |
 | Raiden III | 8856 | [8856-raiden-iii.json](./8856-raiden-iii.json) |
 | Raiden III x Mikado Maniax | 225770 | [225770-raiden-iii-x-mikado-maniax.json](./225770-raiden-iii-x-mikado-maniax.json) |
@@ -5434,6 +5435,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Res Judicata: Vale of Myth | 51717 | [51717-res-judicata-vale-of-myth.json](./51717-res-judicata-vale-of-myth.json) |
 | Res Militaria Rome | 134211 | [134211-res-militaria-rome.json](./134211-res-militaria-rome.json) |
 | ReSail | 182938 | [182938-resail.json](./182938-resail.json) |
+| Resale Kingdom | 438322 | [438322-resale-kingdom.json](./438322-resale-kingdom.json) |
 | Resbs | 201565 | [201565-resbs.json](./201565-resbs.json) |
 | Rescale | 108392 | [108392-rescale.json](./108392-rescale.json) |
 | ReScale | 183391 | [183391-rescale.json](./183391-rescale.json) |
@@ -7524,6 +7526,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Riftwalker | 112730 | [112730-riftwalker.json](./112730-riftwalker.json) |
 | Riftwalker | 178679 | [178679-riftwalker.json](./178679-riftwalker.json) |
 | Riftwalker | 381181 | [381181-riftwalker.json](./381181-riftwalker.json) |
+| Rig It Rich | 438331 | [438331-rig-it-rich.json](./438331-rig-it-rich.json) |
 | Rig or Skill: PC Brawl | 89327 | [89327-rig-or-skill-pc-brawl.json](./89327-rig-or-skill-pc-brawl.json) |
 | Rig Riot | 337384 | [337384-rig-riot.json](./337384-rig-riot.json) |
 | Rig Score | 158255 | [158255-rig-score.json](./158255-rig-score.json) |
@@ -7580,6 +7583,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rikorisu: Lycoris Radiata | 77864 | [77864-rikorisu-lycoris-radiata.json](./77864-rikorisu-lycoris-radiata.json) |
 | Riku to Johan: Kaeta Nimai no E | 123407 | [123407-riku-to-johan-kaeta-nimai-no-e.json](./123407-riku-to-johan-kaeta-nimai-no-e.json) |
 | Rikua | 218672 | [218672-rikua.json](./218672-rikua.json) |
+| Rikube | 438302 | [438302-rikube.json](./438302-rikube.json) |
 | Rikujou Boueitai Mao-chan | 328920 | [328920-rikujou-boueitai-mao-chan.json](./328920-rikujou-boueitai-mao-chan.json) |
 | Rilakkuma Farm | 284426 | [284426-rilakkuma-farm.json](./284426-rilakkuma-farm.json) |
 | Rilakkuma Loop | 283825 | [283825-rilakkuma-loop.json](./283825-rilakkuma-loop.json) |
@@ -10272,6 +10276,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roguelike Hero | 107898 | [107898-roguelike-hero.json](./107898-roguelike-hero.json) |
 | Roguelike Journey to the West: 100 Ways to Slay Erlang Shen | 359536 | [359536-roguelike-journey-to-the-west-100-ways-to-slay-erlang-shen.json](./359536-roguelike-journey-to-the-west-100-ways-to-slay-erlang-shen.json) |
 | Roguelike Simulator | 177463 | [177463-roguelike-simulator.json](./177463-roguelike-simulator.json) |
+| RoguelikeMode | 438283 | [438283-roguelikemode.json](./438283-roguelikemode.json) |
 | Rogueline | 209659 | [209659-rogueline.json](./209659-rogueline.json) |
 | Roguelite | 112858 | [112858-roguelite.json](./112858-roguelite.json) |
 | Roguelite 2 | 128967 | [128967-roguelite-2.json](./128967-roguelite-2.json) |
@@ -11927,6 +11932,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rubble Trouble New York | 246578 | [246578-rubble-trouble-new-york.json](./246578-rubble-trouble-new-york.json) |
 | Rubble Trouble Tokyo | 326729 | [326729-rubble-trouble-tokyo.json](./326729-rubble-trouble-tokyo.json) |
 | Rubblebound | 437223 | [437223-rubblebound.json](./437223-rubblebound.json) |
+| Rubblers | 438285 | [438285-rubblers.json](./438285-rubblers.json) |
 | Rube Goldberg Workshop | 250452 | [250452-rube-goldberg-workshop.json](./250452-rube-goldberg-workshop.json) |
 | Rube Works: The Official Rube Goldberg Invention Game | 17212 | [17212-rube-works-the-official-rube-goldberg-invention-game.json](./17212-rube-works-the-official-rube-goldberg-invention-game.json) |
 | Rube-like Gold-berger | 364606 | [364606-rube-like-gold-berger.json](./364606-rube-like-gold-berger.json) |
