@@ -16536,7 +16536,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Ozone 3 | 230348 | [230348-project-ozone-3.json](./230348-project-ozone-3.json) |
 | Project P | 323048 | [323048-project-p.json](./323048-project-p.json) |
 | Project P | 341445 | [341445-project-p.json](./341445-project-p.json) |
-| Project P.I.T.T. | 379356 | [379356-project-p-i-t-t.json](./379356-project-p-i-t-t.json) |
 | Project Paradise | 47089 | [47089-project-paradise.json](./47089-project-paradise.json) |
 | Project Paradise 2 | 326978 | [326978-project-paradise-2.json](./326978-project-paradise-2.json) |
 | Project Parallel | 68374 | [68374-project-parallel.json](./68374-project-parallel.json) |
