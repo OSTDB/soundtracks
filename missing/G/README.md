@@ -2749,7 +2749,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gelly Break Deluxe | 164317 | [164317-gelly-break-deluxe.json](./164317-gelly-break-deluxe.json) |
 | Gem | 265126 | [265126-gem.json](./265126-gem.json) |
 | Gem | 287515 | [287515-gem.json](./287515-gem.json) |
-| Gem Beasts | 379860 | [379860-gem-beasts.json](./379860-gem-beasts.json) |
 | Gem Blast | 311785 | [311785-gem-blast.json](./311785-gem-blast.json) |
 | Gem Blocks | 93822 | [93822-gem-blocks.json](./93822-gem-blocks.json) |
 | Gem Boy | 54049 | [54049-gem-boy.json](./54049-gem-boy.json) |
