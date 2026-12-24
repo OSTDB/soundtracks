@@ -21618,7 +21618,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thrift Store Simulator | 326328 | [326328-thrift-store-simulator.json](./326328-thrift-store-simulator.json) |
 | Thrift Store Story | 106920 | [106920-thrift-store-story.json](./106920-thrift-store-story.json) |
 | Thriftgirl | 384818 | [384818-thriftgirl.json](./384818-thriftgirl.json) |
-| Thrifty Business | 380953 | [380953-thrifty-business.json](./380953-thrifty-business.json) |
 | Thrill Drive | 65915 | [65915-thrill-drive.json](./65915-thrill-drive.json) |
 | Thrill Drive 2 | 65914 | [65914-thrill-drive-2.json](./65914-thrill-drive-2.json) |
 | Thrill Drive 3 | 65913 | [65913-thrill-drive-3.json](./65913-thrill-drive-3.json) |
