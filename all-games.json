@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T09:06:00.775Z",
-  "total_soundtracks": 4479,
+  "generated_at": "2026-12-24T09:16:04.765Z",
+  "total_soundtracks": 4481,
   "games": [
     {
       "igdb_id": 292844,
@@ -42579,6 +42579,20 @@
       ]
     },
     {
+      "igdb_id": 376556,
+      "game_name": "Sir Noggin",
+      "game_url": "https://ostdb.net/games/sir-noggin",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273755d95bd54eaa81f937875cf",
+      "albums": [
+        {
+          "album_name": "Sir Noggin Original Game Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4giROlYcPXEulTV5zn4Sgb",
+          "apple_music_url": "https://music.apple.com/us/album/sir-noggin-original-game-soundtrack/1849260741",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 100422,
       "game_name": "Siralim 3",
       "game_url": "https://ostdb.net/games/siralim-3",
@@ -49826,6 +49840,20 @@
           "album_name": "The Keep (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2O15t1zugsixxa5I4mujBv",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 376527,
+      "game_name": "The Kepler Experiment",
+      "game_url": "https://ostdb.net/games/the-kepler-experiment",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/7a/0f/857a0fdf-97ab-4fae-0204-be513e25a740/859722169201_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "The Kepler Experiment (Original Score)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-kepler-experiment-original-score/1851977450",
           "album_link_url": ""
         }
       ]
