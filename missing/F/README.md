@@ -12473,7 +12473,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fright Night | 205031 | [205031-fright-night.json](./205031-fright-night.json) |
 | Fright Night Sex Fest | 169574 | [169574-fright-night-sex-fest.json](./169574-fright-night-sex-fest.json) |
 | Fright Night Sex Fest: We All Fuck Down Here | 274701 | [274701-fright-night-sex-fest-we-all-fuck-down-here.json](./274701-fright-night-sex-fest-we-all-fuck-down-here.json) |
-| Fright Train | 376511 | [376511-fright-train.json](./376511-fright-train.json) |
 | Fright: Collector's Edition | 125647 | [125647-fright-collectors-edition.json](./125647-fright-collectors-edition.json) |
 | FrightDiary | 368818 | [368818-frightdiary.json](./368818-frightdiary.json) |
 | Frightence | 193299 | [193299-frightence.json](./193299-frightence.json) |
