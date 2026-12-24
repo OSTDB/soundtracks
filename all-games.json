@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T08:05:58.708Z",
-  "total_soundtracks": 4472,
+  "generated_at": "2026-12-24T08:15:55.720Z",
+  "total_soundtracks": 4473,
   "games": [
     {
       "igdb_id": 292844,
@@ -37116,6 +37116,20 @@
           "album_name": "Puzzle With Your Friends (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5cQwOyP1xRjFHnUDBRKqGn",
           "apple_music_url": "https://music.apple.com/us/album/puzzle-with-your-friends-original-game-soundtrack/1494302118",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 377645,
+      "game_name": "Puzzles of the World",
+      "game_url": "https://ostdb.net/games/puzzles-of-the-world",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d0c0745415bd5ee66f64467f",
+      "albums": [
+        {
+          "album_name": "Puzzles of the World (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/46rSuMGvgaSm56vQmrtW3m",
+          "apple_music_url": "https://music.apple.com/us/album/puzzles-of-the-world-original-game-soundtrack/6785011957",
           "album_link_url": ""
         }
       ]
