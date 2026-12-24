@@ -2829,6 +2829,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Malkia | 32362 | [32362-malkia.json](./32362-malkia.json) |
 | Malkin | 265816 | [265816-malkin.json](./265816-malkin.json) |
 | Malkin: The Cairn and the Crossroads | 285449 | [285449-malkin-the-cairn-and-the-crossroads.json](./285449-malkin-the-cairn-and-the-crossroads.json) |
+| Malkränzchen | 438287 | [438287-malkranzchen.json](./438287-malkranzchen.json) |
 | Malkyrs: Arenas of Eternity | 74365 | [74365-malkyrs-arenas-of-eternity.json](./74365-malkyrs-arenas-of-eternity.json) |
 | Malkyrs: Les Arènes de L'Eternité | 24514 | [24514-malkyrs-les-arenes-de-leternite.json](./24514-malkyrs-les-arenes-de-leternite.json) |
 | Mall Control | 358898 | [358898-mall-control.json](./358898-mall-control.json) |
@@ -4299,6 +4300,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mario Tennis: Power Tour | 6504 | [6504-mario-tennis-power-tour.json](./6504-mario-tennis-power-tour.json) |
 | Mario Tennis: Power Tour - Bicep Pump | 231624 | [231624-mario-tennis-power-tour-bicep-pump.json](./231624-mario-tennis-power-tour-bicep-pump.json) |
 | Mario Tennis: Power Tour - Reflex Rally | 231593 | [231593-mario-tennis-power-tour-reflex-rally.json](./231593-mario-tennis-power-tour-reflex-rally.json) |
+| Mario Tennis: Recompiled | 438312 | [438312-mario-tennis-recompiled.json](./438312-mario-tennis-recompiled.json) |
 | Mario Tennis: Ultra Smash | 11220 | [11220-mario-tennis-ultra-smash.json](./11220-mario-tennis-ultra-smash.json) |
 | Mario Tennis: Waluigi | 247108 | [247108-mario-tennis-waluigi.json](./247108-mario-tennis-waluigi.json) |
 | Mario Tennis: Wario | 247106 | [247106-mario-tennis-wario.json](./247106-mario-tennis-wario.json) |
@@ -6701,6 +6703,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | McSudoku | 99829 | [99829-mcsudoku.json](./99829-mcsudoku.json) |
 | McTetris | 230831 | [230831-mctetris.json](./230831-mctetris.json) |
 | McTremson Bar | 179548 | [179548-mctremson-bar.json](./179548-mctremson-bar.json) |
+| MCW Play | 438301 | [438301-mcw-play.json](./438301-mcw-play.json) |
 | MCW Regicide! | 360127 | [360127-mcw-regicide.json](./360127-mcw-regicide.json) |
 | McWorld | 283408 | [283408-mcworld.json](./283408-mcworld.json) |
 | MD Card Game 1 | 287862 | [287862-md-card-game-1.json](./287862-md-card-game-1.json) |
@@ -18188,6 +18191,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mothman's Caravan | 357401 | [357401-mothmans-caravan.json](./357401-mothmans-caravan.json) |
 | Mothmen 1966 | 176071 | [176071-mothmen-1966.json](./176071-mothmen-1966.json) |
 | Mothra Tamagotchi | 229847 | [229847-mothra-tamagotchi.json](./229847-mothra-tamagotchi.json) |
+| Moti and the Monsoon | 438320 | [438320-moti-and-the-monsoon.json](./438320-moti-and-the-monsoon.json) |
 | Motif. | 103084 | [103084-motif.json](./103084-motif.json) |
 | Motion | 130173 | [130173-motion.json](./130173-motion.json) |
 | Motion Explosion! | 20224 | [20224-motion-explosion.json](./20224-motion-explosion.json) |
@@ -20192,6 +20196,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Music Man | 204601 | [204601-music-man.json](./204601-music-man.json) |
 | Music Man 2: New land | 259707 | [259707-music-man-2-new-land.json](./259707-music-man-2-new-land.json) |
 | Music Man 3: Last Dance | 295654 | [295654-music-man-3-last-dance.json](./295654-music-man-3-last-dance.json) |
+| Music Manager | 438304 | [438304-music-manager.json](./438304-music-manager.json) |
 | Music Master Chopin | 62679 | [62679-music-master-chopin.json](./62679-music-master-chopin.json) |
 | Music of Destiny: Corrupted Dungeons | 323449 | [323449-music-of-destiny-corrupted-dungeons.json](./323449-music-of-destiny-corrupted-dungeons.json) |
 | Music on: Acoustic Guitar | 79882 | [79882-music-on-acoustic-guitar.json](./79882-music-on-acoustic-guitar.json) |
