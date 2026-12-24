@@ -26678,7 +26678,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starship: Turret Mode | 354428 | [354428-starship-turret-mode.json](./354428-starship-turret-mode.json) |
 | Starships Unlimited | 72128 | [72128-starships-unlimited.json](./72128-starships-unlimited.json) |
 | Starshot | 151181 | [151181-starshot.json](./151181-starshot.json) |
-| Starshot | 374184 | [374184-starshot.json](./374184-starshot.json) |
 | Starshot: Space Circus Fever | 3605 | [3605-starshot-space-circus-fever.json](./3605-starshot-space-circus-fever.json) |
 | Starsiege | 11228 | [11228-starsiege.json](./11228-starsiege.json) |
 | Starsiege: Deadzone | 251581 | [251581-starsiege-deadzone.json](./251581-starsiege-deadzone.json) |
@@ -36230,7 +36229,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swap | 219556 | [219556-swap.json](./219556-swap.json) |
 | Swap | 247928 | [247928-swap.json](./247928-swap.json) |
 | Swap | 327653 | [327653-swap.json](./327653-swap.json) |
-| Swap | 373817 | [373817-swap.json](./373817-swap.json) |
 | Swap | 93171 | [93171-swap.json](./93171-swap.json) |
 | Swap Blocks | 44217 | [44217-swap-blocks.json](./44217-swap-blocks.json) |
 | Swap Fire | 336655 | [336655-swap-fire.json](./336655-swap-fire.json) |
