@@ -19488,7 +19488,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pyroclysm | 54271 | [54271-pyroclysm.json](./54271-pyroclysm.json) |
 | Pyromancer | 124580 | [124580-pyromancer.json](./124580-pyromancer.json) |
 | Pyromania | 325671 | [325671-pyromania.json](./325671-pyromania.json) |
-| Pyromaniac | 374317 | [374317-pyromaniac.json](./374317-pyromaniac.json) |
 | Pyromaniacs | 110190 | [110190-pyromaniacs.json](./110190-pyromaniacs.json) |
 | PyroMind | 103051 | [103051-pyromind.json](./103051-pyromind.json) |
 | PyroNinja: Fire Dodge | 127411 | [127411-pyroninja-fire-dodge.json](./127411-pyroninja-fire-dodge.json) |
