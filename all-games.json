@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T06:35:54.436Z",
-  "total_soundtracks": 4449,
+  "generated_at": "2026-12-24T06:46:01.680Z",
+  "total_soundtracks": 4451,
   "games": [
     {
       "igdb_id": 292844,
@@ -36605,6 +36605,20 @@
       ]
     },
     {
+      "igdb_id": 379356,
+      "game_name": "Project P.I.T.T.",
+      "game_url": "https://ostdb.net/games/project-p-i-t-t",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/bb/ef/1ebbef5b-64e2-b0bd-56aa-eaa11d50d652/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "PROJECT P.I.T.T (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/project-p-i-t-t-original-soundtrack/6797856224",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 320723,
       "game_name": "Project Songbird",
       "game_url": "https://ostdb.net/games/project-songbird",
@@ -43766,6 +43780,20 @@
           "album_name": "Space Hulk: Tactics (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7Cehl4TrXO7JZJO66Ytz7F",
           "apple_music_url": "https://music.apple.com/us/album/space-hulk-tactics-original-soundtrack/1745069386",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 379341,
+      "game_name": "Space Is Red",
+      "game_url": "https://ostdb.net/games/space-is-red",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273849c87cbaa9ab01e76031b42",
+      "albums": [
+        {
+          "album_name": "Space is Red Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4ahDr1dhZLxJcicIqkt78l",
+          "apple_music_url": "https://music.apple.com/us/album/space-is-red-soundtrack/1853420712",
           "album_link_url": ""
         }
       ]
