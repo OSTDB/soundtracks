@@ -6233,7 +6233,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deicide 3: Distorted Existence | 194293 | [194293-deicide-3-distorted-existence.json](./194293-deicide-3-distorted-existence.json) |
 | Deicider | 197533 | [197533-deicider.json](./197533-deicider.json) |
 | Deidthraw | 267266 | [267266-deidthraw.json](./267266-deidthraw.json) |
-| Deified | 381183 | [381183-deified.json](./381183-deified.json) |
 | Deify | 183690 | [183690-deify.json](./183690-deify.json) |
 | Deiity | 371367 | [371367-deiity.json](./371367-deiity.json) |
 | Deiland | 174626 | [174626-deiland.json](./174626-deiland.json) |
