@@ -9603,7 +9603,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | An Average Day at the Cat Cafe | 227732 | [227732-an-average-day-at-the-cat-cafe.json](./227732-an-average-day-at-the-cat-cafe.json) |
 | An Average Day at the Cat Café | 221024 | [221024-an-average-day-at-the-cat-cafe.json](./221024-an-average-day-at-the-cat-cafe.json) |
 | An Aware Guy in the Past | 185621 | [185621-an-aware-guy-in-the-past.json](./185621-an-aware-guy-in-the-past.json) |
-| An Easter to Remember | 375298 | [375298-an-easter-to-remember.json](./375298-an-easter-to-remember.json) |
 | An Easy Lay | 178476 | [178476-an-easy-lay.json](./178476-an-easy-lay.json) |
 | An Egg Can Dream | 126923 | [126923-an-egg-can-dream.json](./126923-an-egg-can-dream.json) |
 | An Eggstremely Hard Game | 378071 | [378071-an-eggstremely-hard-game.json](./378071-an-eggstremely-hard-game.json) |
