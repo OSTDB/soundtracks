@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T02:26:00.800Z",
-  "total_soundtracks": 4411,
+  "generated_at": "2026-12-24T02:45:58.261Z",
+  "total_soundtracks": 4412,
   "games": [
     {
       "igdb_id": 292844,
@@ -46176,6 +46176,20 @@
           "album_name": "Superverse (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/25Gc1z0dFn2It0WebI2AfW",
           "apple_music_url": "https://music.apple.com/us/album/superverse-original-game-soundtrack-ep/1511768362",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 383954,
+      "game_name": "Surface Breaker",
+      "game_url": "https://ostdb.net/games/surface-breaker",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273346f40d3ca06a43c8c5e4e7c",
+      "albums": [
+        {
+          "album_name": "Surface Breaker (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6UEwdxXZOfs0z8YNGssrnP",
+          "apple_music_url": "https://music.apple.com/us/album/surface-breaker-original-game-soundtrack/1894482116",
           "album_link_url": ""
         }
       ]
