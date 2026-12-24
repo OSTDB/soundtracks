@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T09:36:10.064Z",
-  "total_soundtracks": 4488,
+  "generated_at": "2026-12-24T09:46:00.515Z",
+  "total_soundtracks": 4490,
   "games": [
     {
       "igdb_id": 292844,
@@ -24415,6 +24415,20 @@
       ]
     },
     {
+      "igdb_id": 375041,
+      "game_name": "Inky's Sleep",
+      "game_url": "https://ostdb.net/games/inkys-sleep",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ba461fcf2c41ef0fb7d8ee17",
+      "albums": [
+        {
+          "album_name": "Inky's Sleep (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/754JdvXVRzXT91h2cIFd2A",
+          "apple_music_url": "https://music.apple.com/us/album/inkys-sleep-original-game-soundtrack/6813153454",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 9100,
       "game_name": "Inquisitor",
       "game_url": "https://ostdb.net/games/inquisitor",
@@ -34830,6 +34844,20 @@
           "album_name": "Paper Beast (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4zoeBz3Bx5tav4JGE64ap2",
           "apple_music_url": "https://music.apple.com/us/album/paper-beast-original-game-soundtrack/1555729464",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 375068,
+      "game_name": "Paper.Void",
+      "game_url": "https://ostdb.net/games/paper-void",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273a6ef8f8bcdee0c1057725b9c",
+      "albums": [
+        {
+          "album_name": "PAPER.VOID (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/79AxhLttb60aNJrJI7pYfU",
+          "apple_music_url": "https://music.apple.com/us/album/paper-void-original-game-soundtrack/6805670364",
           "album_link_url": ""
         }
       ]
