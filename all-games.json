@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T01:36:07.571Z",
-  "total_soundtracks": 4409,
+  "generated_at": "2026-12-24T02:26:00.800Z",
+  "total_soundtracks": 4411,
   "games": [
     {
       "igdb_id": 292844,
@@ -27293,6 +27293,20 @@
       ]
     },
     {
+      "igdb_id": 384079,
+      "game_name": "Lore of Luvarith: The Hollow Crown",
+      "game_url": "https://ostdb.net/games/lore-of-luvarith-the-hollow-crown",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273f1564aa8aa013036f9330a5e",
+      "albums": [
+        {
+          "album_name": "Lore of Luvarith: The Hollow Crown (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0OnDoGVdMCoebbArQbgqCC",
+          "apple_music_url": "https://music.apple.com/us/album/lore-of-luvarith-the-hollow-crown-original-game-soundtrack/1841972549",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 145858,
       "game_name": "Lorn's Lure",
       "game_url": "https://ostdb.net/games/lorns-lure",
@@ -42357,6 +42371,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/slitterhead-original-game-soundtrack/1784820377?uo=4",
           "album_link_url": "https://album.link/i/1784820377"
+        }
+      ]
+    },
+    {
+      "igdb_id": 384032,
+      "game_name": "Sloop",
+      "game_url": "https://ostdb.net/games/sloop",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2734f5547536708fb0851f0ccfe",
+      "albums": [
+        {
+          "album_name": "Sloop (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6w5hdUPkZnjqjKSx99lAeb",
+          "apple_music_url": "https://music.apple.com/us/album/sloop-original-game-soundtrack-ep/6807596058",
+          "album_link_url": ""
         }
       ]
     },
