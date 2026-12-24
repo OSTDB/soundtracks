@@ -12400,7 +12400,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sister Lumina and the Hypnosis Cult | 327395 | [327395-sister-lumina-and-the-hypnosis-cult.json](./327395-sister-lumina-and-the-hypnosis-cult.json) |
 | Sister Mermaid | 304945 | [304945-sister-mermaid.json](./304945-sister-mermaid.json) |
 | Sister of a Dragon | 344808 | [344808-sister-of-a-dragon.json](./344808-sister-of-a-dragon.json) |
-| Sister Other Paranoia | 383129 | [383129-sister-other-paranoia.json](./383129-sister-other-paranoia.json) |
 | Sister Princess | 58446 | [58446-sister-princess.json](./58446-sister-princess.json) |
 | Sister Princess 2 | 58437 | [58437-sister-princess-2.json](./58437-sister-princess-2.json) |
 | Sister Princess: Re Pure | 49815 | [49815-sister-princess-re-pure.json](./49815-sister-princess-re-pure.json) |
@@ -29022,7 +29021,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Storyshift Asriel Battle! | 306665 | [306665-storyshift-asriel-battle.json](./306665-storyshift-asriel-battle.json) |
 | StorySpark | 303283 | [303283-storyspark.json](./303283-storyspark.json) |
 | Storyteller | 159299 | [159299-storyteller.json](./159299-storyteller.json) |
-| Storyteller | 383135 | [383135-storyteller.json](./383135-storyteller.json) |
 | Storyteller: Devilish Update | 269078 | [269078-storyteller-devilish-update.json](./269078-storyteller-devilish-update.json) |
 | Storytime | 178723 | [178723-storytime.json](./178723-storytime.json) |
 | Storytiming | 224869 | [224869-storytiming.json](./224869-storytiming.json) |
