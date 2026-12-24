@@ -1338,6 +1338,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Veloria: The Knot of Candles | 331277 | [331277-veloria-the-knot-of-candles.json](./331277-veloria-the-knot-of-candles.json) |
 | Veloz | 238927 | [238927-veloz.json](./238927-veloz.json) |
 | Velsabor | 241173 | [241173-velsabor.json](./241173-velsabor.json) |
+| Velthurin | 437585 | [437585-velthurin.json](./437585-velthurin.json) |
 | Velucity | 155656 | [155656-velucity.json](./155656-velucity.json) |
 | Velucity: O2Jam Pack 1 | 170381 | [170381-velucity-o2jam-pack-1.json](./170381-velucity-o2jam-pack-1.json) |
 | Velumortis | 123202 | [123202-velumortis.json](./123202-velumortis.json) |
@@ -1949,6 +1950,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vida | 327710 | [327710-vida.json](./327710-vida.json) |
 | Vida | 332783 | [332783-vida.json](./332783-vida.json) |
 | Vida | 70017 | [70017-vida.json](./70017-vida.json) |
+| Vida: Unslain | 437569 | [437569-vida-unslain.json](./437569-vida-unslain.json) |
 | Vidalia's Adventure | 360502 | [360502-vidalias-adventure.json](./360502-vidalias-adventure.json) |
 | Vidar | 27191 | [27191-vidar.json](./27191-vidar.json) |
 | Videgoame | 134946 | [134946-videgoame.json](./134946-videgoame.json) |
