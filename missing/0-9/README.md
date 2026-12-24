@@ -2974,6 +2974,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 5 Minutes to Burn Something! | 59712 | [59712-5-minutes-to-burn-something.json](./59712-5-minutes-to-burn-something.json) |
 | 5 Minutes to Kill | 315818 | [315818-5-minutes-to-kill.json](./315818-5-minutes-to-kill.json) |
 | 5 Minutes to Kill Yourself | 92375 | [92375-5-minutes-to-kill-yourself.json](./92375-5-minutes-to-kill-yourself.json) |
+| 5 Minutes to Midnight | 438332 | [438332-5-minutes-to-midnight.json](./438332-5-minutes-to-midnight.json) |
 | 5 Minutes until Goodbye | 300970 | [300970-5-minutes-until-goodbye.json](./300970-5-minutes-until-goodbye.json) |
 | 5 Minutes Until Self-Destruction | 353763 | [353763-5-minutes-until-self-destruction.json](./353763-5-minutes-until-self-destruction.json) |
 | 5 More Minutes | 215271 | [215271-5-more-minutes.json](./215271-5-more-minutes.json) |
