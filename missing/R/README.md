@@ -8861,7 +8861,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roanoke | 86233 | [86233-roanoke.json](./86233-roanoke.json) |
 | Roar | 179078 | [179078-roar.json](./179078-roar.json) |
 | Roar of Revenge | 167595 | [167595-roar-of-revenge.json](./167595-roar-of-revenge.json) |
-| Roar Rampage | 374282 | [374282-roar-rampage.json](./374282-roar-rampage.json) |
 | Roaring Streets | 136136 | [136136-roaring-streets.json](./136136-roaring-streets.json) |
 | Roaring Streets! | 181293 | [181293-roaring-streets.json](./181293-roaring-streets.json) |
 | Roaring Twenties Solitaire | 213935 | [213935-roaring-twenties-solitaire.json](./213935-roaring-twenties-solitaire.json) |
@@ -12983,7 +12982,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Running Crazy | 271910 | [271910-running-crazy.json](./271910-running-crazy.json) |
 | Running Education | 148459 | [148459-running-education.json](./148459-running-education.json) |
 | Running Fable | 148254 | [148254-running-fable.json](./148254-running-fable.json) |
-| Running Fable Petite Party | 374575 | [374575-running-fable-petite-party.json](./374575-running-fable-petite-party.json) |
 | Running Fox | 267061 | [267061-running-fox.json](./267061-running-fox.json) |
 | Running Fred | 294531 | [294531-running-fred.json](./294531-running-fred.json) |
 | Running Girl | 305722 | [305722-running-girl.json](./305722-running-girl.json) |
