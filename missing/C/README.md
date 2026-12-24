@@ -13385,7 +13385,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Combo Bombo | 245982 | [245982-combo-bombo.json](./245982-combo-bombo.json) |
 | Combo Card Clashers | 208491 | [208491-combo-card-clashers.json](./208491-combo-card-clashers.json) |
 | Combo Crew | 62924 | [62924-combo-crew.json](./62924-combo-crew.json) |
-| Combo Critters | 381060 | [381060-combo-critters.json](./381060-combo-critters.json) |
 | Combo Critters: Battle Checkers | 346263 | [346263-combo-critters-battle-checkers.json](./346263-combo-critters-battle-checkers.json) |
 | Combo Devils | 279373 | [279373-combo-devils.json](./279373-combo-devils.json) |
 | Combo Fishing | 340206 | [340206-combo-fishing.json](./340206-combo-fishing.json) |
