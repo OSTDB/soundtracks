@@ -6206,8 +6206,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Before Dawn | 229101 | [229101-before-dawn.json](./229101-before-dawn.json) |
 | Before Dawn | 436662 | [436662-before-dawn.json](./436662-before-dawn.json) |
 | Before Exit: Gas Station | 349038 | [349038-before-exit-gas-station.json](./349038-before-exit-gas-station.json) |
-| Before Exit: Gas Station - Daylight DLC | 378305 | [378305-before-exit-gas-station-daylight-dlc.json](./378305-before-exit-gas-station-daylight-dlc.json) |
-| Before Exit: Gas Station - Midnight DLC | 378304 | [378304-before-exit-gas-station-midnight-dlc.json](./378304-before-exit-gas-station-midnight-dlc.json) |
 | Before Exit: Supermarket | 309836 | [309836-before-exit-supermarket.json](./309836-before-exit-supermarket.json) |
 | Before Exit: Supermarket + Fig. bundle | 339067 | [339067-before-exit-supermarket-fig-bundle.json](./339067-before-exit-supermarket-fig-bundle.json) |
 | Before Exit: Supermarket + There's a Gun in the Office bundle | 339068 | [339068-before-exit-supermarket-theres-a-gun-in-the-office-bundle.json](./339068-before-exit-supermarket-theres-a-gun-in-the-office-bundle.json) |
