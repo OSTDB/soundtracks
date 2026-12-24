@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T07:45:55.700Z",
-  "total_soundtracks": 4465,
+  "generated_at": "2026-12-24T07:56:24.155Z",
+  "total_soundtracks": 4471,
   "games": [
     {
       "igdb_id": 292844,
@@ -23629,6 +23629,20 @@
       ]
     },
     {
+      "igdb_id": 377876,
+      "game_name": "Iago",
+      "game_url": "https://ostdb.net/games/iago",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27383382262dad0b72f66397158",
+      "albums": [
+        {
+          "album_name": "iago (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2wGP7qqHShmcO1Vp1jqV6D",
+          "apple_music_url": "https://music.apple.com/us/album/iago-original-soundtrack/1805963693",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 23283,
       "game_name": "Ian's Eyes",
       "game_url": "https://ostdb.net/games/ians-eyes",
@@ -34807,6 +34821,20 @@
       ]
     },
     {
+      "igdb_id": 377852,
+      "game_name": "Parking Garage Rally Circuit: European Tour",
+      "game_url": "https://ostdb.net/games/parking-garage-rally-circuit-european-tour",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273127acbdc2edfd295a56071b8",
+      "albums": [
+        {
+          "album_name": "Parking Garage Rally Circuit: European Tour (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3d59ml6hK8hRweV3hlrgri",
+          "apple_music_url": "https://music.apple.com/us/album/parking-garage-rally-circuit-european-tour-original/1872589846",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 214214,
       "game_name": "Parry Nightmare",
       "game_url": "https://ostdb.net/games/parry-nightmare",
@@ -40650,6 +40678,62 @@
           "album_name": "SBK 07: Superbike World Championship Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4qBdl3ubM49miE7wtJ6nB5",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 377867,
+      "game_name": "Scarlet Hollow: Episode 2",
+      "game_url": "https://ostdb.net/games/scarlet-hollow-episode-2",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27372498b968b920ea522b3aeda",
+      "albums": [
+        {
+          "album_name": "Scarlet Hollow Episode 2 (Official Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/34fMzRdhlPqNEHLxi4b6nF",
+          "apple_music_url": "https://music.apple.com/us/album/scarlet-hollow-episode-2-official-video-game-soundtrack/1572325386",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 377872,
+      "game_name": "Scarlet Hollow: Episode 3",
+      "game_url": "https://ostdb.net/games/scarlet-hollow-episode-3",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273cb0d85afcdc9e3deb9bab85e",
+      "albums": [
+        {
+          "album_name": "Scarlet Hollow Episode 3 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1AVtJUIJ3Ug1qPeuRipdC1",
+          "apple_music_url": "https://music.apple.com/us/album/scarlet-hollow-episode-3-original-game-soundtrack/1615406176",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 377877,
+      "game_name": "Scarlet Hollow: Episode 4",
+      "game_url": "https://ostdb.net/games/scarlet-hollow-episode-4",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2730aec2a7d5646bd926e27cc38",
+      "albums": [
+        {
+          "album_name": "Scarlet Hollow Episode 4 (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1UGn2oogGSJA7vEMGPBNOT",
+          "apple_music_url": "https://music.apple.com/us/album/scarlet-hollow-episode-4-original-video-game-soundtrack/1657579734",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 377878,
+      "game_name": "Scarlet Hollow: Episode 5",
+      "game_url": "https://ostdb.net/games/scarlet-hollow-episode-5",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273a3fd1759e5f70be5b495a7e0",
+      "albums": [
+        {
+          "album_name": "Scarlet Hollow Episode 5 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3ELPO2WGLukMgEahY0Z8T4",
+          "apple_music_url": "https://music.apple.com/us/album/scarlet-hollow-episode-5-original-game-soundtrack/6809497906",
           "album_link_url": ""
         }
       ]
