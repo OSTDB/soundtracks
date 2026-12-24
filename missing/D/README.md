@@ -9158,7 +9158,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dicentra | 255649 | [255649-dicentra.json](./255649-dicentra.json) |
 | Diceomancer | 267805 | [267805-diceomancer.json](./267805-diceomancer.json) |
 | Dices Toss: The Falling Eight Count | 232537 | [232537-dices-toss-the-falling-eight-count.json](./232537-dices-toss-the-falling-eight-count.json) |
-| Dicevaders | 386448 | [386448-dicevaders.json](./386448-dicevaders.json) |
 | Diceville | 360326 | [360326-diceville.json](./360326-diceville.json) |
 | Dicewars | 113964 | [113964-dicewars.json](./113964-dicewars.json) |
 | Dicewars DS | 229135 | [229135-dicewars-ds.json](./229135-dicewars-ds.json) |
