@@ -1267,6 +1267,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ideabookroom | 348443 | [348443-ideabookroom.json](./348443-ideabookroom.json) |
 | Ideabox | 125953 | [125953-ideabox.json](./125953-ideabox.json) |
 | Ideal | 340519 | [340519-ideal.json](./340519-ideal.json) |
+| Ideal Death Gambling | 437943 | [437943-ideal-death-gambling.json](./437943-ideal-death-gambling.json) |
 | Ideal Gas | 236755 | [236755-ideal-gas.json](./236755-ideal-gas.json) |
 | Ideal Nightmare | 212001 | [212001-ideal-nightmare.json](./212001-ideal-nightmare.json) |
 | Idemitsu: Space College - Easy Physics and Chemisty of Dangerous Goods | 122116 | [122116-idemitsu-space-college-easy-physics-and-chemisty-of-dangerous-goods.json](./122116-idemitsu-space-college-easy-physics-and-chemisty-of-dangerous-goods.json) |
@@ -3661,6 +3662,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infernal Legions | 326000 | [326000-infernal-legions.json](./326000-infernal-legions.json) |
 | Infernal Racket | 72355 | [72355-infernal-racket.json](./72355-infernal-racket.json) |
 | Infernal Radiation | 136634 | [136634-infernal-radiation.json](./136634-infernal-radiation.json) |
+| Infernal Reaper | 438123 | [438123-infernal-reaper.json](./438123-infernal-reaper.json) |
 | Infernal Road | 224036 | [224036-infernal-road.json](./224036-infernal-road.json) |
 | Infernal Runner | 39069 | [39069-infernal-runner.json](./39069-infernal-runner.json) |
 | Infernal Wave | 259645 | [259645-infernal-wave.json](./259645-infernal-wave.json) |
@@ -6185,6 +6187,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isekai Mystic World | 365933 | [365933-isekai-mystic-world.json](./365933-isekai-mystic-world.json) |
 | Isekai Neet Engineer Eiyuu ni Naru | 282670 | [282670-isekai-neet-engineer-eiyuu-ni-naru.json](./282670-isekai-neet-engineer-eiyuu-ni-naru.json) |
 | Isekai Rondo | 237603 | [237603-isekai-rondo.json](./237603-isekai-rondo.json) |
+| Isekai Rondo Otogi | 438119 | [438119-isekai-rondo-otogi.json](./438119-isekai-rondo-otogi.json) |
 | Isekai Saga: Awaken | 321633 | [321633-isekai-saga-awaken.json](./321633-isekai-saga-awaken.json) |
 | Isekai Succubus: My Genderbent Saga in Another World | 187185 | [187185-isekai-succubus-my-genderbent-saga-in-another-world.json](./187185-isekai-succubus-my-genderbent-saga-in-another-world.json) |
 | Isekai Survivors | 317972 | [317972-isekai-survivors.json](./317972-isekai-survivors.json) |
