@@ -12094,7 +12094,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sir Lovelot | 132982 | [132982-sir-lovelot.json](./132982-sir-lovelot.json) |
 | Sir Magical Jelly | 197027 | [197027-sir-magical-jelly.json](./197027-sir-magical-jelly.json) |
 | Sir Mathew | 180173 | [180173-sir-mathew.json](./180173-sir-mathew.json) |
-| Sir Noggin | 376556 | [376556-sir-noggin.json](./376556-sir-noggin.json) |
 | Sir Quest and the Temple of Apollo | 324279 | [324279-sir-quest-and-the-temple-of-apollo.json](./324279-sir-quest-and-the-temple-of-apollo.json) |
 | Sir Questionnaire | 96201 | [96201-sir-questionnaire.json](./96201-sir-questionnaire.json) |
 | Sir Smedieval | 129838 | [129838-sir-smedieval.json](./129838-sir-smedieval.json) |
