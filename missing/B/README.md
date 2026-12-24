@@ -4480,7 +4480,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BattlePets | 300983 | [300983-battlepets.json](./300983-battlepets.json) |
 | Battlepillars | 61777 | [61777-battlepillars.json](./61777-battlepillars.json) |
 | Battlepillars: Gold Edition | 36411 | [36411-battlepillars-gold-edition.json](./36411-battlepillars-gold-edition.json) |
-| Battleplan | 375578 | [375578-battleplan.json](./375578-battleplan.json) |
 | Battleplan: American Civil War | 10041 | [10041-battleplan-american-civil-war.json](./10041-battleplan-american-civil-war.json) |
 | BattlePlan! | 274870 | [274870-battleplan.json](./274870-battleplan.json) |
 | Battleplans | 58333 | [58333-battleplans.json](./58333-battleplans.json) |
