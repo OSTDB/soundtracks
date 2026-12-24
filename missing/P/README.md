@@ -788,6 +788,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paint It: Spooky Edition | 273608 | [273608-paint-it-spooky-edition.json](./273608-paint-it-spooky-edition.json) |
 | Paint It: Yummy Edition | 302273 | [302273-paint-it-yummy-edition.json](./302273-paint-it-yummy-edition.json) |
 | Paint It: Yummy Pack | 302290 | [302290-paint-it-yummy-pack.json](./302290-paint-it-yummy-pack.json) |
+| Paint Lab Simulator | 438114 | [438114-paint-lab-simulator.json](./438114-paint-lab-simulator.json) |
 | Paint Match | 257190 | [257190-paint-match.json](./257190-paint-match.json) |
 | Paint Monsters | 266057 | [266057-paint-monsters.json](./266057-paint-monsters.json) |
 | Paint My Cat - Color and Play | 96045 | [96045-paint-my-cat-color-and-play.json](./96045-paint-my-cat-color-and-play.json) |
@@ -4570,6 +4571,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perfection. | 16621 | [16621-perfection.json](./16621-perfection.json) |
 | PerfectLover | 128000 | [128000-perfectlover.json](./128000-perfectlover.json) |
 | Perfectly Balanced | 175073 | [175073-perfectly-balanced.json](./175073-perfectly-balanced.json) |
+| Perfectly Normal Water | 438073 | [438073-perfectly-normal-water.json](./438073-perfectly-normal-water.json) |
 | Perfectly Perilous Provisions | 135630 | [135630-perfectly-perilous-provisions.json](./135630-perfectly-perilous-provisions.json) |
 | Performan | 40405 | [40405-performan.json](./40405-performan.json) |
 | Performer | 150341 | [150341-performer.json](./150341-performer.json) |
