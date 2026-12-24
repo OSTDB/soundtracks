@@ -36017,7 +36017,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Surf's Up | 381757 | [381757-surfs-up.json](./381757-surfs-up.json) |
 | Surf's Up | 4191 | [4191-surfs-up.json](./4191-surfs-up.json) |
 | Surface Breach | 434392 | [434392-surface-breach.json](./434392-surface-breach.json) |
-| Surface Breaker | 383954 | [383954-surface-breaker.json](./383954-surface-breaker.json) |
 | Surface Labyrinth Kurumabu | 369091 | [369091-surface-labyrinth-kurumabu.json](./369091-surface-labyrinth-kurumabu.json) |
 | Surface Level | 315134 | [315134-surface-level.json](./315134-surface-level.json) |
 | Surface Runner | 256589 | [256589-surface-runner.json](./256589-surface-runner.json) |
