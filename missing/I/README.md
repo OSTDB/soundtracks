@@ -3795,6 +3795,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infinite Climb | 353640 | [353640-infinite-climb.json](./353640-infinite-climb.json) |
 | Infinite Coaster | 303581 | [303581-infinite-coaster.json](./303581-infinite-coaster.json) |
 | Infinite Concert | 435982 | [435982-infinite-concert.json](./435982-infinite-concert.json) |
+| Infinite Conflict | 437600 | [437600-infinite-conflict.json](./437600-infinite-conflict.json) |
 | Infinite Connections | 227550 | [227550-infinite-connections.json](./227550-infinite-connections.json) |
 | Infinite Construction | 192442 | [192442-infinite-construction.json](./192442-infinite-construction.json) |
 | Infinite Country | 265573 | [265573-infinite-country.json](./265573-infinite-country.json) |
@@ -5837,6 +5838,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Irodoku | 125598 | [125598-irodoku.json](./125598-irodoku.json) |
 | Iroha Nihoheto | 347554 | [347554-iroha-nihoheto.json](./347554-iroha-nihoheto.json) |
 | Iromaze Ink Shop | 250244 | [250244-iromaze-ink-shop.json](./250244-iromaze-ink-shop.json) |
+| Iron & Arrow | 437606 | [437606-iron-and-arrow.json](./437606-iron-and-arrow.json) |
 | Iron & Lead | 271005 | [271005-iron-and-lead.json](./271005-iron-and-lead.json) |
 | Iron & Rust: Complete Edition | 183985 | [183985-iron-and-rust-complete-edition.json](./183985-iron-and-rust-complete-edition.json) |
 | Iron Aces | 45853 | [45853-iron-aces.json](./45853-iron-aces.json) |
