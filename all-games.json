@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T05:56:08.875Z",
-  "total_soundtracks": 4445,
+  "generated_at": "2026-12-24T06:05:57.642Z",
+  "total_soundtracks": 4446,
   "games": [
     {
       "igdb_id": 292844,
@@ -43846,6 +43846,20 @@
           "album_name": "Space Savory (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1FYQeRDdCFRejaS4o3DCfW",
           "apple_music_url": "https://music.apple.com/us/album/space-savory-original-video-game-soundtrack/6825674719",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 380432,
+      "game_name": "Space Warlord Baby Trading Simulator",
+      "game_url": "https://ostdb.net/games/space-warlord-baby-trading-simulator",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2731d27ddcc0c9ef971f4c8830e",
+      "albums": [
+        {
+          "album_name": "Space Warlord Baby Trading Simulator (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6cAbPRKKlsVL3YNR7dQKDA",
+          "apple_music_url": "https://music.apple.com/us/album/space-warlord-baby-trading-simulator-official-soundtrack/1884426718",
           "album_link_url": ""
         }
       ]
