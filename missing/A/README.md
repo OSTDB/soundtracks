@@ -5853,7 +5853,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Air Dash: Sky Racing Simulator | 365004 | [365004-air-dash-sky-racing-simulator.json](./365004-air-dash-sky-racing-simulator.json) |
 | Air Dasher | 198318 | [198318-air-dasher.json](./198318-air-dasher.json) |
 | Air Defence | 250902 | [250902-air-defence.json](./250902-air-defence.json) |
-| Air Defender | 379164 | [379164-air-defender.json](./379164-air-defender.json) |
 | Air Defenders | 219981 | [219981-air-defenders.json](./219981-air-defenders.json) |
 | Air Delivery | 285591 | [285591-air-delivery.json](./285591-air-delivery.json) |
 | Air Dip | 198004 | [198004-air-dip.json](./198004-air-dip.json) |
