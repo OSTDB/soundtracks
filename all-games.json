@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T10:35:56.487Z",
-  "total_soundtracks": 4502,
+  "generated_at": "2026-12-24T10:46:13.108Z",
+  "total_soundtracks": 4506,
   "games": [
     {
       "igdb_id": 292844,
@@ -39151,6 +39151,20 @@
       ]
     },
     {
+      "igdb_id": 373820,
+      "game_name": "Residuum",
+      "game_url": "https://ostdb.net/games/residuum",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27361bc08f512817b28754db248",
+      "albums": [
+        {
+          "album_name": "RESIDUUM (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2hcFI2AAquFmTzjUjF2Z1X",
+          "apple_music_url": "https://music.apple.com/us/album/residuum-original-game-soundtrack/6817716003",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 19907,
       "game_name": "Resistance: Burning Skies",
       "game_url": "https://ostdb.net/games/resistance-burning-skies",
@@ -45723,6 +45737,20 @@
       ]
     },
     {
+      "igdb_id": 374184,
+      "game_name": "Starshot",
+      "game_url": "https://ostdb.net/games/starshot",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ff6e26de9da4c25ec34af472",
+      "albums": [
+        {
+          "album_name": "StarShot (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5AlJx08PG3viZrDmCaV2FX",
+          "apple_music_url": "https://music.apple.com/us/album/starshot-original-game-soundtrack/1591015714",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 19541,
       "game_name": "State of Decay 2",
       "game_url": "https://ostdb.net/games/state-of-decay-2",
@@ -47324,6 +47352,20 @@
           "album_name": "Swallow the Sea (Official Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6MNAyTTQOyTxwx9CUa87tu",
           "apple_music_url": "https://music.apple.com/us/album/swallow-the-sea-official-video-game-soundtrack/1623707787",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 373817,
+      "game_name": "Swap",
+      "game_url": "https://ostdb.net/games/swap",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c6/63/7e/c6637e66-206f-7608-6b5a-0e07cd77c1e7/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Swap (Original Video Game Soundtrack) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/swap-original-video-game-soundtrack-ep/1511527654",
           "album_link_url": ""
         }
       ]
@@ -58164,6 +58206,20 @@
           "album_name": "Xena: Warrior Princess, Volume Four (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/30sDSmnAhYHRo7Cgc8ICvx",
           "apple_music_url": "https://music.apple.com/us/album/xena-warrior-princess-vol-four-original-soundtrack/1443722105",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 374139,
+      "game_name": "Xeno Strikers Hyper Squadron",
+      "game_url": "https://ostdb.net/games/xeno-strikers-hyper-squadron",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27350eaa2ea40f3c4c8bcc852f7",
+      "albums": [
+        {
+          "album_name": "Xeno Strikers Hyper Squadron (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2ahB969d12kpIQAhK0JCBC",
+          "apple_music_url": "https://music.apple.com/us/album/xeno-strikers-hyper-squadron-original-game-soundtrack/1848087317",
           "album_link_url": ""
         }
       ]
