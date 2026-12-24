@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T10:05:56.905Z",
-  "total_soundtracks": 4494,
+  "generated_at": "2026-12-24T10:16:02.253Z",
+  "total_soundtracks": 4496,
   "games": [
     {
       "igdb_id": 292844,
@@ -28431,6 +28431,20 @@
       ]
     },
     {
+      "igdb_id": 374801,
+      "game_name": "Madman's Dice",
+      "game_url": "https://ostdb.net/games/madmans-dice",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b27382dab77c5eca293f23132b9c",
+      "albums": [
+        {
+          "album_name": "Madman's Dice (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3hcgTU9ZD6WDS718L2SVLo",
+          "apple_music_url": "https://music.apple.com/us/album/madmans-dice-official-game-soundtrack/1856860639",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 11492,
       "game_name": "Mafia III",
       "game_url": "https://ostdb.net/games/mafia-iii",
@@ -28538,6 +28552,20 @@
           "album_name": "Maid of Sker (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0R9nzLvwKWNhRY4hcyWrjj",
           "apple_music_url": "https://music.apple.com/us/album/maid-of-sker-original-video-game-soundtrack/1525280253",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 374803,
+      "game_name": "Maid of Venia",
+      "game_url": "https://ostdb.net/games/maid-of-venia",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273921cd4b99111832540658e54",
+      "albums": [
+        {
+          "album_name": "Maid of Venia (Video Game Soundtrack Volume 1)",
+          "spotify_url": "https://open.spotify.com/album/52iWXpukGmfqGt8pSpt7nq",
+          "apple_music_url": "https://music.apple.com/us/album/maid-of-venia-video-game-soundtrack-volume-1/1857773698",
           "album_link_url": ""
         }
       ]
