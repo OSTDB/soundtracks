@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T00:36:14.864Z",
-  "total_soundtracks": 4397,
+  "generated_at": "2026-12-24T00:46:07.640Z",
+  "total_soundtracks": 4400,
   "games": [
     {
       "igdb_id": 292844,
@@ -6873,6 +6873,20 @@
       ]
     },
     {
+      "igdb_id": 386037,
+      "game_name": "Brain Centipede",
+      "game_url": "https://ostdb.net/games/brain-centipede",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2737c9dd251537724a474252288",
+      "albums": [
+        {
+          "album_name": "Brain Centipede (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3OBSMgEL107PncS9ZcRuT8",
+          "apple_music_url": "https://music.apple.com/us/album/brain-centipede-original-game-soundtrack/1878159645",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 152124,
       "game_name": "Bramble: The Mountain King",
       "game_url": "https://ostdb.net/games/bramble-the-mountain-king",
@@ -12466,6 +12480,20 @@
           "album_name": "Dicefolk (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2fOoaXFnmyTQhlEFVvZfr9",
           "apple_music_url": "https://music.apple.com/us/album/dicefolk-original-video-game-soundtrack/1735120576",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 386448,
+      "game_name": "Dicevaders",
+      "game_url": "https://ostdb.net/games/dicevaders",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e2fa2850b0be32b9fc80a1b3",
+      "albums": [
+        {
+          "album_name": "DiceVaders (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1Gwm8BhGWK4xDknJgwghji",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -34942,6 +34970,20 @@
           "album_name": "Photographs Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6GnjCLAOQg9gX2JMyUUWxb",
           "apple_music_url": "https://music.apple.com/us/album/photographs-soundtrack/1458544379",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 386035,
+      "game_name": "Photomaly",
+      "game_url": "https://ostdb.net/games/photomaly",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273bb33ab7aadd4a912fadf59e9",
+      "albums": [
+        {
+          "album_name": "Photomaly (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1ylDeNif78f8br26qrRnYX",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
