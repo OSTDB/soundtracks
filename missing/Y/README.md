@@ -1432,6 +1432,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Music Puzzle | 367666 | [367666-your-music-puzzle.json](./367666-your-music-puzzle.json) |
 | Your Otherworldly Harem | 235723 | [235723-your-otherworldly-harem.json](./235723-your-otherworldly-harem.json) |
 | Your Own Reality | 141702 | [141702-your-own-reality.json](./141702-your-own-reality.json) |
+| Your Papa Simulator | 438309 | [438309-your-papa-simulator.json](./438309-your-papa-simulator.json) |
 | Your Path of Destruction | 195863 | [195863-your-path-of-destruction.json](./195863-your-path-of-destruction.json) |
 | Your PC Will Explode in 2 Minutes | 433787 | [433787-your-pc-will-explode-in-2-minutes.json](./433787-your-pc-will-explode-in-2-minutes.json) |
 | Your Personal Chill Apartment | 199365 | [199365-your-personal-chill-apartment.json](./199365-your-personal-chill-apartment.json) |
