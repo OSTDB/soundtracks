@@ -11071,7 +11071,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clockwork Calamity in Mushroom World | 180886 | [180886-clockwork-calamity-in-mushroom-world.json](./180886-clockwork-calamity-in-mushroom-world.json) |
 | Clockwork Calamity in Mushroom World: What would you do if the time stopped ticking? | 153424 | [153424-clockwork-calamity-in-mushroom-world-what-would-you-do-if-the-time-stopped-ticking.json](./153424-clockwork-calamity-in-mushroom-world-what-would-you-do-if-the-time-stopped-ticking.json) |
 | Clockwork Cat | 128868 | [128868-clockwork-cat.json](./128868-clockwork-cat.json) |
-| Clockwork Cleanup | 382941 | [382941-clockwork-cleanup.json](./382941-clockwork-cleanup.json) |
 | Clockwork Damage | 111812 | [111812-clockwork-damage.json](./111812-clockwork-damage.json) |
 | Clockwork Dawn | 303414 | [303414-clockwork-dawn.json](./303414-clockwork-dawn.json) |
 | Clockwork Dreams | 169238 | [169238-clockwork-dreams.json](./169238-clockwork-dreams.json) |
