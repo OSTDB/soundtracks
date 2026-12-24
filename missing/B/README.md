@@ -2026,6 +2026,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bang, Boom, Splat! | 266369 | [266369-bang-boom-splat.json](./266369-bang-boom-splat.json) |
 | Bang! | 110037 | [110037-bang.json](./110037-bang.json) |
 | Bang! Bang! | 70162 | [70162-bang-bang.json](./70162-bang-bang.json) |
+| Bang! Bang! Loot! | 437590 | [437590-bang-bang-loot.json](./437590-bang-bang-loot.json) |
 | Bang! Bang! Totally Accurate Redneck Simulator | 138808 | [138808-bang-bang-totally-accurate-redneck-simulator.json](./138808-bang-bang-totally-accurate-redneck-simulator.json) |
 | Bang! Gunship Elite | 1861 | [1861-bang-gunship-elite.json](./1861-bang-gunship-elite.json) |
 | Bang! The Official Video Game | 118549 | [118549-bang-the-official-video-game.json](./118549-bang-the-official-video-game.json) |
@@ -12005,6 +12006,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bluff Wars | 64066 | [64066-bluff-wars.json](./64066-bluff-wars.json) |
 | Bluff with Ash | 303171 | [303171-bluff-with-ash.json](./303171-bluff-with-ash.json) |
 | Bluff: Fun Family Card Game | 227852 | [227852-bluff-fun-family-card-game.json](./227852-bluff-fun-family-card-game.json) |
+| BluffRaid | 437578 | [437578-bluffraid.json](./437578-bluffraid.json) |
 | Bluk | 57735 | [57735-bluk.json](./57735-bluk.json) |
 | Blukaty | 291241 | [291241-blukaty.json](./291241-blukaty.json) |
 | Bluma | 306410 | [306410-bluma.json](./306410-bluma.json) |
