@@ -8944,6 +8944,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Worst Idea | 295402 | [295402-worst-idea.json](./295402-worst-idea.json) |
 | Worst Nightmare | 151554 | [151554-worst-nightmare.json](./151554-worst-nightmare.json) |
 | Worst World | 186608 | [186608-worst-world.json](./186608-worst-world.json) |
+| Wort Guru | 438089 | [438089-wort-guru.json](./438089-wort-guru.json) |
 | Wortgewandt | 339152 | [339152-wortgewandt.json](./339152-wortgewandt.json) |
 | Worth Life | 152369 | [152369-worth-life.json](./152369-worth-life.json) |
 | Worth Waiting | 177364 | [177364-worth-waiting.json](./177364-worth-waiting.json) |
