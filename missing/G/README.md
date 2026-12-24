@@ -604,6 +604,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galactic Gladiators | 5473 | [5473-galactic-gladiators.json](./5473-galactic-gladiators.json) |
 | Galactic Glitch | 250761 | [250761-galactic-glitch.json](./250761-galactic-glitch.json) |
 | Galactic Glitch: Prologue | 211690 | [211690-galactic-glitch-prologue.json](./211690-galactic-glitch-prologue.json) |
+| Galactic Glory: Colosseum | 438297 | [438297-galactic-glory-colosseum.json](./438297-galactic-glory-colosseum.json) |
 | Galactic Gluttony | 247131 | [247131-galactic-gluttony.json](./247131-galactic-gluttony.json) |
 | Galactic Grinder | 253526 | [253526-galactic-grinder.json](./253526-galactic-grinder.json) |
 | Galactic Guardian | 316807 | [316807-galactic-guardian.json](./316807-galactic-guardian.json) |
@@ -923,6 +924,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Galaxy Guardian Royale | 159807 | [159807-galaxy-guardian-royale.json](./159807-galaxy-guardian-royale.json) |
 | Galaxy Gunners | 38570 | [38570-galaxy-gunners.json](./38570-galaxy-gunners.json) |
 | Galaxy Hassle | 326011 | [326011-galaxy-hassle.json](./326011-galaxy-hassle.json) |
+| Galaxy Hero | 438308 | [438308-galaxy-hero.json](./438308-galaxy-hero.json) |
 | Galaxy Hero H2H | 233207 | [233207-galaxy-hero-h2h.json](./233207-galaxy-hero-h2h.json) |
 | Galaxy Highways | 167364 | [167364-galaxy-highways.json](./167364-galaxy-highways.json) |
 | Galaxy Hordes | 258978 | [258978-galaxy-hordes.json](./258978-galaxy-hordes.json) |
@@ -7073,6 +7075,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Good Guys | 289183 | [289183-good-guys.json](./289183-good-guys.json) |
 | Good Heavens! | 204463 | [204463-good-heavens.json](./204463-good-heavens.json) |
 | Good Hell | 215356 | [215356-good-hell.json](./215356-good-hell.json) |
+| Good Home Only | 438295 | [438295-good-home-only.json](./438295-good-home-only.json) |
 | Good Idea! | 301962 | [301962-good-idea.json](./301962-good-idea.json) |
 | Good Impression | 177121 | [177121-good-impression.json](./177121-good-impression.json) |
 | Good Intentions | 54070 | [54070-good-intentions.json](./54070-good-intentions.json) |
@@ -8754,6 +8757,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gravity Well | 142317 | [142317-gravity-well.json](./142317-gravity-well.json) |
 | Gravity Well | 169655 | [169655-gravity-well.json](./169655-gravity-well.json) |
 | Gravity Well | 91588 | [91588-gravity-well.json](./91588-gravity-well.json) |
+| Gravity Well: Beltborn | 438281 | [438281-gravity-well-beltborn.json](./438281-gravity-well-beltborn.json) |
 | Gravity Whipped | 435119 | [435119-gravity-whipped.json](./435119-gravity-whipped.json) |
 | Gravity Wolf | 58563 | [58563-gravity-wolf.json](./58563-gravity-wolf.json) |
 | Gravity Zero Racing | 123319 | [123319-gravity-zero-racing.json](./123319-gravity-zero-racing.json) |
@@ -10726,6 +10730,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guitar Freaks V3 & DrumMania V3 | 78349 | [78349-guitar-freaks-v3-and-drummania-v3.json](./78349-guitar-freaks-v3-and-drummania-v3.json) |
 | Guitar Fretter | 134902 | [134902-guitar-fretter.json](./134902-guitar-fretter.json) |
 | Guitar Girl | 138548 | [138548-guitar-girl.json](./138548-guitar-girl.json) |
+| Guitar Girl Fan Memorial Build | 438314 | [438314-guitar-girl-fan-memorial-build.json](./438314-guitar-girl-fan-memorial-build.json) |
 | Guitar Girl Match 3 | 193930 | [193930-guitar-girl-match-3.json](./193930-guitar-girl-match-3.json) |
 | Guitar Godz VR | 110021 | [110021-guitar-godz-vr.json](./110021-guitar-godz-vr.json) |
 | Guitar Hardness | 55784 | [55784-guitar-hardness.json](./55784-guitar-hardness.json) |
