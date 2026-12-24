@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T08:36:00.915Z",
-  "total_soundtracks": 4474,
+  "generated_at": "2026-12-24T08:46:00.378Z",
+  "total_soundtracks": 4476,
   "games": [
     {
       "igdb_id": 292844,
@@ -39101,6 +39101,20 @@
       ]
     },
     {
+      "igdb_id": 377200,
+      "game_name": "Revolve",
+      "game_url": "https://ostdb.net/games/revolve",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f5/54/16/f5541608-8f02-5524-67e8-c023bf2357d9/088455702991.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Revolve (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/revolve-original-soundtrack/1734453034",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 55295,
       "game_name": "Rex: Another Island",
       "game_url": "https://ostdb.net/games/rex-another-island",
@@ -42162,6 +42176,20 @@
           "album_name": "Shroomwood Original Soundtrack, Vol. 1: The Legend of Shroomie",
           "spotify_url": "https://open.spotify.com/album/5eKZAXZs5oyJ5bAilsD4db",
           "apple_music_url": "https://music.apple.com/us/album/shroomwood-original-soundtrack-vol-1-the-legend/6837136696",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 377185,
+      "game_name": "Shrot",
+      "game_url": "https://ostdb.net/games/shrot",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2738ea8a79968e8ee80e4697ef8",
+      "albums": [
+        {
+          "album_name": "Shrot soundtrack",
+          "spotify_url": "https://open.spotify.com/album/357xltaXFjiPOMS73wZ52M",
+          "apple_music_url": "https://music.apple.com/us/album/shrot-soundtrack/1752813298",
           "album_link_url": ""
         }
       ]
