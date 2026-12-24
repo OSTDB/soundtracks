@@ -6873,7 +6873,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Revolution! | 145203 | [145203-revolution.json](./145203-revolution.json) |
 | Revolutionary Quest | 292594 | [292594-revolutionary-quest.json](./292594-revolutionary-quest.json) |
 | Revolve | 26722 | [26722-revolve.json](./26722-revolve.json) |
-| Revolve | 377200 | [377200-revolve.json](./377200-revolve.json) |
 | Revolve A | 274595 | [274595-revolve-a.json](./274595-revolve-a.json) |
 | Revolve8 | 113553 | [113553-revolve8.json](./113553-revolve8.json) |
 | Revolve8: Episodic Dueling | 110868 | [110868-revolve8-episodic-dueling.json](./110868-revolve8-episodic-dueling.json) |
