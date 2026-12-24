@@ -8365,6 +8365,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alternative Girls 2 | 216215 | [216215-alternative-girls-2.json](./216215-alternative-girls-2.json) |
 | Alternative Punishment | 193553 | [193553-alternative-punishment.json](./193553-alternative-punishment.json) |
 | Alternative Sphere | 124381 | [124381-alternative-sphere.json](./124381-alternative-sphere.json) |
+| Alternative Welt: Tactics | 438306 | [438306-alternative-welt-tactics.json](./438306-alternative-welt-tactics.json) |
 | Alternative World Games | 13310 | [13310-alternative-world-games.json](./13310-alternative-world-games.json) |
 | Alternator: Tactical Stealth Operations | 116881 | [116881-alternator-tactical-stealth-operations.json](./116881-alternator-tactical-stealth-operations.json) |
 | Alterniabound | 210362 | [210362-alterniabound.json](./210362-alterniabound.json) |
@@ -9393,6 +9394,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | An Architect's Adventure | 211403 | [211403-an-architects-adventure.json](./211403-an-architects-adventure.json) |
 | An Aspie Life | 83798 | [83798-an-aspie-life.json](./83798-an-aspie-life.json) |
 | An Assassin in Orlandes | 36099 | [36099-an-assassin-in-orlandes.json](./36099-an-assassin-in-orlandes.json) |
+| An Audience With the Turk | 438324 | [438324-an-audience-with-the-turk.json](./438324-an-audience-with-the-turk.json) |
 | An Aunt After My Own Heart | 314989 | [314989-an-aunt-after-my-own-heart.json](./314989-an-aunt-after-my-own-heart.json) |
 | An Autumn With You | 181846 | [181846-an-autumn-with-you.json](./181846-an-autumn-with-you.json) |
 | An Average Day at the Cat Cafe | 227732 | [227732-an-average-day-at-the-cat-cafe.json](./227732-an-average-day-at-the-cat-cafe.json) |
@@ -13368,6 +13370,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arcane Chaos | 291770 | [291770-arcane-chaos.json](./291770-arcane-chaos.json) |
 | Arcane Chaos | 322247 | [322247-arcane-chaos.json](./322247-arcane-chaos.json) |
 | Arcane Coven | 350441 | [350441-arcane-coven.json](./350441-arcane-coven.json) |
+| Arcane Dash: A Pixel Adventure | 438284 | [438284-arcane-dash-a-pixel-adventure.json](./438284-arcane-dash-a-pixel-adventure.json) |
 | Arcane Depths | 259197 | [259197-arcane-depths.json](./259197-arcane-depths.json) |
 | Arcane Dice Wars: A Villain's Heart | 332629 | [332629-arcane-dice-wars-a-villains-heart.json](./332629-arcane-dice-wars-a-villains-heart.json) |
 | Arcane Dimensions | 132820 | [132820-arcane-dimensions.json](./132820-arcane-dimensions.json) |
@@ -18790,6 +18793,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aya Shameimaru's Case File | 231785 | [231785-aya-shameimarus-case-file.json](./231785-aya-shameimarus-case-file.json) |
 | Aya: The Tale of Tails | 244161 | [244161-aya-the-tale-of-tails.json](./244161-aya-the-tale-of-tails.json) |
 | Aya's Journey | 55747 | [55747-ayas-journey.json](./55747-ayas-journey.json) |
+| Ayafubi: 30 Days Till the Cult Leader Dies | 438326 | [438326-ayafubi-30-days-till-the-cult-leader-dies.json](./438326-ayafubi-30-days-till-the-cult-leader-dies.json) |
 | Ayahuasca: Polyventure | 81599 | [81599-ayahuasca-polyventure.json](./81599-ayahuasca-polyventure.json) |
 | Ayakashi & Sweets | 298879 | [298879-ayakashi-and-sweets.json](./298879-ayakashi-and-sweets.json) |
 | Ayakashi Akashi | 148006 | [148006-ayakashi-akashi.json](./148006-ayakashi-akashi.json) |
