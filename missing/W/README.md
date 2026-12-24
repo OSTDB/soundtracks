@@ -5645,6 +5645,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Windfire | 434381 | [434381-windfire.json](./434381-windfire.json) |
 | Windfolk: Sky Is Just the Beginning | 187438 | [187438-windfolk-sky-is-just-the-beginning.json](./187438-windfolk-sky-is-just-the-beginning.json) |
 | Windforge | 16881 | [16881-windforge.json](./16881-windforge.json) |
+| Windhaven | 437613 | [437613-windhaven.json](./437613-windhaven.json) |
 | Windhelm | 226119 | [226119-windhelm.json](./226119-windhelm.json) |
 | Windin | 87879 | [87879-windin.json](./87879-windin.json) |
 | Winding Heat | 282431 | [282431-winding-heat.json](./282431-winding-heat.json) |
