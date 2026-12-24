@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T00:25:55.518Z",
-  "total_soundtracks": 4393,
+  "generated_at": "2026-12-24T00:36:14.864Z",
+  "total_soundtracks": 4397,
   "games": [
     {
       "igdb_id": 292844,
@@ -14798,6 +14798,20 @@
           "album_name": "Empires of the Undergrowth (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2LtjYKTtt1rAWSYEd2i0Gn",
           "apple_music_url": "https://music.apple.com/us/album/empires-of-the-undergrowth-original-soundtrack/1892068408",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 386285,
+      "game_name": "EmuDevz",
+      "game_url": "https://ostdb.net/games/emudevz",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273b0edb7ef01abfb2b55dd4fad",
+      "albums": [
+        {
+          "album_name": "EmuDevz (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0Wg8IX8ipkzGOIyUwwuccR",
+          "apple_music_url": "https://music.apple.com/us/album/emudevz-original-game-soundtrack/1818415292",
           "album_link_url": ""
         }
       ]
@@ -38429,6 +38443,20 @@
       ]
     },
     {
+      "igdb_id": 386354,
+      "game_name": "Ridge Racer",
+      "game_url": "https://ostdb.net/games/ridge-racer",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273301d135a289b722f549d104e",
+      "albums": [
+        {
+          "album_name": "RIDGE RACER Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7qzuHQGG6CflIIkIvtsCsM",
+          "apple_music_url": "https://music.apple.com/us/album/ridge-racer-original-soundtrack/1877592086",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 23127,
       "game_name": "Ridge Racer 2",
       "game_url": "https://ostdb.net/games/ridge-racer-2",
@@ -45999,6 +46027,20 @@
       ]
     },
     {
+      "igdb_id": 386292,
+      "game_name": "Sushi on Wheels",
+      "game_url": "https://ostdb.net/games/sushi-on-wheels",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273364e73ec3810571e4aebdef7",
+      "albums": [
+        {
+          "album_name": "Sushi On Wheels (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/22ofkHfAJwrhTg8A7Tzt7D",
+          "apple_music_url": "https://music.apple.com/us/album/sushi-on-wheels-original-game-soundtrack/6822599992",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 400462,
       "game_name": "Sushiamo",
       "game_url": "https://ostdb.net/games/sushiamo",
@@ -47372,6 +47414,20 @@
           "album_name": "The Ambassador: Fractured Timelines - Official Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4G77yc6Sg5sTndtLv46UGl",
           "apple_music_url": "https://music.apple.com/us/album/the-ambassador-fractured-timelines-official-soundtrack/1525795984",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 386320,
+      "game_name": "The Anomaly Manor",
+      "game_url": "https://ostdb.net/games/the-anomaly-manor",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273aebdba5f67e3172ab6147f6b",
+      "albums": [
+        {
+          "album_name": "The Anomaly Manor (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6D2Qdy9u2qpXrpAPZdgh0T",
+          "apple_music_url": "https://music.apple.com/us/album/the-anomaly-manor-original-videogame-soundtrack-ep/1846719125",
           "album_link_url": ""
         }
       ]
