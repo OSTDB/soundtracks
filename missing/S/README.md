@@ -1115,6 +1115,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Salvage | 181242 | [181242-salvage.json](./181242-salvage.json) |
 | Salvage Crew | 206634 | [206634-salvage-crew.json](./206634-salvage-crew.json) |
 | Salvage Duty | 179769 | [179769-salvage-duty.json](./179769-salvage-duty.json) |
+| Salvage Heart | 438081 | [438081-salvage-heart.json](./438081-salvage-heart.json) |
 | Salvage Op | 30336 | [30336-salvage-op.json](./30336-salvage-op.json) |
 | Salvage Protocol | 342544 | [342544-salvage-protocol.json](./342544-salvage-protocol.json) |
 | Salvage Shop Simulator | 355103 | [355103-salvage-shop-simulator.json](./355103-salvage-shop-simulator.json) |
@@ -10096,6 +10097,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Siberian Dawn: Mission Pack 2 | 168457 | [168457-siberian-dawn-mission-pack-2.json](./168457-siberian-dawn-mission-pack-2.json) |
 | Siberian Dawn: Winterflood | 310408 | [310408-siberian-dawn-winterflood.json](./310408-siberian-dawn-winterflood.json) |
 | Siberian Experiment | 341448 | [341448-siberian-experiment.json](./341448-siberian-experiment.json) |
+| Siberian Prison Builder | 437945 | [437945-siberian-prison-builder.json](./437945-siberian-prison-builder.json) |
 | Siberian Run VR | 118099 | [118099-siberian-run-vr.json](./118099-siberian-run-vr.json) |
 | Siberian Strike | 91888 | [91888-siberian-strike.json](./91888-siberian-strike.json) |
 | Siberian Survival: Cold Winter | 216117 | [216117-siberian-survival-cold-winter.json](./216117-siberian-survival-cold-winter.json) |
@@ -16023,6 +16025,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snug Finder & Puzzles | 231059 | [231059-snug-finder-and-puzzles.json](./231059-snug-finder-and-puzzles.json) |
 | Snug Finder: Complete Edition | 220437 | [220437-snug-finder-complete-edition.json](./220437-snug-finder-complete-edition.json) |
 | Snug Finder: More Fun | 219472 | [219472-snug-finder-more-fun.json](./219472-snug-finder-more-fun.json) |
+| Snuggle Meats Co. | 438077 | [438077-snuggle-meats-co.json](./438077-snuggle-meats-co.json) |
 | Snugglebat | 131794 | [131794-snugglebat.json](./131794-snugglebat.json) |
 | Snuse 221 | 116508 | [116508-snuse-221.json](./116508-snuse-221.json) |
 | Snusoed | 154389 | [154389-snusoed.json](./154389-snusoed.json) |
@@ -28357,6 +28360,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stratside | 130780 | [130780-stratside.json](./130780-stratside.json) |
 | Stratum | 74319 | [74319-stratum.json](./74319-stratum.json) |
 | Stratum Descent | 279015 | [279015-stratum-descent.json](./279015-stratum-descent.json) |
+| Stratum Protocol | 438074 | [438074-stratum-protocol.json](./438074-stratum-protocol.json) |
 | Straw Hat Samurai | 236616 | [236616-straw-hat-samurai.json](./236616-straw-hat-samurai.json) |
 | Straw Hat Samurai: Duels | 101931 | [101931-straw-hat-samurai-duels.json](./101931-straw-hat-samurai-duels.json) |
 | Strawb | 238797 | [238797-strawb.json](./238797-strawb.json) |
@@ -33629,6 +33633,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Slam: POGS Battle | 57248 | [57248-super-slam-pogs-battle.json](./57248-super-slam-pogs-battle.json) |
 | Super Slap Shot | 94561 | [94561-super-slap-shot.json](./94561-super-slap-shot.json) |
 | Super Slapshot | 42451 | [42451-super-slapshot.json](./42451-super-slapshot.json) |
+| Super Slash | 438110 | [438110-super-slash.json](./438110-super-slash.json) |
 | Super Slide 64 | 135179 | [135179-super-slide-64.json](./135179-super-slide-64.json) |
 | Super Slider! | 106024 | [106024-super-slider.json](./106024-super-slider.json) |
 | Super Slime Adventure | 184367 | [184367-super-slime-adventure.json](./184367-super-slime-adventure.json) |
