@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T06:56:06.770Z",
-  "total_soundtracks": 4454,
+  "generated_at": "2026-12-24T07:06:02.623Z",
+  "total_soundtracks": 4456,
   "games": [
     {
       "igdb_id": 292844,
@@ -18474,6 +18474,20 @@
           "album_name": "From Space (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5crRoFhJTCuhZbyLetqoPx",
           "apple_music_url": "https://music.apple.com/us/album/from-space-original-game-soundtrack/1650866112",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 378674,
+      "game_name": "From The Void",
+      "game_url": "https://ostdb.net/games/from-the-void",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273d11a657048d578a02f250e87",
+      "albums": [
+        {
+          "album_name": "From the Void (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2iNJKkhF5IFSBRRd6SO3Sd",
+          "apple_music_url": "https://music.apple.com/us/album/from-the-void-original-game-soundtrack/1651584914",
           "album_link_url": ""
         }
       ]
@@ -41910,6 +41924,20 @@
           "album_name": "Showgunners (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1LsLssSQvOUNIJVwXIaBze",
           "apple_music_url": "https://music.apple.com/us/album/showgunners-original-soundtrack/1745076318",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 378644,
+      "game_name": "Shroomwood",
+      "game_url": "https://ostdb.net/games/shroomwood",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273e11e03dc9e6a25b76222fc15",
+      "albums": [
+        {
+          "album_name": "Shroomwood Original Soundtrack, Vol. 1: The Legend of Shroomie",
+          "spotify_url": "https://open.spotify.com/album/5eKZAXZs5oyJ5bAilsD4db",
+          "apple_music_url": "https://music.apple.com/us/album/shroomwood-original-soundtrack-vol-1-the-legend/6837136696",
           "album_link_url": ""
         }
       ]
