@@ -3546,6 +3546,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hearthstone: Whizbang's Workshop | 297259 | [297259-hearthstone-whizbangs-workshop.json](./297259-hearthstone-whizbangs-workshop.json) |
 | Hearthstorm | 307635 | [307635-hearthstorm.json](./307635-hearthstorm.json) |
 | Hearthvale | 436670 | [436670-hearthvale.json](./436670-hearthvale.json) |
+| Hearthwing | 438124 | [438124-hearthwing.json](./438124-hearthwing.json) |
 | Heartium | 265197 | [265197-heartium.json](./265197-heartium.json) |
 | Heartland | 180725 | [180725-heartland.json](./180725-heartland.json) |
 | Heartland | 197813 | [197813-heartland.json](./197813-heartland.json) |
@@ -10065,6 +10066,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hooves of Thunder! | 436397 | [436397-hooves-of-thunder.json](./436397-hooves-of-thunder.json) |
 | Hop 'n' Marty | 310323 | [310323-hop-n-marty.json](./310323-hop-n-marty.json) |
 | Hop 'N' Stack | 311665 | [311665-hop-n-stack.json](./311665-hop-n-stack.json) |
+| Hop & Push | 437942 | [437942-hop-and-push.json](./437942-hop-and-push.json) |
 | Hop Ball: Hop to Crush Slices | 108723 | [108723-hop-ball-hop-to-crush-slices.json](./108723-hop-ball-hop-to-crush-slices.json) |
 | Hop Drop | 356427 | [356427-hop-drop.json](./356427-hop-drop.json) |
 | Hop for the Best | 206945 | [206945-hop-for-the-best.json](./206945-hop-for-the-best.json) |
