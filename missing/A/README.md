@@ -15550,7 +15550,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ascend | 341279 | [341279-ascend.json](./341279-ascend.json) |
 | Ascend | 425840 | [425840-ascend.json](./425840-ascend.json) |
 | Ascend Factory | 283962 | [283962-ascend-factory.json](./283962-ascend-factory.json) |
-| Ascend From Nine Mountains | 374310 | [374310-ascend-from-nine-mountains.json](./374310-ascend-from-nine-mountains.json) |
 | Ascend of Arlo | 252011 | [252011-ascend-of-arlo.json](./252011-ascend-of-arlo.json) |
 | Ascend The Well | 367864 | [367864-ascend-the-well.json](./367864-ascend-the-well.json) |
 | Ascend to Immortal Throne | 435160 | [435160-ascend-to-immortal-throne.json](./435160-ascend-to-immortal-throne.json) |
