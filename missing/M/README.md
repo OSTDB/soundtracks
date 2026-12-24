@@ -3358,7 +3358,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Manika | 290528 | [290528-manika.json](./290528-manika.json) |
 | Manipulate: Sacrifice | 150968 | [150968-manipulate-sacrifice.json](./150968-manipulate-sacrifice.json) |
 | Manipulated | 28109 | [28109-manipulated.json](./28109-manipulated.json) |
-| Manipulation | 380600 | [380600-manipulation.json](./380600-manipulation.json) |
 | Manipulator I:The Hand Behind | 164201 | [164201-manipulator-i-the-hand-behind.json](./164201-manipulator-i-the-hand-behind.json) |
 | Manipulator of Figure 3 | 335448 | [335448-manipulator-of-figure-3.json](./335448-manipulator-of-figure-3.json) |
 | Manipulatoren | 91466 | [91466-manipulatoren.json](./91466-manipulatoren.json) |
