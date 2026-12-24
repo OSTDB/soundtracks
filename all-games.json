@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T01:16:00.363Z",
-  "total_soundtracks": 4405,
+  "generated_at": "2026-12-24T01:26:04.022Z",
+  "total_soundtracks": 4408,
   "games": [
     {
       "igdb_id": 292844,
@@ -15271,6 +15271,20 @@
       ]
     },
     {
+      "igdb_id": 385298,
+      "game_name": "Eschaton: Battle for Eternity",
+      "game_url": "https://ostdb.net/games/eschaton-battle-for-eternity",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b2735c41668fe12369af140abba7",
+      "albums": [
+        {
+          "album_name": "Eschaton: Battle For Eternity (Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2B8qVSeOV6Ih8jh43Pa4Bh",
+          "apple_music_url": "https://music.apple.com/us/album/eschaton-battle-for-eternity-video-game-soundtrack/1859714906",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 52067,
       "game_name": "Eselmir and the Five Magical Gifts",
       "game_url": "https://ostdb.net/games/eselmir-and-the-five-magical-gifts",
@@ -17194,6 +17208,20 @@
           "album_name": "Fish out of Water (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4d8CmSIYD2OROVOpptSUDK",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 385373,
+      "game_name": "Fishy Business",
+      "game_url": "https://ostdb.net/games/fishy-business",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e8/99/3d/e8993d03-89bd-2ae1-037f-f25be8651568/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Fishy Business (Original Game Soundtrack) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/fishy-business-original-game-soundtrack-ep/1837142860",
           "album_link_url": ""
         }
       ]
@@ -29548,6 +29576,20 @@
           "album_name": "Milk Outside a Bag of Milk Outside a Bag of Milk (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2YBs94INDcFjQZ3GtJt23e",
           "apple_music_url": "https://music.apple.com/us/album/milk-outside-a-bag-of-milk-outside-a-bag/1740403498",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 385308,
+      "game_name": "Milki Delivery",
+      "game_url": "https://ostdb.net/games/milki-delivery",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/e1/e7/4be1e726-2da1-8188-cc71-f01302ab8af7/885000874598.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Milki Delivery Original Soundtrack",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/milki-delivery-original-soundtrack/6831701546",
           "album_link_url": ""
         }
       ]
