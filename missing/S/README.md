@@ -11199,7 +11199,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Silicon Girl | 384581 | [384581-silicon-girl.json](./384581-silicon-girl.json) |
 | Silicon Heart: AI Girl Lovestory | 380361 | [380361-silicon-heart-ai-girl-lovestory.json](./380361-silicon-heart-ai-girl-lovestory.json) |
 | Silicon Magic: Umareru Mae Kara Anata Senyou?! | 77954 | [77954-silicon-magic-umareru-mae-kara-anata-senyou.json](./77954-silicon-magic-umareru-mae-kara-anata-senyou.json) |
-| Silicon Scars | 382829 | [382829-silicon-scars.json](./382829-silicon-scars.json) |
 | Silicon Scramble | 280490 | [280490-silicon-scramble.json](./280490-silicon-scramble.json) |
 | Silicon Scream | 242887 | [242887-silicon-scream.json](./242887-silicon-scream.json) |
 | Silicon Throne | 435487 | [435487-silicon-throne.json](./435487-silicon-throne.json) |
