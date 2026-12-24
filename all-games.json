@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-24T04:56:07.511Z",
-  "total_soundtracks": 4430,
+  "generated_at": "2026-12-24T05:06:06.776Z",
+  "total_soundtracks": 4433,
   "games": [
     {
       "igdb_id": 292844,
@@ -10123,6 +10123,20 @@
       ]
     },
     {
+      "igdb_id": 381284,
+      "game_name": "Crisálida",
+      "game_url": "https://ostdb.net/games/crisalida",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273ab52a8d16467bc5eb1621a21",
+      "albums": [
+        {
+          "album_name": "Crisálida Original Game Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4ypMrmcV1O2cFDrJVWWOFY",
+          "apple_music_url": "https://music.apple.com/us/album/cris%C3%A1lida-original-game-soundtrack/1896371456",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2407,
       "game_name": "Crisis Core: Final Fantasy VII",
       "game_url": "https://ostdb.net/games/crisis-core-final-fantasy-vii",
@@ -11814,6 +11828,20 @@
           "album_name": "Degrees of Separation (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/40dOf83Ruseg1JGfgy3ihM",
           "apple_music_url": "https://music.apple.com/us/album/degrees-of-separation-original-soundtrack/1455272233",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 381183,
+      "game_name": "Deified",
+      "game_url": "https://ostdb.net/games/deified",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273468bcdc47a4ea341d0161c2c",
+      "albums": [
+        {
+          "album_name": "Deified (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3KMnymsC7kR8blQY7VUdcE",
+          "apple_music_url": "https://music.apple.com/us/album/deified-original-game-soundtrack/1895138148",
           "album_link_url": ""
         }
       ]
@@ -54831,6 +54859,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/wanderstop-fm/1799320063?uo=4",
           "album_link_url": "https://album.link/i/1799320063"
+        }
+      ]
+    },
+    {
+      "igdb_id": 381214,
+      "game_name": "Waning Crescent",
+      "game_url": "https://ostdb.net/games/waning-crescent",
+      "cover_url": "https://i.scdn.co/image/ab67616d0000b273790228ee2c5e88e01bb25597",
+      "albums": [
+        {
+          "album_name": "Waning Crescent (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0Vhz2JIMv8pe8I6ckCdCgE",
+          "apple_music_url": "https://music.apple.com/us/album/waning-crescent-original-game-soundtrack-ep/1774573970",
+          "album_link_url": ""
         }
       ]
     },
