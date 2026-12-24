@@ -12154,7 +12154,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Joy of Mapping 4: Summer School | 269452 | [269452-the-joy-of-mapping-4-summer-school.json](./269452-the-joy-of-mapping-4-summer-school.json) |
 | The Joy of Mapping 5: Winter Weekend | 269453 | [269453-the-joy-of-mapping-5-winter-weekend.json](./269453-the-joy-of-mapping-5-winter-weekend.json) |
 | The Joy of Mapping 6: Joy Eternal | 269454 | [269454-the-joy-of-mapping-6-joy-eternal.json](./269454-the-joy-of-mapping-6-joy-eternal.json) |
-| The Joy of Putting | 386699 | [386699-the-joy-of-putting.json](./386699-the-joy-of-putting.json) |
 | The Joy of Sculpting | 437338 | [437338-the-joy-of-sculpting.json](./437338-the-joy-of-sculpting.json) |
 | The Joy of Sex | 46561 | [46561-the-joy-of-sex.json](./46561-the-joy-of-sex.json) |
 | The Joycare | 350583 | [350583-the-joycare.json](./350583-the-joycare.json) |
