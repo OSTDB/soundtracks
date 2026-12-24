@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,506" src="https://img.shields.io/badge/soundtracks-4%2C506-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 4,000" src="https://img.shields.io/badge/games-4%2C000-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 330,676" src="https://img.shields.io/badge/missing-330%2C676-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 324,781" src="https://img.shields.io/badge/missing-324%2C781-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/agebringer"><img src="https://i.scdn.co/image/ab67616d0000b273c75bc5c406f055359f669c1e" width="120" height="120" alt="" /></a><br /><sub><b>Agebringer</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/which-hand"><img src="https://i.scdn.co/image/ab67616d0000b273c3c33ce85448f340d15e3418" width="120" height="120" alt="" /></a><br /><sub><b>Which hand?</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/gem-beasts"><img src="https://i.scdn.co/image/ab67616d0000b273084f5376af588d75fdecc78e" width="120" height="120" alt="" /></a><br /><sub><b>Gem Beasts</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/space-warlord-baby-trading-simulator"><img src="https://i.scdn.co/image/ab67616d0000b2731d27ddcc0c9ef971f4c8830e" width="120" height="120" alt="" /></a><br /><sub><b>Space Warlord Baby Trading Simulator</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/wardrum"><img src="https://i.scdn.co/image/ab67616d0000b2739949297a12800e5b51c012db" width="120" height="120" alt="" /></a><br /><sub><b>Wardrum</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-house-of-hikmah"><img src="https://i.scdn.co/image/ab67616d0000b2731e18de18a670898c75aaddff" width="120" height="120" alt="" /></a><br /><sub><b>The House of Hikmah</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/swap"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c6/63/7e/c6637e66-206f-7608-6b5a-0e07cd77c1e7/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Swap</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/residuum"><img src="https://i.scdn.co/image/ab67616d0000b27361bc08f512817b28754db248" width="120" height="120" alt="" /></a><br /><sub><b>Residuum</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/xeno-strikers-hyper-squadron"><img src="https://i.scdn.co/image/ab67616d0000b27350eaa2ea40f3c4c8bcc852f7" width="120" height="120" alt="" /></a><br /><sub><b>Xeno Strikers Hyper Squadron</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/starshot"><img src="https://i.scdn.co/image/ab67616d0000b273ff6e26de9da4c25ec34af472" width="120" height="120" alt="" /></a><br /><sub><b>Starshot</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/chlorolink"><img src="https://i.scdn.co/image/ab67616d0000b27393bef382f53a57a5a9a4b2cf" width="120" height="120" alt="" /></a><br /><sub><b>ChloroLink</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/roar-rampage"><img src="https://i.scdn.co/image/ab67616d0000b2738e02c6c324e20e2438044823" width="120" height="120" alt="" /></a><br /><sub><b>Roar Rampage</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dream-chaser"><img src="https://i.scdn.co/image/ab67616d0000b273c15792b5e25c07d922942edd" width="120" height="120" alt="" /></a><br /><sub><b>Dream Chaser</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dice-or-die"><img src="https://i.scdn.co/image/ab67616d0000b273aa224b64d72c5e9feeb6fb54" width="120" height="120" alt="" /></a><br /><sub><b>Dice or Die</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/gettrumped-trivia"><img src="https://i.scdn.co/image/ab67616d0000b27374360a174f9dd252432d6bc1" width="120" height="120" alt="" /></a><br /><sub><b>Get'Trump'ed Trivia</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ultrapool"><img src="https://i.scdn.co/image/ab67616d0000b273f36a6204786fe6bdc5d96e90" width="120" height="120" alt="" /></a><br /><sub><b>Ultrapool</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/manipulation"><img src="https://i.scdn.co/image/ab67616d0000b273dbacdfd4e7857a386e7143c0" width="120" height="120" alt="" /></a><br /><sub><b>Manipulation</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/final-fantasy"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m04/d26/h18/s05.cogoubfi.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Final Fantasy</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ascend-from-nine-mountains"><img src="https://i.scdn.co/image/ab67616d0000b273056b95fb0da9ea060fd9ac4f" width="120" height="120" alt="" /></a><br /><sub><b>Ascend From Nine Mountains</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/pyromaniac"><img src="https://i.scdn.co/image/ab67616d0000b273e8e3b184ef18545a506de25c" width="120" height="120" alt="" /></a><br /><sub><b>Pyromaniac</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/running-fable-petite-party"><img src="https://i.scdn.co/image/ab67616d0000b273f16a9f475fbdee0eeee08427" width="120" height="120" alt="" /></a><br /><sub><b>Running Fable Petite Party</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/warframe-the-vallis-undermind"><img src="https://i.scdn.co/image/ab67616d0000b27351b5a17eb0b426afb98b3b62" width="120" height="120" alt="" /></a><br /><sub><b>Warframe: The Vallis Undermind</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/madmans-dice"><img src="https://i.scdn.co/image/ab67616d0000b27382dab77c5eca293f23132b9c" width="120" height="120" alt="" /></a><br /><sub><b>Madman's Dice</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/maid-of-venia"><img src="https://i.scdn.co/image/ab67616d0000b273921cd4b99111832540658e54" width="120" height="120" alt="" /></a><br /><sub><b>Maid of Venia</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (330,676 games).
+More in **[missing/](missing/README.md)** (324,781 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -111,4 +111,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,506 soundtracks &middot; last updated 2026-12-24T10:46:07.173Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,506 soundtracks &middot; last updated 2026-12-24T12:41:09.452Z</sub>
