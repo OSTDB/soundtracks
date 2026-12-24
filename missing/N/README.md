@@ -7073,6 +7073,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Not Born to be King | 231842 | [231842-not-born-to-be-king.json](./231842-not-born-to-be-king.json) |
 | Not Burned Evil | 276977 | [276977-not-burned-evil.json](./276977-not-burned-evil.json) |
 | Not Chess | 360284 | [360284-not-chess.json](./360284-not-chess.json) |
+| Not Covered | 438291 | [438291-not-covered.json](./438291-not-covered.json) |
 | Not Dead Yet | 143500 | [143500-not-dead-yet.json](./143500-not-dead-yet.json) |
 | Not Dream Syndrome | 201335 | [201335-not-dream-syndrome.json](./201335-not-dream-syndrome.json) |
 | Not Dying Today | 29995 | [29995-not-dying-today.json](./29995-not-dying-today.json) |
@@ -7125,6 +7126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Not Only Nine | 243672 | [243672-not-only-nine.json](./243672-not-only-nine.json) |
 | Not Our Home 2 | 156649 | [156649-not-our-home-2.json](./156649-not-our-home-2.json) |
 | Not Our Home: Platinum Edition | 133508 | [133508-not-our-home-platinum-edition.json](./133508-not-our-home-platinum-edition.json) |
+| Not Our Kids | 438292 | [438292-not-our-kids.json](./438292-not-our-kids.json) |
 | Not Pacman | 135091 | [135091-not-pacman.json](./135091-not-pacman.json) |
 | Not Pinball | 175734 | [175734-not-pinball.json](./175734-not-pinball.json) |
 | Not Quite A Fairy Tale | 311895 | [311895-not-quite-a-fairy-tale.json](./311895-not-quite-a-fairy-tale.json) |
