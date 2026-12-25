@@ -18216,7 +18216,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soukai Tenki | 225386 | [225386-soukai-tenki.json](./225386-soukai-tenki.json) |
 | Soukaigi | 71799 | [71799-soukaigi.json](./71799-soukaigi.json) |
 | Soukaishin | 250276 | [250276-soukaishin.json](./250276-soukaishin.json) |
-| Soukh | 358304 | [358304-soukh.json](./358304-soukh.json) |
 | Soukoban | 220376 | [220376-soukoban.json](./220376-soukoban.json) |
 | Soukoku no Kusabi Hiiro no Kakera 3 Portable | 214800 | [214800-soukoku-no-kusabi-hiiro-no-kakera-3-portable.json](./214800-soukoku-no-kusabi-hiiro-no-kakera-3-portable.json) |
 | Soukoku no Kusabi Hiiro no Kakera 3: Asu he no Tobira | 217761 | [217761-soukoku-no-kusabi-hiiro-no-kakera-3-asu-he-no-tobira.json](./217761-soukoku-no-kusabi-hiiro-no-kakera-3-asu-he-no-tobira.json) |
