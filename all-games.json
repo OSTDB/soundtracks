@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T01:56:04.649Z",
-  "total_soundtracks": 4554,
+  "generated_at": "2026-12-25T02:06:02.829Z",
+  "total_soundtracks": 4557,
   "games": [
     {
       "igdb_id": 292844,
@@ -5950,6 +5950,20 @@
           "album_name": "Bioshock Infinite - After You've Gone - Main Theme",
           "spotify_url": "https://open.spotify.com/album/477Zdh9sUk9wKxjXw7zemx",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 369520,
+      "game_name": "Birdcage",
+      "game_url": "https://ostdb.net/games/birdcage",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/87/cc/1e87ccbd-e210-981c-e5dd-1593e697cd85/199806048252.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "BIRDCAGE Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1DJve6NFs8GSf8xXsD0QcW",
+          "apple_music_url": "https://music.apple.com/us/album/birdcage-original-soundtrack/1846107649",
           "album_link_url": ""
         }
       ]
@@ -23730,6 +23744,20 @@
           "album_name": "Hover: Revolt of Gamers (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2hQ7OcR3x4NizO80CNnOuB",
           "apple_music_url": "https://music.apple.com/us/album/hover-revolt-of-gamers-original-game-soundtrack/1557622243",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 369765,
+      "game_name": "How Many Dudes?",
+      "game_url": "https://ostdb.net/games/how-many-dudes",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/67/0a/7b670a28-a223-6ed2-a394-b90dc1f684f6/859742173400_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "How Many Dudes? (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7LEBn9Y4GGQwtL3goPRzzt",
+          "apple_music_url": "https://music.apple.com/us/album/how-many-dudes-official-game-soundtrack/6789137465",
           "album_link_url": ""
         }
       ]
@@ -58794,6 +58822,20 @@
           "album_name": "X-YZE (Original Game Soundtrack)",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/x-yze-original-game-soundtrack/1841316487",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 369445,
+      "game_name": "X4: Envoy Pack",
+      "game_url": "https://ostdb.net/games/x4-envoy-pack",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/a2/7a/2ba27a73-e2cb-a6ac-459d-876027744941/859716536361_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "X4: Envoy Pack (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3rh88ewGVUdtLuMQj53agT",
+          "apple_music_url": "https://music.apple.com/us/album/x4-envoy-pack-original-video-game-soundtrack/1837643434",
           "album_link_url": ""
         }
       ]
