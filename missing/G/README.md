@@ -7355,6 +7355,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gpi | 171871 | [171871-gpi.json](./171871-gpi.json) |
 | Gpop.io | 230192 | [230192-gpop-io.json](./230192-gpop-io.json) |
 | GPRO: Classic Racing Manager | 237723 | [237723-gpro-classic-racing-manager.json](./237723-gpro-classic-racing-manager.json) |
+| GPU Factory: Design Your Ultimate Chip | 437684 | [437684-gpu-factory-design-your-ultimate-chip.json](./437684-gpu-factory-design-your-ultimate-chip.json) |
 | Gra & Vity | 173002 | [173002-gra-and-vity.json](./173002-gra-and-vity.json) |
 | Graahl: Of Feather and Grit | 109549 | [109549-graahl-of-feather-and-grit.json](./109549-graahl-of-feather-and-grit.json) |
 | Graal Online | 59634 | [59634-graal-online.json](./59634-graal-online.json) |
@@ -7469,6 +7470,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grail Tale | 231945 | [231945-grail-tale.json](./231945-grail-tale.json) |
 | Grail to the Thief | 35169 | [35169-grail-to-the-thief.json](./35169-grail-to-the-thief.json) |
 | Grailquest | 92846 | [92846-grailquest.json](./92846-grailquest.json) |
+| Grain Master | 437703 | [437703-grain-master.json](./437703-grain-master.json) |
 | Grain Sling | 273916 | [273916-grain-sling.json](./273916-grain-sling.json) |
 | Grainwind Incident 77 | 229358 | [229358-grainwind-incident-77.json](./229358-grainwind-incident-77.json) |
 | Gral | 101295 | [101295-gral.json](./101295-gral.json) |
@@ -9593,6 +9595,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grow Defense | 150378 | [150378-grow-defense.json](./150378-grow-defense.json) |
 | Grow Flow | 189295 | [189295-grow-flow.json](./189295-grow-flow.json) |
 | Grow Forest | 114644 | [114644-grow-forest.json](./114644-grow-forest.json) |
+| Grow Garden | 437676 | [437676-grow-garden.json](./437676-grow-garden.json) |
 | Grow Heroes Vip | 107108 | [107108-grow-heroes-vip.json](./107108-grow-heroes-vip.json) |
 | Grow Home | 8774 | [8774-grow-home.json](./8774-grow-home.json) |
 | Grow in the Hole | 178275 | [178275-grow-in-the-hole.json](./178275-grow-in-the-hole.json) |
