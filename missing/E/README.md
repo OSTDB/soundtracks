@@ -1001,6 +1001,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ecopoiesis | 75927 | [75927-ecopoiesis.json](./75927-ecopoiesis.json) |
 | EcoQuest II: Lost Secret of the Rainforest | 7694 | [7694-ecoquest-ii-lost-secret-of-the-rainforest.json](./7694-ecoquest-ii-lost-secret-of-the-rainforest.json) |
 | EcoQuest: Explore, Discover, Protect! | 295814 | [295814-ecoquest-explore-discover-protect.json](./295814-ecoquest-explore-discover-protect.json) |
+| Ecos de Valdrenne | 437691 | [437691-ecos-de-valdrenne.json](./437691-ecos-de-valdrenne.json) |
 | Ecosphere | 260535 | [260535-ecosphere.json](./260535-ecosphere.json) |
 | Ecosystem | 123804 | [123804-ecosystem.json](./123804-ecosystem.json) |
 | Ecosystems | 435326 | [435326-ecosystems.json](./435326-ecosystems.json) |
@@ -2772,6 +2773,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Embedded VR | 183686 | [183686-embedded-vr.json](./183686-embedded-vr.json) |
 | Ember & Blade | 340741 | [340741-ember-and-blade.json](./340741-ember-and-blade.json) |
 | Ember & Isabelle | 223649 | [223649-ember-and-isabelle.json](./223649-ember-and-isabelle.json) |
+| Ember & Tide | 437683 | [437683-ember-and-tide.json](./437683-ember-and-tide.json) |
 | Ember Crusade IV | 188880 | [188880-ember-crusade-iv.json](./188880-ember-crusade-iv.json) |
 | Ember Kaboom | 33291 | [33291-ember-kaboom.json](./33291-ember-kaboom.json) |
 | Ember Knight Solitaire | 156107 | [156107-ember-knight-solitaire.json](./156107-ember-knight-solitaire.json) |
