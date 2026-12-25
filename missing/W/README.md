@@ -1300,7 +1300,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warframe: The New War - Reckoning Pack | 223712 | [223712-warframe-the-new-war-reckoning-pack.json](./223712-warframe-the-new-war-reckoning-pack.json) |
 | Warframe: The New War - Resistance Pack | 223711 | [223711-warframe-the-new-war-resistance-pack.json](./223711-warframe-the-new-war-resistance-pack.json) |
 | Warframe: The Old Blood | 198498 | [198498-warframe-the-old-blood.json](./198498-warframe-the-old-blood.json) |
-| Warframe: The Old Peace | 356126 | [356126-warframe-the-old-peace.json](./356126-warframe-the-old-peace.json) |
 | Warframe: The Sacrifice | 103321 | [103321-warframe-the-sacrifice.json](./103321-warframe-the-sacrifice.json) |
 | Warframe: The Second Dream | 198413 | [198413-warframe-the-second-dream.json](./198413-warframe-the-second-dream.json) |
 | Warframe: The Seven Crimes of Kullervo | 263491 | [263491-warframe-the-seven-crimes-of-kullervo.json](./263491-warframe-the-seven-crimes-of-kullervo.json) |
