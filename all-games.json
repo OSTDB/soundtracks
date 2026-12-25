@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T01:35:55.458Z",
-  "total_soundtracks": 4546,
+  "generated_at": "2026-12-25T01:46:20.417Z",
+  "total_soundtracks": 4551,
   "games": [
     {
       "igdb_id": 292844,
@@ -14899,6 +14899,20 @@
       ]
     },
     {
+      "igdb_id": 370219,
+      "game_name": "Eastwynne",
+      "game_url": "https://ostdb.net/games/eastwynne",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/97/70/2e977008-86d0-90ad-3a93-ed9aba790ca0/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Eastwynne: Original Soundtrack (Preview Version)",
+          "spotify_url": "https://open.spotify.com/album/1hMJMyncFx2UE0M2jQfAfx",
+          "apple_music_url": "https://music.apple.com/us/album/eastwynne-original-soundtrack-preview-version/1816384259",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 330673,
       "game_name": "Easy Delivery Co.",
       "game_url": "https://ostdb.net/games/easy-delivery-co",
@@ -28907,6 +28921,20 @@
       ]
     },
     {
+      "igdb_id": 370285,
+      "game_name": "Maid For My Master",
+      "game_url": "https://ostdb.net/games/maid-for-my-master",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/8f/46/598f4624-d13e-01e3-c094-05d05bcbe192/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Maid For My Master (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2D4zUd0w33HBEEH6zg0Aux",
+          "apple_music_url": "https://music.apple.com/us/album/maid-for-my-master-original-game-soundtrack/1835955075",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 111544,
       "game_name": "Maid of Sker",
       "game_url": "https://ostdb.net/games/maid-of-sker",
@@ -34704,6 +34732,20 @@
           "album_name": "OTXO Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/5P96YJVQOBB7oh4N2s64jW",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 370056,
+      "game_name": "Our Home, My Keeper",
+      "game_url": "https://ostdb.net/games/our-home-my-keeper",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ae/56/bd/ae56bde3-d7bc-7b62-ee53-380f6607a043/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Our Home, My Keeper (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/07ePj9h4OOOhOpuL5jCzlJ",
+          "apple_music_url": "https://music.apple.com/us/album/our-home-my-keeper-original-game-soundtrack/1895663022",
           "album_link_url": ""
         }
       ]
@@ -44653,6 +44695,20 @@
       ]
     },
     {
+      "igdb_id": 370000,
+      "game_name": "SoulCalibur III",
+      "game_url": "https://ostdb.net/games/soulcalibur-iii",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/d2/8d/ced28d58-b7fb-e103-17b9-7d753770f401/PA00175365_0_212145_jacket.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Soulcalibur Ⅲ (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1UI1JRo5bgmJdzlCGeVXPO",
+          "apple_music_url": "https://music.apple.com/us/album/soulcalibur-original-soundtrack/1791669048",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1567,
       "game_name": "SoulCalibur IV",
       "game_url": "https://ostdb.net/games/soulcalibur-iv",
@@ -53310,6 +53366,20 @@
           "album_name": "To the End of Days (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1rvXVfVrWg4p70ccFyEln9",
           "apple_music_url": "https://music.apple.com/us/album/to-the-end-of-days-original-video-game-soundtrack/1528993299",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 370362,
+      "game_name": "Toadled: Eating Frenzy",
+      "game_url": "https://ostdb.net/games/toadled-eating-frenzy",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/5b/ca/1b5bca53-9506-1328-9483-ea50197ab28c/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Toadled Eating Frenzy (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4HvUkxgWNWGQROUfHvnk0Q",
+          "apple_music_url": "https://music.apple.com/us/album/toadled-eating-frenzy-original-soundtrack/6830814683",
           "album_link_url": ""
         }
       ]
