@@ -6648,7 +6648,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Bloodline | 123930 | [123930-the-bloodline.json](./123930-the-bloodline.json) |
 | The Bloody Cross | 342648 | [342648-the-bloody-cross.json](./342648-the-bloody-cross.json) |
 | The Bloody First | 36594 | [36594-the-bloody-first.json](./36594-the-bloody-first.json) |
-| The Bloom Between | 364370 | [364370-the-bloom-between.json](./364370-the-bloom-between.json) |
 | The Blue & the Gray | 11969 | [11969-the-blue-and-the-gray.json](./11969-the-blue-and-the-gray.json) |
 | The Blue and the Grey | 47013 | [47013-the-blue-and-the-grey.json](./47013-the-blue-and-the-grey.json) |
 | The Blue Bedroom | 180847 | [180847-the-blue-bedroom.json](./180847-the-blue-bedroom.json) |
