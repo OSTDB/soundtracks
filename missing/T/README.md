@@ -3459,6 +3459,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tehnodrom | 305968 | [305968-tehnodrom.json](./305968-tehnodrom.json) |
 | Tehodoki Koukan: Gibo & Tomohaha Harem-Hen | 91374 | [91374-tehodoki-koukan-gibo-and-tomohaha-harem-hen.json](./91374-tehodoki-koukan-gibo-and-tomohaha-harem-hen.json) |
 | Tehra Dark Warrior | 52902 | [52902-tehra-dark-warrior.json](./52902-tehra-dark-warrior.json) |
+| Teifuru Survivor | 438271 | [438271-teifuru-survivor.json](./438271-teifuru-survivor.json) |
 | Teigeki Graph in Sakura Wars | 62124 | [62124-teigeki-graph-in-sakura-wars.json](./62124-teigeki-graph-in-sakura-wars.json) |
 | Teiji ni Kakero Alhaitham: Ore ha Ie ni Kaeritai | 350373 | [350373-teiji-ni-kakero-alhaitham-ore-ha-ie-ni-kaeritai.json](./350373-teiji-ni-kakero-alhaitham-ore-ha-ie-ni-kaeritai.json) |
 | Teiji Taisha Online | 171889 | [171889-teiji-taisha-online.json](./171889-teiji-taisha-online.json) |
@@ -9523,6 +9524,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Flames that Follow Us | 177238 | [177238-the-flames-that-follow-us.json](./177238-the-flames-that-follow-us.json) |
 | The Flaming Shipwreck | 273204 | [273204-the-flaming-shipwreck.json](./273204-the-flaming-shipwreck.json) |
 | The Flap! | 89785 | [89785-the-flap.json](./89785-the-flap.json) |
+| The Flappers | 438233 | [438233-the-flappers.json](./438233-the-flappers.json) |
 | The Flash | 100289 | [100289-the-flash.json](./100289-the-flash.json) |
 | The Flash | 217694 | [217694-the-flash.json](./217694-the-flash.json) |
 | The Flash | 387115 | [387115-the-flash.json](./387115-the-flash.json) |
@@ -17204,6 +17206,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Stranger VR | 138537 | [138537-the-stranger-vr.json](./138537-the-stranger-vr.json) |
 | The Stranger: Interactive Game | 120482 | [120482-the-stranger-interactive-game.json](./120482-the-stranger-interactive-game.json) |
 | The Strangers | 206646 | [206646-the-strangers.json](./206646-the-strangers.json) |
+| The Strangers We Trust | 438269 | [438269-the-strangers-we-trust.json](./438269-the-strangers-we-trust.json) |
 | The Strategy Game Room | 73046 | [73046-the-strategy-game-room.json](./73046-the-strategy-game-room.json) |
 | The Straw Man in the Wicker House | 128673 | [128673-the-straw-man-in-the-wicker-house.json](./128673-the-straw-man-in-the-wicker-house.json) |
 | The Strawman Augment | 314464 | [314464-the-strawman-augment.json](./314464-the-strawman-augment.json) |
