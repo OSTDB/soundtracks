@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T02:45:59.965Z",
-  "total_soundtracks": 4575,
+  "generated_at": "2026-12-25T02:56:04.968Z",
+  "total_soundtracks": 4576,
   "games": [
     {
       "igdb_id": 292844,
@@ -39222,6 +39222,20 @@
           "album_name": "REDUX: Dark Matters Soundtrack",
           "spotify_url": "https://open.spotify.com/album/5fFrtRszBNuPb5oRzFRwGS",
           "apple_music_url": "https://music.apple.com/us/album/redux-dark-matters-soundtrack/816354621",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 367743,
+      "game_name": "Reel Run",
+      "game_url": "https://ostdb.net/games/reel-run",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/ea/ea/71eaeaab-4888-f485-082d-71249379d83c/199800323171.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Reel Run (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/45hts5sDAKPKnPdUpvLJvQ",
+          "apple_music_url": "https://music.apple.com/us/album/reel-run-original-soundtrack/1832938205",
           "album_link_url": ""
         }
       ]
