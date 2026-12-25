@@ -429,7 +429,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-war: Clash of Zombies | 101218 | [101218-x-war-clash-of-zombies.json](./101218-x-war-clash-of-zombies.json) |
 | X-Wars: Clash of Zombies | 124339 | [124339-x-wars-clash-of-zombies.json](./124339-x-wars-clash-of-zombies.json) |
 | X-Wing Revival | 344281 | [344281-x-wing-revival.json](./344281-x-wing-revival.json) |
-| X-YZE | 370672 | [370672-x-yze.json](./370672-x-yze.json) |
 | X-Zero | 181210 | [181210-x-zero.json](./181210-x-zero.json) |
 | X-Zone | 42647 | [42647-x-zone.json](./42647-x-zone.json) |
 | X, y, zed | 179875 | [179875-x-y-zed.json](./179875-x-y-zed.json) |
