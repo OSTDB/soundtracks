@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T07:16:24.273Z",
-  "total_soundtracks": 4657,
+  "generated_at": "2026-12-25T07:26:08.843Z",
+  "total_soundtracks": 4661,
   "games": [
     {
       "igdb_id": 292844,
@@ -8321,6 +8321,20 @@
       ]
     },
     {
+      "igdb_id": 354836,
+      "game_name": "Capsule Guy",
+      "game_url": "https://ostdb.net/games/capsule-guy",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e2/9c/89/e29c89ba-14df-ddc3-d9e8-1035ebb7130b/197999016553_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Capsule Guy (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/58fwEqwdxIYftYxlUEbpaz",
+          "apple_music_url": "https://music.apple.com/us/album/capsule-guy-original-game-soundtrack-ep/1708621061",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 248740,
       "game_name": "Captain America: Super Soldier",
       "game_url": "https://ostdb.net/games/captain-america-super-soldier",
@@ -16065,6 +16079,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/enter-the-gungeon-original-soundtrack/1113431896?uo=4",
           "album_link_url": "https://album.link/i/1113431896"
+        }
+      ]
+    },
+    {
+      "igdb_id": 354934,
+      "game_name": "Entity Scavenger",
+      "game_url": "https://ostdb.net/games/entity-scavenger",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/55/9d/b6/559db617-7ead-af48-8bcc-1fce4b2dc5be/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "ENTITY SCAVENGER (Video Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/entity-scavenger-video-game-soundtrack/1826398582",
+          "album_link_url": ""
         }
       ]
     },
@@ -35642,6 +35670,20 @@
           "album_name": "Out There Omega Edition (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5ph1itXQyZJxR1cBpOZZmd",
           "apple_music_url": "https://music.apple.com/us/album/out-there-omega-edition-original-video-game-soundtrack/1152726935",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 354890,
+      "game_name": "Outcast",
+      "game_url": "https://ostdb.net/games/outcast",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/82/65/f8/8265f8a9-65ad-81cb-4a10-6b72a5871fa7/5054227000836_1.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Outcast (Original Game Score)",
+          "spotify_url": "https://open.spotify.com/album/1gyxTUxypwS3aqdzZqVHwo",
+          "apple_music_url": "https://music.apple.com/us/album/outcast-original-game-score/763881312",
           "album_link_url": ""
         }
       ]
@@ -56719,6 +56761,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/untitled-goose-game-original-soundtrack/1858300347?uo=4",
           "album_link_url": "https://album.link/i/1858300347"
+        }
+      ]
+    },
+    {
+      "igdb_id": 355146,
+      "game_name": "Untold Stories 9: Castlemania",
+      "game_url": "https://ostdb.net/games/untold-stories-9-castlemania",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/8b/72/f48b7239-5288-28c4-75b0-ca251c3caeb6/859770818397_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Untold Stories 9: Castlemania (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5P4LcMcOPuZHt79aIMlvWr",
+          "apple_music_url": "https://music.apple.com/us/album/untold-stories-9-castlemania-original-soundtrack/1707601054",
+          "album_link_url": ""
         }
       ]
     },
