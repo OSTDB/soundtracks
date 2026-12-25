@@ -1254,6 +1254,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Edward's Manor | 319349 | [319349-edwards-manor.json](./319349-edwards-manor.json) |
 | Edward's Sewer Adventure | 304109 | [304109-edwards-sewer-adventure.json](./304109-edwards-sewer-adventure.json) |
 | Edwardo | 190016 | [190016-edwardo.json](./190016-edwardo.json) |
+| Edworld | 438439 | [438439-edworld.json](./438439-edworld.json) |
 | EDYN | 321699 | [321699-edyn.json](./321699-edyn.json) |
 | Eeeek Abyss | 235811 | [235811-eeeek-abyss.json](./235811-eeeek-abyss.json) |
 | Eek! The Cat | 42613 | [42613-eek-the-cat.json](./42613-eek-the-cat.json) |
@@ -2188,6 +2189,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elemental War Clash | 343448 | [343448-elemental-war-clash.json](./343448-elemental-war-clash.json) |
 | Elemental War: Dawn of the Crystals | 236275 | [236275-elemental-war-dawn-of-the-crystals.json](./236275-elemental-war-dawn-of-the-crystals.json) |
 | Elemental Warriors | 211506 | [211506-elemental-warriors.json](./211506-elemental-warriors.json) |
+| Elemental Winglings | 438509 | [438509-elemental-winglings.json](./438509-elemental-winglings.json) |
 | Elemental Wizards TCG | 272435 | [272435-elemental-wizards-tcg.json](./272435-elemental-wizards-tcg.json) |
 | Elemental World | 208039 | [208039-elemental-world.json](./208039-elemental-world.json) |
 | Elemental World | 311798 | [311798-elemental-world.json](./311798-elemental-world.json) |
@@ -5056,6 +5058,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape from Puppy Death Factory | 250590 | [250590-escape-from-puppy-death-factory.json](./250590-escape-from-puppy-death-factory.json) |
 | Escape from Puzzlegate | 34373 | [34373-escape-from-puzzlegate.json](./34373-escape-from-puzzlegate.json) |
 | Escape from pyramid | 95272 | [95272-escape-from-pyramid.json](./95272-escape-from-pyramid.json) |
+| Escape from Quraih | 438489 | [438489-escape-from-quraih.json](./438489-escape-from-quraih.json) |
 | Escape from Ragor: Megrim's Rache | 129405 | [129405-escape-from-ragor-megrims-rache.json](./129405-escape-from-ragor-megrims-rache.json) |
 | Escape from Rhetundo Island | 336061 | [336061-escape-from-rhetundo-island.json](./336061-escape-from-rhetundo-island.json) |
 | Escape from Rio de Janeiro | 104456 | [104456-escape-from-rio-de-janeiro.json](./104456-escape-from-rio-de-janeiro.json) |
@@ -6195,6 +6198,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Europa Barbarorum | 137059 | [137059-europa-barbarorum.json](./137059-europa-barbarorum.json) |
 | Europa Concept | 64302 | [64302-europa-concept.json](./64302-europa-concept.json) |
 | Europa Explorer | 125543 | [125543-europa-explorer.json](./125543-europa-explorer.json) |
+| Europa Regnum | 438493 | [438493-europa-regnum.json](./438493-europa-regnum.json) |
 | Europa Truck Driving Sim 2021 | 280078 | [280078-europa-truck-driving-sim-2021.json](./280078-europa-truck-driving-sim-2021.json) |
 | Europa Universalis | 2022 | [2022-europa-universalis.json](./2022-europa-universalis.json) |
 | Europa Universalis II | 682 | [682-europa-universalis-ii.json](./682-europa-universalis-ii.json) |
