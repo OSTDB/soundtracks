@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T00:55:59.152Z",
-  "total_soundtracks": 4533,
+  "generated_at": "2026-12-25T01:06:00.201Z",
+  "total_soundtracks": 4535,
   "games": [
     {
       "igdb_id": 292844,
@@ -14413,6 +14413,20 @@
       ]
     },
     {
+      "igdb_id": 371326,
+      "game_name": "DuckStruck",
+      "game_url": "https://ostdb.net/games/duckstruck",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/10/f4/d510f47d-d3a0-f344-b134-35d1fcf0c2f7/199999394389.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Duckstruck Official Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7MUxdCBPPDpfiQCJYISrHC",
+          "apple_music_url": "https://music.apple.com/us/album/duckstruck-official-soundtrack/1833347189",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2904,
       "game_name": "DuckTales: Remastered",
       "game_url": "https://ostdb.net/games/ducktales-remastered",
@@ -27668,6 +27682,20 @@
           "album_name": "Limbo (Original Videogame Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/06i5zPGRMQaAbDWq4ITNjj",
           "apple_music_url": "https://music.apple.com/us/album/limbo-original-videogame-soundtrack-ep/1109391252",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 371255,
+      "game_name": "LimeLight Lemonade Jam",
+      "game_url": "https://ostdb.net/games/limelight-lemonade-jam",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bc/d1/36/bcd13698-d36d-ce3e-c6fb-63410107eb56/PA00221589_0_249193_jacket.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Limelight Lemonade Jam (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6nI8OZI3DYICE3Wo3iaENX",
+          "apple_music_url": "https://music.apple.com/us/album/limelight-lemonade-jam-original-soundtrack/6786137391",
           "album_link_url": ""
         }
       ]
