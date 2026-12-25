@@ -10685,7 +10685,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Holy Order of the Myxogastrian Knights | 184030 | [184030-the-holy-order-of-the-myxogastrian-knights.json](./184030-the-holy-order-of-the-myxogastrian-knights.json) |
 | The Holy Silence | 169746 | [169746-the-holy-silence.json](./169746-the-holy-silence.json) |
 | The Holyburn Witches | 273783 | [273783-the-holyburn-witches.json](./273783-the-holyburn-witches.json) |
-| The Home County | 359924 | [359924-the-home-county.json](./359924-the-home-county.json) |
 | The Home Into The Woods | 322462 | [322462-the-home-into-the-woods.json](./322462-the-home-into-the-woods.json) |
 | The Homestead | 119567 | [119567-the-homestead.json](./119567-the-homestead.json) |
 | The Hon | 215836 | [215836-the-hon.json](./215836-the-hon.json) |
@@ -15170,7 +15169,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Prospector | 236105 | [236105-the-prospector.json](./236105-the-prospector.json) |
 | The Prospector Odyssey | 260550 | [260550-the-prospector-odyssey.json](./260550-the-prospector-odyssey.json) |
 | The Protagonish | 311168 | [311168-the-protagonish.json](./311168-the-protagonish.json) |
-| The Protagonist | 359851 | [359851-the-protagonist.json](./359851-the-protagonist.json) |
 | The Protagonist: EX-1 | 96144 | [96144-the-protagonist-ex-1.json](./96144-the-protagonist-ex-1.json) |
 | The Protean Forest | 267426 | [267426-the-protean-forest.json](./267426-the-protean-forest.json) |
 | The Protectorate | 284914 | [284914-the-protectorate.json](./284914-the-protectorate.json) |
