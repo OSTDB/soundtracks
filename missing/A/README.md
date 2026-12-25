@@ -15809,7 +15809,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astra | 300055 | [300055-astra.json](./300055-astra.json) |
 | Astrå | 134130 | [134130-astra.json](./134130-astra.json) |
 | Astra and The New Constellation | 240119 | [240119-astra-and-the-new-constellation.json](./240119-astra-and-the-new-constellation.json) |
-| Astra Bestiary | 365968 | [365968-astra-bestiary.json](./365968-astra-bestiary.json) |
 | Astra Defender | 223311 | [223311-astra-defender.json](./223311-astra-defender.json) |
 | Astra Etherium | 61027 | [61027-astra-etherium.json](./61027-astra-etherium.json) |
 | Astra Hunter Zosma | 221644 | [221644-astra-hunter-zosma.json](./221644-astra-hunter-zosma.json) |
