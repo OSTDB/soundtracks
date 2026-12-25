@@ -9296,6 +9296,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WWE Day of Reckoning | 4571 | [4571-wwe-day-of-reckoning.json](./4571-wwe-day-of-reckoning.json) |
 | WWE Day of Reckoning 2 | 4572 | [4572-wwe-day-of-reckoning-2.json](./4572-wwe-day-of-reckoning-2.json) |
 | WWE Immortals | 8736 | [8736-wwe-immortals.json](./8736-wwe-immortals.json) |
+| WWE Krillion | 438484 | [438484-wwe-krillion.json](./438484-wwe-krillion.json) |
 | WWE Legends of WrestleMania | 7488 | [7488-wwe-legends-of-wrestlemania.json](./7488-wwe-legends-of-wrestlemania.json) |
 | WWE Mayhem | 83218 | [83218-wwe-mayhem.json](./83218-wwe-mayhem.json) |
 | WWE Mobile Madness | 23758 | [23758-wwe-mobile-madness.json](./23758-wwe-mobile-madness.json) |
