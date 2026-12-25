@@ -16123,7 +16123,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crasho Cars | 315952 | [315952-crasho-cars.json](./315952-crasho-cars.json) |
 | Crashocalypse | 201656 | [201656-crashocalypse.json](./201656-crashocalypse.json) |
 | Crashout | 379722 | [379722-crashout.json](./379722-crashout.json) |
-| Crashout Crew | 372144 | [372144-crashout-crew.json](./372144-crashout-crew.json) |
 | CrashOut Xtreme | 240715 | [240715-crashout-xtreme.json](./240715-crashout-xtreme.json) |
 | Crashphalt | 110459 | [110459-crashphalt.json](./110459-crashphalt.json) |
 | Crashteroids | 175446 | [175446-crashteroids.json](./175446-crashteroids.json) |
