@@ -6238,7 +6238,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pigeon Wings | 88513 | [88513-pigeon-wings.json](./88513-pigeon-wings.json) |
 | Pigeon Wings Strike | 238390 | [238390-pigeon-wings-strike.json](./238390-pigeon-wings-strike.json) |
 | Pigeon: A Love Story | 235117 | [235117-pigeon-a-love-story.json](./235117-pigeon-a-love-story.json) |
-| Pigeon: A Love Story | 368542 | [368542-pigeon-a-love-story.json](./368542-pigeon-a-love-story.json) |
 | Pigeon's Mission | 287762 | [287762-pigeons-mission.json](./287762-pigeons-mission.json) |
 | Pigface | 343054 | [343054-pigface.json](./343054-pigface.json) |
 | Pigface Massacre | 207719 | [207719-pigface-massacre.json](./207719-pigface-massacre.json) |
@@ -11939,7 +11938,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Poly Vita | 175604 | [175604-poly-vita.json](./175604-poly-vita.json) |
 | Poly World | 90129 | [90129-poly-world.json](./90129-poly-world.json) |
 | Poly-Net Warriors | 222907 | [222907-poly-net-warriors.json](./222907-poly-net-warriors.json) |
-| Poly-Vinyl Pests! | 368216 | [368216-poly-vinyl-pests.json](./368216-poly-vinyl-pests.json) |
 | Polyamorous Relationships | 179048 | [179048-polyamorous-relationships.json](./179048-polyamorous-relationships.json) |
 | Polyaris | 307263 | [307263-polyaris.json](./307263-polyaris.json) |
 | Polyball | 20348 | [20348-polyball.json](./20348-polyball.json) |
