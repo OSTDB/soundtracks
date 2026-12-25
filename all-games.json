@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T02:36:29.092Z",
-  "total_soundtracks": 4573,
+  "generated_at": "2026-12-25T02:45:59.965Z",
+  "total_soundtracks": 4575,
   "games": [
     {
       "igdb_id": 292844,
@@ -15386,6 +15386,20 @@
           "album_name": "Elevator Hitch (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1efjnTwEnnRVjglmZBMRqW",
           "apple_music_url": "https://music.apple.com/us/album/elevator-hitch-original-soundtrack/1818647526",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 367988,
+      "game_name": "Elfie: A Sand Plan",
+      "game_url": "https://ostdb.net/games/elfie-a-sand-plan",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/40/30/a5/4030a55d-29f9-50f2-684d-9fa96c2b04e6/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Elfie: A Sand Plan (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0BK8kHavuKCPJwMxkP5TtU",
+          "apple_music_url": "https://music.apple.com/us/album/elfie-a-sand-plan-original-soundtrack/6833562850",
           "album_link_url": ""
         }
       ]
@@ -43142,6 +43156,20 @@
           "album_name": "Short Fuse Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1Y325AK2IEcdNqfak75vgy",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 367656,
+      "game_name": "Shove",
+      "game_url": "https://ostdb.net/games/shove",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c3/9c/d0/c39cd0e5-19c1-0054-5a4f-9cb3648f46ed/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "SHOVE (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/shove-original-game-soundtrack/1717243569",
           "album_link_url": ""
         }
       ]
