@@ -972,6 +972,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | War of Words 2 | 232066 | [232066-war-of-words-2.json](./232066-war-of-words-2.json) |
 | War of Zanzor III: Birth of Unity | 301825 | [301825-war-of-zanzor-iii-birth-of-unity.json](./301825-war-of-zanzor-iii-birth-of-unity.json) |
 | War on Drugs VR | 96513 | [96513-war-on-drugs-vr.json](./96513-war-on-drugs-vr.json) |
+| War on Legrand: The Second Mugna Feud | 437695 | [437695-war-on-legrand-the-second-mugna-feud.json](./437695-war-on-legrand-the-second-mugna-feud.json) |
 | War on Mars | 206278 | [206278-war-on-mars.json](./206278-war-on-mars.json) |
 | War on Terror | 22628 | [22628-war-on-terror.json](./22628-war-on-terror.json) |
 | War on the Sea | 143137 | [143137-war-on-the-sea.json](./143137-war-on-the-sea.json) |
@@ -2207,6 +2208,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Waste It | 220531 | [220531-waste-it.json](./220531-waste-it.json) |
 | Waste Labs | 256704 | [256704-waste-labs.json](./256704-waste-labs.json) |
 | Waste Life 1 | 220532 | [220532-waste-life-1.json](./220532-waste-life-1.json) |
+| Waste No Space | 437711 | [437711-waste-no-space.json](./437711-waste-no-space.json) |
 | Waste recycling | 183368 | [183368-waste-recycling.json](./183368-waste-recycling.json) |
 | Waste Time Lotto | 338391 | [338391-waste-time-lotto.json](./338391-waste-time-lotto.json) |
 | Waste Walkers | 35208 | [35208-waste-walkers.json](./35208-waste-walkers.json) |
@@ -5475,6 +5477,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Win the Diamond | 220839 | [220839-win-the-diamond.json](./220839-win-the-diamond.json) |
 | Win The Game | 259773 | [259773-win-the-game.json](./259773-win-the-game.json) |
 | Win the Game! | 96197 | [96197-win-the-game.json](./96197-win-the-game.json) |
+| Win the Lottery | 437682 | [437682-win-the-lottery.json](./437682-win-the-lottery.json) |
 | Win the White House | 207837 | [207837-win-the-white-house.json](./207837-win-the-white-house.json) |
 | Win With Steadily | 116297 | [116297-win-with-steadily.json](./116297-win-with-steadily.json) |
 | Win-TOEIC Beginners' LC | 269510 | [269510-win-toeic-beginners-lc.json](./269510-win-toeic-beginners-lc.json) |
