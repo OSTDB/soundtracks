@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T04:45:59.666Z",
-  "total_soundtracks": 4609,
+  "generated_at": "2026-12-25T04:56:02.264Z",
+  "total_soundtracks": 4611,
   "games": [
     {
       "igdb_id": 292844,
@@ -23139,6 +23139,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/herdling-single/1830995667?uo=4",
           "album_link_url": "https://album.link/i/1830995667"
+        }
+      ]
+    },
+    {
+      "igdb_id": 361242,
+      "game_name": "Hero's Advent",
+      "game_url": "https://ostdb.net/games/heros-advent",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bd/07/63/bd076317-10a8-d196-05b7-a0c739f29a03/859778396088_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Hero's Advent (Original Video Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/heros-advent-original-video-game-soundtrack/1709846444",
+          "album_link_url": ""
         }
       ]
     },
@@ -58866,6 +58880,20 @@
           "album_name": "Wonder Wickets (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0iqeQPSjRHiBOHwaXBex95",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 361645,
+      "game_name": "Wonderfall",
+      "game_url": "https://ostdb.net/games/wonderfall",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/e2/3a/e2e23a7c-790d-7675-1751-833dbf878d5e/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Wonderfall (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7aKSXGzULHHHTyWb6fwUOQ",
+          "apple_music_url": "https://music.apple.com/us/album/wonderfall-original-game-soundtrack/6839689739",
           "album_link_url": ""
         }
       ]
