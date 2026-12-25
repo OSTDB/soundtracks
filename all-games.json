@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T01:46:20.417Z",
-  "total_soundtracks": 4551,
+  "generated_at": "2026-12-25T01:56:04.649Z",
+  "total_soundtracks": 4554,
   "games": [
     {
       "igdb_id": 292844,
@@ -19115,6 +19115,20 @@
       ]
     },
     {
+      "igdb_id": 369894,
+      "game_name": "Funkyheart",
+      "game_url": "https://ostdb.net/games/funkyheart",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/df/6c/bedf6ca7-1b1c-8631-6b65-c621edfab26a/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "FUNKYHEART (Original Game Soundtrack) -Route A-",
+          "spotify_url": "https://open.spotify.com/album/0IdbJnohGZzjjaiMdJQqJK",
+          "apple_music_url": "https://music.apple.com/us/album/funkyheart-original-game-soundtrack-route-a/1843874017",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 17026,
       "game_name": "Furi",
       "game_url": "https://ostdb.net/games/furi",
@@ -31854,6 +31868,20 @@
           "album_name": "Mortal Shell Soundtrack",
           "spotify_url": "https://open.spotify.com/album/3YTlDR8AxNy1RmblY0vs0M",
           "apple_music_url": "https://music.apple.com/us/album/mortal-shell-soundtrack/1522391889",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 369823,
+      "game_name": "Mortality Decomp. Killers: Shadow of Abaddon",
+      "game_url": "https://ostdb.net/games/mortality-decomp-killers-shadow-of-abaddon",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/0b/ba/870bbac4-71d9-174a-ff5e-26924aaf58d2/5063687148675_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "MORTALITY DECOMP. KILLERS: SHADOW OF ABADDON (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6Xi1zXaNqIz3fxDBabmTnU",
+          "apple_music_url": "https://music.apple.com/us/album/mortality-decomp-killers-shadow-of-abaddon-original/1860570844",
           "album_link_url": ""
         }
       ]
@@ -55327,6 +55355,20 @@
           "spotify_url": "https://open.spotify.com/album/0b86d8bwDsAlT8ucnsTkCN",
           "apple_music_url": "https://music.apple.com/us/album/unravel-two-original-soundtrack/1456001341",
           "album_link_url": "https://album.link/i/1456001341"
+        }
+      ]
+    },
+    {
+      "igdb_id": 369945,
+      "game_name": "Unshine Arcade",
+      "game_url": "https://ostdb.net/games/unshine-arcade",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4f/e9/2a/4fe92a9e-abca-25d1-1515-9c36ad10eafc/885000490002.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Unshine Arcade (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6GGfG1TMw0chLNXSxwfSRg",
+          "apple_music_url": "https://music.apple.com/us/album/unshine-arcade-original-game-soundtrack/6810729405",
+          "album_link_url": ""
         }
       ]
     },
