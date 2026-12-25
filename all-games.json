@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T05:25:54.259Z",
-  "total_soundtracks": 4620,
+  "generated_at": "2026-12-25T05:36:09.922Z",
+  "total_soundtracks": 4624,
   "games": [
     {
       "igdb_id": 292844,
@@ -11104,6 +11104,20 @@
           "album_name": "Curse At Twilight: Thief of Souls (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0rHpeqp55RP2jFVkdhMdW4",
           "apple_music_url": "https://music.apple.com/us/album/curse-at-twilight-thief-of-souls-original-soundtrack/631599256",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 360064,
+      "game_name": "Cursed Words",
+      "game_url": "https://ostdb.net/games/cursed-words",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3f/30/44/3f30443f-12ec-4fcd-e4bb-125393d43bf7/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Cursed Words (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3wLpHBjbO8rUTyHG6VceqY",
+          "apple_music_url": "https://music.apple.com/us/album/cursed-words-original-video-game-soundtrack-ep/6807933178",
           "album_link_url": ""
         }
       ]
@@ -26509,6 +26523,20 @@
       ]
     },
     {
+      "igdb_id": 360209,
+      "game_name": "Kimochii Classroom",
+      "game_url": "https://ostdb.net/games/kimochii-classroom",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/d3/05/33d305e7-2b9f-44c7-7e6b-81306a87aa79/199800534669.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Kimochii Classroom (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6319NjevCR7f5aZoKyH9Uu",
+          "apple_music_url": "https://music.apple.com/us/album/kimochii-classroom-original-soundtrack/1837413440",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 120646,
       "game_name": "Kind Words",
       "game_url": "https://ostdb.net/games/kind-words",
@@ -31868,6 +31896,20 @@
           "album_name": "Monochroma (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3KQ7C2J7f6ZrF2c5G5y72k",
           "apple_music_url": "https://music.apple.com/us/album/monochroma-original-soundtrack-ep/877701924",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 360260,
+      "game_name": "Monomoon",
+      "game_url": "https://ostdb.net/games/monomoon",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/71/ac/4871ac96-f76a-cacc-b983-9af3130a4065/7333613128162.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "MONOMOON (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1zQKKY3QacT0qdI9qVse8Q",
+          "apple_music_url": "https://music.apple.com/us/album/monomoon-original-video-game-soundtrack/6839661341",
           "album_link_url": ""
         }
       ]
@@ -53278,6 +53320,20 @@
           "album_name": "The Wild Eternal (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3Pjo92D9LZH6Ozzqyoq327",
           "apple_music_url": "https://music.apple.com/us/album/the-wild-eternal-original-game-soundtrack/1257771795",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 359994,
+      "game_name": "The Wind and the Wisp",
+      "game_url": "https://ostdb.net/games/the-wind-and-the-wisp",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e1/f0/79/e1f079e4-7ff8-8904-00b7-90a75a58649c/859713431775_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "The Wind and the Wisp (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1tfuiMceopj6ThW0T1bktK",
+          "apple_music_url": "https://music.apple.com/us/album/the-wind-and-the-wisp-original-game-soundtrack/1830232577",
           "album_link_url": ""
         }
       ]
