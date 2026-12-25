@@ -29517,7 +29517,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Summit | 288000 | [288000-summit.json](./288000-summit.json) |
 | Summit | 312638 | [312638-summit.json](./312638-summit.json) |
 | Summit | 80508 | [80508-summit.json](./80508-summit.json) |
-| Summit Drive | 365028 | [365028-summit-drive.json](./365028-summit-drive.json) |
 | Summit in Space | 164905 | [164905-summit-in-space.json](./164905-summit-in-space.json) |
 | Summit of the Wolf | 119033 | [119033-summit-of-the-wolf.json](./119033-summit-of-the-wolf.json) |
 | Summit Sprint: Precision Runner | 436185 | [436185-summit-sprint-precision-runner.json](./436185-summit-sprint-precision-runner.json) |
