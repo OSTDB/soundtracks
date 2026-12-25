@@ -9734,7 +9734,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roghill Incident | 216387 | [216387-roghill-incident.json](./216387-roghill-incident.json) |
 | RoGlass | 271603 | [271603-roglass.json](./271603-roglass.json) |
 | Rogo | 112922 | [112922-rogo.json](./112922-rogo.json) |
-| Rogolf | 358468 | [358468-rogolf.json](./358468-rogolf.json) |
 | Rogoz Fishing | 433166 | [433166-rogoz-fishing.json](./433166-rogoz-fishing.json) |
 | Rogue | 126478 | [126478-rogue.json](./126478-rogue.json) |
 | Rogue | 183032 | [183032-rogue.json](./183032-rogue.json) |
