@@ -6005,6 +6005,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ben There, Dan That! | 9541 | [9541-ben-there-dan-that.json](./9541-ben-there-dan-that.json) |
 | Ben Was Assimilated | 184292 | [184292-ben-was-assimilated.json](./184292-ben-was-assimilated.json) |
 | Ben's Game | 73127 | [73127-bens-game.json](./73127-bens-game.json) |
+| Benareal: A Strange Night | 438239 | [438239-benareal-a-strange-night.json](./438239-benareal-a-strange-night.json) |
 | Benchmark | 319424 | [319424-benchmark.json](./319424-benchmark.json) |
 | Benchmark Your Skills | 326252 | [326252-benchmark-your-skills.json](./326252-benchmark-your-skills.json) |
 | Bender 2: Bend Harder | 319163 | [319163-bender-2-bend-harder.json](./319163-bender-2-bend-harder.json) |
@@ -9387,6 +9388,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blazing Dragon | 258502 | [258502-blazing-dragon.json](./258502-blazing-dragon.json) |
 | Blazing Dragons | 45514 | [45514-blazing-dragons.json](./45514-blazing-dragons.json) |
 | Blazing Dynamo | 209493 | [209493-blazing-dynamo.json](./209493-blazing-dynamo.json) |
+| Blazing Fighter King | 438267 | [438267-blazing-fighter-king.json](./438267-blazing-fighter-king.json) |
 | Blazing Heroes | 45390 | [45390-blazing-heroes.json](./45390-blazing-heroes.json) |
 | Blazing Legion: Ignition | 78064 | [78064-blazing-legion-ignition.json](./78064-blazing-legion-ignition.json) |
 | Blazing Rangers | 143052 | [143052-blazing-rangers.json](./143052-blazing-rangers.json) |
@@ -10323,6 +10325,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blood and Soul | 135803 | [135803-blood-and-soul.json](./135803-blood-and-soul.json) |
 | Blood and Zombies | 172006 | [172006-blood-and-zombies.json](./172006-blood-and-zombies.json) |
 | Blood and Zombies: Gold Edition | 241966 | [241966-blood-and-zombies-gold-edition.json](./241966-blood-and-zombies-gold-edition.json) |
+| Blood Axe | 438272 | [438272-blood-axe.json](./438272-blood-axe.json) |
 | Blood Bar Tycoon | 290914 | [290914-blood-bar-tycoon.json](./290914-blood-bar-tycoon.json) |
 | Blood Bath at Red Falls | 113989 | [113989-blood-bath-at-red-falls.json](./113989-blood-bath-at-red-falls.json) |
 | Blood Bay | 189254 | [189254-blood-bay.json](./189254-blood-bay.json) |
