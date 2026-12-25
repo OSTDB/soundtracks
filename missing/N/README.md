@@ -7595,6 +7595,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NutShot | 291356 | [291356-nutshot.json](./291356-nutshot.json) |
 | Nutty | 299170 | [299170-nutty.json](./299170-nutty.json) |
 | Nutty Fluffies | 61760 | [61760-nutty-fluffies.json](./61760-nutty-fluffies.json) |
+| Nutty Mice Party | 438275 | [438275-nutty-mice-party.json](./438275-nutty-mice-party.json) |
 | Nutty Motorcars | 215626 | [215626-nutty-motorcars.json](./215626-nutty-motorcars.json) |
 | Nutty Noon | 240329 | [240329-nutty-noon.json](./240329-nutty-noon.json) |
 | Nutz Revenge | 302942 | [302942-nutz-revenge.json](./302942-nutz-revenge.json) |
