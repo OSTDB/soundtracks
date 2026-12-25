@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T03:26:08.947Z",
-  "total_soundtracks": 4584,
+  "generated_at": "2026-12-25T03:36:11.183Z",
+  "total_soundtracks": 4588,
   "games": [
     {
       "igdb_id": 292844,
@@ -3829,6 +3829,20 @@
       ]
     },
     {
+      "igdb_id": 365968,
+      "game_name": "Astra Bestiary",
+      "game_url": "https://ostdb.net/games/astra-bestiary",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ba/6e/93/ba6e9361-1ebc-8700-ba79-6166c54f56b1/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Astra Bestiary (Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0ypBw9JTk6NZ0IDCcYVCgA",
+          "apple_music_url": "https://music.apple.com/us/album/astra-bestiary-video-game-soundtrack/6833331021",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 403054,
       "game_name": "Astreia's Gift",
       "game_url": "https://ostdb.net/games/astreias-gift",
@@ -6356,6 +6370,20 @@
           "album_name": "Blades Of TIme (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2gz0luIVjxp5W6Y2oSwVEJ",
           "apple_music_url": "https://music.apple.com/us/album/blades-of-time-original-game-soundtrack/6773468479",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 366054,
+      "game_name": "Blanky",
+      "game_url": "https://ostdb.net/games/blanky",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/fb/1e/d6fb1ed6-1014-01fe-9838-f03f59268599/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Blanky (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3VHgrKmN4aSFLxCY5nJdxO",
+          "apple_music_url": "https://music.apple.com/us/album/blanky-original-soundtrack/1843243323",
           "album_link_url": ""
         }
       ]
@@ -48309,6 +48337,20 @@
       ]
     },
     {
+      "igdb_id": 366238,
+      "game_name": "Swimpossible!",
+      "game_url": "https://ostdb.net/games/swimpossible",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/36/b0/0536b0f7-b2b8-976b-40d7-e82317e93f1d/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Swimpossible! (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/26rRGE2XtolTWUxSVxGHVI",
+          "apple_music_url": "https://music.apple.com/us/album/swimpossible-original-soundtrack/1890667216",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 125885,
       "game_name": "Sword of the Necromancer",
       "game_url": "https://ostdb.net/games/sword-of-the-necromancer",
@@ -58015,6 +58057,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/%E9%A2%A8%E8%B5%B7%E4%B9%8B%E6%99%82-%E7%87%95%E9%9B%B2%E5%8D%81%E5%85%AD%E8%81%B2-%E9%81%8A%E6%88%B2%E5%8E%9F%E8%81%B2%E9%9F%B3%E6%A8%82%E8%BC%AF-%E6%B8%85%E6%B2%B3%E5%8D%B7/1849127993?uo=4",
           "album_link_url": "https://album.link/i/1849127993"
+        }
+      ]
+    },
+    {
+      "igdb_id": 365863,
+      "game_name": "Where's My Drink...?",
+      "game_url": "https://ostdb.net/games/wheres-my-drink",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/0f/6b/b40f6bd2-3ffb-2201-8f0b-9825061ea0ee/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Where's My Drink...? (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2K783pJR4yX9k8MJ4IoR0m",
+          "apple_music_url": "https://music.apple.com/us/album/wheres-my-drink-original-game-soundtrack/6797193999",
+          "album_link_url": ""
         }
       ]
     },
