@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T03:06:09.285Z",
-  "total_soundtracks": 4579,
+  "generated_at": "2026-12-25T03:16:01.703Z",
+  "total_soundtracks": 4581,
   "games": [
     {
       "igdb_id": 292844,
@@ -37697,6 +37697,20 @@
       ]
     },
     {
+      "igdb_id": 366712,
+      "game_name": "Project DeepWeb: Eternal Nightmare",
+      "game_url": "https://ostdb.net/games/project-deepweb-eternal-nightmare",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/cc/60/2bcc60db-a7ae-291b-2be1-ed6caf93ffc4/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Project DeepWeb: Eternal Nightmare (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/721YanDrfHa7Ay5S03aNoo",
+          "apple_music_url": "https://music.apple.com/us/album/project-deepweb-eternal-nightmare-original-soundtrack/6836006298",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 396762,
       "game_name": "Project Lunky",
       "game_url": "https://ostdb.net/games/project-lunky",
@@ -53030,6 +53044,20 @@
           "album_name": "Theos: Cities of Myth (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1q3mv0YNaMcgIgvLZw1tVa",
           "apple_music_url": "https://music.apple.com/us/album/theos-cities-of-myth-original-video-game-soundtrack/6842833233",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 366580,
+      "game_name": "Therapy",
+      "game_url": "https://ostdb.net/games/therapy",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c5/23/d5/c523d5b7-89a7-8bd0-5285-377095c838fc/840095112291_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Therapy (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4syepSmxhBReLgWGZhVjE7",
+          "apple_music_url": "https://music.apple.com/us/album/therapy-original-soundtrack-ep/1706192699",
           "album_link_url": ""
         }
       ]
