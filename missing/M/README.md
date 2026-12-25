@@ -4203,7 +4203,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mariostro Strikers: Soccer League | 329719 | [329719-mariostro-strikers-soccer-league.json](./329719-mariostro-strikers-soccer-league.json) |
 | Mariovania | 134748 | [134748-mariovania.json](./134748-mariovania.json) |
 | Mariozza Cops | 153836 | [153836-mariozza-cops.json](./153836-mariozza-cops.json) |
-| Mariposa | 365839 | [365839-mariposa.json](./365839-mariposa.json) |
 | Mariposa | 395588 | [395588-mariposa.json](./395588-mariposa.json) |
 | Mariposa and the Galaxy Man | 191904 | [191904-mariposa-and-the-galaxy-man.json](./191904-mariposa-and-the-galaxy-man.json) |
 | Marippy | 310649 | [310649-marippy.json](./310649-marippy.json) |
