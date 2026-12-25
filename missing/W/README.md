@@ -4204,7 +4204,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Where's My Bones | 36915 | [36915-wheres-my-bones.json](./36915-wheres-my-bones.json) |
 | Where's My Cat? | 310617 | [310617-wheres-my-cat.json](./310617-wheres-my-cat.json) |
 | Where's My Chicken? | 181699 | [181699-wheres-my-chicken.json](./181699-wheres-my-chicken.json) |
-| Where's My Drink...? | 365863 | [365863-wheres-my-drink.json](./365863-wheres-my-drink.json) |
 | Where's my geek? | 197230 | [197230-wheres-my-geek.json](./197230-wheres-my-geek.json) |
 | Where's My Horse? An Escape the Room Adventure | 187036 | [187036-wheres-my-horse-an-escape-the-room-adventure.json](./187036-wheres-my-horse-an-escape-the-room-adventure.json) |
 | Where's My Keys?!?! | 183724 | [183724-wheres-my-keys.json](./183724-wheres-my-keys.json) |
