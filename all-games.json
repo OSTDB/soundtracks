@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T01:26:09.266Z",
-  "total_soundtracks": 4545,
+  "generated_at": "2026-12-25T01:35:55.458Z",
+  "total_soundtracks": 4546,
   "games": [
     {
       "igdb_id": 292844,
@@ -5810,6 +5810,20 @@
           "album_name": "Beyond Good and Evil 20th Anniversary (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1VHWvVa7DVTR6igxCVHP3l",
           "apple_music_url": "https://music.apple.com/us/album/beyond-good-and-evil-20th-anniversary-original-game/1752465886",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 370530,
+      "game_name": "Beyond R: Rule Ripper",
+      "game_url": "https://ostdb.net/games/beyond-r-rule-ripper",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/c9/ee/9bc9ee39-2203-47ac-3923-d495ba0f5f96/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Beyond R: Rule Ripper (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1pC2bmw2pdRroPyHnIl9Zw",
+          "apple_music_url": "https://music.apple.com/us/album/beyond-r-rule-ripper-original-soundtrack/1860738689",
           "album_link_url": ""
         }
       ]
