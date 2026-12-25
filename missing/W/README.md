@@ -8842,7 +8842,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wraiths of Sentinel | 171103 | [171103-wraiths-of-sentinel.json](./171103-wraiths-of-sentinel.json) |
 | Wraithslayer | 115405 | [115405-wraithslayer.json](./115405-wraithslayer.json) |
 | Wrangel Island | 220631 | [220631-wrangel-island.json](./220631-wrangel-island.json) |
-| Wrangle Ranch | 364700 | [364700-wrangle-ranch.json](./364700-wrangle-ranch.json) |
 | Wrangler | 259185 | [259185-wrangler.json](./259185-wrangler.json) |
 | Wrangler | 94540 | [94540-wrangler.json](./94540-wrangler.json) |
 | Wrap House Simulator | 333294 | [333294-wrap-house-simulator.json](./333294-wrap-house-simulator.json) |
