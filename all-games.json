@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T05:46:09.009Z",
-  "total_soundtracks": 4628,
+  "generated_at": "2026-12-25T05:56:05.738Z",
+  "total_soundtracks": 4631,
   "games": [
     {
       "igdb_id": 292844,
@@ -9361,6 +9361,20 @@
       ]
     },
     {
+      "igdb_id": 359150,
+      "game_name": "City Lights, Old Flames",
+      "game_url": "https://ostdb.net/games/city-lights-old-flames",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/b8/b3/c0b8b31f-6bb4-c777-8c17-66bcc9546f6e/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "City Lights, Old Flames (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2HFor4tpTKRGA2Gh1PxDou",
+          "apple_music_url": "https://music.apple.com/us/album/city-lights-old-flames-original-game-soundtrack/1834222261",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 324584,
       "game_name": "City Tales: Medieval Era",
       "game_url": "https://ostdb.net/games/city-tales-medieval-era",
@@ -12120,6 +12134,20 @@
           "album_name": "Dead Take (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4UPpNSZd1bWMf1jFxkllq4",
           "apple_music_url": "https://music.apple.com/us/album/dead-take-original-soundtrack/1847753752",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 359263,
+      "game_name": "Deadline Delivery",
+      "game_url": "https://ostdb.net/games/deadline-delivery",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fa/e7/a3/fae7a33d-5ee5-91fc-cae1-8a9c5fab6171/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "DEADLINE DELIVERY (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2cnCAfFNdCFNrW2lGQPWzD",
+          "apple_music_url": "https://music.apple.com/us/album/deadline-delivery-original-soundtrack/1883110832",
           "album_link_url": ""
         }
       ]
@@ -50768,6 +50796,20 @@
           "album_name": "The Darkside Detective: A Fumble in the Dark (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/43On5uF0dNZqiAXEkSxK61",
           "apple_music_url": "https://music.apple.com/us/album/the-darkside-detective-a-fumble-in-the-dark/6813261764",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 359260,
+      "game_name": "The Dreamcatcher",
+      "game_url": "https://ostdb.net/games/the-dreamcatcher",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/61/f1/aa/61f1aa88-9940-6428-431c-0319d7d1e7ac/7321170499146.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "The Dreamcatcher (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2xIrmq1iOArfWWEy8JuVVT",
+          "apple_music_url": "https://music.apple.com/us/album/the-dreamcatcher-original-game-soundtrack-ep/1613972560",
           "album_link_url": ""
         }
       ]
