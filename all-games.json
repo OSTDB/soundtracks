@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T06:46:12.731Z",
-  "total_soundtracks": 4643,
+  "generated_at": "2026-12-25T06:56:11.524Z",
+  "total_soundtracks": 4647,
   "games": [
     {
       "igdb_id": 292844,
@@ -14324,6 +14324,20 @@
           "album_name": "Dragon City (Original Score)",
           "spotify_url": "https://open.spotify.com/album/39gqqSdcci2ecRLZJ1DI73",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 356739,
+      "game_name": "Dragon Ruins II: Aftermath",
+      "game_url": "https://ostdb.net/games/dragon-ruins-ii-aftermath",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/cb/e5/28cbe5a3-847c-4db0-acb0-66ed0f90b5b9/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Dragon Ruins II: Aftermath (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/71v8m57AxMlMhtUf2dSYco",
+          "apple_music_url": "https://music.apple.com/us/album/dragon-ruins-ii-aftermath-original-video-game-soundtrack/6784855053",
           "album_link_url": ""
         }
       ]
@@ -29279,6 +29293,20 @@
       ]
     },
     {
+      "igdb_id": 356714,
+      "game_name": "Luxuriant",
+      "game_url": "https://ostdb.net/games/luxuriant",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9e/be/d9/9ebed9d7-56b8-812e-fe79-554a3f8173ee/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Luxuriant (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2sGJfasSP4s7KAbB5oW4Vg",
+          "apple_music_url": "https://music.apple.com/us/album/luxuriant-original-game-soundtrack-ep/1883455215",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 36468,
       "game_name": "Lydia",
       "game_url": "https://ostdb.net/games/lydia",
@@ -42593,6 +42621,20 @@
       ]
     },
     {
+      "igdb_id": 356589,
+      "game_name": "Screwball",
+      "game_url": "https://ostdb.net/games/screwball",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/c9/d8/a2c9d833-aa06-81e8-f9a9-b25c634eeed1/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Screwball Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4i0D0j3xyRvFE55cLgEDR5",
+          "apple_music_url": "https://music.apple.com/us/album/screwball-original-soundtrack/1836364167",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 371567,
       "game_name": "Scritchy Scratchy",
       "game_url": "https://ostdb.net/games/scritchy-scratchy",
@@ -55206,6 +55248,20 @@
           "album_name": "Transformers Devastation (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1vdO0Ebabon4jp3Hoh7uRD",
           "apple_music_url": "https://music.apple.com/us/album/transformers-devastation-original-game-soundtrack/1691347359",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 356761,
+      "game_name": "Transfusion",
+      "game_url": "https://ostdb.net/games/transfusion",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6d/53/1b/6d531bc1-a103-bf9c-9f76-24c580ba51be/859798930590_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Transfusion (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0GqQFJ0ujxjtCLpQ31Pqg9",
+          "apple_music_url": "https://music.apple.com/us/album/transfusion-original-soundtrack/1785620895",
           "album_link_url": ""
         }
       ]
