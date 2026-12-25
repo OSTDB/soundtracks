@@ -5777,7 +5777,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Goblins on Alien Planet | 103794 | [103794-goblins-on-alien-planet.json](./103794-goblins-on-alien-planet.json) |
 | Goblins Please | 260405 | [260405-goblins-please.json](./260405-goblins-please.json) |
 | Goblins Quest 3 | 1932 | [1932-goblins-quest-3.json](./1932-goblins-quest-3.json) |
-| Goblins With Guns | 364039 | [364039-goblins-with-guns.json](./364039-goblins-with-guns.json) |
 | Goblins Wood | 344117 | [344117-goblins-wood.json](./344117-goblins-wood.json) |
 | Goblins! | 156742 | [156742-goblins.json](./156742-goblins.json) |
 | Goblins' Healer | 433921 | [433921-goblins-healer.json](./433921-goblins-healer.json) |
