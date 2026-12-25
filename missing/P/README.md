@@ -9240,7 +9240,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Planternauts | 341571 | [341571-planternauts.json](./341571-planternauts.json) |
 | Plantgotchi | 122321 | [122321-plantgotchi.json](./122321-plantgotchi.json) |
 | Planth Care | 181356 | [181356-planth-care.json](./181356-planth-care.json) |
-| Planticulture | 364020 | [364020-planticulture.json](./364020-planticulture.json) |
 | Planting Trees | 244422 | [244422-planting-trees.json](./244422-planting-trees.json) |
 | Plantolution | 182135 | [182135-plantolution.json](./182135-plantolution.json) |
 | Plantoons | 341570 | [341570-plantoons.json](./341570-plantoons.json) |
