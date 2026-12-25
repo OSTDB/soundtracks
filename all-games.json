@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T06:15:59.729Z",
-  "total_soundtracks": 4634,
+  "generated_at": "2026-12-25T06:25:58.782Z",
+  "total_soundtracks": 4636,
   "games": [
     {
       "igdb_id": 292844,
@@ -948,6 +948,20 @@
           "album_name": "Ad Agency Tycoon (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5RaPU28gtjHz1A6LV62jh2",
           "apple_music_url": "https://music.apple.com/us/album/ad-agency-tycoon-original-soundtrack-ep/1796271492",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 357970,
+      "game_name": "AD Blocker: An Action Puzzle Game",
+      "game_url": "https://ostdb.net/games/ad-blocker-an-action-puzzle-game",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ae/a6/cc/aea6cc09-4828-8555-11f1-dfec3021c394/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "AD BLOCKER: An Action Puzzle Game (Official Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3bo1nm5koiPjmY1GBkP02c",
+          "apple_music_url": "https://music.apple.com/us/album/ad-blocker-an-action-puzzle-game-official-video-game/1799331566",
           "album_link_url": ""
         }
       ]
@@ -17362,6 +17376,20 @@
           "album_name": "Felvidék (OST)",
           "spotify_url": "https://open.spotify.com/album/7yYUW5HULOYozYX5qMCm5X",
           "apple_music_url": "https://music.apple.com/us/album/felvid%C3%A9k-ost/1740193325",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 357706,
+      "game_name": "Ferb",
+      "game_url": "https://ostdb.net/games/ferb",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/be/d6/2b/bed62bd0-cf96-c4d8-a327-a04d30917d43/5063687716539_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "FERB (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/48Hyn9ZnEG0ppQgKHOVEcy",
+          "apple_music_url": "https://music.apple.com/us/album/ferb-official-game-soundtrack/1829691622",
           "album_link_url": ""
         }
       ]
