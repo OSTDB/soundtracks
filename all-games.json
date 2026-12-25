@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T00:36:19.947Z",
-  "total_soundtracks": 4527,
+  "generated_at": "2026-12-25T00:46:11.736Z",
+  "total_soundtracks": 4531,
   "games": [
     {
       "igdb_id": 292844,
@@ -10224,6 +10224,20 @@
           "album_name": "Crashlands 2 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4WN9TNUriULAjsakvxqOfu",
           "apple_music_url": "https://music.apple.com/us/album/crashlands-2-original-game-soundtrack/1804732288",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 372144,
+      "game_name": "Crashout Crew",
+      "game_url": "https://ostdb.net/games/crashout-crew",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/51/a2/3151a22f-51a9-1d86-c559-28bc16a851a1/824296558911_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Crashout Crew (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0Bl7KSZe9Xa0KaKrzy7fxe",
+          "apple_music_url": "https://music.apple.com/us/album/crashout-crew-original-game-soundtrack/6767636466",
           "album_link_url": ""
         }
       ]
@@ -33517,6 +33531,20 @@
       ]
     },
     {
+      "igdb_id": 372396,
+      "game_name": "Noneworld",
+      "game_url": "https://ostdb.net/games/noneworld",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a6/54/f6/a654f68d-ab73-8e20-b510-fabc234c2cf6/467584.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "NONEWORLD (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6K416BQbVcsAHxuWSv2QIO",
+          "apple_music_url": "https://music.apple.com/us/album/noneworld-original-game-soundtrack/6800339192",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 129097,
       "game_name": "Norco",
       "game_url": "https://ostdb.net/games/norco",
@@ -39001,6 +39029,20 @@
       ]
     },
     {
+      "igdb_id": 372058,
+      "game_name": "Rendagor",
+      "game_url": "https://ostdb.net/games/rendagor",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/39/47/413947be-8584-5d9d-707b-cf6f66088883/715778307687_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Rendagor OST",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/rendagor-ost/6840533317",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 8919,
       "game_name": "Renoir",
       "game_url": "https://ostdb.net/games/renoir",
@@ -43246,6 +43288,20 @@
           "album_name": "Skellboy (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3G1ieYt7rKbFF9HPUWaKe5",
           "apple_music_url": "https://music.apple.com/us/album/skellboy-original-game-soundtrack/1746303308",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 371733,
+      "game_name": "Skigill",
+      "game_url": "https://ostdb.net/games/skigill",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/b1/2c/a8b12c59-e7d4-b232-b07c-0f8c4b1f832f/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Skigill (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0aXuCLDLnW8vvAoEPQTbzW",
+          "apple_music_url": "https://music.apple.com/us/album/skigill-original-game-soundtrack/6770729312",
           "album_link_url": ""
         }
       ]
