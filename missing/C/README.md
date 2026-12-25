@@ -4407,6 +4407,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catfall | 326873 | [326873-catfall.json](./326873-catfall.json) |
 | Catfender | 109871 | [109871-catfender.json](./109871-catfender.json) |
 | Catffee Time! | 303727 | [303727-catffee-time.json](./303727-catffee-time.json) |
+| Catfight | 438251 | [438251-catfight.json](./438251-catfight.json) |
 | Catfinity | 436281 | [436281-catfinity.json](./436281-catfinity.json) |
 | CatFish - gotta fish them all! | 101110 | [101110-catfish-gotta-fish-them-all.json](./101110-catfish-gotta-fish-them-all.json) |
 | Catfishing | 340353 | [340353-catfishing.json](./340353-catfishing.json) |
@@ -10363,6 +10364,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Closer: Anagnorisis | 171992 | [171992-closer-anagnorisis.json](./171992-closer-anagnorisis.json) |
 | CloserLook VR: Oldways | 325838 | [325838-closerlook-vr-oldways.json](./325838-closerlook-vr-oldways.json) |
 | Closers | 55076 | [55076-closers.json](./55076-closers.json) |
+| Closest to the Pin | 438258 | [438258-closest-to-the-pin.json](./438258-closest-to-the-pin.json) |
 | Closet Monsters | 91284 | [91284-closet-monsters.json](./91284-closet-monsters.json) |
 | Closet Organizer | 208913 | [208913-closet-organizer.json](./208913-closet-organizer.json) |
 | Closets | 135621 | [135621-closets.json](./135621-closets.json) |
@@ -11748,6 +11750,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Color of Love | 339410 | [339410-color-of-love.json](./339410-color-of-love.json) |
 | Color of My Sound: Volume 1 | 309534 | [309534-color-of-my-sound-volume-1.json](./309534-color-of-my-sound-volume-1.json) |
 | Color Pals | 223301 | [223301-color-pals.json](./223301-color-pals.json) |
+| Color Parade | 438274 | [438274-color-parade.json](./438274-color-parade.json) |
 | Color Party | 105186 | [105186-color-party.json](./105186-color-party.json) |
 | Color Path | 96466 | [96466-color-path.json](./96466-color-path.json) |
 | Color Phase | 157922 | [157922-color-phase.json](./157922-color-phase.json) |
@@ -13017,6 +13020,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Concrete Sky | 36967 | [36967-concrete-sky.json](./36967-concrete-sky.json) |
 | Concrete Spaces | 335871 | [335871-concrete-spaces.json](./335871-concrete-spaces.json) |
 | Concrete Tremor | 234033 | [234033-concrete-tremor.json](./234033-concrete-tremor.json) |
+| Concrete Veil | 438238 | [438238-concrete-veil.json](./438238-concrete-veil.json) |
 | Concrete Visions | 282816 | [282816-concrete-visions.json](./282816-concrete-visions.json) |
 | Concubine | 268315 | [268315-concubine.json](./268315-concubine.json) |
 | Concurrence | 166779 | [166779-concurrence.json](./166779-concurrence.json) |
