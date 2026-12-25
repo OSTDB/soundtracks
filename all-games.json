@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T04:16:05.399Z",
-  "total_soundtracks": 4601,
+  "generated_at": "2026-12-25T04:26:29.446Z",
+  "total_soundtracks": 4605,
   "games": [
     {
       "igdb_id": 292844,
@@ -4454,6 +4454,20 @@
           "album_name": "Backfirewall (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0QJcQdc8GPPjdgPwDbQ2md",
           "apple_music_url": "https://music.apple.com/us/album/backfirewall-original-soundtrack/1667452256",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 364009,
+      "game_name": "Backrooms Lost Runners",
+      "game_url": "https://ostdb.net/games/backrooms-lost-runners",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/7d/fd/d87dfd14-d7ef-3414-0fc9-97da9415380c/0.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Backrooms Lost Runners, Vol.1 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2IsnlduShXv2CxGfhwLnho",
+          "apple_music_url": "https://music.apple.com/us/album/backrooms-lost-runners-vol-1-original-game-soundtrack/6791533442",
           "album_link_url": ""
         }
       ]
@@ -14741,6 +14755,20 @@
       ]
     },
     {
+      "igdb_id": 364032,
+      "game_name": "Dungeon Bodega Simulator",
+      "game_url": "https://ostdb.net/games/dungeon-bodega-simulator",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/9e/12/149e1237-e30e-efad-0723-daa69aca0204/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Dungeon Bodega Simulator (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1Z9jhqvcPcKqukhKOvXiVw",
+          "apple_music_url": "https://music.apple.com/us/album/dungeon-bodega-simulator-original-soundtrack-ep/1880741351",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 290897,
       "game_name": "Dungeon Clawler",
       "game_url": "https://ostdb.net/games/dungeon-clawler",
@@ -20376,6 +20404,20 @@
           "album_name": "Goblin Sword (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5ne9b1LaJWwu33L0mnzWWo",
           "apple_music_url": "https://music.apple.com/us/album/goblin-sword-original-soundtrack/1860850521",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 364039,
+      "game_name": "Goblins With Guns",
+      "game_url": "https://ostdb.net/games/goblins-with-guns",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fe/85/cf/fe85cf3e-b0d0-53f7-bdf1-90abfffc4b34/7300345376468.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "GOBLINS WITH GUNS (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3FkOynFvoLhwPisXpXqsNP",
+          "apple_music_url": "https://music.apple.com/us/album/goblins-with-guns-original-game-soundtrack/1827249571",
           "album_link_url": ""
         }
       ]
@@ -37042,6 +37084,20 @@
           "album_name": "Planted! (Original Game Soundtrack) [Side A]",
           "spotify_url": "https://open.spotify.com/album/7IW9VCVWJ7iNv0oLyBRKT7",
           "apple_music_url": "https://music.apple.com/us/album/planted-original-game-soundtrack-side-a/6827418592",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 364020,
+      "game_name": "Planticulture",
+      "game_url": "https://ostdb.net/games/planticulture",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/be/d9/3fbed960-4aed-0bfe-e458-38ef775d50a1/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Planticulture (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5POhtBsEEEPoWFJ2QDdvMC",
+          "apple_music_url": "https://music.apple.com/us/album/planticulture-original-video-game-soundtrack/6833399758",
           "album_link_url": ""
         }
       ]
