@@ -1558,6 +1558,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undeniable Feelings | 185176 | [185176-undeniable-feelings.json](./185176-undeniable-feelings.json) |
 | Under | 200292 | [200292-under.json](./200292-under.json) |
 | Under | 233136 | [233136-under.json](./233136-under.json) |
+| Under \| Heaven | 438483 | [438483-under-heaven.json](./438483-under-heaven.json) |
 | Under a Caustic Snow, I Danced | 129503 | [129503-under-a-caustic-snow-i-danced.json](./129503-under-a-caustic-snow-i-danced.json) |
 | Under a Desert Sun | 29561 | [29561-under-a-desert-sun.json](./29561-under-a-desert-sun.json) |
 | Under a Freezing Sea | 143362 | [143362-under-a-freezing-sea.json](./143362-under-a-freezing-sea.json) |
