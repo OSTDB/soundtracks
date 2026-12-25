@@ -3211,7 +3211,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scopa | 100012 | [100012-scopa.json](./100012-scopa.json) |
 | Scopaesthesia | 256720 | [256720-scopaesthesia.json](./256720-scopaesthesia.json) |
 | Scope | 183180 | [183180-scope.json](./183180-scope.json) |
-| Scopecreep | 370891 | [370891-scopecreep.json](./370891-scopecreep.json) |
 | Scopic | 132865 | [132865-scopic.json](./132865-scopic.json) |
 | Scopophobia | 52798 | [52798-scopophobia.json](./52798-scopophobia.json) |
 | Scopus | 133723 | [133723-scopus.json](./133723-scopus.json) |
