@@ -2537,7 +2537,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Rage | 90333 | [90333-neon-rage.json](./90333-neon-rage.json) |
 | Neon Rain | 100450 | [100450-neon-rain.json](./100450-neon-rain.json) |
 | Neon Rain | 305125 | [305125-neon-rain.json](./305125-neon-rain.json) |
-| Neon Rhythm | 359883 | [359883-neon-rhythm.json](./359883-neon-rhythm.json) |
 | Neon Ride | 156844 | [156844-neon-ride.json](./156844-neon-ride.json) |
 | Neon Rider | 104618 | [104618-neon-rider.json](./104618-neon-rider.json) |
 | Neon Rider Classic | 290879 | [290879-neon-rider-classic.json](./290879-neon-rider-classic.json) |
