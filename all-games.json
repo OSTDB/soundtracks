@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T05:56:05.738Z",
-  "total_soundtracks": 4631,
+  "generated_at": "2026-12-25T06:05:58.046Z",
+  "total_soundtracks": 4632,
   "games": [
     {
       "igdb_id": 292844,
@@ -38070,6 +38070,20 @@
           "album_name": "PRINCESS CONNECT! Re:Dive ORIGINAL SOUNDTRACK",
           "spotify_url": "https://open.spotify.com/album/5QpiF0FZd8JIKHO4YOhy5w",
           "apple_music_url": "https://music.apple.com/us/album/princess-connect-re-dive-original-soundtrack/1458053429",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 358539,
+      "game_name": "Pritto Prisoner",
+      "game_url": "https://ostdb.net/games/pritto-prisoner",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/fa/bb/18fabb3a-8808-dcc1-7bdd-9a6c3182d67c/4550714552402_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Pritto Prisoner Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1UMTcbWxqw6zsPtUKxcEhr",
+          "apple_music_url": "https://music.apple.com/us/album/pritto-prisoner-original-soundtrack/1866810979",
           "album_link_url": ""
         }
       ]
