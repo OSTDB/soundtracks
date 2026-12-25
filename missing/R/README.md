@@ -4290,7 +4290,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reel Gold | 263473 | [263473-reel-gold.json](./263473-reel-gold.json) |
 | Reel Life | 251963 | [251963-reel-life.json](./251963-reel-life.json) |
 | Reel Me In | 316949 | [316949-reel-me-in.json](./316949-reel-me-in.json) |
-| Reel Run | 367743 | [367743-reel-run.json](./367743-reel-run.json) |
 | Reel Steal | 151984 | [151984-reel-steal.json](./151984-reel-steal.json) |
 | Reel-istic Fishing | 259823 | [259823-reel-istic-fishing.json](./259823-reel-istic-fishing.json) |
 | ReelBreaker | 436584 | [436584-reelbreaker.json](./436584-reelbreaker.json) |
