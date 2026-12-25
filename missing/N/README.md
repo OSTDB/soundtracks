@@ -7459,7 +7459,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nulldrifters | 34571 | [34571-nulldrifters.json](./34571-nulldrifters.json) |
 | Nullmaze | 158415 | [158415-nullmaze.json](./158415-nullmaze.json) |
 | Nullore: Beginning | 171651 | [171651-nullore-beginning.json](./171651-nullore-beginning.json) |
-| Nullpoint Protocol | 360789 | [360789-nullpoint-protocol.json](./360789-nullpoint-protocol.json) |
 | Nullpointer | 68446 | [68446-nullpointer.json](./68446-nullpointer.json) |
 | Nullpomino | 330075 | [330075-nullpomino.json](./330075-nullpomino.json) |
 | Nullptr | 158234 | [158234-nullptr.json](./158234-nullptr.json) |
