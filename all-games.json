@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T12:51:00.752Z",
-  "total_soundtracks": 4663,
+  "generated_at": "2026-12-25T13:01:40.862Z",
+  "total_soundtracks": 4675,
   "games": [
     {
       "igdb_id": 292844,
@@ -1408,6 +1408,20 @@
           "album_name": "Age of Wonders 4: Giant Kings (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ttx1rfEt3rq2K1H2GwzES",
           "apple_music_url": "https://music.apple.com/us/album/age-of-wonders-4-giant-kings-original-game-soundtrack-ep/1806301017",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 371022,
+      "game_name": "Age of Wonders 4: Rise from Ruin",
+      "game_url": "https://ostdb.net/games/age-of-wonders-4-rise-from-ruin",
+      "cover_url": "https://ostdb.net/media/albums/24BSstCzQK793nIs83HKfs/640.jpg",
+      "albums": [
+        {
+          "album_name": "Age of Wonders 4: Rise from Ruin (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/24BSstCzQK793nIs83HKfs",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -4487,6 +4501,20 @@
       ]
     },
     {
+      "igdb_id": 367896,
+      "game_name": "Back in Time",
+      "game_url": "https://ostdb.net/games/back-in-time",
+      "cover_url": "https://ostdb.net/media/albums/0uMbn2vK7BwhTZqm4Egata/640.jpg",
+      "albums": [
+        {
+          "album_name": "Back in Time, Vol. 1 Retro Consoles (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0uMbn2vK7BwhTZqm4Egata",
+          "apple_music_url": "https://music.apple.com/us/album/back-in-time-vol-1-retro-consoles-original-soundtrack/1455751460",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 204645,
       "game_name": "BackfireWall",
       "game_url": "https://ostdb.net/games/backfirewall",
@@ -4718,6 +4746,20 @@
           "album_name": "Bämeräng (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0K6r8AjkIXU3ZT4x1adBSL",
           "apple_music_url": "https://music.apple.com/us/album/b%C3%A4mer%C3%A4ng-original-game-soundtrack-ep/1746305980",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 366714,
+      "game_name": "Banana of Doom",
+      "game_url": "https://ostdb.net/games/banana-of-doom",
+      "cover_url": "https://ostdb.net/media/albums/1rXDupUJxwF2SwdKFk3aW8/640.jpg",
+      "albums": [
+        {
+          "album_name": "Banana Of Doom (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1rXDupUJxwF2SwdKFk3aW8",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -5656,6 +5698,20 @@
           "album_name": "BEERCRUSH Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/70Ezoyuforw1tVxWWsDIbc",
           "apple_music_url": "https://music.apple.com/us/album/beercrush-original-soundtrack/6774857093",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 369466,
+      "game_name": "Beetle Barrage",
+      "game_url": "https://ostdb.net/games/beetle-barrage",
+      "cover_url": "https://ostdb.net/media/albums/3BJKDvdkG4DSRsMnysWdPO/640.jpg",
+      "albums": [
+        {
+          "album_name": "Beetle Barrage (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3BJKDvdkG4DSRsMnysWdPO",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -6678,6 +6734,20 @@
           "album_name": "Blood West (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0fPXZGO2dsL5ojHEXNkkB7",
           "apple_music_url": "https://music.apple.com/us/album/blood-west-original-game-soundtrack/1840192748",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 369770,
+      "game_name": "Blood West: Scavengers",
+      "game_url": "https://ostdb.net/games/blood-west-scavengers",
+      "cover_url": "https://ostdb.net/media/albums/2YLQAtJYZFiIlfz4a0kzmB/640.jpg",
+      "albums": [
+        {
+          "album_name": "Blood West: Scavengers (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2YLQAtJYZFiIlfz4a0kzmB",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -12430,6 +12500,20 @@
           "album_name": "Deceive Inc. Official Soundtrack",
           "spotify_url": "https://open.spotify.com/album/5LdXQGPHZAJ6K4FtJuHAJw",
           "apple_music_url": "https://music.apple.com/us/album/deceive-inc-official-soundtrack/1689645645",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 367237,
+      "game_name": "Decker",
+      "game_url": "https://ostdb.net/games/decker",
+      "cover_url": "https://ostdb.net/media/albums/0ia2ootdD5wOlD1IyktG6A/640.jpg",
+      "albums": [
+        {
+          "album_name": "Decker Official Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0ia2ootdD5wOlD1IyktG6A",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -24805,6 +24889,20 @@
       ]
     },
     {
+      "igdb_id": 365180,
+      "game_name": "Ichorless",
+      "game_url": "https://ostdb.net/games/ichorless",
+      "cover_url": "https://ostdb.net/media/albums/6MiDRtf0w4bzyyTxb0LSYJ/640.jpg",
+      "albums": [
+        {
+          "album_name": "ICHORLESS Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6MiDRtf0w4bzyyTxb0LSYJ",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 7170,
       "game_name": "Ico",
       "game_url": "https://ostdb.net/games/ico",
@@ -28522,6 +28620,20 @@
           "album_name": "Limelight Lemonade Jam (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6nI8OZI3DYICE3Wo3iaENX",
           "apple_music_url": "https://music.apple.com/us/album/limelight-lemonade-jam-original-soundtrack/6786137391",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 365512,
+      "game_name": "Line Defense",
+      "game_url": "https://ostdb.net/games/line-defense",
+      "cover_url": "https://ostdb.net/media/albums/6iAHV4na2xrJEJ7FjrHfhG/640.jpg",
+      "albums": [
+        {
+          "album_name": "Line Defense (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6iAHV4na2xrJEJ7FjrHfhG",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -33609,6 +33721,20 @@
       ]
     },
     {
+      "igdb_id": 370105,
+      "game_name": "Neko Tissue",
+      "game_url": "https://ostdb.net/games/neko-tissue",
+      "cover_url": "https://ostdb.net/media/albums/4UdDbMdKrQOQMR5BMdBUOR/640.jpg",
+      "albums": [
+        {
+          "album_name": "NEKO TISSUE (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4UdDbMdKrQOQMR5BMdBUOR",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 103319,
       "game_name": "Neo Cab",
       "game_url": "https://ostdb.net/games/neo-cab",
@@ -38350,6 +38476,20 @@
           "album_name": "Pritto Prisoner Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1UMTcbWxqw6zsPtUKxcEhr",
           "apple_music_url": "https://music.apple.com/us/album/pritto-prisoner-original-soundtrack/1866810979",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 367315,
+      "game_name": "Pro Player Life",
+      "game_url": "https://ostdb.net/games/pro-player-life",
+      "cover_url": "https://ostdb.net/media/albums/2QOKOqvsXQbFgBkRZm8Woo/640.jpg",
+      "albums": [
+        {
+          "album_name": "Pro Player Life (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2QOKOqvsXQbFgBkRZm8Woo",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -44080,6 +44220,20 @@
           "album_name": "Shuyan Saga (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4wopljaG7k19IQUpaiQytx",
           "apple_music_url": "https://music.apple.com/us/album/shuyan-saga-original-soundtrack/1267854964",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 361883,
+      "game_name": "Siaty's Return",
+      "game_url": "https://ostdb.net/games/siatys-return",
+      "cover_url": "https://ostdb.net/media/albums/74zf3HsPRGE2mZSJpUzWDU/640.jpg",
+      "albums": [
+        {
+          "album_name": "Siaty's Return (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/74zf3HsPRGE2mZSJpUzWDU",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -55845,6 +55999,20 @@
         {
           "album_name": "Try Again (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7eQ4XaTiLYpRRnOtOu8Usm",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 373322,
+      "game_name": "TryAngle: Shapes Warfare",
+      "game_url": "https://ostdb.net/games/tryangle-shapes-warfare",
+      "cover_url": "https://ostdb.net/media/albums/5LTyU0gHNKHv0ltljclFmJ/640.jpg",
+      "albums": [
+        {
+          "album_name": "TRYANGLE: SHAPES WARFARE (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5LTyU0gHNKHv0ltljclFmJ",
           "apple_music_url": "",
           "album_link_url": ""
         }
