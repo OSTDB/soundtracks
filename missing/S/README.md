@@ -3637,7 +3637,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Screw You, Bear Dad | 57495 | [57495-screw-you-bear-dad.json](./57495-screw-you-bear-dad.json) |
 | Screw-Nut | 87970 | [87970-screw-nut.json](./87970-screw-nut.json) |
 | Screwball | 25498 | [25498-screwball.json](./25498-screwball.json) |
-| Screwball | 356589 | [356589-screwball.json](./356589-screwball.json) |
 | Screwball Scramble | 277161 | [277161-screwball-scramble.json](./277161-screwball-scramble.json) |
 | Screwdom 3D | 332430 | [332430-screwdom-3d.json](./332430-screwdom-3d.json) |
 | Screwjumper! | 21884 | [21884-screwjumper.json](./21884-screwjumper.json) |
