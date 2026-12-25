@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T04:26:29.446Z",
-  "total_soundtracks": 4605,
+  "generated_at": "2026-12-25T04:36:04.911Z",
+  "total_soundtracks": 4607,
   "games": [
     {
       "igdb_id": 292844,
@@ -8880,6 +8880,20 @@
           "album_name": "CHAOS;HEAD Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/78flyf1V4VagPK8tjAulC5",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 362988,
+      "game_name": "Chaotic Cats",
+      "game_url": "https://ostdb.net/games/chaotic-cats",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/5a/34/f85a34e4-a089-733e-991d-b95333c6836a/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Chaotic Cats (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5U8cxYqV8UHxr6odDEHpb9",
+          "apple_music_url": "https://music.apple.com/us/album/chaotic-cats-original-game-soundtrack/1797226498",
           "album_link_url": ""
         }
       ]
@@ -27314,6 +27328,20 @@
           "album_name": "Lead and Gold: Gangs of the Wild West Soundtrack",
           "spotify_url": "https://open.spotify.com/album/55RKlLqL2yZKcBNXcioHaX",
           "apple_music_url": "https://music.apple.com/us/album/lead-and-gold-gangs-of-the-wild-west/377151354",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 363341,
+      "game_name": "Leafy Corner",
+      "game_url": "https://ostdb.net/games/leafy-corner",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/9e/46/cb9e4608-3aad-90f8-8b00-803e4a5737f0/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Leafy Corner (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/06i08h2Ohq2yK55xjKPeh7",
+          "apple_music_url": "https://music.apple.com/us/album/leafy-corner-original-game-soundtrack-ep/6781902243",
           "album_link_url": ""
         }
       ]
