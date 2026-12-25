@@ -2110,6 +2110,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MahJongg: Tiles of Time | 210192 | [210192-mahjongg-tiles-of-time.json](./210192-mahjongg-tiles-of-time.json) |
 | Mahjongger | 93002 | [93002-mahjongger.json](./93002-mahjongger.json) |
 | MahjonggTiles | 86159 | [86159-mahjonggtiles.json](./86159-mahjonggtiles.json) |
+| Mahjongs.io | 437696 | [437696-mahjongs-io.json](./437696-mahjongs-io.json) |
 | MahjongSchool | 158226 | [158226-mahjongschool.json](./158226-mahjongschool.json) |
 | Mahjongus: Mystery of Fortescue | 316192 | [316192-mahjongus-mystery-of-fortescue.json](./316192-mahjongus-mystery-of-fortescue.json) |
 | Mahlone One | 98481 | [98481-mahlone-one.json](./98481-mahlone-one.json) |
