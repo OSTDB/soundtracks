@@ -13480,7 +13480,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Maid-san's Caving Adventure | 90644 | [90644-the-maid-sans-caving-adventure.json](./90644-the-maid-sans-caving-adventure.json) |
 | The Maiden and the Cow | 349087 | [349087-the-maiden-and-the-cow.json](./349087-the-maiden-and-the-cow.json) |
 | The Maiden, the Butler, and the Witch | 168566 | [168566-the-maiden-the-butler-and-the-witch.json](./168566-the-maiden-the-butler-and-the-witch.json) |
-| The Mailroom | 365273 | [365273-the-mailroom.json](./365273-the-mailroom.json) |
 | The Maimed God's Saga | 348380 | [348380-the-maimed-gods-saga.json](./348380-the-maimed-gods-saga.json) |
 | The Main Event | 39499 | [39499-the-main-event.json](./39499-the-main-event.json) |
 | The Maitre D | 137732 | [137732-the-maitre-d.json](./137732-the-maitre-d.json) |
