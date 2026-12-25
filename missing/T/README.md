@@ -98,6 +98,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Table Magic | 230707 | [230707-table-magic.json](./230707-table-magic.json) |
 | Table Manners | 124000 | [124000-table-manners.json](./124000-table-manners.json) |
 | Table Mini Golf | 63631 | [63631-table-mini-golf.json](./63631-table-mini-golf.json) |
+| Table of Fates | 437704 | [437704-table-of-fates.json](./437704-table-of-fates.json) |
 | Table of Tales: The Crooked Crown | 103347 | [103347-table-of-tales-the-crooked-crown.json](./103347-table-of-tales-the-crooked-crown.json) |
 | Table Party | 276641 | [276641-table-party.json](./276641-table-party.json) |
 | Table Party: Kushi Express | 352508 | [352508-table-party-kushi-express.json](./352508-table-party-kushi-express.json) |
@@ -11202,6 +11203,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Invisible Hand | 25224 | [25224-the-invisible-hand.json](./25224-the-invisible-hand.json) |
 | The Invisible Hand: Deep Pockets Edition | 155051 | [155051-the-invisible-hand-deep-pockets-edition.json](./155051-the-invisible-hand-deep-pockets-edition.json) |
 | The Invisible Hours | 28044 | [28044-the-invisible-hours.json](./28044-the-invisible-hours.json) |
+| The Invisible Ruins | 437694 | [437694-the-invisible-ruins.json](./437694-the-invisible-ruins.json) |
 | The Invisible Smoke Factory | 312592 | [312592-the-invisible-smoke-factory.json](./312592-the-invisible-smoke-factory.json) |
 | The IOTA Project | 55671 | [55671-the-iota-project.json](./55671-the-iota-project.json) |
 | The Irate Gamer Game | 20195 | [20195-the-irate-gamer-game.json](./20195-the-irate-gamer-game.json) |
@@ -20034,6 +20036,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thirstchasm | 278566 | [278566-thirstchasm.json](./278566-thirstchasm.json) |
 | Thirsty | 310941 | [310941-thirsty.json](./310941-thirsty.json) |
 | Thirsty Bubble | 84004 | [84004-thirsty-bubble.json](./84004-thirsty-bubble.json) |
+| Thirsty Girls: A Magical Sugar Café | 437705 | [437705-thirsty-girls-a-magical-sugar-cafe.json](./437705-thirsty-girls-a-magical-sugar-cafe.json) |
 | Thirsty Heroes | 156885 | [156885-thirsty-heroes.json](./156885-thirsty-heroes.json) |
 | Thirsty Nellan | 70111 | [70111-thirsty-nellan.json](./70111-thirsty-nellan.json) |
 | Thirteen & Half Cats | 120888 | [120888-thirteen-and-half-cats.json](./120888-thirteen-and-half-cats.json) |
@@ -20544,6 +20547,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ThroneForge: The Fortress War | 277332 | [277332-throneforge-the-fortress-war.json](./277332-throneforge-the-fortress-war.json) |
 | Throneheir | 326658 | [326658-throneheir.json](./326658-throneheir.json) |
 | Throneholm | 436853 | [436853-throneholm.json](./436853-throneholm.json) |
+| ThrottleWave: Powerboats | 437689 | [437689-throttlewave-powerboats.json](./437689-throttlewave-powerboats.json) |
 | Through | 338969 | [338969-through.json](./338969-through.json) |
 | Through | 94765 | [94765-through.json](./94765-through.json) |
 | Through Abandoned 2: The Forest | 31779 | [31779-through-abandoned-2-the-forest.json](./31779-through-abandoned-2-the-forest.json) |
@@ -23873,6 +23877,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Wheels | 437745 | [437745-tiny-wheels.json](./437745-tiny-wheels.json) |
 | Tiny Whoop GO | 144143 | [144143-tiny-whoop-go.json](./144143-tiny-whoop-go.json) |
 | Tiny Wings | 7780 | [7780-tiny-wings.json](./7780-tiny-wings.json) |
+| Tiny Winter Market | 437686 | [437686-tiny-winter-market.json](./437686-tiny-winter-market.json) |
 | Tiny Witch | 188725 | [188725-tiny-witch.json](./188725-tiny-witch.json) |
 | Tiny World | 117595 | [117595-tiny-world.json](./117595-tiny-world.json) |
 | Tiny World | 234586 | [234586-tiny-world.json](./234586-tiny-world.json) |
@@ -25407,6 +25412,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tomyka Hero: Rescue Force DS | 124099 | [124099-tomyka-hero-rescue-force-ds.json](./124099-tomyka-hero-rescue-force-ds.json) |
 | Tomytronic 3D: Thundering Turbo | 218306 | [218306-tomytronic-3d-thundering-turbo.json](./218306-tomytronic-3d-thundering-turbo.json) |
 | Ton Ton Ball | 62097 | [62097-ton-ton-ball.json](./62097-ton-ton-ball.json) |
+| Ton-ton no Kororin: Tap-Tap, Roll-Roll | 437707 | [437707-ton-ton-no-kororin-tap-tap-roll-roll.json](./437707-ton-ton-no-kororin-tap-tap-roll-roll.json) |
 | Tonalities | 236240 | [236240-tonalities.json](./236240-tonalities.json) |
 | Tonari ni Kanojo no Iru Shiawase: Curious Queen | 140745 | [140745-tonari-ni-kanojo-no-iru-shiawase-curious-queen.json](./140745-tonari-ni-kanojo-no-iru-shiawase-curious-queen.json) |
 | Tonari ni Kanojo no Iru Shiawase: Curious Queen - Limited Edition | 166993 | [166993-tonari-ni-kanojo-no-iru-shiawase-curious-queen-limited-edition.json](./166993-tonari-ni-kanojo-no-iru-shiawase-curious-queen-limited-edition.json) |
@@ -28044,6 +28050,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tragedy of Loneliness | 158614 | [158614-tragedy-of-loneliness.json](./158614-tragedy-of-loneliness.json) |
 | Tragedy of Medusa | 224908 | [224908-tragedy-of-medusa.json](./224908-tragedy-of-medusa.json) |
 | Tragedy Theater | 260164 | [260164-tragedy-theater.json](./260164-tragedy-theater.json) |
+| Tragedy: The Call of the Estate | 437710 | [437710-tragedy-the-call-of-the-estate.json](./437710-tragedy-the-call-of-the-estate.json) |
 | Trago | 104066 | [104066-trago.json](./104066-trago.json) |
 | Traha Global | 117195 | [117195-traha-global.json](./117195-traha-global.json) |
 | Traha Infinity | 188374 | [188374-traha-infinity.json](./188374-traha-infinity.json) |
