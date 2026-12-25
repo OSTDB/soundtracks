@@ -4292,6 +4292,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Season's Greetings from The Smoke Room Team! | 186013 | [186013-seasons-greetings-from-the-smoke-room-team.json](./186013-seasons-greetings-from-the-smoke-room-team.json) |
 | Seasonal Affectiveness Disorder | 260789 | [260789-seasonal-affectiveness-disorder.json](./260789-seasonal-affectiveness-disorder.json) |
 | Seasonal Assistant | 147731 | [147731-seasonal-assistant.json](./147731-seasonal-assistant.json) |
+| Seasonal Reset: Christmas Edition | 437666 | [437666-seasonal-reset-christmas-edition.json](./437666-seasonal-reset-christmas-edition.json) |
 | Seasonal Soccer | 90188 | [90188-seasonal-soccer.json](./90188-seasonal-soccer.json) |
 | Seasonala Cemetery | 341995 | [341995-seasonala-cemetery.json](./341995-seasonala-cemetery.json) |
 | SeasonPark | 263440 | [263440-seasonpark.json](./263440-seasonpark.json) |
@@ -4391,6 +4392,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seconds Out | 70088 | [70088-seconds-out.json](./70088-seconds-out.json) |
 | Seconds Till Destruction | 354883 | [354883-seconds-till-destruction.json](./354883-seconds-till-destruction.json) |
 | Seconds Time's the Charm | 326602 | [326602-seconds-times-the-charm.json](./326602-seconds-times-the-charm.json) |
+| Seconds to Midnight: Definitive Edition | 437662 | [437662-seconds-to-midnight-definitive-edition.json](./437662-seconds-to-midnight-definitive-edition.json) |
 | Seconds to Square | 55574 | [55574-seconds-to-square.json](./55574-seconds-to-square.json) |
 | SecondSpeed | 28782 | [28782-secondspeed.json](./28782-secondspeed.json) |
 | Secret | 340101 | [340101-secret.json](./340101-secret.json) |
@@ -11667,6 +11669,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Six in One Translator | 85086 | [85086-six-in-one-translator.json](./85086-six-in-one-translator.json) |
 | Six inches deep in mud | 278466 | [278466-six-inches-deep-in-mud.json](./278466-six-inches-deep-in-mud.json) |
 | Six Keys | 276394 | [276394-six-keys.json](./276394-six-keys.json) |
+| Six Kingdoms: Eternal War | 437709 | [437709-six-kingdoms-eternal-war.json](./437709-six-kingdoms-eternal-war.json) |
 | Six Legends | 191521 | [191521-six-legends.json](./191521-six-legends.json) |
 | Six Match | 82156 | [82156-six-match.json](./82156-six-match.json) |
 | Six Meat Under | 269209 | [269209-six-meat-under.json](./269209-six-meat-under.json) |
@@ -18138,6 +18141,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort Em All | 345264 | [345264-sort-em-all.json](./345264-sort-em-all.json) |
 | Sort It Together: The Cool Pack | 433201 | [433201-sort-it-together-the-cool-pack.json](./433201-sort-it-together-the-cool-pack.json) |
 | Sort It! | 268528 | [268528-sort-it.json](./268528-sort-it.json) |
+| Sort My Money | 437690 | [437690-sort-my-money.json](./437690-sort-my-money.json) |
 | Sort of Justice: Chapter 1 | 335991 | [335991-sort-of-justice-chapter-1.json](./335991-sort-of-justice-chapter-1.json) |
 | Sort the Cube | 106392 | [106392-sort-the-cube.json](./106392-sort-the-cube.json) |
 | Sort the Dumplings | 434180 | [434180-sort-the-dumplings.json](./434180-sort-the-dumplings.json) |
@@ -22467,6 +22471,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spot It! Mean Machines | 23679 | [23679-spot-it-mean-machines.json](./23679-spot-it-mean-machines.json) |
 | Spot Pool | 94717 | [94717-spot-pool.json](./94717-spot-pool.json) |
 | Spot Sample Witness Simulator | 161491 | [161491-spot-sample-witness-simulator.json](./161491-spot-sample-witness-simulator.json) |
+| Spot the Bot: AI or Not | 437700 | [437700-spot-the-bot-ai-or-not.json](./437700-spot-the-bot-ai-or-not.json) |
 | Spot the Diff 3D | 268955 | [268955-spot-the-diff-3d.json](./268955-spot-the-diff-3d.json) |
 | Spot the Difference Blitz | 241553 | [241553-spot-the-difference-blitz.json](./241553-spot-the-difference-blitz.json) |
 | Spot The Difference Food & Drink | 317272 | [317272-spot-the-difference-food-and-drink.json](./317272-spot-the-difference-food-and-drink.json) |
@@ -26663,6 +26668,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | StixWorld | 76141 | [76141-stixworld.json](./76141-stixworld.json) |
 | Stlthscpe | 284320 | [284320-stlthscpe.json](./284320-stlthscpe.json) |
 | Stock Car | 228833 | [228833-stock-car.json](./228833-stock-car.json) |
+| Stock Car Classics: Championship Season | 437664 | [437664-stock-car-classics-championship-season.json](./437664-stock-car-classics-championship-season.json) |
 | Stock Car Crash | 43523 | [43523-stock-car-crash.json](./43523-stock-car-crash.json) |
 | Stock Car Racer | 279216 | [279216-stock-car-racer.json](./279216-stock-car-racer.json) |
 | Stock Car Racing | 217978 | [217978-stock-car-racing.json](./217978-stock-car-racing.json) |
@@ -27227,6 +27233,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Strange Parallel: Sele | 291245 | [291245-strange-parallel-sele.json](./291245-strange-parallel-sele.json) |
 | Strange Passion - My Boss, My Mistress | 128417 | [128417-strange-passion-my-boss-my-mistress.json](./128417-strange-passion-my-boss-my-mistress.json) |
 | Strange Place | 351615 | [351615-strange-place.json](./351615-strange-place.json) |
+| Strange Plains | 437668 | [437668-strange-plains.json](./437668-strange-plains.json) |
 | Strange Pong | 339659 | [339659-strange-pong.json](./339659-strange-pong.json) |
 | Strange Pool | 331879 | [331879-strange-pool.json](./331879-strange-pool.json) |
 | Strange Science | 133679 | [133679-strange-science.json](./133679-strange-science.json) |
@@ -33345,6 +33352,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SupermarCat | 436461 | [436461-supermarcat.json](./436461-supermarcat.json) |
 | Supermarket | 234804 | [234804-supermarket.json](./234804-supermarket.json) |
 | Supermarket | 329556 | [329556-supermarket.json](./329556-supermarket.json) |
+| Supermarket | 437674 | [437674-supermarket.json](./437674-supermarket.json) |
 | Supermarket 3D Tycoon Buisness Simulator | 316241 | [316241-supermarket-3d-tycoon-buisness-simulator.json](./316241-supermarket-3d-tycoon-buisness-simulator.json) |
 | Supermarket 3D Tycoon Business Simulator | 317231 | [317231-supermarket-3d-tycoon-business-simulator.json](./317231-supermarket-3d-tycoon-business-simulator.json) |
 | Supermarket Anime Collector's Simulator | 345117 | [345117-supermarket-anime-collectors-simulator.json](./345117-supermarket-anime-collectors-simulator.json) |
@@ -34023,6 +34031,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Survived | 126811 | [126811-survived.json](./126811-survived.json) |
 | Survived | 151052 | [151052-survived.json](./151052-survived.json) |
 | Survived By | 55218 | [55218-survived-by.json](./55218-survived-by.json) |
+| Surviveroids | 437665 | [437665-surviveroids.json](./437665-surviveroids.json) |
 | Survivers | 213118 | [213118-survivers.json](./213118-survivers.json) |
 | Survivesmith | 346628 | [346628-survivesmith.json](./346628-survivesmith.json) |
 | Survivia.io | 137536 | [137536-survivia-io.json](./137536-survivia-io.json) |
