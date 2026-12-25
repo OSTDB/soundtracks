@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,527" src="https://img.shields.io/badge/soundtracks-4%2C527-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 4,021" src="https://img.shields.io/badge/games-4%2C021-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 319,122" src="https://img.shields.io/badge/missing-319%2C122-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 314,952" src="https://img.shields.io/badge/missing-314%2C952-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/swap"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c6/63/7e/c6637e66-206f-7608-6b5a-0e07cd77c1e7/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Swap</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/residuum"><img src="https://i.scdn.co/image/ab67616d0000b27361bc08f512817b28754db248" width="120" height="120" alt="" /></a><br /><sub><b>Residuum</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/xeno-strikers-hyper-squadron"><img src="https://i.scdn.co/image/ab67616d0000b27350eaa2ea40f3c4c8bcc852f7" width="120" height="120" alt="" /></a><br /><sub><b>Xeno Strikers Hyper Squadron</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/starshot"><img src="https://i.scdn.co/image/ab67616d0000b273ff6e26de9da4c25ec34af472" width="120" height="120" alt="" /></a><br /><sub><b>Starshot</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/chlorolink"><img src="https://i.scdn.co/image/ab67616d0000b27393bef382f53a57a5a9a4b2cf" width="120" height="120" alt="" /></a><br /><sub><b>ChloroLink</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/roar-rampage"><img src="https://i.scdn.co/image/ab67616d0000b2738e02c6c324e20e2438044823" width="120" height="120" alt="" /></a><br /><sub><b>Roar Rampage</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/broken-aperture"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/0c/d8/460cd837-afb9-efc9-265e-753517aa44b3/199800610059.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Broken Aperture</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kingdom"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d8/b6/aa/d8b6aa16-2174-dd33-01b9-e819c5b7be58/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Kingdom</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/alruna-end-of-history"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/74/a5/8774a59b-2a53-fd1c-f07a-ead6f3571ffc/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Alruna: End of History</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/epi-derick"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/33/5a/f5335ac6-13d3-9bf3-0e7f-5a56b866a3ce/823000035861.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Epi-Derick</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/homeshift"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/10/14/d8101451-de5b-31a9-a538-f3ff2f613b93/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Homeshift</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/escape-from-hadrians-wall"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/ef/1d/e6ef1dcc-a2c5-dc95-5774-b867f20262a9/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Escape From Hadrian's Wall</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ascend-from-nine-mountains"><img src="https://i.scdn.co/image/ab67616d0000b273056b95fb0da9ea060fd9ac4f" width="120" height="120" alt="" /></a><br /><sub><b>Ascend From Nine Mountains</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/pyromaniac"><img src="https://i.scdn.co/image/ab67616d0000b273e8e3b184ef18545a506de25c" width="120" height="120" alt="" /></a><br /><sub><b>Pyromaniac</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/running-fable-petite-party"><img src="https://i.scdn.co/image/ab67616d0000b273f16a9f475fbdee0eeee08427" width="120" height="120" alt="" /></a><br /><sub><b>Running Fable Petite Party</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/warframe-the-vallis-undermind"><img src="https://i.scdn.co/image/ab67616d0000b27351b5a17eb0b426afb98b3b62" width="120" height="120" alt="" /></a><br /><sub><b>Warframe: The Vallis Undermind</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/madmans-dice"><img src="https://i.scdn.co/image/ab67616d0000b27382dab77c5eca293f23132b9c" width="120" height="120" alt="" /></a><br /><sub><b>Madman's Dice</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/maid-of-venia"><img src="https://i.scdn.co/image/ab67616d0000b273921cd4b99111832540658e54" width="120" height="120" alt="" /></a><br /><sub><b>Maid of Venia</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/vanquish-the-eternal"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/ba/2a/42ba2a14-6430-3943-b561-59347a32874f/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Vanquish The Eternal</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/alchemists-alcove"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/bc/56/bfbc56b4-c03b-333b-952f-36cac503ca43/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Alchemist's Alcove</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/cadash"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/91/8e/16/918e16b1-9e7f-06cc-ff87-5ad7c0bcf338/zttl9082.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Cadash</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bite-night-dine-or-die"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8a/ed/78/8aed7878-2a1d-f25d-0b0e-6317248b7252/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Bite Night: Dine or Die</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tiny-space-pirate"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/09/50/e4/0950e4b4-987e-ab59-9d41-12905835983e/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Tiny Space Pirate</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/seedrun"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/6f/03/cb/6f03cbac-1186-066a-b97d-ba37e5cf3c4f/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Seedrun</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (319,122 games).
+More in **[missing/](missing/README.md)** (314,952 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -111,4 +111,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,527 soundtracks &middot; last updated 2026-12-25T00:36:14.269Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,527 soundtracks &middot; last updated 2026-12-25T00:41:04.081Z</sub>
