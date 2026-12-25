@@ -5598,7 +5598,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nitro Street Run 2 | 300349 | [300349-nitro-street-run-2.json](./300349-nitro-street-run-2.json) |
 | Nitro Stunt Racing: Stage 1 | 97529 | [97529-nitro-stunt-racing-stage-1.json](./97529-nitro-stunt-racing-stage-1.json) |
 | Nitro Trucks | 201733 | [201733-nitro-trucks.json](./201733-nitro-trucks.json) |
-| Nitro Turtles | 371518 | [371518-nitro-turtles.json](./371518-nitro-turtles.json) |
 | Nitro Type | 56235 | [56235-nitro-type.json](./56235-nitro-type.json) |
 | Nitro: Stream Racing | 231860 | [231860-nitro-stream-racing.json](./231860-nitro-stream-racing.json) |
 | NitroClash.io | 83294 | [83294-nitroclash-io.json](./83294-nitroclash-io.json) |
