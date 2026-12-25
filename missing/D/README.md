@@ -15432,6 +15432,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DrawBall | 289014 | [289014-drawball.json](./289014-drawball.json) |
 | Drawception | 10145 | [10145-drawception.json](./10145-drawception.json) |
 | Drawer | 187849 | [187849-drawer.json](./187849-drawer.json) |
+| Drawer Lights | 437702 | [437702-drawer-lights.json](./437702-drawer-lights.json) |
 | DrawFighters | 99494 | [99494-drawfighters.json](./99494-drawfighters.json) |
 | Drawful 2 | 19083 | [19083-drawful-2.json](./19083-drawful-2.json) |
 | Drawgaem | 158605 | [158605-drawgaem.json](./158605-drawgaem.json) |
@@ -16728,6 +16729,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dropboy | 178492 | [178492-dropboy.json](./178492-dropboy.json) |
 | Dropchord | 22169 | [22169-dropchord.json](./22169-dropchord.json) |
 | DropCore | 58329 | [58329-dropcore.json](./58329-dropcore.json) |
+| DropDeck | 437680 | [437680-dropdeck.json](./437680-dropdeck.json) |
 | DropDisk | 339573 | [339573-dropdisk.json](./339573-dropdisk.json) |
 | Dropdom: Jigsaw Puzzle | 191771 | [191771-dropdom-jigsaw-puzzle.json](./191771-dropdom-jigsaw-puzzle.json) |
 | DropingBalls | 265364 | [265364-dropingballs.json](./265364-dropingballs.json) |
