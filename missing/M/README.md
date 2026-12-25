@@ -971,7 +971,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magemania | 247364 | [247364-magemania.json](./247364-magemania.json) |
 | Magenta | 333771 | [333771-magenta.json](./333771-magenta.json) |
 | Magenta Arcade | 202976 | [202976-magenta-arcade.json](./202976-magenta-arcade.json) |
-| Magenta Arcade II | 373639 | [373639-magenta-arcade-ii.json](./373639-magenta-arcade-ii.json) |
 | Magenta Horizon: Neverending Harvest | 177708 | [177708-magenta-horizon-neverending-harvest.json](./177708-magenta-horizon-neverending-harvest.json) |
 | Magerealm: Rise of Chaos | 12874 | [12874-magerealm-rise-of-chaos.json](./12874-magerealm-rise-of-chaos.json) |
 | Mageroom | 176872 | [176872-mageroom.json](./176872-mageroom.json) |
@@ -14245,7 +14244,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mistover | 116145 | [116145-mistover.json](./116145-mistover.json) |
 | Mistover: Dr. Faust's Otherworldly Adventure | 154179 | [154179-mistover-dr-fausts-otherworldly-adventure.json](./154179-mistover-dr-fausts-otherworldly-adventure.json) |
 | Mistover: Limited Edition | 166270 | [166270-mistover-limited-edition.json](./166270-mistover-limited-edition.json) |
-| Mistpaw Ravine | 373277 | [373277-mistpaw-ravine.json](./373277-mistpaw-ravine.json) |
 | Mistral | 189229 | [189229-mistral.json](./189229-mistral.json) |
 | Mistress of Maids | 86510 | [86510-mistress-of-maids.json](./86510-mistress-of-maids.json) |
 | Mistress of Maids: First Castle | 115627 | [115627-mistress-of-maids-first-castle.json](./115627-mistress-of-maids-first-castle.json) |
