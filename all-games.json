@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T01:06:00.201Z",
-  "total_soundtracks": 4535,
+  "generated_at": "2026-12-25T01:16:20.157Z",
+  "total_soundtracks": 4541,
   "games": [
     {
       "igdb_id": 292844,
@@ -418,6 +418,20 @@
           "album_name": "A Highland Song - Original Score",
           "spotify_url": "https://open.spotify.com/album/0tVcAjZtEB3d4k7iE8K0TE",
           "apple_music_url": "https://music.apple.com/us/album/a-highland-song-original-score/1710305380",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 370876,
+      "game_name": "A Killer Chat! Christmas",
+      "game_url": "https://ostdb.net/games/a-killer-chat-christmas",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/03/54/c703542b-5965-5e3c-3425-f003444c14ad/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "A Killer Chat! Christmas (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/63AB8eQwKLbbwGK57MgvSB",
+          "apple_music_url": "https://music.apple.com/us/album/a-killer-chat-christmas-original-soundtrack/1864012369",
           "album_link_url": ""
         }
       ]
@@ -1366,6 +1380,20 @@
           "album_name": "Age of Wonders 4: Giant Kings (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ttx1rfEt3rq2K1H2GwzES",
           "apple_music_url": "https://music.apple.com/us/album/age-of-wonders-4-giant-kings-original-game-soundtrack-ep/1806301017",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 371021,
+      "game_name": "Age of Wonders 4: Secrets of the Archmages",
+      "game_url": "https://ostdb.net/games/age-of-wonders-4-secrets-of-the-archmages",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/db/d4/a9dbd488-88c9-80c8-9b1b-72ea27d80d0c/8721555436619.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Age of Wonders 4: Secrets of the Archmages (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1IAKlTVtk7GlJbHGhqFnDh",
+          "apple_music_url": "https://music.apple.com/us/album/age-of-wonders-4-secrets-of-the-archmages/6779595658",
           "album_link_url": ""
         }
       ]
@@ -17801,6 +17829,20 @@
       ]
     },
     {
+      "igdb_id": 370971,
+      "game_name": "Five Hearts Under One Roof 2",
+      "game_url": "https://ostdb.net/games/five-hearts-under-one-roof-2",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/0e/b6/b40eb677-0665-9a0d-ff3d-eff6aac669bd/cover_KM0023772_1.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Five Hearts Under One Roof 2 (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0e6bdlyj1QKXqUCSOqEE3q",
+          "apple_music_url": "https://music.apple.com/us/album/five-hearts-under-one-roof-2-original-soundtrack-ep/1850881212",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 250627,
       "game_name": "Five Nights at Freddy's: Help Wanted 2",
       "game_url": "https://ostdb.net/games/five-nights-at-freddys-help-wanted-2",
@@ -24078,6 +24120,20 @@
           "album_name": "ICO～霧の中の旋律～",
           "spotify_url": "https://open.spotify.com/album/0aF1ChvyWiOIDwWhg4Qljh",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 371201,
+      "game_name": "Icy Tower",
+      "game_url": "https://ostdb.net/games/icy-tower",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c3/1c/5d/c31c5df7-d2fe-dd39-836b-56d1216e6e6b/7333613041898.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Icy Tower (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/42wZZCP5pUgCPNpARixBMv",
+          "apple_music_url": "https://music.apple.com/us/album/icy-tower-original-game-soundtrack-ep/6838251964",
           "album_link_url": ""
         }
       ]
@@ -41495,6 +41551,20 @@
       ]
     },
     {
+      "igdb_id": 370891,
+      "game_name": "Scopecreep",
+      "game_url": "https://ostdb.net/games/scopecreep",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a4/7d/b3/a47db3b6-7152-1cfa-0b0f-13c8df5500f3/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "ScopeCreep (Official Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/scopecreep-official-game-soundtrack/6841730541",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 347659,
       "game_name": "Scott Pilgrim EX",
       "game_url": "https://ostdb.net/games/scott-pilgrim-ex",
@@ -54502,6 +54572,20 @@
           "album_name": "UFO Robot Grendizer, The Feast of the Wolves (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1otiCRejVmEyIr9LEDVL6O",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 370848,
+      "game_name": "UG",
+      "game_url": "https://ostdb.net/games/ug",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/35/71/05357175-d7c0-9aff-caee-f229f9604507/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "UG (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4Yv1QhA6THxxn1UF2ntBFR",
+          "apple_music_url": "https://music.apple.com/us/album/ug-original-soundtrack/1894723386",
           "album_link_url": ""
         }
       ]
