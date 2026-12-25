@@ -1567,6 +1567,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Keeper | 348217 | [348217-keeper.json](./348217-keeper.json) |
 | Keeper | 91388 | [91388-keeper.json](./91388-keeper.json) |
 | Keeper 2119 | 121984 | [121984-keeper-2119.json](./121984-keeper-2119.json) |
+| Keeper 317 | 438235 | [438235-keeper-317.json](./438235-keeper-317.json) |
 | Keeper and The Soldier | 18774 | [18774-keeper-and-the-soldier.json](./18774-keeper-and-the-soldier.json) |
 | Keeper of the Day and Night | 166906 | [166906-keeper-of-the-day-and-night.json](./166906-keeper-of-the-day-and-night.json) |
 | Keeper of the Grove 2 | 102015 | [102015-keeper-of-the-grove-2.json](./102015-keeper-of-the-grove-2.json) |
@@ -5650,6 +5651,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Krampus is Home | 105081 | [105081-krampus-is-home.json](./105081-krampus-is-home.json) |
 | Krampus Kills | 191094 | [191094-krampus-kills.json](./191094-krampus-kills.json) |
 | Krampus Quest | 76674 | [76674-krampus-quest.json](./76674-krampus-quest.json) |
+| Krampus: A Christmas Horror | 438220 | [438220-krampus-a-christmas-horror.json](./438220-krampus-a-christmas-horror.json) |
 | Krampus: Night of Horror | 326490 | [326490-krampus-night-of-horror.json](./326490-krampus-night-of-horror.json) |
 | Krampusnacht | 134929 | [134929-krampusnacht.json](./134929-krampusnacht.json) |
 | Krankenheit | 113418 | [113418-krankenheit.json](./113418-krankenheit.json) |
