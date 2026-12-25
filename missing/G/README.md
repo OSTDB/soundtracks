@@ -6038,7 +6038,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Going Up? | 433339 | [433339-going-up.json](./433339-going-up.json) |
 | Going Up?? | 282789 | [282789-going-up.json](./282789-going-up.json) |
 | Going Upstream | 290907 | [290907-going-upstream.json](./290907-going-upstream.json) |
-| Going Viral | 357113 | [357113-going-viral.json](./357113-going-viral.json) |
 | Goinund | 105095 | [105095-goinund.json](./105095-goinund.json) |
 | Gojira tai 3 Daikaijuu | 75884 | [75884-gojira-tai-3-daikaijuu.json](./75884-gojira-tai-3-daikaijuu.json) |
 | Gojira-kun | 75886 | [75886-gojira-kun.json](./75886-gojira-kun.json) |
