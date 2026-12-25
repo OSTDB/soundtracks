@@ -16033,6 +16033,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dreams of Sand | 306347 | [306347-dreams-of-sand.json](./306347-dreams-of-sand.json) |
 | Dreams of Saturn | 281074 | [281074-dreams-of-saturn.json](./281074-dreams-of-saturn.json) |
 | Dreams of Saturn 2.0 | 326647 | [326647-dreams-of-saturn-2-0.json](./326647-dreams-of-saturn-2-0.json) |
+| Dreams of Saturn: Final Edition | 438491 | [438491-dreams-of-saturn-final-edition.json](./438491-dreams-of-saturn-final-edition.json) |
 | Dreams of Solari - Chapter 1 | 120376 | [120376-dreams-of-solari-chapter-1.json](./120376-dreams-of-solari-chapter-1.json) |
 | Dreams of the Elements | 175620 | [175620-dreams-of-the-elements.json](./175620-dreams-of-the-elements.json) |
 | Dreams of the Void | 290614 | [290614-dreams-of-the-void.json](./290614-dreams-of-the-void.json) |
