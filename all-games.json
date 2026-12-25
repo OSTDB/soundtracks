@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T07:26:08.843Z",
-  "total_soundtracks": 4661,
+  "generated_at": "2026-12-25T12:51:00.752Z",
+  "total_soundtracks": 4663,
   "games": [
     {
       "igdb_id": 292844,
@@ -12589,6 +12589,20 @@
       ]
     },
     {
+      "igdb_id": 355102,
+      "game_name": "Delivery Must Complete",
+      "game_url": "https://ostdb.net/games/delivery-must-complete",
+      "cover_url": "https://ostdb.net/media/albums/0rMs5NWcHJHOc2pTxxDvI5/640.jpg",
+      "albums": [
+        {
+          "album_name": "Delivery Must Complete (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0rMs5NWcHJHOc2pTxxDvI5",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 262186,
       "game_name": "Delta Force",
       "game_url": "https://ostdb.net/games/delta-force",
@@ -20950,6 +20964,20 @@
           "album_name": "Gods Will Be Watching Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7iDzJ4BkWfskgXHCdItu5c",
           "apple_music_url": "https://music.apple.com/us/album/gods-will-be-watching-original-game-soundtrack/943258804",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 357113,
+      "game_name": "Going Viral",
+      "game_url": "https://ostdb.net/games/going-viral",
+      "cover_url": "https://ostdb.net/media/albums/6alXybCeX4tS5j6HrGshzn/640.jpg",
+      "albums": [
+        {
+          "album_name": "Going Viral Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6alXybCeX4tS5j6HrGshzn",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
