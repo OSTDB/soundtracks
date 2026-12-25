@@ -19619,7 +19619,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Theralite | 329770 | [329770-theralite.json](./329770-theralite.json) |
 | Therapist Simulator | 336378 | [336378-therapist-simulator.json](./336378-therapist-simulator.json) |
 | Therapist: Mind Manager | 246116 | [246116-therapist-mind-manager.json](./246116-therapist-mind-manager.json) |
-| Therapy | 366580 | [366580-therapy.json](./366580-therapy.json) |
 | Therapy | 78125 | [78125-therapy.json](./78125-therapy.json) |
 | Therapy for Orchestra Movement III | 248803 | [248803-therapy-for-orchestra-movement-iii.json](./248803-therapy-for-orchestra-movement-iii.json) |
 | Therapy Game | 260907 | [260907-therapy-game.json](./260907-therapy-game.json) |
