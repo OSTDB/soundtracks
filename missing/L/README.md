@@ -3197,6 +3197,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lego Merlok 2.0 Version 4.0.0 | 345593 | [345593-lego-merlok-2-0-version-4-0-0.json](./345593-lego-merlok-2-0-version-4-0-0.json) |
 | LEGO Minecraft | 261390 | [261390-lego-minecraft.json](./261390-lego-minecraft.json) |
 | LEGO Minifigures Online | 17874 | [17874-lego-minifigures-online.json](./17874-lego-minifigures-online.json) |
+| LEGO Movie Videogame Bundle | 438227 | [438227-lego-movie-videogame-bundle.json](./438227-lego-movie-videogame-bundle.json) |
+| LEGO Movies Game Bundle | 438226 | [438226-lego-movies-game-bundle.json](./438226-lego-movies-game-bundle.json) |
 | LEGO My Style: Preschool | 253104 | [253104-lego-my-style-preschool.json](./253104-lego-my-style-preschool.json) |
 | LEGO Ninjago: Nindroids | 19766 | [19766-lego-ninjago-nindroids.json](./19766-lego-ninjago-nindroids.json) |
 | LEGO Ninjago: Ride Ninja | 100445 | [100445-lego-ninjago-ride-ninja.json](./100445-lego-ninjago-ride-ninja.json) |
