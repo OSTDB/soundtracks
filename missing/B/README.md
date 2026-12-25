@@ -14971,7 +14971,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brew or Die | 356999 | [356999-brew-or-die.json](./356999-brew-or-die.json) |
 | Brew Town | 96583 | [96583-brew-town.json](./96583-brew-town.json) |
 | Brew-Ha | 89386 | [89386-brew-ha.json](./89386-brew-ha.json) |
-| Brew! | 369001 | [369001-brew.json](./369001-brew.json) |
 | Brewed Horizons | 317161 | [317161-brewed-horizons.json](./317161-brewed-horizons.json) |
 | Brewery | 13981 | [13981-brewery.json](./13981-brewery.json) |
 | Brewery Simulator | 434503 | [434503-brewery-simulator.json](./434503-brewery-simulator.json) |
