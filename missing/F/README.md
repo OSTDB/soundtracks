@@ -13061,7 +13061,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Funky Restaurant | 291965 | [291965-funky-restaurant.json](./291965-funky-restaurant.json) |
 | Funky Rock Hoppers | 303949 | [303949-funky-rock-hoppers.json](./303949-funky-rock-hoppers.json) |
 | Funky Smugglers | 64278 | [64278-funky-smugglers.json](./64278-funky-smugglers.json) |
-| Funkyheart | 369894 | [369894-funkyheart.json](./369894-funkyheart.json) |
 | FunkyMouse's ISO | 340271 | [340271-funkymouses-iso.json](./340271-funkymouses-iso.json) |
 | Funnelcake Apparitions | 257132 | [257132-funnelcake-apparitions.json](./257132-funnelcake-apparitions.json) |
 | Funnels and Buckets | 46644 | [46644-funnels-and-buckets.json](./46644-funnels-and-buckets.json) |
