@@ -7070,7 +7070,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WonderCell | 274868 | [274868-wondercell.json](./274868-wondercell.json) |
 | WonderEnd 0 | 341258 | [341258-wonderend-0.json](./341258-wonderend-0.json) |
 | Wonderers: Eternal World | 194056 | [194056-wonderers-eternal-world.json](./194056-wonderers-eternal-world.json) |
-| Wonderfall | 361645 | [361645-wonderfall.json](./361645-wonderfall.json) |
 | Wonderful Dizzy | 141687 | [141687-wonderful-dizzy.json](./141687-wonderful-dizzy.json) |
 | Wonderful Doom | 273059 | [273059-wonderful-doom.json](./273059-wonderful-doom.json) |
 | Wonderful Duck | 182991 | [182991-wonderful-duck.json](./182991-wonderful-duck.json) |
