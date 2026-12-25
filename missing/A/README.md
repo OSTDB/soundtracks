@@ -8045,7 +8045,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Already Dead | 325868 | [325868-already-dead.json](./325868-already-dead.json) |
 | Alright x4 | 183942 | [183942-alright-x4.json](./183942-alright-x4.json) |
 | Alruna and the Necro-Industrialists | 273354 | [273354-alruna-and-the-necro-industrialists.json](./273354-alruna-and-the-necro-industrialists.json) |
-| Alruna: End of History | 372352 | [372352-alruna-end-of-history.json](./372352-alruna-end-of-history.json) |
 | Alshark | 37578 | [37578-alshark.json](./37578-alshark.json) |
 | Alstroemeria | 274528 | [274528-alstroemeria.json](./274528-alstroemeria.json) |
 | Alt Dispatch Desk | 435279 | [435279-alt-dispatch-desk.json](./435279-alt-dispatch-desk.json) |
