@@ -18038,7 +18038,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzle Panic | 92146 | [92146-puzzle-panic.json](./92146-puzzle-panic.json) |
 | Puzzle Panic Island | 243511 | [243511-puzzle-panic-island.json](./243511-puzzle-panic-island.json) |
 | Puzzle Paradise | 341430 | [341430-puzzle-paradise.json](./341430-puzzle-paradise.json) |
-| Puzzle Parasite | 366826 | [366826-puzzle-parasite.json](./366826-puzzle-parasite.json) |
 | Puzzle Park | 215882 | [215882-puzzle-park.json](./215882-puzzle-park.json) |
 | Puzzle Party | 132275 | [132275-puzzle-party.json](./132275-puzzle-party.json) |
 | Puzzle Party VR | 246948 | [246948-puzzle-party-vr.json](./246948-puzzle-party-vr.json) |
