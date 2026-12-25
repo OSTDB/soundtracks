@@ -19484,7 +19484,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cursed Treasure: Don't Touch My Gems! | 141844 | [141844-cursed-treasure-dont-touch-my-gems.json](./141844-cursed-treasure-dont-touch-my-gems.json) |
 | Cursed Weekend | 153374 | [153374-cursed-weekend.json](./153374-cursed-weekend.json) |
 | Cursed West | 31728 | [31728-cursed-west.json](./31728-cursed-west.json) |
-| Cursed Words | 360064 | [360064-cursed-words.json](./360064-cursed-words.json) |
 | Cursed Zombie Portals 666 | 276061 | [276061-cursed-zombie-portals-666.json](./276061-cursed-zombie-portals-666.json) |
 | CursedSword | 235195 | [235195-cursedsword.json](./235195-cursedsword.json) |
 | Cursedville | 306277 | [306277-cursedville.json](./306277-cursedville.json) |
