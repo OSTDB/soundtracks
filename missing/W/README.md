@@ -5126,7 +5126,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wild Shot: Animal Savior | 348196 | [348196-wild-shot-animal-savior.json](./348196-wild-shot-animal-savior.json) |
 | Wild Snake | 49055 | [49055-wild-snake.json](./49055-wild-snake.json) |
 | Wild Souls | 152740 | [152740-wild-souls.json](./152740-wild-souls.json) |
-| Wild Space | 360860 | [360860-wild-space.json](./360860-wild-space.json) |
 | Wild Squirrel Family Sim 3D | 234455 | [234455-wild-squirrel-family-sim-3d.json](./234455-wild-squirrel-family-sim-3d.json) |
 | Wild Streets | 12827 | [12827-wild-streets.json](./12827-wild-streets.json) |
 | Wild Summer | 76135 | [76135-wild-summer.json](./76135-wild-summer.json) |
