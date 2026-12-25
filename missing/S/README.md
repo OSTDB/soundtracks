@@ -34827,7 +34827,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swimming Poo | 237015 | [237015-swimming-poo.json](./237015-swimming-poo.json) |
 | Swimming Pool Cleaner | 219561 | [219561-swimming-pool-cleaner.json](./219561-swimming-pool-cleaner.json) |
 | Swimming with Humpbacks | 117463 | [117463-swimming-with-humpbacks.json](./117463-swimming-with-humpbacks.json) |
-| Swimpossible! | 366238 | [366238-swimpossible.json](./366238-swimpossible.json) |
 | Swimsanity! | 63572 | [63572-swimsanity.json](./63572-swimsanity.json) |
 | Swimsuit Samurai | 258143 | [258143-swimsuit-samurai.json](./258143-swimsuit-samurai.json) |
 | Swinario Super Bros. Play | 169252 | [169252-swinario-super-bros-play.json](./169252-swinario-super-bros-play.json) |
