@@ -2784,6 +2784,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Onimusha: Warlords | 5845 | [5845-onimusha-warlords.json](./5845-onimusha-warlords.json) |
 | Onimusha: Warlords - Genma Seal Box | 294703 | [294703-onimusha-warlords-genma-seal-box.json](./294703-onimusha-warlords-genma-seal-box.json) |
 | Onimusha: Way of the Sword | 325602 | [325602-onimusha-way-of-the-sword.json](./325602-onimusha-way-of-the-sword.json) |
+| Onimusha: Way of the Sword - Outfit for Musashi: Oni Heavy Armor | 438438 | [438438-onimusha-way-of-the-sword-outfit-for-musashi-oni-heavy-armor.json](./438438-onimusha-way-of-the-sword-outfit-for-musashi-oni-heavy-armor.json) |
 | Oninaki | 115280 | [115280-oninaki.json](./115280-oninaki.json) |
 | Onion Assault | 231024 | [231024-onion-assault.json](./231024-onion-assault.json) |
 | Onion Delivery | 318730 | [318730-onion-delivery.json](./318730-onion-delivery.json) |
