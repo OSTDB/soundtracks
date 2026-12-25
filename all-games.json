@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T02:06:02.829Z",
-  "total_soundtracks": 4557,
+  "generated_at": "2026-12-25T02:16:22.240Z",
+  "total_soundtracks": 4563,
   "games": [
     {
       "igdb_id": 292844,
@@ -7321,6 +7321,20 @@
       ]
     },
     {
+      "igdb_id": 369001,
+      "game_name": "Brew!",
+      "game_url": "https://ostdb.net/games/brew",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ee/a0/06/eea0065f-b9f4-e428-c709-e66e8e6fae77/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Brew (Original Video Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/brew-original-video-game-soundtrack/1855105934",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 260721,
       "game_name": "Broforce: Forever",
       "game_url": "https://ostdb.net/games/broforce-forever",
@@ -7639,6 +7653,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/bye-sweet-carole-original-game-soundtrack/1834071514?uo=4",
           "album_link_url": "https://album.link/i/1834071514"
+        }
+      ]
+    },
+    {
+      "igdb_id": 368842,
+      "game_name": "Bygone Snow",
+      "game_url": "https://ostdb.net/games/bygone-snow",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/f2/0f/c9f20f40-9522-4154-af37-cfd3a60f2f48/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "bygone snow original soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3n0uLanqvPFjFDm38rdSxX",
+          "apple_music_url": "https://music.apple.com/us/album/bygone-snow-original-soundtrack/1842046967",
+          "album_link_url": ""
         }
       ]
     },
@@ -20507,6 +20535,20 @@
       ]
     },
     {
+      "igdb_id": 368836,
+      "game_name": "Golden Swirl",
+      "game_url": "https://ostdb.net/games/golden-swirl",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/67/39/ef/6739ef9e-03ec-11c3-33d0-2f93c450d6ad/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Golden Swirl (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6cWnpn3lWUIMXtc2hANWkP",
+          "apple_music_url": "https://music.apple.com/us/album/golden-swirl-original-game-soundtrack/6809348757",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 424745,
       "game_name": "Golden Trivia Show",
       "game_url": "https://ostdb.net/games/golden-trivia-show",
@@ -21122,6 +21164,20 @@
           "album_name": "Grim Dawn (Ashes of Malmouth Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/16OX47Xzj8FCml5IXbD1Of",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 369340,
+      "game_name": "Grimace's Birthday",
+      "game_url": "https://ostdb.net/games/grimaces-birthday",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/b1/6d/2ab16d0a-6876-a51c-4c55-5a5b76217529/55b5f8ea-d4b7-4f5b-8714-073747bffe44.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Grimace's Birthday (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5FV24F03Fgu7gtCK04kzcB",
+          "apple_music_url": "https://music.apple.com/us/album/grimaces-birthday-original-game-soundtrack/1699541126",
           "album_link_url": ""
         }
       ]
@@ -38493,6 +38549,20 @@
       ]
     },
     {
+      "igdb_id": 369311,
+      "game_name": "Rave Heart+",
+      "game_url": "https://ostdb.net/games/rave-heart",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/47/8e/08/478e0862-0210-04cb-f73b-ef39f9a72733/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Rave Heart+ (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3OHYQ6yZEPE2B5mA2LoMjz",
+          "apple_music_url": "https://music.apple.com/us/album/rave-heart-original-game-soundtrack/1887365170",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 204626,
       "game_name": "Ravenlok",
       "game_url": "https://ostdb.net/games/ravenlok",
@@ -47982,6 +48052,20 @@
           "album_name": "Swarmlake (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/05G5uRZNYJpc5S5F5JZ2Ac",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 368974,
+      "game_name": "Sweet Pool",
+      "game_url": "https://ostdb.net/games/sweet-pool",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ca/b4/0d/cab40d1e-807f-c15f-4c74-245fd0d047fa/094922_J.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Sweet Pool Music -Everblue Tracks- (Soundtrack) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/sweet-pool-music-everblue-tracks-soundtrack-ep/1549072677",
           "album_link_url": ""
         }
       ]
