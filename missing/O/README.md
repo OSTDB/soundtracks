@@ -585,6 +585,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Odd\|\|Even | 33196 | [33196-odd-even.json](./33196-odd-even.json) |
 | Oddada | 204518 | [204518-oddada.json](./204518-oddada.json) |
 | OddBallers | 119089 | [119089-oddballers.json](./119089-oddballers.json) |
+| Oddballs Brawl | 438264 | [438264-oddballs-brawl.json](./438264-oddballs-brawl.json) |
 | Oddballz: Your Wacky Computer Petz | 78013 | [78013-oddballz-your-wacky-computer-petz.json](./78013-oddballz-your-wacky-computer-petz.json) |
 | Oddbat | 324253 | [324253-oddbat.json](./324253-oddbat.json) |
 | Oddcore | 327060 | [327060-oddcore.json](./327060-oddcore.json) |
@@ -911,6 +912,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Office7 | 292460 | [292460-office7.json](./292460-office7.json) |
 | OfficeBotsVR | 90952 | [90952-officebotsvr.json](./90952-officebotsvr.json) |
 | OfficeEscape | 116903 | [116903-officeescape.json](./116903-officeescape.json) |
+| Officer Down | 438229 | [438229-officer-down.json](./438229-officer-down.json) |
 | Officers and Crime | 179351 | [179351-officers-and-crime.json](./179351-officers-and-crime.json) |
 | Officers: World War II - Operation Overlord | 27585 | [27585-officers-world-war-ii-operation-overlord.json](./27585-officers-world-war-ii-operation-overlord.json) |
 | Officespace | 161163 | [161163-officespace.json](./161163-officespace.json) |
