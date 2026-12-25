@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T03:16:01.703Z",
-  "total_soundtracks": 4581,
+  "generated_at": "2026-12-25T03:26:08.947Z",
+  "total_soundtracks": 4584,
   "games": [
     {
       "igdb_id": 292844,
@@ -292,6 +292,20 @@
           "album_name": "7 Billion Humans (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6gWv4LwIYTAR2jF3nsD08N",
           "apple_music_url": "https://music.apple.com/us/album/7-billion-humans-original-game-soundtrack/1804767891",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 366280,
+      "game_name": "7 Days To Think About It",
+      "game_url": "https://ostdb.net/games/7-days-to-think-about-it",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/ce/2d/b1ce2d41-27e6-b447-73cd-9f5505cbbeb2/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "7 Days To Think About It (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6yDkYkHZmkBo1TuQM8lu9W",
+          "apple_music_url": "https://music.apple.com/us/album/7-days-to-think-about-it-original-soundtrack/6831742477",
           "album_link_url": ""
         }
       ]
@@ -42061,6 +42075,20 @@
       ]
     },
     {
+      "igdb_id": 366389,
+      "game_name": "Scrongly",
+      "game_url": "https://ostdb.net/games/scrongly",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/be/14/c3be143c-9265-6dd0-632c-90bc49d3e3fc/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Scrongly (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/32Kqg3WBfeL0zAWOMssB21",
+          "apple_music_url": "https://music.apple.com/us/album/scrongly-original-game-soundtrack-ep/1882934455",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 419846,
       "game_name": "Sea Monkeys",
       "game_url": "https://ostdb.net/games/sea-monkeys",
@@ -52119,6 +52147,20 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/the-rogue-prince-of-persia-the-complete-soundtrack/1830448225?uo=4",
           "album_link_url": "https://album.link/i/1830448225"
+        }
+      ]
+    },
+    {
+      "igdb_id": 366070,
+      "game_name": "The Sacrilege",
+      "game_url": "https://ostdb.net/games/the-sacrilege",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/22/d4/93/22d49370-5795-9a13-a047-800b148278cd/199800639173.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "The Sacrilege (Original Video Game Score)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-sacrilege-original-video-game-score/1843552928",
+          "album_link_url": ""
         }
       ]
     },
