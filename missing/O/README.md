@@ -4622,7 +4622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Our Hero! Two | 169611 | [169611-our-hero-two.json](./169611-our-hero-two.json) |
 | Our Home | 207806 | [207806-our-home.json](./207806-our-home.json) |
 | Our Home | 357732 | [357732-our-home.json](./357732-our-home.json) |
-| Our Home, My Keeper | 370056 | [370056-our-home-my-keeper.json](./370056-our-home-my-keeper.json) |
 | Our Home. | 181280 | [181280-our-home.json](./181280-our-home.json) |
 | Our Homeland | 126235 | [126235-our-homeland.json](./126235-our-homeland.json) |
 | Our House | 120011 | [120011-our-house.json](./120011-our-house.json) |
