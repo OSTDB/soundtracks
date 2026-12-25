@@ -5865,7 +5865,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delivery Man | 226005 | [226005-delivery-man.json](./226005-delivery-man.json) |
 | Delivery man simulator | 99628 | [99628-delivery-man-simulator.json](./99628-delivery-man-simulator.json) |
 | Delivery Mayhem | 296888 | [296888-delivery-mayhem.json](./296888-delivery-mayhem.json) |
-| Delivery Must Complete | 355102 | [355102-delivery-must-complete.json](./355102-delivery-must-complete.json) |
 | Delivery Point Simulator | 326456 | [326456-delivery-point-simulator.json](./326456-delivery-point-simulator.json) |
 | Delivery Quest | 208428 | [208428-delivery-quest.json](./208428-delivery-quest.json) |
 | Delivery Simulator | 161335 | [161335-delivery-simulator.json](./161335-delivery-simulator.json) |
