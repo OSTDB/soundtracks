@@ -368,7 +368,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Back in Business | 272108 | [272108-back-in-business.json](./272108-back-in-business.json) |
 | Back in Prehistory | 293817 | [293817-back-in-prehistory.json](./293817-back-in-prehistory.json) |
 | Back in Service: A Metro Driver | 329452 | [329452-back-in-service-a-metro-driver.json](./329452-back-in-service-a-metro-driver.json) |
-| Back in Time | 367896 | [367896-back-in-time.json](./367896-back-in-time.json) |
 | Back in Time | 57995 | [57995-back-in-time.json](./57995-back-in-time.json) |
 | Back in Time Part II: Back to the Nineties | 57996 | [57996-back-in-time-part-ii-back-to-the-nineties.json](./57996-back-in-time-part-ii-back-to-the-nineties.json) |
 | Back in Time: Operation Amber | 437993 | [437993-back-in-time-operation-amber.json](./437993-back-in-time-operation-amber.json) |
@@ -5509,7 +5508,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beethoven: The Ultimate Canine Caper! | 19684 | [19684-beethoven-the-ultimate-canine-caper.json](./19684-beethoven-the-ultimate-canine-caper.json) |
 | Beethoven: The Ultimate Canine Caper! | 259654 | [259654-beethoven-the-ultimate-canine-caper.json](./259654-beethoven-the-ultimate-canine-caper.json) |
 | Beethoven's 2nd: The Quest for Pups | 259653 | [259653-beethovens-2nd-the-quest-for-pups.json](./259653-beethovens-2nd-the-quest-for-pups.json) |
-| Beetle Barrage | 369466 | [369466-beetle-barrage.json](./369466-beetle-barrage.json) |
 | Beetle Bomp | 52632 | [52632-beetle-bomp.json](./52632-beetle-bomp.json) |
 | Beetle Buggin' | 205959 | [205959-beetle-buggin.json](./205959-beetle-buggin.json) |
 | Beetle Bunt | 142010 | [142010-beetle-bunt.json](./142010-beetle-bunt.json) |
@@ -10338,7 +10336,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blood Warrior | 39559 | [39559-blood-warrior.json](./39559-blood-warrior.json) |
 | Blood Waves | 75720 | [75720-blood-waves.json](./75720-blood-waves.json) |
 | Blood West: Dead Man’s Promise | 321312 | [321312-blood-west-dead-man-s-promise.json](./321312-blood-west-dead-man-s-promise.json) |
-| Blood West: Scavengers | 369770 | [369770-blood-west-scavengers.json](./369770-blood-west-scavengers.json) |
 | Blood will be Spilled | 103811 | [103811-blood-will-be-spilled.json](./103811-blood-will-be-spilled.json) |
 | Blood Will Tell: Tezuka Osamu's Dororo | 18864 | [18864-blood-will-tell-tezuka-osamus-dororo.json](./18864-blood-will-tell-tezuka-osamus-dororo.json) |
 | Blood Within | 298444 | [298444-blood-within.json](./298444-blood-within.json) |
