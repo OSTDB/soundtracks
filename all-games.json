@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T05:06:17.004Z",
-  "total_soundtracks": 4615,
+  "generated_at": "2026-12-25T05:16:23.430Z",
+  "total_soundtracks": 4619,
   "games": [
     {
       "igdb_id": 292844,
@@ -29647,6 +29647,20 @@
       ]
     },
     {
+      "igdb_id": 360996,
+      "game_name": "Mars Kitchen",
+      "game_url": "https://ostdb.net/games/mars-kitchen",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/bc/ec/0ebcec95-43be-5d97-15b4-0c9312449eda/057829458932.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Mars Kitchen (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0UuvZ6YtL8AJa9jGCwhX6b",
+          "apple_music_url": "https://music.apple.com/us/album/mars-kitchen-original-soundtrack/1837459885",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 90714,
       "game_name": "Martha Is Dead",
       "game_url": "https://ostdb.net/games/martha-is-dead",
@@ -49693,6 +49707,20 @@
       ]
     },
     {
+      "igdb_id": 360919,
+      "game_name": "Terraformental",
+      "game_url": "https://ostdb.net/games/terraformental",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ce/0d/a4/ce0da4e7-d484-bb0b-b48d-c28e128b33eb/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Terraformental (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4Ud6CJRMA3eEOXnra3hyyR",
+          "apple_music_url": "https://music.apple.com/us/album/terraformental-original-game-soundtrack/6810109105",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 137070,
       "game_name": "Terraformers",
       "game_url": "https://ostdb.net/games/terraformers",
@@ -57119,6 +57147,20 @@
       ]
     },
     {
+      "igdb_id": 360712,
+      "game_name": "Voxel Eras",
+      "game_url": "https://ostdb.net/games/voxel-eras",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2a/fa/8a/2afa8a26-c4b9-662c-ed36-ffa44ae10981/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Voxel Eras Volume Alpha (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1ACZvurvrHBl7GmLNtksEm",
+          "apple_music_url": "https://music.apple.com/us/album/voxel-eras-volume-alpha-original-video-game-soundtrack/6824338367",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 8880,
       "game_name": "Wacky Wheels",
       "game_url": "https://ostdb.net/games/wacky-wheels",
@@ -57938,6 +57980,20 @@
           "album_name": "Waterpark Simulator Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6Ds0JPRGsgaaUtK456wDT2",
           "apple_music_url": "https://music.apple.com/us/album/waterpark-simulator-soundtrack/6824521576",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 360958,
+      "game_name": "Wavekin",
+      "game_url": "https://ostdb.net/games/wavekin",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c8/ea/cf/c8eacfa0-7b13-03d4-fac5-cdff7eb80cd8/8447721398221.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Wavekin (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/76iUnFvwbYF4WhS2OinxEl",
+          "apple_music_url": "https://music.apple.com/us/album/wavekin-original-videogame-soundtrack/1896254897",
           "album_link_url": ""
         }
       ]
