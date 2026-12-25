@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T00:46:11.736Z",
-  "total_soundtracks": 4531,
+  "generated_at": "2026-12-25T00:55:59.152Z",
+  "total_soundtracks": 4533,
   "games": [
     {
       "igdb_id": 292844,
@@ -33275,6 +33275,20 @@
       ]
     },
     {
+      "igdb_id": 371518,
+      "game_name": "Nitro Turtles",
+      "game_url": "https://ostdb.net/games/nitro-turtles",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/49/8d/cc498def-f3f2-5c1a-44f7-28cf9c87771b/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Nitro Turtles (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/69JgBMOPaYEaGt6MLHHIgJ",
+          "apple_music_url": "https://music.apple.com/us/album/nitro-turtles-original-game-soundtrack-ep/6809866762",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 275392,
       "game_name": "No Case Should Remain Unsolved",
       "game_url": "https://ostdb.net/games/no-case-should-remain-unsolved",
@@ -34306,6 +34320,20 @@
           "album_name": "Only If (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1zsYu080SzK4vfXIPD9JgR",
           "apple_music_url": "https://music.apple.com/us/album/only-if-original-game-soundtrack/884169909",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 371845,
+      "game_name": "Ooble Gardens",
+      "game_url": "https://ostdb.net/games/ooble-gardens",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c2/d5/53/c2d55354-ebd0-f7d8-b21a-e78b250ba7ee/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Ooble Gardens (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3xnLvDgsbUrjSgTTaQtX8R",
+          "apple_music_url": "https://music.apple.com/us/album/ooble-gardens-original-game-soundtrack-ep/1865480385",
           "album_link_url": ""
         }
       ]
