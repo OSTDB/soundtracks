@@ -638,6 +638,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Backward Poiesis | 297776 | [297776-backward-poiesis.json](./297776-backward-poiesis.json) |
 | Backwards | 179176 | [179176-backwards.json](./179176-backwards.json) |
 | Backwards Dragons | 134099 | [134099-backwards-dragons.json](./134099-backwards-dragons.json) |
+| Backwards Krillion | 438486 | [438486-backwards-krillion.json](./438486-backwards-krillion.json) |
 | Backwards Mario World | 215150 | [215150-backwards-mario-world.json](./215150-backwards-mario-world.json) |
 | Backwater Eulogy | 317149 | [317149-backwater-eulogy.json](./317149-backwater-eulogy.json) |
 | Backwoods Billiards | 205904 | [205904-backwoods-billiards.json](./205904-backwoods-billiards.json) |
@@ -7614,6 +7615,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bingo: Pet Rescue | 258965 | [258965-bingo-pet-rescue.json](./258965-bingo-pet-rescue.json) |
 | Bingo! | 389943 | [389943-bingo.json](./389943-bingo.json) |
 | Bingo!!! | 106757 | [106757-bingo.json](./106757-bingo.json) |
+| Bingokränzchen | 438446 | [438446-bingokranzchen.json](./438446-bingokranzchen.json) |
 | Bingus: My Beloved | 190888 | [190888-bingus-my-beloved.json](./190888-bingus-my-beloved.json) |
 | Bīngxītú Juàn | 162434 | [162434-bingxitu-juan.json](./162434-bingxitu-juan.json) |
 | Biniax | 93357 | [93357-biniax.json](./93357-biniax.json) |
@@ -17370,6 +17372,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bus Simulator 21: USA Skin Pack | 213849 | [213849-bus-simulator-21-usa-skin-pack.json](./213849-bus-simulator-21-usa-skin-pack.json) |
 | Bus Simulator 21: VDL Bus Pack | 213952 | [213952-bus-simulator-21-vdl-bus-pack.json](./213952-bus-simulator-21-vdl-bus-pack.json) |
 | Bus Simulator 23 | 250712 | [250712-bus-simulator-23.json](./250712-bus-simulator-23.json) |
+| Bus Simulator 27: BYD Bus Pack | 438443 | [438443-bus-simulator-27-byd-bus-pack.json](./438443-bus-simulator-27-byd-bus-pack.json) |
+| Bus Simulator 27: Christmas Skin Pack | 438441 | [438441-bus-simulator-27-christmas-skin-pack.json](./438441-bus-simulator-27-christmas-skin-pack.json) |
+| Bus Simulator 27: Deluxe Pack | 438450 | [438450-bus-simulator-27-deluxe-pack.json](./438450-bus-simulator-27-deluxe-pack.json) |
+| Bus Simulator 27: Karsan Bus Pack | 438442 | [438442-bus-simulator-27-karsan-bus-pack.json](./438442-bus-simulator-27-karsan-bus-pack.json) |
+| Bus Simulator 27: Mercedes-Benz Intouro | 438445 | [438445-bus-simulator-27-mercedes-benz-intouro.json](./438445-bus-simulator-27-mercedes-benz-intouro.json) |
+| Bus Simulator 27: Year 1 Season Pass | 438451 | [438451-bus-simulator-27-year-1-season-pass.json](./438451-bus-simulator-27-year-1-season-pass.json) |
 | Bus Simulator 3D | 241060 | [241060-bus-simulator-3d.json](./241060-bus-simulator-3d.json) |
 | Bus Simulator City Ride | 210909 | [210909-bus-simulator-city-ride.json](./210909-bus-simulator-city-ride.json) |
 | Bus Simulator Driver 2024: City Zone | 315933 | [315933-bus-simulator-driver-2024-city-zone.json](./315933-bus-simulator-driver-2024-city-zone.json) |
