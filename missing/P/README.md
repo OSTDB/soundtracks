@@ -14587,7 +14587,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pristontale II: The 2nd Enigma | 72657 | [72657-pristontale-ii-the-2nd-enigma.json](./72657-pristontale-ii-the-2nd-enigma.json) |
 | Přítmí: Twilight | 118221 | [118221-pritmi-twilight.json](./118221-pritmi-twilight.json) |
 | Priton | 91948 | [91948-priton.json](./91948-priton.json) |
-| Pritto Prisoner | 358539 | [358539-pritto-prisoner.json](./358539-pritto-prisoner.json) |
 | Privacy | 114082 | [114082-privacy.json](./114082-privacy.json) |
 | Private Agent | 151319 | [151319-private-agent.json](./151319-private-agent.json) |
 | Private Crusade | 240132 | [240132-private-crusade.json](./240132-private-crusade.json) |
