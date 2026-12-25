@@ -4570,7 +4570,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Terrarium/Aquarium | 182685 | [182685-terrarium-aquarium.json](./182685-terrarium-aquarium.json) |
 | Terrascape | 412457 | [412457-terrascape.json](./412457-terrascape.json) |
 | TerraScape | 239642 | [239642-terrascape.json](./239642-terrascape.json) |
-| TerraScape: Ancient Egypt | 357004 | [357004-terrascape-ancient-egypt.json](./357004-terrascape-ancient-egypt.json) |
 | Terraspace | 356046 | [356046-terraspace.json](./356046-terraspace.json) |
 | TerraStorm | 289314 | [289314-terrastorm.json](./289314-terrastorm.json) |
 | TerraTech | 14314 | [14314-terratech.json](./14314-terratech.json) |
