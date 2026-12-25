@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T02:56:04.968Z",
-  "total_soundtracks": 4576,
+  "generated_at": "2026-12-25T03:06:09.285Z",
+  "total_soundtracks": 4579,
   "games": [
     {
       "igdb_id": 292844,
@@ -30305,6 +30305,20 @@
       ]
     },
     {
+      "igdb_id": 367301,
+      "game_name": "Memory's Abyss: Chapter Zero",
+      "game_url": "https://ostdb.net/games/memorys-abyss-chapter-zero",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/73/5f/1b/735f1b45-b13f-c04f-4936-97e529cc24ea/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Memory's Abyss Chapter Zero (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/01XWaXhWEiXEj1qa7PoziI",
+          "apple_music_url": "https://music.apple.com/us/album/memorys-abyss-chapter-zero-original-game-soundtrack/1704809184",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2684,
       "game_name": "Mercenaries 2: World in Flames",
       "game_url": "https://ostdb.net/games/mercenaries-2-world-in-flames",
@@ -38012,6 +38026,20 @@
           "album_name": "Puyo Puyo 7 Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2nZoPTMgvx0RGcrYbA2aT6",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 366826,
+      "game_name": "Puzzle Parasite",
+      "game_url": "https://ostdb.net/games/puzzle-parasite",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/95/f1/1995f18b-0b4c-2a49-dff1-bbd895a347bb/859724680117_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Puzzle Parasite (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1v888CWVaWr7qN7h32xC1d",
+          "apple_music_url": "https://music.apple.com/us/album/puzzle-parasite-original-soundtrack/1858339561",
           "album_link_url": ""
         }
       ]
@@ -50722,6 +50750,20 @@
           "album_name": "The Great Escape Soundtrack Suite (Original Soundtrack Theme from \"The Great Escape\")",
           "spotify_url": "https://open.spotify.com/album/2TLw6AqlZ4baFKiUJKjKPq",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 366885,
+      "game_name": "The Groundskeeper",
+      "game_url": "https://ostdb.net/games/the-groundskeeper",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/28/46/f2/2846f232-9551-328f-e8f9-b6770775ef2e/5063858809466_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "The Groundskeeper Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/2bHOFg91rRRblqAUw7GLsj",
+          "apple_music_url": "https://music.apple.com/us/album/the-groundskeeper-soundtrack-ep/1862865274",
           "album_link_url": ""
         }
       ]
