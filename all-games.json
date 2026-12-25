@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T06:05:58.046Z",
-  "total_soundtracks": 4632,
+  "generated_at": "2026-12-25T06:15:59.729Z",
+  "total_soundtracks": 4634,
   "games": [
     {
       "igdb_id": 292844,
@@ -41335,6 +41335,20 @@
       ]
     },
     {
+      "igdb_id": 358468,
+      "game_name": "Rogolf",
+      "game_url": "https://ostdb.net/games/rogolf",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a0/76/d4/a076d493-a945-0ace-6025-56c768be8232/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "ROGOLF Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2hlyS5J8eYsyhgEzN3E2Ik",
+          "apple_music_url": "https://music.apple.com/us/album/rogolf-original-soundtrack/6777704901",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 318086,
       "game_name": "Rogue Flight",
       "game_url": "https://ostdb.net/games/rogue-flight",
@@ -45390,6 +45404,20 @@
           "album_name": "Sort the Court (Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0TNd3uYtkZRTDMcZrIf5Rl",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 358304,
+      "game_name": "Soukh",
+      "game_url": "https://ostdb.net/games/soukh",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1e/df/8e/1edf8e0b-b178-0d44-cadc-29c472040cc6/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Soukh (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6A1wdcUgSNSWEydTSr9jOb",
+          "apple_music_url": "https://music.apple.com/us/album/soukh-original-game-soundtrack/6782187395",
           "album_link_url": ""
         }
       ]
