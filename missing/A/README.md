@@ -3492,6 +3492,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Adventure Bit | 159576 | [159576-adventure-bit.json](./159576-adventure-bit.json) |
 | Adventure Book in Dimension | 339128 | [339128-adventure-book-in-dimension.json](./339128-adventure-book-in-dimension.json) |
 | Adventure Boss | 181154 | [181154-adventure-boss.json](./181154-adventure-boss.json) |
+| Adventure Bot | 438237 | [438237-adventure-bot.json](./438237-adventure-bot.json) |
 | Adventure boy | 282182 | [282182-adventure-boy.json](./282182-adventure-boy.json) |
 | Adventure Boy Cheapskate | 95928 | [95928-adventure-boy-cheapskate.json](./95928-adventure-boy-cheapskate.json) |
 | Adventure Boy Cheapskate DX | 112684 | [112684-adventure-boy-cheapskate-dx.json](./112684-adventure-boy-cheapskate-dx.json) |
@@ -5084,6 +5085,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | AI Shogi 2003 | 269328 | [269328-ai-shogi-2003.json](./269328-ai-shogi-2003.json) |
 | AI Shogi 3 | 44041 | [44041-ai-shogi-3.json](./44041-ai-shogi-3.json) |
 | AI Shoujo | 127944 | [127944-ai-shoujo.json](./127944-ai-shoujo.json) |
+| AI Slop Simulator | 438222 | [438222-ai-slop-simulator.json](./438222-ai-slop-simulator.json) |
 | AI Solitaire | 303127 | [303127-ai-solitaire.json](./303127-ai-solitaire.json) |
 | AI Solitaire: 4th of July | 322726 | [322726-ai-solitaire-4th-of-july.json](./322726-ai-solitaire-4th-of-july.json) |
 | AI Solitaire: Anime Cuties | 303128 | [303128-ai-solitaire-anime-cuties.json](./303128-ai-solitaire-anime-cuties.json) |
@@ -13691,6 +13693,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Armed Heist | 107016 | [107016-armed-heist.json](./107016-armed-heist.json) |
 | Armed Heroes Online | 64880 | [64880-armed-heroes-online.json](./64880-armed-heroes-online.json) |
 | Armed Police Batrider | 13687 | [13687-armed-police-batrider.json](./13687-armed-police-batrider.json) |
+| Armed Prototype: Dual Blaze | 438262 | [438262-armed-prototype-dual-blaze.json](./438262-armed-prototype-dual-blaze.json) |
 | Armed Resistance | 98229 | [98229-armed-resistance.json](./98229-armed-resistance.json) |
 | Armed Seven | 35769 | [35769-armed-seven.json](./35769-armed-seven.json) |
 | Armed Warrior VR | 74435 | [74435-armed-warrior-vr.json](./74435-armed-warrior-vr.json) |
