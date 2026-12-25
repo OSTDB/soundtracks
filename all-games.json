@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T06:36:01.569Z",
-  "total_soundtracks": 4639,
+  "generated_at": "2026-12-25T06:46:12.731Z",
+  "total_soundtracks": 4643,
   "games": [
     {
       "igdb_id": 292844,
@@ -13180,6 +13180,20 @@
           "album_name": "Dice & Fold (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4txRSriCCMggEhbpCxr2I6",
           "apple_music_url": "https://music.apple.com/us/album/dice-fold-original-game-soundtrack/1784271464",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 357258,
+      "game_name": "Dice of Kalma",
+      "game_url": "https://ostdb.net/games/dice-of-kalma",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b1/b9/3c/b1b93c5b-2d5f-2c9c-3adf-e2e87f2194a2/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Dice of Kalma (Official Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5wiuZgzWJXD1sM0iP77W9B",
+          "apple_music_url": "https://music.apple.com/us/album/dice-of-kalma-official-game-soundtrack-ep/6840706506",
           "album_link_url": ""
         }
       ]
@@ -42335,6 +42349,20 @@
       ]
     },
     {
+      "igdb_id": 356880,
+      "game_name": "Scarlet City of Devils",
+      "game_url": "https://ostdb.net/games/scarlet-city-of-devils",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/86/d3/9086d3f1-5456-843a-b28b-0a87e455ff82/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Scarlet City of Devils (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5qtca0eb4Rf5hr4Be5bRLb",
+          "apple_music_url": "https://music.apple.com/us/album/scarlet-city-of-devils-original-soundtrack/1825027784",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 377867,
       "game_name": "Scarlet Hollow: Episode 2",
       "game_url": "https://ostdb.net/games/scarlet-hollow-episode-2",
@@ -49998,6 +50026,20 @@
           "album_name": "Terraria: Otherworld (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4V9VF252QFPNN7nb0Fveq5",
           "apple_music_url": "https://music.apple.com/us/album/terraria-otherworld-official-soundtrack/1524347956",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 357004,
+      "game_name": "TerraScape: Ancient Egypt",
+      "game_url": "https://ostdb.net/games/terrascape-ancient-egypt",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/07/c9/e307c9ee-da60-d550-f512-3d343f5dc2d5/823000296545.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Terrascape: Ancient Egypt (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2xKZGLi9IVoKwIBOLtXMFq",
+          "apple_music_url": "https://music.apple.com/us/album/terrascape-ancient-egypt-original-game-soundtrack/1892713044",
           "album_link_url": ""
         }
       ]
@@ -60262,6 +60304,20 @@
           "album_name": "Yellow Taxi Goes Vroom (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2Hf2TjCvRPhBAu9uTeSews",
           "apple_music_url": "https://music.apple.com/us/album/yellow-taxi-goes-vroom-original-game-soundtrack/1739856671",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 356604,
+      "game_name": "Yes, My Queen",
+      "game_url": "https://ostdb.net/games/yes-my-queen",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d8/cc/d0/d8ccd033-8b6e-a05c-f5cc-904efd07f774/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Yes, My Queen (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3o89aOgo1JgLfEgs5HzjKW",
+          "apple_music_url": "https://music.apple.com/us/album/yes-my-queen-original-game-soundtrack/6797966927",
           "album_link_url": ""
         }
       ]
