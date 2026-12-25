@@ -8134,7 +8134,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bird's Town | 120264 | [120264-birds-town.json](./120264-birds-town.json) |
 | Birdcage | 177646 | [177646-birdcage.json](./177646-birdcage.json) |
 | Birdcage | 338241 | [338241-birdcage.json](./338241-birdcage.json) |
-| Birdcage | 369520 | [369520-birdcage.json](./369520-birdcage.json) |
 | Birdcage (Oda al Pájaro) | 325262 | [325262-birdcage-oda-al-pajaro.json](./325262-birdcage-oda-al-pajaro.json) |
 | Birdcage Yard | 297695 | [297695-birdcage-yard.json](./297695-birdcage-yard.json) |
 | Birdcakes | 89452 | [89452-birdcakes.json](./89452-birdcakes.json) |
