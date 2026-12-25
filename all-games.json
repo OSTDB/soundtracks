@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T04:06:15.808Z",
-  "total_soundtracks": 4598,
+  "generated_at": "2026-12-25T04:16:05.399Z",
+  "total_soundtracks": 4601,
   "games": [
     {
       "igdb_id": 292844,
@@ -31385,6 +31385,20 @@
       ]
     },
     {
+      "igdb_id": 364518,
+      "game_name": "Mining Merchant",
+      "game_url": "https://ostdb.net/games/mining-merchant",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/9d/d0/ff9dd087-91c4-eb3b-2d9e-52d3663b3a7e/441242.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Mining Merchant (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3b4dpZE2jxNx8zIeN5Fcnj",
+          "apple_music_url": "https://music.apple.com/us/album/mining-merchant-original-soundtrack/1895834751",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 413142,
       "game_name": "Minkle's Masks of Mayhem",
       "game_url": "https://ostdb.net/games/minkles-masks-of-mayhem",
@@ -38712,6 +38726,20 @@
           "album_name": "Rashlander (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4FSJOl9Sxn5L0HqbkK4FPG",
           "apple_music_url": "https://music.apple.com/us/album/rashlander-original-game-soundtrack/1474972762",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 364212,
+      "game_name": "Rat Game",
+      "game_url": "https://ostdb.net/games/rat-game",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/87/a4/50/87a4504a-1470-86f6-c195-071a69ae4abc/212571.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Rat Game (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/rat-game-original-game-soundtrack/6836459845",
           "album_link_url": ""
         }
       ]
@@ -50082,6 +50110,20 @@
           "album_name": "Dawnwalker (Vampire Music inspired by the Blood of Dawnwalker Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/40kjmATL675wv80CZdm3Tp",
           "apple_music_url": "https://music.apple.com/us/album/dawnwalker-vampire-music-inspired-by-the-blood/1791650511",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 364370,
+      "game_name": "The Bloom Between",
+      "game_url": "https://ostdb.net/games/the-bloom-between",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/34/8c/56348ce6-d594-0fdb-54ed-78d0ebee6b39/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "The Bloom Between (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5WmBmBPnwSAOUkcm2D0r6N",
+          "apple_music_url": "https://music.apple.com/us/album/the-bloom-between-original-game-soundtrack/1824088446",
           "album_link_url": ""
         }
       ]
