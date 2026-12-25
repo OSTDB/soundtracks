@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T04:36:04.911Z",
-  "total_soundtracks": 4607,
+  "generated_at": "2026-12-25T04:45:59.666Z",
+  "total_soundtracks": 4609,
   "games": [
     {
       "igdb_id": 292844,
@@ -19488,6 +19488,20 @@
           "album_name": "GALAGA Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4GXAtAx1II7jt9u5oMykMK",
           "apple_music_url": "https://music.apple.com/us/album/galaga-original-soundtrack/1711507248",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 361663,
+      "game_name": "Gallipoli",
+      "game_url": "https://ostdb.net/games/gallipoli",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/80/12/4d/80124dba-df11-885c-4b1a-c82c66a06b65/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Gallipoli (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5SVRAHKdeBxveFlmsq5miF",
+          "apple_music_url": "https://music.apple.com/us/album/gallipoli-original-game-soundtrack/6801747034",
           "album_link_url": ""
         }
       ]
@@ -58656,6 +58670,20 @@
           "album_name": "Witch It (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/54F8ungfCxeSRGW299Cvuw",
           "apple_music_url": "https://music.apple.com/us/album/witch-it-original-video-game-soundtrack/6770727229",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 362094,
+      "game_name": "Witchspire",
+      "game_url": "https://ostdb.net/games/witchspire",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a4/b3/26/a4b326a5-85be-6f3c-ce7d-db2915142c70/823000829965.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Witchspire (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/58LBoaD26qPxgiqMtaoTZx",
+          "apple_music_url": "https://music.apple.com/us/album/witchspire-original-soundtrack/6780594141",
           "album_link_url": ""
         }
       ]
