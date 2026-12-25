@@ -17683,6 +17683,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pyongyang Racer | 64090 | [64090-pyongyang-racer.json](./64090-pyongyang-racer.json) |
 | Pyoro + | 250059 | [250059-pyoro.json](./250059-pyoro.json) |
 | Pyoro 64 | 142231 | [142231-pyoro-64.json](./142231-pyoro-64.json) |
+| Pyr | 437672 | [437672-pyr.json](./437672-pyr.json) |
 | Pyracubes | 175055 | [175055-pyracubes.json](./175055-pyracubes.json) |
 | Pyracurse | 28483 | [28483-pyracurse.json](./28483-pyracurse.json) |
 | Pyradice | 302337 | [302337-pyradice.json](./302337-pyradice.json) |
