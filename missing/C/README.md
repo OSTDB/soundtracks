@@ -6233,6 +6233,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chat Ragdoll Racing | 332288 | [332288-chat-ragdoll-racing.json](./332288-chat-ragdoll-racing.json) |
 | Chat Showdown - A twitch streamer's game! | 81261 | [81261-chat-showdown-a-twitch-streamers-game.json](./81261-chat-showdown-a-twitch-streamers-game.json) |
 | Chat Simulator: Blind Dates | 263246 | [263246-chat-simulator-blind-dates.json](./263246-chat-simulator-blind-dates.json) |
+| Chat vs Streamer | 438474 | [438474-chat-vs-streamer.json](./438474-chat-vs-streamer.json) |
 | Chat Wars! | 295144 | [295144-chat-wars.json](./295144-chat-wars.json) |
 | Chat with Jojo siwa 2018 | 96339 | [96339-chat-with-jojo-siwa-2018.json](./96339-chat-with-jojo-siwa-2018.json) |
 | Chat-A-Lot | 84577 | [84577-chat-a-lot.json](./84577-chat-a-lot.json) |
@@ -8564,6 +8565,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cimmerian Night | 272164 | [272164-cimmerian-night.json](./272164-cimmerian-night.json) |
 | Cinco Noches en Casa Rosada | 327222 | [327222-cinco-noches-en-casa-rosada.json](./327222-cinco-noches-en-casa-rosada.json) |
 | Cinco Paus | 83157 | [83157-cinco-paus.json](./83157-cinco-paus.json) |
+| Cinder Vigil | 438455 | [438455-cinder-vigil.json](./438455-cinder-vigil.json) |
 | CinderAi | 223072 | [223072-cinderai.json](./223072-cinderai.json) |
 | Cinderella | 66954 | [66954-cinderella.json](./66954-cinderella.json) |
 | Cinderella (games for girls) | 103978 | [103978-cinderella-games-for-girls.json](./103978-cinderella-games-for-girls.json) |
