@@ -2,15 +2,15 @@
 
 [← Back to OSTDB](../README.md)
 
-4,605 official soundtracks. Pick a letter:
+4,607 official soundtracks. Pick a letter:
 
 | **[A](./A/README.md)** | **[B](./B/README.md)** | **[C](./C/README.md)** | **[D](./D/README.md)** | **[E](./E/README.md)** | **[F](./F/README.md)** | **[G](./G/README.md)** |
 | --- | --- | --- | --- | --- | --- | --- |
-| 273 games | 235 games | 235 games | 256 games | 110 games | 191 games | 154 games |
+| 273 games | 235 games | 236 games | 256 games | 110 games | 191 games | 154 games |
 
 | **[H](./H/README.md)** | **[I](./I/README.md)** | **[J](./J/README.md)** | **[K](./K/README.md)** | **[L](./L/README.md)** | **[M](./M/README.md)** | **[N](./N/README.md)** |
 | --- | --- | --- | --- | --- | --- | --- |
-| 174 games | 88 games | 27 games | 68 games | 138 games | 245 games | 104 games |
+| 174 games | 88 games | 27 games | 68 games | 139 games | 245 games | 104 games |
 
 | **[O](./O/README.md)** | **[P](./P/README.md)** | **[Q](./Q/README.md)** | **[R](./R/README.md)** | **[S](./S/README.md)** | **[T](./T/README.md)** | **[U](./U/README.md)** |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -22,4 +22,4 @@
 
 ---
 
-_Last updated 2026-12-25T04:26:24.002Z_
+_Last updated 2026-12-25T04:35:59.086Z_
