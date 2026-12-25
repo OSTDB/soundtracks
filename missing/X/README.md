@@ -462,7 +462,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X3: Terran War Pack | 155207 | [155207-x3-terran-war-pack.json](./155207-x3-terran-war-pack.json) |
 | X4 2022 Bundle | 199411 | [199411-x4-2022-bundle.json](./199411-x4-2022-bundle.json) |
 | X4: Cradle of Humanity | 155196 | [155196-x4-cradle-of-humanity.json](./155196-x4-cradle-of-humanity.json) |
-| X4: Envoy Pack | 369445 | [369445-x4-envoy-pack.json](./369445-x4-envoy-pack.json) |
 | X4: Foundations - Collector's Edition | 124803 | [124803-x4-foundations-collectors-edition.json](./124803-x4-foundations-collectors-edition.json) |
 | X4: Foundations - Diplomacy Update | 339616 | [339616-x4-foundations-diplomacy-update.json](./339616-x4-foundations-diplomacy-update.json) |
 | X4: Foundations - Tides of Avarice | 186900 | [186900-x4-foundations-tides-of-avarice.json](./186900-x4-foundations-tides-of-avarice.json) |
