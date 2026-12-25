@@ -3701,7 +3701,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scrolls of Gloom | 238976 | [238976-scrolls-of-gloom.json](./238976-scrolls-of-gloom.json) |
 | Scrolls of Sengoku Dynasty | 195606 | [195606-scrolls-of-sengoku-dynasty.json](./195606-scrolls-of-sengoku-dynasty.json) |
 | Scrolls of the Lord | 75947 | [75947-scrolls-of-the-lord.json](./75947-scrolls-of-the-lord.json) |
-| Scrongly | 366389 | [366389-scrongly.json](./366389-scrongly.json) |
 | Scroomage | 253552 | [253552-scroomage.json](./253552-scroomage.json) |
 | Scroter | 243521 | [243521-scroter.json](./243521-scroter.json) |
 | Scrubbed | 437833 | [437833-scrubbed.json](./437833-scrubbed.json) |
