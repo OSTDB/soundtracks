@@ -5797,7 +5797,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hero: Vol. 2 | 314180 | [314180-hero-vol-2.json](./314180-hero-vol-2.json) |
 | Hero.EXE | 133074 | [133074-hero-exe.json](./133074-hero-exe.json) |
 | Hero's 2nd Memory | 201940 | [201940-heros-2nd-memory.json](./201940-heros-2nd-memory.json) |
-| Hero's Advent | 361242 | [361242-heros-advent.json](./361242-heros-advent.json) |
 | Hero's Adventure: Road to Passion | 275459 | [275459-heros-adventure-road-to-passion.json](./275459-heros-adventure-road-to-passion.json) |
 | Hero's Adventure: The Great Conquest | 322620 | [322620-heros-adventure-the-great-conquest.json](./322620-heros-adventure-the-great-conquest.json) |
 | Hero's Arms | 346633 | [346633-heros-arms.json](./346633-heros-arms.json) |
