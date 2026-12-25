@@ -3273,7 +3273,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empty Universe | 129464 | [129464-empty-universe.json](./129464-empty-universe.json) |
 | Empty Void | 183785 | [183785-empty-void.json](./183785-empty-void.json) |
 | Empty War | 197485 | [197485-empty-war.json](./197485-empty-war.json) |
-| Empty World | 365768 | [365768-empty-world.json](./365768-empty-world.json) |
 | Empty. | 134449 | [134449-empty.json](./134449-empty.json) |
 | Empty₁: First-Person Adventure | 286335 | [286335-empty1-first-person-adventure.json](./286335-empty1-first-person-adventure.json) |
 | EmptyEpsilon | 97604 | [97604-emptyepsilon.json](./97604-emptyepsilon.json) |
