@@ -79,7 +79,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Men | 4531 | [4531-x-men.json](./4531-x-men.json) |
 | X-Men | 80408 | [80408-x-men.json](./80408-x-men.json) |
 | X-Men | 81251 | [81251-x-men.json](./81251-x-men.json) |
-| X-Men 2: Battle | 343821 | [343821-x-men-2-battle.json](./343821-x-men-2-battle.json) |
 | X-Men 2: Clone Wars | 9161 | [9161-x-men-2-clone-wars.json](./9161-x-men-2-clone-wars.json) |
 | X-Men Cartoon Maker | 130739 | [130739-x-men-cartoon-maker.json](./130739-x-men-cartoon-maker.json) |
 | X-Men II: The Fall of the Mutants | 50262 | [50262-x-men-ii-the-fall-of-the-mutants.json](./50262-x-men-ii-the-fall-of-the-mutants.json) |
@@ -428,7 +427,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-War | 312515 | [312515-x-war.json](./312515-x-war.json) |
 | X-war: Clash of Zombies | 101218 | [101218-x-war-clash-of-zombies.json](./101218-x-war-clash-of-zombies.json) |
 | X-Wars: Clash of Zombies | 124339 | [124339-x-wars-clash-of-zombies.json](./124339-x-wars-clash-of-zombies.json) |
-| X-Wing Revival | 344281 | [344281-x-wing-revival.json](./344281-x-wing-revival.json) |
 | X-Zero | 181210 | [181210-x-zero.json](./181210-x-zero.json) |
 | X-Zone | 42647 | [42647-x-zone.json](./42647-x-zone.json) |
 | X, y, zed | 179875 | [179875-x-y-zed.json](./179875-x-y-zed.json) |
@@ -522,7 +520,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xavier | 84959 | [84959-xavier.json](./84959-xavier.json) |
 | XaviX Baseball | 131489 | [131489-xavix-baseball.json](./131489-xavix-baseball.json) |
 | Xavix Bowling | 267372 | [267372-xavix-bowling.json](./267372-xavix-bowling.json) |
-| XaviX Tennis | 348923 | [348923-xavix-tennis.json](./348923-xavix-tennis.json) |
 | Xaxa Machine | 270503 | [270503-xaxa-machine.json](./270503-xaxa-machine.json) |
 | XBall | 337927 | [337927-xball.json](./337927-xball.json) |
 | XBall Champion | 86232 | [86232-xball-champion.json](./86232-xball-champion.json) |
@@ -567,7 +564,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XDefiant | 159029 | [159029-xdefiant.json](./159029-xdefiant.json) |
 | XDefiant: Season 1 - GSK | 305237 | [305237-xdefiant-season-1-gsk.json](./305237-xdefiant-season-1-gsk.json) |
 | XDefiant: Season 2 - Highwayman | 317698 | [317698-xdefiant-season-2-highwayman.json](./317698-xdefiant-season-2-highwayman.json) |
-| XDM | 350468 | [350468-xdm.json](./350468-xdm.json) |
 | XDR: X-Dazedly-Ray | 59760 | [59760-xdr-x-dazedly-ray.json](./59760-xdr-x-dazedly-ray.json) |
 | xDx Ball Shooter | 186050 | [186050-xdx-ball-shooter.json](./186050-xdx-ball-shooter.json) |
 | Xearz | 215658 | [215658-xearz.json](./215658-xearz.json) |
@@ -598,7 +594,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenia's Ark | 110535 | [110535-xenias-ark.json](./110535-xenias-ark.json) |
 | Xenic | 74059 | [74059-xenic.json](./74059-xenic.json) |
 | Xenimus | 66968 | [66968-xenimus.json](./66968-xenimus.json) |
-| Xenna: The Invasion | 348182 | [348182-xenna-the-invasion.json](./348182-xenna-the-invasion.json) |
 | Xenno the Rogue | 183075 | [183075-xenno-the-rogue.json](./183075-xenno-the-rogue.json) |
 | Xeno | 295168 | [295168-xeno.json](./295168-xeno.json) |
 | Xeno | 36864 | [36864-xeno.json](./36864-xeno.json) |
@@ -606,12 +601,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xeno Command | 213693 | [213693-xeno-command.json](./213693-xeno-command.json) |
 | Xeno Crisis | 80010 | [80010-xeno-crisis.json](./80010-xeno-crisis.json) |
 | Xeno Crisis & Tanglewood | 133500 | [133500-xeno-crisis-and-tanglewood.json](./133500-xeno-crisis-and-tanglewood.json) |
-| Xeno Escape | 349185 | [349185-xeno-escape.json](./349185-xeno-escape.json) |
 | Xeno Fighters R | 280020 | [280020-xeno-fighters-r.json](./280020-xeno-fighters-r.json) |
 | Xeno Rangers | 360694 | [360694-xeno-rangers.json](./360694-xeno-rangers.json) |
 | Xeno Runners | 278351 | [278351-xeno-runners.json](./278351-xeno-runners.json) |
 | Xeno Shooter | 146884 | [146884-xeno-shooter.json](./146884-xeno-shooter.json) |
-| Xeno Swarm | 350114 | [350114-xeno-swarm.json](./350114-xeno-swarm.json) |
 | Xeno TD | 319292 | [319292-xeno-td.json](./319292-xeno-td.json) |
 | Xeno Time Inception | 104938 | [104938-xeno-time-inception.json](./104938-xeno-time-inception.json) |
 | Xeno Wipeout! | 337926 | [337926-xeno-wipeout.json](./337926-xeno-wipeout.json) |
@@ -687,7 +680,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenophobe | 290276 | [290276-xenophobe.json](./290276-xenophobe.json) |
 | Xenopods | 79492 | [79492-xenopods.json](./79492-xenopods.json) |
 | Xenopunch | 177990 | [177990-xenopunch.json](./177990-xenopunch.json) |
-| Xenopurge | 345292 | [345292-xenopurge.json](./345292-xenopurge.json) |
 | Xenoraid | 24028 | [24028-xenoraid.json](./24028-xenoraid.json) |
 | Xenos Defense | 121480 | [121480-xenos-defense.json](./121480-xenos-defense.json) |
 | Xenos Hunters | 302411 | [302411-xenos-hunters.json](./302411-xenos-hunters.json) |
@@ -781,7 +773,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XF5700 Mantis Experimental Fighter: Speech Pack | 137497 | [137497-xf5700-mantis-experimental-fighter-speech-pack.json](./137497-xf5700-mantis-experimental-fighter-speech-pack.json) |
 | xFart | 79429 | [79429-xfart.json](./79429-xfart.json) |
 | XField Paintball 3 | 35034 | [35034-xfield-paintball-3.json](./35034-xfield-paintball-3.json) |
-| XFlight | 343307 | [343307-xflight.json](./343307-xflight.json) |
 | XGA | 316695 | [316695-xga.json](./316695-xga.json) |
 | XGamer: AI Revolution | 221509 | [221509-xgamer-ai-revolution.json](./221509-xgamer-ai-revolution.json) |
 | XGRA: Extreme G Racing Association | 4581 | [4581-xgra-extreme-g-racing-association.json](./4581-xgra-extreme-g-racing-association.json) |
@@ -924,7 +915,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xol | 155394 | [155394-xol.json](./155394-xol.json) |
 | XOL: Space Mech Wars | 356334 | [356334-xol-space-mech-wars.json](./356334-xol-space-mech-wars.json) |
 | Xoldiers | 199151 | [199151-xoldiers.json](./199151-xoldiers.json) |
-| Xolo & the Forgotten Gods | 350414 | [350414-xolo-and-the-forgotten-gods.json](./350414-xolo-and-the-forgotten-gods.json) |
 | Xolotl | 195762 | [195762-xolotl.json](./195762-xolotl.json) |
 | Xolt | 18085 | [18085-xolt.json](./18085-xolt.json) |
 | Xombee | 150634 | [150634-xombee.json](./150634-xombee.json) |
@@ -1089,7 +1079,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XWarShooterVR | 283856 | [283856-xwarshootervr.json](./283856-xwarshootervr.json) |
 | XWing Fighter | 25158 | [25158-xwing-fighter.json](./25158-xwing-fighter.json) |
 | Xwung | 77017 | [77017-xwung.json](./77017-xwung.json) |
-| XWVM | 346853 | [346853-xwvm.json](./346853-xwvm.json) |
 | XX Delicto | 297336 | [297336-xx-delicto.json](./297336-xx-delicto.json) |
 | XX Mission | 39423 | [39423-xx-mission.json](./39423-xx-mission.json) |
 | XXL Woofia | 354748 | [354748-xxl-woofia.json](./354748-xxl-woofia.json) |
