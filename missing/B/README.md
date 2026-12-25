@@ -12856,7 +12856,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boost Buddies | 277116 | [277116-boost-buddies.json](./277116-boost-buddies.json) |
 | Boost Panic | 315361 | [315361-boost-panic.json](./315361-boost-panic.json) |
 | Boost Race | 105893 | [105893-boost-race.json](./105893-boost-race.json) |
-| Boost Vector EX | 368923 | [368923-boost-vector-ex.json](./368923-boost-vector-ex.json) |
 | Boost Zero | 353572 | [353572-boost-zero.json](./353572-boost-zero.json) |
 | BoostBots VR | 54841 | [54841-boostbots-vr.json](./54841-boostbots-vr.json) |
 | Boosted | 264053 | [264053-boosted.json](./264053-boosted.json) |
@@ -12921,7 +12920,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boozy Dwarf | 30329 | [30329-boozy-dwarf.json](./30329-boozy-dwarf.json) |
 | Bop A Dork | 232587 | [232587-bop-a-dork.json](./232587-bop-a-dork.json) |
 | Bop It! Tetris | 229069 | [229069-bop-it-tetris.json](./229069-bop-it-tetris.json) |
-| Bop It! The Video Game | 368758 | [368758-bop-it-the-video-game.json](./368758-bop-it-the-video-game.json) |
 | Bop the Blox | 102265 | [102265-bop-the-blox.json](./102265-bop-the-blox.json) |
 | Bop'n Rumble | 47219 | [47219-bopn-rumble.json](./47219-bopn-rumble.json) |
 | Bopimo! | 325696 | [325696-bopimo.json](./325696-bopimo.json) |
