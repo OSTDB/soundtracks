@@ -6978,6 +6978,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hidden Office | 152739 | [152739-hidden-office.json](./152739-hidden-office.json) |
 | Hidden Office Top-Down 3D | 220036 | [220036-hidden-office-top-down-3d.json](./220036-hidden-office-top-down-3d.json) |
 | Hidden Old House Top-Down 3D | 302062 | [302062-hidden-old-house-top-down-3d.json](./302062-hidden-old-house-top-down-3d.json) |
+| Hidden Paradise: Kiwi Christmas | 438482 | [438482-hidden-paradise-kiwi-christmas.json](./438482-hidden-paradise-kiwi-christmas.json) |
 | Hidden Pass | 253352 | [253352-hidden-pass.json](./253352-hidden-pass.json) |
 | Hidden Pass Skirmishes | 321878 | [321878-hidden-pass-skirmishes.json](./321878-hidden-pass-skirmishes.json) |
 | Hidden Paws | 91160 | [91160-hidden-paws.json](./91160-hidden-paws.json) |
@@ -7000,6 +7001,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hidden Robo Cats | 287074 | [287074-hidden-robo-cats.json](./287074-hidden-robo-cats.json) |
 | Hidden Robo Cats: Bonus Level | 289453 | [289453-hidden-robo-cats-bonus-level.json](./289453-hidden-robo-cats-bonus-level.json) |
 | Hidden Runaway | 54091 | [54091-hidden-runaway.json](./54091-hidden-runaway.json) |
+| Hidden Scenes: Spring Garden | 438481 | [438481-hidden-scenes-spring-garden.json](./438481-hidden-scenes-spring-garden.json) |
 | Hidden SciFi City Top-Down 3D | 257110 | [257110-hidden-scifi-city-top-down-3d.json](./257110-hidden-scifi-city-top-down-3d.json) |
 | Hidden Secrets 2 | 95756 | [95756-hidden-secrets-2.json](./95756-hidden-secrets-2.json) |
 | Hidden Secrets: The Nightmare | 209901 | [209901-hidden-secrets-the-nightmare.json](./209901-hidden-secrets-the-nightmare.json) |
