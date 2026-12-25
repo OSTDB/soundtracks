@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T02:26:12.580Z",
-  "total_soundtracks": 4568,
+  "generated_at": "2026-12-25T02:36:29.092Z",
+  "total_soundtracks": 4573,
   "games": [
     {
       "igdb_id": 292844,
@@ -2501,6 +2501,20 @@
       ]
     },
     {
+      "igdb_id": 368167,
+      "game_name": "Ankora",
+      "game_url": "https://ostdb.net/games/ankora",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/6b/38/f1/6b38f1a1-f33b-13d4-0bd5-ece379727fb0/5057917989206_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Ankora (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1WaGoEsHWImY6Sg60G4QOM",
+          "apple_music_url": "https://music.apple.com/us/album/ankora-original-game-soundtrack/1441378286",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 305246,
       "game_name": "Anno 117: Pax Romana",
       "game_url": "https://ostdb.net/games/anno-117-pax-romana",
@@ -3030,6 +3044,20 @@
           "album_name": "Arkhangel: The House of the Seven Stars Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/5LXv6lNdL03L5QO1LnFqpQ",
           "apple_music_url": "https://music.apple.com/us/album/arkhangel-the-house-of-the-seven-stars-original-soundtrack/1419718464",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 368311,
+      "game_name": "Arkheron",
+      "game_url": "https://ostdb.net/games/arkheron",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0d/c7/66/0dc766fb-a252-6bc6-cda9-a7d237557cde/401.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Arkheron (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1Axv5qsg53KMdaWu7S4lzl",
+          "apple_music_url": "https://music.apple.com/us/album/arkheron-original-video-game-soundtrack/6838651198",
           "album_link_url": ""
         }
       ]
@@ -8532,6 +8560,20 @@
           "album_name": "Castlevania Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6JAnS1tfK3gHce4eLjnWOC",
           "apple_music_url": "https://music.apple.com/us/album/castlevania-original-soundtrack/1459345984",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 368314,
+      "game_name": "Cat & Capy",
+      "game_url": "https://ostdb.net/games/cat-and-capy",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/87/6d/f7876db2-7d56-6166-e57c-d1bffccfb9c4/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Cat & Capy (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7KWz5p5v2C1RsNrqnbZZSF",
+          "apple_music_url": "https://music.apple.com/us/album/cat-capy-original-soundtrack/1803982643",
           "album_link_url": ""
         }
       ]
@@ -36403,6 +36445,20 @@
       ]
     },
     {
+      "igdb_id": 368542,
+      "game_name": "Pigeon: A Love Story",
+      "game_url": "https://ostdb.net/games/pigeon-a-love-story",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/da/16/1eda1655-aade-c98b-868e-ff730281ef76/885000509414.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Pigeon: A Love Story (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7bNrgyVjtn6opsGZbfAwCe",
+          "apple_music_url": "https://music.apple.com/us/album/pigeon-a-love-story-original-soundtrack/6815195485",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 122766,
       "game_name": "Pilgrims",
       "game_url": "https://ostdb.net/games/pilgrims",
@@ -37084,6 +37140,20 @@
           "album_name": "Poly Bridge 2 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1gxqNWjB5Nz1LvrsS6Qc7U",
           "apple_music_url": "https://music.apple.com/us/album/poly-bridge-2-original-soundtrack/1518435349",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 368216,
+      "game_name": "Poly-Vinyl Pests!",
+      "game_url": "https://ostdb.net/games/poly-vinyl-pests",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/3d/3a/663d3afc-9857-f70a-7af9-3b7bfc2fc57a/199199548452.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Poly-Vinyl Pests! (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6ObiupjI8DKsRTzrrqHFS8",
+          "apple_music_url": "https://music.apple.com/us/album/poly-vinyl-pests-official-soundtrack/1814157170",
           "album_link_url": ""
         }
       ]
