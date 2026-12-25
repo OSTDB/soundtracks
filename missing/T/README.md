@@ -30316,7 +30316,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Transformice Adventures | 117824 | [117824-transformice-adventures.json](./117824-transformice-adventures.json) |
 | Transfusion | 165576 | [165576-transfusion.json](./165576-transfusion.json) |
 | Transfusion | 251862 | [251862-transfusion.json](./251862-transfusion.json) |
-| Transfusion | 356761 | [356761-transfusion.json](./356761-transfusion.json) |
 | TransGenDeer | 327847 | [327847-transgendeer.json](./327847-transgendeer.json) |
 | Transgression | 93511 | [93511-transgression.json](./93511-transgression.json) |
 | Transience | 229004 | [229004-transience.json](./229004-transience.json) |
