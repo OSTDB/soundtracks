@@ -27338,7 +27338,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Strategic Mind: Spectre of Communism | 148300 | [148300-strategic-mind-spectre-of-communism.json](./148300-strategic-mind-spectre-of-communism.json) |
 | Strategic Mind: Spirit of Liberty | 164145 | [164145-strategic-mind-spirit-of-liberty.json](./164145-strategic-mind-spirit-of-liberty.json) |
 | Strategic Simulations: Commander's Collection | 73779 | [73779-strategic-simulations-commanders-collection.json](./73779-strategic-simulations-commanders-collection.json) |
-| Strategic Stalemate | 364969 | [364969-strategic-stalemate.json](./364969-strategic-stalemate.json) |
 | Strategic War | 91167 | [91167-strategic-war.json](./91167-strategic-war.json) |
 | Strategie Spiele | 81396 | [81396-strategie-spiele.json](./81396-strategie-spiele.json) |
 | Strategist | 107808 | [107808-strategist.json](./107808-strategist.json) |
