@@ -31912,7 +31912,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Try. Die. Repeat. | 133875 | [133875-try-die-repeat.json](./133875-try-die-repeat.json) |
 | Try.io | 108100 | [108100-try-io.json](./108100-try-io.json) |
 | TryAndLove | 279555 | [279555-tryandlove.json](./279555-tryandlove.json) |
-| TryAngle: Shapes Warfare | 373322 | [373322-tryangle-shapes-warfare.json](./373322-tryangle-shapes-warfare.json) |
 | Trybit Logic | 114044 | [114044-trybit-logic.json](./114044-trybit-logic.json) |
 | Tryhard | 330935 | [330935-tryhard.json](./330935-tryhard.json) |
 | Trying | 225719 | [225719-trying.json](./225719-trying.json) |
