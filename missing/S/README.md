@@ -4848,7 +4848,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seedling | 62421 | [62421-seedling.json](./62421-seedling.json) |
 | Seedlings | 192625 | [192625-seedlings.json](./192625-seedlings.json) |
 | Seedovia | 347944 | [347944-seedovia.json](./347944-seedovia.json) |
-| Seedrun | 373062 | [373062-seedrun.json](./373062-seedrun.json) |
 | Seeds | 337669 | [337669-seeds.json](./337669-seeds.json) |
 | Seeds Life | 25756 | [25756-seeds-life.json](./25756-seeds-life.json) |
 | Seeds of Calamity | 194561 | [194561-seeds-of-calamity.json](./194561-seeds-of-calamity.json) |
@@ -36087,7 +36086,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Synergy | 18818 | [18818-synergy.json](./18818-synergy.json) |
 | Synergy | 204647 | [204647-synergy.json](./204647-synergy.json) |
 | Synergy of Serra | 255644 | [255644-synergy-of-serra.json](./255644-synergy-of-serra.json) |
-| Synergy Strike | 373204 | [373204-synergy-strike.json](./373204-synergy-strike.json) |
 | Synesthesia | 212938 | [212938-synesthesia.json](./212938-synesthesia.json) |
 | Synesthesia | 337105 | [337105-synesthesia.json](./337105-synesthesia.json) |
 | Synesthesia Amnesia | 65097 | [65097-synesthesia-amnesia.json](./65097-synesthesia-amnesia.json) |
