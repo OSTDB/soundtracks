@@ -9619,7 +9619,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Siam Twinstick | 111714 | [111714-siam-twinstick.json](./111714-siam-twinstick.json) |
 | Siames: Puzzle Heritage Game | 214703 | [214703-siames-puzzle-heritage-game.json](./214703-siames-puzzle-heritage-game.json) |
 | Siana Tales | 219607 | [219607-siana-tales.json](./219607-siana-tales.json) |
-| Siaty's Return | 361883 | [361883-siatys-return.json](./361883-siatys-return.json) |
 | Sibal Wonsung-iui Moheom | 59885 | [59885-sibal-wonsung-iui-moheom.json](./59885-sibal-wonsung-iui-moheom.json) |
 | Sibal Wonsung-iui Moheom 2 | 59884 | [59884-sibal-wonsung-iui-moheom-2.json](./59884-sibal-wonsung-iui-moheom-2.json) |
 | Sibel's Journey | 307420 | [307420-sibels-journey.json](./307420-sibels-journey.json) |
