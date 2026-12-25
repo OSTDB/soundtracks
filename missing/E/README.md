@@ -548,7 +548,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eastward: Octopia! | 266688 | [266688-eastward-octopia.json](./266688-eastward-octopia.json) |
 | Eastwind Adventures: Chapter 1 | 311792 | [311792-eastwind-adventures-chapter-1.json](./311792-eastwind-adventures-chapter-1.json) |
 | EastwoodVR | 28868 | [28868-eastwoodvr.json](./28868-eastwoodvr.json) |
-| Eastwynne | 370219 | [370219-eastwynne.json](./370219-eastwynne.json) |
 | Easy Aces | 84371 | [84371-easy-aces.json](./84371-easy-aces.json) |
 | Easy Adventure | 434843 | [434843-easy-adventure.json](./434843-easy-adventure.json) |
 | Easy Bake Kitchen | 69614 | [69614-easy-bake-kitchen.json](./69614-easy-bake-kitchen.json) |
