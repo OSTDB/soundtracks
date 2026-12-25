@@ -18487,7 +18487,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SoulCalibur | 1564 | [1564-soulcalibur.json](./1564-soulcalibur.json) |
 | SoulCalibur II HD Online | 20970 | [20970-soulcalibur-ii-hd-online.json](./20970-soulcalibur-ii-hd-online.json) |
 | SoulCalibur III | 1566 | [1566-soulcalibur-iii.json](./1566-soulcalibur-iii.json) |
-| SoulCalibur III | 370000 | [370000-soulcalibur-iii.json](./370000-soulcalibur-iii.json) |
 | SoulCalibur III: Arcade Edition | 299306 | [299306-soulcalibur-iii-arcade-edition.json](./299306-soulcalibur-iii-arcade-edition.json) |
 | SoulCalibur IV | 328917 | [328917-soulcalibur-iv.json](./328917-soulcalibur-iv.json) |
 | Soulcalibur Legends | 5170 | [5170-soulcalibur-legends.json](./5170-soulcalibur-legends.json) |
