@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T01:16:20.157Z",
-  "total_soundtracks": 4541,
+  "generated_at": "2026-12-25T01:26:09.266Z",
+  "total_soundtracks": 4545,
   "games": [
     {
       "igdb_id": 292844,
@@ -1408,6 +1408,20 @@
           "album_name": "Age of Wonders 4: The Silver Seas (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/26xk6AQAtE97R2ml3qWgPM",
           "apple_music_url": "https://music.apple.com/us/album/age-of-wonders-4-the-silver-seas-original-game-soundtrack-ep/6827556095",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 371023,
+      "game_name": "Age of Wonders 4: Thrones of Blood",
+      "game_url": "https://ostdb.net/games/age-of-wonders-4-thrones-of-blood",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/a9/da/33a9dae5-4fb0-ff5e-4a18-58296dc25822/8721466171241.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Age of Wonders 4: Thrones of Blood (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1a9QjnORe8eNuZzWiNETHg",
+          "apple_music_url": "https://music.apple.com/us/album/age-of-wonders-4-thrones-of-blood-original/1884933857",
           "album_link_url": ""
         }
       ]
@@ -37751,6 +37765,20 @@
       ]
     },
     {
+      "igdb_id": 370690,
+      "game_name": "Pyrosynchist",
+      "game_url": "https://ostdb.net/games/pyrosynchist",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/7f/3e/7c7f3e9f-c25f-57e4-a224-5df25303e976/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Pyrosynchist (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5hqjKBgksHSfhJtVwTFPcI",
+          "apple_music_url": "https://music.apple.com/us/album/pyrosynchist-original-game-soundtrack/1864550012",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 10746,
       "game_name": "Qbeh-1: The Atlas Cube",
       "game_url": "https://ostdb.net/games/qbeh-1-the-atlas-cube",
@@ -50141,6 +50169,20 @@
       ]
     },
     {
+      "igdb_id": 370732,
+      "game_name": "The Field Between",
+      "game_url": "https://ostdb.net/games/the-field-between",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5c/7b/d2/5c7bd27f-152e-cd04-e6a5-b6afada5f80b/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "The Field Between (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6a07IvowCRDLm0Gkui04Q6",
+          "apple_music_url": "https://music.apple.com/us/album/the-field-between-original-game-soundtrack/1860675892",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 396,
       "game_name": "The Final Fantasy Legend",
       "game_url": "https://ostdb.net/games/the-final-fantasy-legend",
@@ -58612,6 +58654,20 @@
           "album_name": "X Rebirth (Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2cth1fsMgrnZD22ZjZ5A3P",
           "apple_music_url": "https://music.apple.com/us/album/x-rebirth-soundtrack/690895563",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 370672,
+      "game_name": "X-YZE",
+      "game_url": "https://ostdb.net/games/x-yze",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/35/6b/55356b7f-af40-1200-9b6f-0c5d7dc68262/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "X-YZE (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/x-yze-original-game-soundtrack/1841316487",
           "album_link_url": ""
         }
       ]
