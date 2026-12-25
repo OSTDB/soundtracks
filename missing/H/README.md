@@ -1063,6 +1063,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hamster Playground: Spooky Hamster House DLC | 305583 | [305583-hamster-playground-spooky-hamster-house-dlc.json](./305583-hamster-playground-spooky-hamster-house-dlc.json) |
 | Hamster Playground: Vehicle Pull Game Mode | 305584 | [305584-hamster-playground-vehicle-pull-game-mode.json](./305584-hamster-playground-vehicle-pull-game-mode.json) |
 | Hamster Scramble | 125655 | [125655-hamster-scramble.json](./125655-hamster-scramble.json) |
+| Hamster Special Agent | 438270 | [438270-hamster-special-agent.json](./438270-hamster-special-agent.json) |
 | Hamster Squad | 177654 | [177654-hamster-squad.json](./177654-hamster-squad.json) |
 | Hamster Survival | 228898 | [228898-hamster-survival.json](./228898-hamster-survival.json) |
 | Hamster Town | 222833 | [222833-hamster-town.json](./222833-hamster-town.json) |
@@ -1077,6 +1078,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HamsterVeRse | 153887 | [153887-hamsterverse.json](./153887-hamsterverse.json) |
 | Hamsterz Life | 9248 | [9248-hamsterz-life.json](./9248-hamsterz-life.json) |
 | Hamstörm | 303055 | [303055-hamstorm.json](./303055-hamstorm.json) |
+| Hamstrr: Run & Roam | 438249 | [438249-hamstrr-run-and-roam.json](./438249-hamstrr-run-and-roam.json) |
 | HamSumo | 287751 | [287751-hamsumo.json](./287751-hamsumo.json) |
 | Hamtaro: Ham-Ham Games | 6429 | [6429-hamtaro-ham-ham-games.json](./6429-hamtaro-ham-ham-games.json) |
 | Hamtaro: Ham-Ham Heartbreak | 6428 | [6428-hamtaro-ham-ham-heartbreak.json](./6428-hamtaro-ham-ham-heartbreak.json) |
@@ -3509,6 +3511,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heatwave | 169894 | [169894-heatwave.json](./169894-heatwave.json) |
 | HeatWave | 137366 | [137366-heatwave.json](./137366-heatwave.json) |
 | Heatwave Elegy | 433518 | [433518-heatwave-elegy.json](./433518-heatwave-elegy.json) |
+| Heatwave: Sam's Gay Summer | 438243 | [438243-heatwave-sams-gay-summer.json](./438243-heatwave-sams-gay-summer.json) |
 | Heave Ho | 116685 | [116685-heave-ho.json](./116685-heave-ho.json) |
 | Heaven | 181459 | [181459-heaven.json](./181459-heaven.json) |
 | Heaven | 78071 | [78071-heaven.json](./78071-heaven.json) |
@@ -5364,6 +5367,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Herbheim's Mine | 188689 | [188689-herbheims-mine.json](./188689-herbheims-mine.json) |
 | Herbie at The Olympics | 40174 | [40174-herbie-at-the-olympics.json](./40174-herbie-at-the-olympics.json) |
 | Herbis | 158216 | [158216-herbis.json](./158216-herbis.json) |
+| Herblin | 438232 | [438232-herblin.json](./438232-herblin.json) |
 | Herbtales | 207279 | [207279-herbtales.json](./207279-herbtales.json) |
 | Herc's Adventures | 318269 | [318269-hercs-adventures.json](./318269-hercs-adventures.json) |
 | Hercequary | 56922 | [56922-hercequary.json](./56922-hercequary.json) |
@@ -8645,6 +8649,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hollow: Cook Off | 285105 | [285105-hollow-cook-off.json](./285105-hollow-cook-off.json) |
 | Hollowbody | 215682 | [215682-hollowbody.json](./215682-hollowbody.json) |
 | Hollowdeep | 344861 | [344861-hollowdeep.json](./344861-hollowdeep.json) |
+| Hollowed | 438231 | [438231-hollowed.json](./438231-hollowed.json) |
 | Hollowed | 68568 | [68568-hollowed.json](./68568-hollowed.json) |
 | Hollowforge | 333271 | [333271-hollowforge.json](./333271-hollowforge.json) |
 | Hollowglass | 335998 | [335998-hollowglass.json](./335998-hollowglass.json) |
@@ -9609,6 +9614,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hopscotch: Are You Ready for Hardcore? | 112903 | [112903-hopscotch-are-you-ready-for-hardcore.json](./112903-hopscotch-are-you-ready-for-hardcore.json) |
 | Hopshot | 331129 | [331129-hopshot.json](./331129-hopshot.json) |
 | HopSlide | 177469 | [177469-hopslide.json](./177469-hopslide.json) |
+| Hopsnap | 438266 | [438266-hopsnap.json](./438266-hopsnap.json) |
 | HopSquash! | 115806 | [115806-hopsquash.json](./115806-hopsquash.json) |
 | HopStepHotspring | 289834 | [289834-hopstephotspring.json](./289834-hopstephotspring.json) |
 | Hoptix | 261575 | [261575-hoptix.json](./261575-hoptix.json) |
