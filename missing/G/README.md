@@ -6126,6 +6126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Going Into the Unknown | 205577 | [205577-going-into-the-unknown.json](./205577-going-into-the-unknown.json) |
 | Going Live! | 297668 | [297668-going-live.json](./297668-going-live.json) |
 | Going Nuts | 70405 | [70405-going-nuts.json](./70405-going-nuts.json) |
+| Going on a Walk | 438502 | [438502-going-on-a-walk.json](./438502-going-on-a-walk.json) |
 | Going Rogue | 223360 | [223360-going-rogue.json](./223360-going-rogue.json) |
 | Going the Distance | 166943 | [166943-going-the-distance.json](./166943-going-the-distance.json) |
 | Going Under | 122662 | [122662-going-under.json](./122662-going-under.json) |
@@ -6203,6 +6204,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gold Is Mine | 148842 | [148842-gold-is-mine.json](./148842-gold-is-mine.json) |
 | Gold key | 74658 | [74658-gold-key.json](./74658-gold-key.json) |
 | Gold Knight | 277269 | [277269-gold-knight.json](./277269-gold-knight.json) |
+| Gold Laundering | 438512 | [438512-gold-laundering.json](./438512-gold-laundering.json) |
 | Gold Lender Manager | 191375 | [191375-gold-lender-manager.json](./191375-gold-lender-manager.json) |
 | Gold Lining | 320059 | [320059-gold-lining.json](./320059-gold-lining.json) |
 | Gold Magic 800 | 109897 | [109897-gold-magic-800.json](./109897-gold-magic-800.json) |
