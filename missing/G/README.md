@@ -1068,7 +1068,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gallery: Moa's Room | 221614 | [221614-gallery-moas-room.json](./221614-gallery-moas-room.json) |
 | Galletron | 13001 | [13001-galletron.json](./13001-galletron.json) |
 | Gallic Wars: Battle Simulator | 146999 | [146999-gallic-wars-battle-simulator.json](./146999-gallic-wars-battle-simulator.json) |
-| Gallipoli | 361663 | [361663-gallipoli.json](./361663-gallipoli.json) |
 | Gallipoli: Light Horse Pack | 435286 | [435286-gallipoli-light-horse-pack.json](./435286-gallipoli-light-horse-pack.json) |
 | Gallium | 314077 | [314077-gallium.json](./314077-gallium.json) |
 | Gallop | 437494 | [437494-gallop.json](./437494-gallop.json) |
