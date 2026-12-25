@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T05:16:23.430Z",
-  "total_soundtracks": 4619,
+  "generated_at": "2026-12-25T05:25:54.259Z",
+  "total_soundtracks": 4620,
   "games": [
     {
       "igdb_id": 292844,
@@ -34296,6 +34296,20 @@
           "album_name": "nudge (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/00Q6IxA7yAoPen1aC6nFCP",
           "apple_music_url": "https://music.apple.com/us/album/nudge-original-game-soundtrack/6801995201",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 360789,
+      "game_name": "Nullpoint Protocol",
+      "game_url": "https://ostdb.net/games/nullpoint-protocol",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/23/b1/0523b1c4-4882-d4d7-09fd-611cabeef01d/1035109.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Nullpoint Protocol: Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3Uv86k5mb7SpJ0u5HOuhoD",
+          "apple_music_url": "https://music.apple.com/us/album/nullpoint-protocol-original-soundtrack/1890329078",
           "album_link_url": ""
         }
       ]
