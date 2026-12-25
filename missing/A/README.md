@@ -11060,6 +11060,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anvil of Tristheim | 263977 | [263977-anvil-of-tristheim.json](./263977-anvil-of-tristheim.json) |
 | Anvil Saga | 152766 | [152766-anvil-saga.json](./152766-anvil-saga.json) |
 | Anvillage | 207793 | [207793-anvillage.json](./207793-anvillage.json) |
+| Anvilrena | 437687 | [437687-anvilrena.json](./437687-anvilrena.json) |
 | Anx Defense | 264918 | [264918-anx-defense.json](./264918-anx-defense.json) |
 | AnXiens | 174642 | [174642-anxiens.json](./174642-anxiens.json) |
 | Anxieties | 335699 | [335699-anxieties.json](./335699-anxieties.json) |
