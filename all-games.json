@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T00:26:05.003Z",
-  "total_soundtracks": 4521,
+  "generated_at": "2026-12-25T00:36:19.947Z",
+  "total_soundtracks": 4527,
   "games": [
     {
       "igdb_id": 292844,
@@ -1936,6 +1936,20 @@
           "album_name": "AlphaBounce (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1neQxOC2rJqMVtwkO4feIu",
           "apple_music_url": "https://music.apple.com/us/album/alphabounce-original-game-soundtrack-ep/1787036778",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 372352,
+      "game_name": "Alruna: End of History",
+      "game_url": "https://ostdb.net/games/alruna-end-of-history",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/87/74/a5/8774a59b-2a53-fd1c-f07a-ead6f3571ffc/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Alruna-End of History (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6ziPHuVMcclkRUSzjlmS2H",
+          "apple_music_url": "https://music.apple.com/us/album/alruna-end-of-history-original-game-soundtrack/6778629792",
           "album_link_url": ""
         }
       ]
@@ -7260,6 +7274,20 @@
           "album_name": "Broken Age (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3mJ4hyPdq3BDhg6ra4G766",
           "apple_music_url": "https://music.apple.com/us/album/broken-age-original-soundtrack/1441587643",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 372221,
+      "game_name": "Broken Aperture",
+      "game_url": "https://ostdb.net/games/broken-aperture",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/0c/d8/460cd837-afb9-efc9-265e-753517aa44b3/199800610059.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Broken Aperture Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1CKuLw2xFov2JZjY3MzsOs",
+          "apple_music_url": "https://music.apple.com/us/album/broken-aperture-soundtrack/1843187147",
           "album_link_url": ""
         }
       ]
@@ -15551,6 +15579,20 @@
       ]
     },
     {
+      "igdb_id": 372481,
+      "game_name": "Epi-Derick",
+      "game_url": "https://ostdb.net/games/epi-derick",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f5/33/5a/f5335ac6-13d3-9bf3-0e7f-5a56b866a3ce/823000035861.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Epi-Derick (The Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3eKot3UsYufM0qAS9ukTaf",
+          "apple_music_url": "https://music.apple.com/us/album/epi-derick-the-official-soundtrack/1886078924",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1510,
       "game_name": "Epic Mickey 2: The Power of Two",
       "game_url": "https://ostdb.net/games/epic-mickey-2-the-power-of-two",
@@ -15644,6 +15686,20 @@
           "album_name": "Escape from Ever After (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6Hitu7nKJihaALJxXKhR9A",
           "apple_music_url": "https://music.apple.com/us/album/escape-from-ever-after-original-soundtrack/1869323597",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 372603,
+      "game_name": "Escape From Hadrian's Wall",
+      "game_url": "https://ostdb.net/games/escape-from-hadrians-wall",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e6/ef/1d/e6ef1dcc-a2c5-dc95-5774-b867f20262a9/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Escape from Hadrian's Wall (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3hmig49Ln7dSYA7VuJzfos",
+          "apple_music_url": "https://music.apple.com/us/album/escape-from-hadrians-wall-original-game-soundtrack/1851377841",
           "album_link_url": ""
         }
       ]
@@ -23175,6 +23231,20 @@
       ]
     },
     {
+      "igdb_id": 372597,
+      "game_name": "Homeshift",
+      "game_url": "https://ostdb.net/games/homeshift",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/10/14/d8101451-de5b-31a9-a538-f3ff2f613b93/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Homeshift (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/60pts9WzjpIfC5kxtw3iDx",
+          "apple_music_url": "https://music.apple.com/us/album/homeshift-original-soundtrack/1885634913",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 392326,
       "game_name": "Homestuck: Strife Project",
       "game_url": "https://ostdb.net/games/homestuck-strife-project",
@@ -26014,6 +26084,20 @@
           "album_name": "King's Quest: Chapter 1 - A Knight to Remember (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/47km49moQrmKk4O55HbbY6",
           "apple_music_url": "https://music.apple.com/us/album/kings-quest-chapter-1-a-knight-to-remember-original/1542618911",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 372233,
+      "game_name": "Kingdom",
+      "game_url": "https://ostdb.net/games/kingdom",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/d8/b6/aa/d8b6aa16-2174-dd33-01b9-e819c5b7be58/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Kingdom (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6q5G5iWsumpxhAgYr8YwXF",
+          "apple_music_url": "https://music.apple.com/us/album/kingdom-original-soundtrack/1463865872",
           "album_link_url": ""
         }
       ]
