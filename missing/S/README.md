@@ -3261,6 +3261,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scorpion Solitaire | 340655 | [340655-scorpion-solitaire.json](./340655-scorpion-solitaire.json) |
 | Scorpion's Curse | 295376 | [295376-scorpions-curse.json](./295376-scorpions-curse.json) |
 | Scorpius | 267609 | [267609-scorpius.json](./267609-scorpius.json) |
+| Scorvane | 438436 | [438436-scorvane.json](./438436-scorvane.json) |
 | Scotch Broom | 118448 | [118448-scotch-broom.json](./118448-scotch-broom.json) |
 | Scotland Yard | 197725 | [197725-scotland-yard.json](./197725-scotland-yard.json) |
 | Scotland Yard | 209023 | [209023-scotland-yard.json](./209023-scotland-yard.json) |
@@ -16493,6 +16494,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solitude | 287232 | [287232-solitude.json](./287232-solitude.json) |
 | Solitude | 347799 | [347799-solitude.json](./347799-solitude.json) |
 | Solitude Underwater | 213319 | [213319-solitude-underwater.json](./213319-solitude-underwater.json) |
+| Solitude: Echoes from the Bloodline | 438453 | [438453-solitude-echoes-from-the-bloodline.json](./438453-solitude-echoes-from-the-bloodline.json) |
 | Solitude: Escape of Head | 102939 | [102939-solitude-escape-of-head.json](./102939-solitude-escape-of-head.json) |
 | Solitudo | 223651 | [223651-solitudo.json](./223651-solitudo.json) |
 | Solium Infernum | 220883 | [220883-solium-infernum.json](./220883-solium-infernum.json) |
@@ -20351,6 +20353,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spare Parts | 22967 | [22967-spare-parts.json](./22967-spare-parts.json) |
 | Spare Parts: Episode 1 | 162854 | [162854-spare-parts-episode-1.json](./162854-spare-parts-episode-1.json) |
 | Spare Parts: Episode 2 | 162855 | [162855-spare-parts-episode-2.json](./162855-spare-parts-episode-2.json) |
+| Spare Parts: Episode 3 | 438462 | [438462-spare-parts-episode-3.json](./438462-spare-parts-episode-3.json) |
 | Spare Teeth VR | 116203 | [116203-spare-teeth-vr.json](./116203-spare-teeth-vr.json) |
 | Spared! | 330112 | [330112-spared.json](./330112-spared.json) |
 | Sparedevil | 303840 | [303840-sparedevil.json](./303840-sparedevil.json) |
@@ -24167,6 +24170,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Wars Battlefront: Hoth Bundle | 115714 | [115714-star-wars-battlefront-hoth-bundle.json](./115714-star-wars-battlefront-hoth-bundle.json) |
 | Star Wars Battlefront: Mobile Squadrons | 76721 | [76721-star-wars-battlefront-mobile-squadrons.json](./76721-star-wars-battlefront-mobile-squadrons.json) |
 | Star Wars Battlefront: Outer Rim | 18161 | [18161-star-wars-battlefront-outer-rim.json](./18161-star-wars-battlefront-outer-rim.json) |
+| Star Wars Battlefront: Renegade Squadron PC | 438431 | [438431-star-wars-battlefront-renegade-squadron-pc.json](./438431-star-wars-battlefront-renegade-squadron-pc.json) |
 | Star Wars Battlefront: Rogue One - Scarif | 26201 | [26201-star-wars-battlefront-rogue-one-scarif.json](./26201-star-wars-battlefront-rogue-one-scarif.json) |
 | Star Wars Battlefront: Rogue One - X-Wing VR Mission | 52879 | [52879-star-wars-battlefront-rogue-one-x-wing-vr-mission.json](./52879-star-wars-battlefront-rogue-one-x-wing-vr-mission.json) |
 | Star Wars Battlefront: Ultimate Edition | 53663 | [53663-star-wars-battlefront-ultimate-edition.json](./53663-star-wars-battlefront-ultimate-edition.json) |
@@ -26970,6 +26974,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stormbinders | 336520 | [336520-stormbinders.json](./336520-stormbinders.json) |
 | Stormbirds | 76134 | [76134-stormbirds.json](./76134-stormbirds.json) |
 | Stormblades | 158028 | [158028-stormblades.json](./158028-stormblades.json) |
+| Stormbloom | 438471 | [438471-stormbloom.json](./438471-stormbloom.json) |
 | StormBorn: War of Legends | 83917 | [83917-stormborn-war-of-legends.json](./83917-stormborn-war-of-legends.json) |
 | Stormbound: Kingdom Wars | 70909 | [70909-stormbound-kingdom-wars.json](./70909-stormbound-kingdom-wars.json) |
 | Stormbridge | 327329 | [327329-stormbridge.json](./327329-stormbridge.json) |
@@ -29456,6 +29461,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Summer of '58 | 159221 | [159221-summer-of-58.json](./159221-summer-of-58.json) |
 | Summer of '69 | 224578 | [224578-summer-of-69.json](./224578-summer-of-69.json) |
 | Summer of Adventure Bundle | 196513 | [196513-summer-of-adventure-bundle.json](./196513-summer-of-adventure-bundle.json) |
+| Summer of Insects | 438504 | [438504-summer-of-insects.json](./438504-summer-of-insects.json) |
 | Summer of Love | 274810 | [274810-summer-of-love.json](./274810-summer-of-love.json) |
 | Summer of Memories | 299498 | [299498-summer-of-memories.json](./299498-summer-of-memories.json) |
 | Summer Olympix | 71079 | [71079-summer-olympix.json](./71079-summer-olympix.json) |
@@ -33507,6 +33513,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SuperTaxCity | 292328 | [292328-supertaxcity.json](./292328-supertaxcity.json) |
 | SuperTed | 73643 | [73643-superted.json](./73643-superted.json) |
 | SuperTotalCarnage! | 230356 | [230356-supertotalcarnage.json](./230356-supertotalcarnage.json) |
+| SuperTreasure | 438433 | [438433-supertreasure.json](./438433-supertreasure.json) |
 | SuperTripLand | 239504 | [239504-supertripland.json](./239504-supertripland.json) |
 | SuperTrucks Offroad Racing | 237384 | [237384-supertrucks-offroad-racing.json](./237384-supertrucks-offroad-racing.json) |
 | Supertrumpman: Patriot Fists of Truth | 114744 | [114744-supertrumpman-patriot-fists-of-truth.json](./114744-supertrumpman-patriot-fists-of-truth.json) |
