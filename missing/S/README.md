@@ -6559,6 +6559,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shadow Force | 213106 | [213106-shadow-force.json](./213106-shadow-force.json) |
 | Shadow Force | 77660 | [77660-shadow-force.json](./77660-shadow-force.json) |
 | Shadow Force: Razor Unit | 23461 | [23461-shadow-force-razor-unit.json](./23461-shadow-force-razor-unit.json) |
+| Shadow Fruit Duel | 438263 | [438263-shadow-fruit-duel.json](./438263-shadow-fruit-duel.json) |
 | Shadow Gadget | 263833 | [263833-shadow-gadget.json](./263833-shadow-gadget.json) |
 | Shadow Gambit: The Cursed Crew – Complete Edition | 279876 | [279876-shadow-gambit-the-cursed-crew-complete-edition.json](./279876-shadow-gambit-the-cursed-crew-complete-edition.json) |
 | Shadow Gambit: Yuki's Wish | 279538 | [279538-shadow-gambit-yukis-wish.json](./279538-shadow-gambit-yukis-wish.json) |
@@ -22151,6 +22152,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SpongeBob SquarePants: Reef Rumble | 230891 | [230891-spongebob-squarepants-reef-rumble.json](./230891-spongebob-squarepants-reef-rumble.json) |
 | SpongeBob SquarePants: Revenge of the Flying Dutchman | 198665 | [198665-spongebob-squarepants-revenge-of-the-flying-dutchman.json](./198665-spongebob-squarepants-revenge-of-the-flying-dutchman.json) |
 | SpongeBob SquarePants: Revenge of the Flying Dutchman | 2762 | [2762-spongebob-squarepants-revenge-of-the-flying-dutchman.json](./2762-spongebob-squarepants-revenge-of-the-flying-dutchman.json) |
+| SpongeBob SquarePants: Sea Monster Smoosh | 438250 | [438250-spongebob-squarepants-sea-monster-smoosh.json](./438250-spongebob-squarepants-sea-monster-smoosh.json) |
 | SpongeBob SquarePants: Spatula Collector | 350775 | [350775-spongebob-squarepants-spatula-collector.json](./350775-spongebob-squarepants-spatula-collector.json) |
 | SpongeBob SquarePants: SpongeBob Saves the Day! | 134309 | [134309-spongebob-squarepants-spongebob-saves-the-day.json](./134309-spongebob-squarepants-spongebob-saves-the-day.json) |
 | SpongeBob SquarePants: SuperSponge | 248626 | [248626-spongebob-squarepants-supersponge.json](./248626-spongebob-squarepants-supersponge.json) |
