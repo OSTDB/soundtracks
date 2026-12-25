@@ -8076,6 +8076,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Devoul: Curse of the Soulless | 157273 | [157273-devoul-curse-of-the-soulless.json](./157273-devoul-curse-of-the-soulless.json) |
 | Devour | 139708 | [139708-devour.json](./139708-devour.json) |
 | Devour | 181916 | [181916-devour.json](./181916-devour.json) |
+| Devour the Heavens | 438252 | [438252-devour-the-heavens.json](./438252-devour-the-heavens.json) |
 | Devour Them All | 72510 | [72510-devour-them-all.json](./72510-devour-them-all.json) |
 | Devoured by Darkness | 216015 | [216015-devoured-by-darkness.json](./216015-devoured-by-darkness.json) |
 | Devoured Time | 35583 | [35583-devoured-time.json](./35583-devoured-time.json) |
@@ -9189,6 +9190,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dimensions Puzzle | 163547 | [163547-dimensions-puzzle.json](./163547-dimensions-puzzle.json) |
 | DimensionsVS | 24442 | [24442-dimensionsvs.json](./24442-dimensionsvs.json) |
 | Dimeo's Jukebox | 143033 | [143033-dimeos-jukebox.json](./143033-dimeos-jukebox.json) |
+| Dimes Game | 438257 | [438257-dimes-game.json](./438257-dimes-game.json) |
 | Dimetrosaur 2 | 157320 | [157320-dimetrosaur-2.json](./157320-dimetrosaur-2.json) |
 | Dimhaven: The Lost Source | 253578 | [253578-dimhaven-the-lost-source.json](./253578-dimhaven-the-lost-source.json) |
 | Diminishing Light: Wheeled Carnage | 294029 | [294029-diminishing-light-wheeled-carnage.json](./294029-diminishing-light-wheeled-carnage.json) |
@@ -9743,6 +9745,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dirtbag Mahjong | 324907 | [324907-dirtbag-mahjong.json](./324907-dirtbag-mahjong.json) |
 | Dirtillion | 437488 | [437488-dirtillion.json](./437488-dirtillion.json) |
 | DirtRace | 104761 | [104761-dirtrace.json](./104761-dirtrace.json) |
+| DirtSim | 438253 | [438253-dirtsim.json](./438253-dirtsim.json) |
 | Dirty Aim Trainer VR | 266752 | [266752-dirty-aim-trainer-vr.json](./266752-dirty-aim-trainer-vr.json) |
 | Dirty and Lascivious Awakening RPG by Lecher Knight Reika | 173863 | [173863-dirty-and-lascivious-awakening-rpg-by-lecher-knight-reika.json](./173863-dirty-and-lascivious-awakening-rpg-by-lecher-knight-reika.json) |
 | Dirty Birdy: An Evil Minded Rhyme Game | 101429 | [101429-dirty-birdy-an-evil-minded-rhyme-game.json](./101429-dirty-birdy-an-evil-minded-rhyme-game.json) |
@@ -12706,6 +12709,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Donuts Runner | 251839 | [251839-donuts-runner.json](./251839-donuts-runner.json) |
 | Donuts! | 344801 | [344801-donuts.json](./344801-donuts.json) |
 | Doo's Incident | 433447 | [433447-doos-incident.json](./433447-doos-incident.json) |
+| DOOBAK | 438268 | [438268-doobak.json](./438268-doobak.json) |
 | Doobi's Adventure | 227694 | [227694-doobis-adventure.json](./227694-doobis-adventure.json) |
 | Doobie | 341112 | [341112-doobie.json](./341112-doobie.json) |
 | Dooblets | 302657 | [302657-dooblets.json](./302657-dooblets.json) |
