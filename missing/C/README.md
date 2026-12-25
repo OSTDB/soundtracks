@@ -9213,7 +9213,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | City Life DS | 262128 | [262128-city-life-ds.json](./262128-city-life-ds.json) |
 | City Life: World Edition | 206347 | [206347-city-life-world-edition.json](./206347-city-life-world-edition.json) |
 | City Lights Love Bites Season 0 | 305676 | [305676-city-lights-love-bites-season-0.json](./305676-city-lights-love-bites-season-0.json) |
-| City Lights, Old Flames | 359150 | [359150-city-lights-old-flames.json](./359150-city-lights-old-flames.json) |
 | City Limits | 208438 | [208438-city-limits.json](./208438-city-limits.json) |
 | City Living: Urban Stories | 106746 | [106746-city-living-urban-stories.json](./106746-city-living-urban-stories.json) |
 | City Loop | 179446 | [179446-city-loop.json](./179446-city-loop.json) |
