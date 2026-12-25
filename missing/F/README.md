@@ -10313,6 +10313,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Foster's Home for Imaginary Friends | 6410 | [6410-fosters-home-for-imaginary-friends.json](./6410-fosters-home-for-imaginary-friends.json) |
 | Foster's Home For Imaginary Friends: A Friend In Need | 277157 | [277157-fosters-home-for-imaginary-friends-a-friend-in-need.json](./277157-fosters-home-for-imaginary-friends-a-friend-in-need.json) |
 | Foster's Home for Imaginary Friends: Big Shot Checkers | 435890 | [435890-fosters-home-for-imaginary-friends-big-shot-checkers.json](./435890-fosters-home-for-imaginary-friends-big-shot-checkers.json) |
+| Foster's Home for Imaginary Friends: Coco's Egg Scramble | 438505 | [438505-fosters-home-for-imaginary-friends-cocos-egg-scramble.json](./438505-fosters-home-for-imaginary-friends-cocos-egg-scramble.json) |
 | Foster's Home for Imaginary Friends: Door to Door | 435871 | [435871-fosters-home-for-imaginary-friends-door-to-door.json](./435871-fosters-home-for-imaginary-friends-door-to-door.json) |
 | Foster's Home for Imaginary Friends: Imagination Invaders | 8004 | [8004-fosters-home-for-imaginary-friends-imagination-invaders.json](./8004-fosters-home-for-imaginary-friends-imagination-invaders.json) |
 | Foster's Home for Imaginary Friends: Simply Smashing | 194807 | [194807-fosters-home-for-imaginary-friends-simply-smashing.json](./194807-fosters-home-for-imaginary-friends-simply-smashing.json) |
@@ -10686,6 +10687,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frag: Pro Shooter - The Fantasy Heroes Pack | 324387 | [324387-frag-pro-shooter-the-fantasy-heroes-pack.json](./324387-frag-pro-shooter-the-fantasy-heroes-pack.json) |
 | Frag: Pro Shooter - The Free Friendly Frag Heroes Pack | 324386 | [324386-frag-pro-shooter-the-free-friendly-frag-heroes-pack.json](./324386-frag-pro-shooter-the-free-friendly-frag-heroes-pack.json) |
 | Frag: Pro Shooter - The Sniper & Specialist Heroes Pack | 324385 | [324385-frag-pro-shooter-the-sniper-and-specialist-heroes-pack.json](./324385-frag-pro-shooter-the-sniper-and-specialist-heroes-pack.json) |
+| FragCube | 438432 | [438432-fragcube.json](./438432-fragcube.json) |
 | Fragger | 94183 | [94183-fragger.json](./94183-fragger.json) |
 | Fragger 2 | 91179 | [91179-fragger-2.json](./91179-fragger-2.json) |
 | Fragging Free | 327339 | [327339-fragging-free.json](./327339-fragging-free.json) |
@@ -11350,6 +11352,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Freya's Potion Shop | 157702 | [157702-freyas-potion-shop.json](./157702-freyas-potion-shop.json) |
 | Freyja's Demise | 299844 | [299844-freyjas-demise.json](./299844-freyjas-demise.json) |
 | Freyr's Love | 165024 | [165024-freyrs-love.json](./165024-freyrs-love.json) |
+| Frfshha | 438464 | [438464-frfshha.json](./438464-frfshha.json) |
 | Friagem | 177379 | [177379-friagem.json](./177379-friagem.json) |
 | Fricassee | 267995 | [267995-fricassee.json](./267995-fricassee.json) |
 | Frick Frack | 144625 | [144625-frick-frack.json](./144625-frick-frack.json) |
@@ -11541,6 +11544,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Friendsheep | 114646 | [114646-friendsheep.json](./114646-friendsheep.json) |
 | FriendShip | 30936 | [30936-friendship.json](./30936-friendship.json) |
 | Friendship Bracelets Simulator | 303229 | [303229-friendship-bracelets-simulator.json](./303229-friendship-bracelets-simulator.json) |
+| Friendship Breakers | 438513 | [438513-friendship-breakers.json](./438513-friendship-breakers.json) |
 | Friendship Club | 36147 | [36147-friendship-club.json](./36147-friendship-club.json) |
 | Friendship Island | 301878 | [301878-friendship-island.json](./301878-friendship-island.json) |
 | Friendship Test | 341800 | [341800-friendship-test.json](./341800-friendship-test.json) |
