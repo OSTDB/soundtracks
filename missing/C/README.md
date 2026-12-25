@@ -6049,7 +6049,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ChaosTower | 120326 | [120326-chaostower.json](./120326-chaostower.json) |
 | ChaosWorld | 221183 | [221183-chaosworld.json](./221183-chaosworld.json) |
 | Chaotic Airport Construction Manager | 149608 | [149608-chaotic-airport-construction-manager.json](./149608-chaotic-airport-construction-manager.json) |
-| Chaotic Cats | 362988 | [362988-chaotic-cats.json](./362988-chaotic-cats.json) |
 | Chaotic Conflicts | 292937 | [292937-chaotic-conflicts.json](./292937-chaotic-conflicts.json) |
 | Chaotic Customer | 301120 | [301120-chaotic-customer.json](./301120-chaotic-customer.json) |
 | Chaotic Era | 233844 | [233844-chaotic-era.json](./233844-chaotic-era.json) |
