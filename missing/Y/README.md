@@ -487,7 +487,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yes, My Demon Queen! | 227982 | [227982-yes-my-demon-queen.json](./227982-yes-my-demon-queen.json) |
 | Yes, my mother is... | 57473 | [57473-yes-my-mother-is.json](./57473-yes-my-mother-is.json) |
 | Yes, My Queen | 356604 | [356604-yes-my-queen.json](./356604-yes-my-queen.json) |
-| Yes, My Warlord | 368394 | [368394-yes-my-warlord.json](./368394-yes-my-warlord.json) |
 | Yes, Sir | 284252 | [284252-yes-sir.json](./284252-yes-sir.json) |
 | Yes, the Queen is the Best! | 125522 | [125522-yes-the-queen-is-the-best.json](./125522-yes-the-queen-is-the-best.json) |
 | Yes, Yes! | 436200 | [436200-yes-yes.json](./436200-yes-yes.json) |
