@@ -5612,7 +5612,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Windward | 17902 | [17902-windward.json](./17902-windward.json) |
 | Windward Horizon | 298621 | [298621-windward-horizon.json](./298621-windward-horizon.json) |
 | Windward Rush | 176560 | [176560-windward-rush.json](./176560-windward-rush.json) |
-| Windweaver | 368724 | [368724-windweaver.json](./368724-windweaver.json) |
 | WindWind | 187665 | [187665-windwind.json](./187665-windwind.json) |
 | WindWings: Space Shooter | 256512 | [256512-windwings-space-shooter.json](./256512-windwings-space-shooter.json) |
 | WindWord | 104641 | [104641-windword.json](./104641-windword.json) |
