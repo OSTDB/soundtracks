@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T07:06:04.727Z",
-  "total_soundtracks": 4650,
+  "generated_at": "2026-12-25T07:16:24.273Z",
+  "total_soundtracks": 4657,
   "games": [
     {
       "igdb_id": 292844,
@@ -2656,6 +2656,20 @@
           "album_name": "Another Nightmare (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4h0WfwFgpxzOjJgYw6rbZV",
           "apple_music_url": "https://music.apple.com/us/album/another-nightmare-original-game-soundtrack-ep/1777293734",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 355999,
+      "game_name": "Ante Bellum",
+      "game_url": "https://ostdb.net/games/ante-bellum",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fe/11/35/fe11350e-7daa-47ca-8713-be77ffae8412/198002696366.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Ante Bellum (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1dC9Y3AHjcNVbPj9QqvzYj",
+          "apple_music_url": "https://music.apple.com/us/album/ante-bellum-original-soundtrack/1600624749",
           "album_link_url": ""
         }
       ]
@@ -15909,6 +15923,34 @@
       ]
     },
     {
+      "igdb_id": 355694,
+      "game_name": "Endless Space 2: Harmonic Memories",
+      "game_url": "https://ostdb.net/games/endless-space-2-harmonic-memories",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/1b/a5/f0/1ba5f038-933f-c25b-70c5-87bbb8684f19/193428218840_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Endless Space 2: Harmonic Memories (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/68NGjz4HyBLHq8k4KuzvsY",
+          "apple_music_url": "https://music.apple.com/us/album/endless-space-2-harmonic-memories-original-game-soundtrack/1551614208",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 355686,
+      "game_name": "Endless Space 2: Lost Symphony",
+      "game_url": "https://ostdb.net/games/endless-space-2-lost-symphony",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/71/8e/59/718e5993-11f6-81fb-f865-95ffc4357568/888295748575_cover.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Endless Space 2: Lost Symphony (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5SmaiJglBkzA6KMTVpTF2O",
+          "apple_music_url": "https://music.apple.com/us/album/endless-space-2-lost-symphony-original-game-soundtrack/1551613533",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 262528,
       "game_name": "Endzone 2",
       "game_url": "https://ostdb.net/games/endzone-2",
@@ -21782,6 +21824,20 @@
           "album_name": "Guild Wars 2: Secrets of the Obscure (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2VwkMkRHsIbxBZhV9Of0cx",
           "apple_music_url": "https://music.apple.com/us/album/guild-wars-2-secrets-of-the-obscure-original/6813370937",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 355793,
+      "game_name": "Guild Wars 2: Visions of Eternity",
+      "game_url": "https://ostdb.net/games/guild-wars-2-visions-of-eternity",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/aa/d4/38/aad43874-b106-7bc5-ab9a-afb2502c5b99/0810179612108.png/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Guild Wars 2: Visions of Eternity (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6J9J0HQzpWKiLSdF6i8ygN",
+          "apple_music_url": "https://music.apple.com/us/album/guild-wars-2-visions-of-eternity-original-game-soundtrack/6813165204",
           "album_link_url": ""
         }
       ]
@@ -27844,6 +27900,20 @@
           "album_name": "Legendary Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4nRiGFz0rzkP6G7wVHbVC5",
           "apple_music_url": "https://music.apple.com/us/album/legendary-original-soundtrack/292288154",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 355038,
+      "game_name": "Legends of Amberland III: The Crimson Tower",
+      "game_url": "https://ostdb.net/games/legends-of-amberland-iii-the-crimson-tower",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3f/99/a9/3f99a9a5-7b0f-026a-eaf9-1fc95a74d388/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Legends of Amberland III: The Crimson Tower (Soundtrack by Winnie Gotmilk)",
+          "spotify_url": "https://open.spotify.com/album/501NhhrTsugePfeMR0ghmY",
+          "apple_music_url": "https://music.apple.com/us/album/legends-of-amberland-iii-the-crimson-tower-soundtrack/6781735043",
           "album_link_url": ""
         }
       ]
@@ -44671,6 +44741,20 @@
       ]
     },
     {
+      "igdb_id": 355520,
+      "game_name": "Slackjaw",
+      "game_url": "https://ostdb.net/games/slackjaw",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/b3/51/75b351a3-6d6d-2ef3-178f-1da9dbc2b87d/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "SLACKJAW (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3x7QdTw6E5mdRXF7XgbKcU",
+          "apple_music_url": "https://music.apple.com/us/album/slackjaw-original-game-soundtrack/1826227020",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 87935,
       "game_name": "Slap City",
       "game_url": "https://ostdb.net/games/slap-city",
@@ -44694,6 +44778,20 @@
           "album_name": "Slapshot: Rebound (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3MnRK2LHAOBZr3lGFypULe",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 355993,
+      "game_name": "Slash Quest",
+      "game_url": "https://ostdb.net/games/slash-quest",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/78/53/31/7853317a-1ac0-1fa5-774e-a57486b4d45e/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Slash Quest (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/58FUrhkpUnMkUZIIdsvMN1",
+          "apple_music_url": "https://music.apple.com/us/album/slash-quest-original-video-game-soundtrack-ep/1835212875",
           "album_link_url": ""
         }
       ]
