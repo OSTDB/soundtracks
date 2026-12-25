@@ -13966,7 +13966,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pro Pinball: Fantastic Journey | 43877 | [43877-pro-pinball-fantastic-journey.json](./43877-pro-pinball-fantastic-journey.json) |
 | Pro Pinball: Timeshock! | 12905 | [12905-pro-pinball-timeshock.json](./12905-pro-pinball-timeshock.json) |
 | Pro Pinball: Trilogy | 46372 | [46372-pro-pinball-trilogy.json](./46372-pro-pinball-trilogy.json) |
-| Pro Player Life | 367315 | [367315-pro-player-life.json](./367315-pro-player-life.json) |
 | Pro Pool | 49952 | [49952-pro-pool.json](./49952-pro-pool.json) |
 | Pro Power Boat | 279693 | [279693-pro-power-boat.json](./279693-pro-power-boat.json) |
 | Pro Powerboat Simulator | 79097 | [79097-pro-powerboat-simulator.json](./79097-pro-powerboat-simulator.json) |
