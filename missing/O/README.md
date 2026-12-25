@@ -564,6 +564,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Odd Color Out | 315937 | [315937-odd-color-out.json](./315937-odd-color-out.json) |
 | Odd Dog and Even Cat | 222057 | [222057-odd-dog-and-even-cat.json](./222057-odd-dog-and-even-cat.json) |
 | Odd Dorable | 341674 | [341674-odd-dorable.json](./341674-odd-dorable.json) |
+| Odd Exit | 437699 | [437699-odd-exit.json](./437699-odd-exit.json) |
 | Odd Eye | 297864 | [297864-odd-eye.json](./297864-odd-eye.json) |
 | Odd Gods | 97569 | [97569-odd-gods.json](./97569-odd-gods.json) |
 | Odd Guy Meets Odd Farmers | 211933 | [211933-odd-guy-meets-odd-farmers.json](./211933-odd-guy-meets-odd-farmers.json) |
@@ -1904,6 +1905,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | On the Fly | 100560 | [100560-on-the-fly.json](./100560-on-the-fly.json) |
 | On the Fly! | 249435 | [249435-on-the-fly.json](./249435-on-the-fly.json) |
 | On the Go | 165251 | [165251-on-the-go.json](./165251-on-the-go.json) |
+| On the Green: Endless Golf | 437673 | [437673-on-the-green-endless-golf.json](./437673-on-the-green-endless-golf.json) |
 | On the Grid | 435099 | [435099-on-the-grid.json](./435099-on-the-grid.json) |
 | On the Hunt | 160065 | [160065-on-the-hunt.json](./160065-on-the-hunt.json) |
 | On the Island of Falling Stars: Chapter 1 | 261074 | [261074-on-the-island-of-falling-stars-chapter-1.json](./261074-on-the-island-of-falling-stars-chapter-1.json) |
@@ -1999,6 +2001,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Once Upon a Rogue's Tale | 273787 | [273787-once-upon-a-rogues-tale.json](./273787-once-upon-a-rogues-tale.json) |
 | Once Upon a Runner | 41484 | [41484-once-upon-a-runner.json](./41484-once-upon-a-runner.json) |
 | Once Upon a Sea | 147063 | [147063-once-upon-a-sea.json](./147063-once-upon-a-sea.json) |
+| Once Upon a Shelf | 437708 | [437708-once-upon-a-shelf.json](./437708-once-upon-a-shelf.json) |
 | Once Upon A Siege | 224765 | [224765-once-upon-a-siege.json](./224765-once-upon-a-siege.json) |
 | Once Upon a Slime | 251873 | [251873-once-upon-a-slime.json](./251873-once-upon-a-slime.json) |
 | Once upon a Thai: Learn Thai | 214755 | [214755-once-upon-a-thai-learn-thai.json](./214755-once-upon-a-thai-learn-thai.json) |
@@ -2245,6 +2248,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One More Bounce | 260107 | [260107-one-more-bounce.json](./260107-one-more-bounce.json) |
 | One More Brick | 87170 | [87170-one-more-brick.json](./87170-one-more-brick.json) |
 | One More Button | 106299 | [106299-one-more-button.json](./106299-one-more-button.json) |
+| One More Card | 437706 | [437706-one-more-card.json](./437706-one-more-card.json) |
 | One More Chest! | 436219 | [436219-one-more-chest.json](./436219-one-more-chest.json) |
 | One More Dash | 260105 | [260105-one-more-dash.json](./260105-one-more-dash.json) |
 | One More Day | 291885 | [291885-one-more-day.json](./291885-one-more-day.json) |
