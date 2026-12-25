@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T00:16:13.180Z",
-  "total_soundtracks": 4518,
+  "generated_at": "2026-12-25T00:26:05.003Z",
+  "total_soundtracks": 4521,
   "games": [
     {
       "igdb_id": 292844,
@@ -1698,6 +1698,20 @@
           "album_name": "Albion Online: Rise of Avalon (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7JuFj5Z22JpGdLVUm3aXHy",
           "apple_music_url": "https://music.apple.com/us/album/albion-online-rise-of-avalon-original-game-soundtrack-ep/1530497127",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 372798,
+      "game_name": "Alchemist's Alcove",
+      "game_url": "https://ostdb.net/games/alchemists-alcove",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/bc/56/bfbc56b4-c03b-333b-952f-36cac503ca43/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Alchemist's Alcove (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/26qQ9fBngtQF2fVvkdhPSF",
+          "apple_music_url": "https://music.apple.com/us/album/alchemists-alcove-original-soundtrack/1888565869",
           "album_link_url": ""
         }
       ]
@@ -7540,6 +7554,20 @@
           "album_name": "Cabernet (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3k1mLR7o6cKhVO6gSK6L0r",
           "apple_music_url": "https://music.apple.com/us/album/cabernet-original-game-soundtrack/1796419643",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 372935,
+      "game_name": "Cadash",
+      "game_url": "https://ostdb.net/games/cadash",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music117/v4/91/8e/16/918e16b1-9e7f-06cc-ff87-5ad7c0bcf338/zttl9082.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Cadash (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/cadash-original-soundtrack/1235524102",
           "album_link_url": ""
         }
       ]
@@ -55336,6 +55364,20 @@
           "album_name": "Vanguard: Normandy 1944 - (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5apgZmLI3uzTxDyGloOVcZ",
           "apple_music_url": "https://music.apple.com/us/album/vanguard-normandy-1944-original-soundtrack/1482060995",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 372776,
+      "game_name": "Vanquish The Eternal",
+      "game_url": "https://ostdb.net/games/vanquish-the-eternal",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/ba/2a/42ba2a14-6430-3943-b561-59347a32874f/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Vanquish The Eternal (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2q45EMJpEcqW5taBDIdX5W",
+          "apple_music_url": "https://music.apple.com/us/album/vanquish-the-eternal-original-video-game-soundtrack/1837175013",
           "album_link_url": ""
         }
       ]
