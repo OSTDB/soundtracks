@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T05:36:09.922Z",
-  "total_soundtracks": 4624,
+  "generated_at": "2026-12-25T05:46:09.009Z",
+  "total_soundtracks": 4628,
   "games": [
     {
       "igdb_id": 292844,
@@ -25547,6 +25547,20 @@
       ]
     },
     {
+      "igdb_id": 359784,
+      "game_name": "Ire: A Prologue",
+      "game_url": "https://ostdb.net/games/ire-a-prologue",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/fb/48/71fb48e2-d3dd-5b29-81e8-df2f6bc06e19/S_A8721162287727.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Ire: A Prologue (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/61a5dBQNlkUKLpQz9dt9EU",
+          "apple_music_url": "https://music.apple.com/us/album/ire-a-prologue-original-video-game-soundtrack/1849391045",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 64288,
       "game_name": "Irisu Syndrome",
       "game_url": "https://ostdb.net/games/irisu-syndrome",
@@ -33394,6 +33408,20 @@
           "album_name": "Neon Inferno Official Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4P5StA3aZh9DlOjNp3WNFi",
           "apple_music_url": "https://music.apple.com/us/album/neon-inferno-official-soundtrack/1851327915",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 359883,
+      "game_name": "Neon Rhythm",
+      "game_url": "https://ostdb.net/games/neon-rhythm",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e9/92/08/e992086d-ab12-0ba5-d670-d06ac0ef02c2/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Neon Rhythm Original Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/2VSrwYEZLa6jk5EOeOIE0d",
+          "apple_music_url": "https://music.apple.com/us/album/neon-rhythm-original-soundtrack-ep/1719461456",
           "album_link_url": ""
         }
       ]
@@ -51287,6 +51315,20 @@
       ]
     },
     {
+      "igdb_id": 359924,
+      "game_name": "The Home County",
+      "game_url": "https://ostdb.net/games/the-home-county",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b4/37/9f/b4379f1a-c1d0-bb1e-6a71-21d0f90079fc/199800797637.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "The Home County (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6k7ACYxlRT9gCDu1LbNUdI",
+          "apple_music_url": "https://music.apple.com/us/album/the-home-county-original-game-soundtrack/1844443367",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 39749,
       "game_name": "The House of Da Vinci",
       "game_url": "https://ostdb.net/games/the-house-of-da-vinci",
@@ -52552,6 +52594,20 @@
           "album_name": "The Princess Factory (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0IbSaNE6WR93i0N81ZS0Zw",
           "apple_music_url": "https://music.apple.com/us/album/the-princess-factory-original-soundtrack-ep/1885646073",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 359851,
+      "game_name": "The Protagonist",
+      "game_url": "https://ostdb.net/games/the-protagonist",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/2b/81/5a2b81b0-de04-91bf-4d9d-fb71a2ea232f/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "The Protagonist (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5q46pY4uQG6yPI1vybEIBf",
+          "apple_music_url": "https://music.apple.com/us/album/the-protagonist-original-video-game-soundtrack/1844493866",
           "album_link_url": ""
         }
       ]
