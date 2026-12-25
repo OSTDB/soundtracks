@@ -11004,7 +11004,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | How long can human beings exist | 109657 | [109657-how-long-can-human-beings-exist.json](./109657-how-long-can-human-beings-exist.json) |
 | How Long Can You Survive | 235350 | [235350-how-long-can-you-survive.json](./235350-how-long-can-you-survive.json) |
 | How Many Deaths to Clear? | 250353 | [250353-how-many-deaths-to-clear.json](./250353-how-many-deaths-to-clear.json) |
-| How Many Dudes? | 369765 | [369765-how-many-dudes.json](./369765-how-many-dudes.json) |
 | How Many Robots? | 66185 | [66185-how-many-robots.json](./66185-how-many-robots.json) |
 | How Mosquito Became Human | 112595 | [112595-how-mosquito-became-human.json](./112595-how-mosquito-became-human.json) |
 | How Much Items: Animals | 340489 | [340489-how-much-items-animals.json](./340489-how-much-items-animals.json) |
