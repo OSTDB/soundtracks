@@ -133,6 +133,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Cat Cafe Story | 183047 | [183047-a-cat-cafe-story.json](./183047-a-cat-cafe-story.json) |
 | A Cat in Dungeons | 149573 | [149573-a-cat-in-dungeons.json](./149573-a-cat-in-dungeons.json) |
 | A Cat's Life | 27928 | [27928-a-cats-life.json](./27928-a-cats-life.json) |
+| A Cat's Little Pond | 438510 | [438510-a-cats-little-pond.json](./438510-a-cats-little-pond.json) |
 | A Cat's Manor | 44261 | [44261-a-cats-manor.json](./44261-a-cats-manor.json) |
 | A Cat's Night | 125203 | [125203-a-cats-night.json](./125203-a-cats-night.json) |
 | A Cat's Night 2: Orazio goes to town | 125204 | [125204-a-cats-night-2-orazio-goes-to-town.json](./125204-a-cats-night-2-orazio-goes-to-town.json) |
@@ -3065,6 +3066,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Actually: There's nothing | 141161 | [141161-actually-theres-nothing.json](./141161-actually-theres-nothing.json) |
 | Acucalypse | 75537 | [75537-acucalypse.json](./75537-acucalypse.json) |
 | Aculeata | 280675 | [280675-aculeata.json](./280675-aculeata.json) |
+| Acupuncture Santa | 438472 | [438472-acupuncture-santa.json](./438472-acupuncture-santa.json) |
 | Acute Art VR Museum | 87945 | [87945-acute-art-vr-museum.json](./87945-acute-art-vr-museum.json) |
 | ACUVAC: A Suck And Blow Adventure | 318561 | [318561-acuvac-a-suck-and-blow-adventure.json](./318561-acuvac-a-suck-and-blow-adventure.json) |
 | Ad Agency Simulator | 291326 | [291326-ad-agency-simulator.json](./291326-ad-agency-simulator.json) |
@@ -5684,6 +5686,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Airport Madness Challenge | 102506 | [102506-airport-madness-challenge.json](./102506-airport-madness-challenge.json) |
 | Airport Madness Collection | 52566 | [52566-airport-madness-collection.json](./52566-airport-madness-collection.json) |
 | Airport Madness Mobile | 106864 | [106864-airport-madness-mobile.json](./106864-airport-madness-mobile.json) |
+| Airport Manager | 438473 | [438473-airport-manager.json](./438473-airport-manager.json) |
 | Airport Manager Simulator 2026 | 342326 | [342326-airport-manager-simulator-2026.json](./342326-airport-manager-simulator-2026.json) |
 | Airport Mania 2: Wild Trips | 63984 | [63984-airport-mania-2-wild-trips.json](./63984-airport-mania-2-wild-trips.json) |
 | Airport Mania: First Flight | 6476 | [6476-airport-mania-first-flight.json](./6476-airport-mania-first-flight.json) |
@@ -7962,6 +7965,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alvin the Android | 70001 | [70001-alvin-the-android.json](./70001-alvin-the-android.json) |
 | Alvin's Chipmunk Nut Goody Bars | 320993 | [320993-alvins-chipmunk-nut-goody-bars.json](./320993-alvins-chipmunk-nut-goody-bars.json) |
 | Alvo | 75119 | [75119-alvo.json](./75119-alvo.json) |
+| Alvorada | 438435 | [438435-alvorada.json](./438435-alvorada.json) |
 | Alwa's Awakening & Cathedral | 214532 | [214532-alwas-awakening-and-cathedral.json](./214532-alwas-awakening-and-cathedral.json) |
 | Alwa's Awakening: The 8-Bit Edition | 207274 | [207274-alwas-awakening-the-8-bit-edition.json](./207274-alwas-awakening-the-8-bit-edition.json) |
 | Alwa's Collection | 171547 | [171547-alwas-collection.json](./171547-alwas-collection.json) |
