@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T06:56:11.524Z",
-  "total_soundtracks": 4647,
+  "generated_at": "2026-12-25T07:06:04.727Z",
+  "total_soundtracks": 4650,
   "games": [
     {
       "igdb_id": 292844,
@@ -6940,6 +6940,20 @@
           "album_name": "Bob Came in Pieces: Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7HPaFVd0ZLddAydtr9mTvg",
           "apple_music_url": "https://music.apple.com/us/album/bob-came-in-pieces-original-soundtrack/577018998",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 355857,
+      "game_name": "Boba",
+      "game_url": "https://ostdb.net/games/boba",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1f/18/8c/1f188c68-658b-167f-d42d-83310b714241/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "BOBA Original Soundtrack - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/boba-original-soundtrack-ep/1566762209",
           "album_link_url": ""
         }
       ]
@@ -48939,6 +48953,20 @@
       ]
     },
     {
+      "igdb_id": 355802,
+      "game_name": "Swiftrace Canyon",
+      "game_url": "https://ostdb.net/games/swiftrace-canyon",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f4/d0/17/f4d017e9-2aa3-14de-c7c7-91c2dbec741f/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Swiftrace Canyon (Official Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/75papcVlub1AGsCPuauvcY",
+          "apple_music_url": "https://music.apple.com/us/album/swiftrace-canyon-official-game-soundtrack-ep/1879199477",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 366238,
       "game_name": "Swimpossible!",
       "game_url": "https://ostdb.net/games/swimpossible",
@@ -57844,6 +57872,20 @@
           "album_name": "Warframe: Jade Shadows: Constellations (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6NFjQzwiVkd5jHlRjaFuie",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 356126,
+      "game_name": "Warframe: The Old Peace",
+      "game_url": "https://ostdb.net/games/warframe-the-old-peace",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/82/69/1b826981-4662-9bd6-3317-b7a1a2d2ea20/199900242051.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Warframe: The Old Peace (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/72ojbz3Efvk5vwhRgfh2q2",
+          "apple_music_url": "https://music.apple.com/us/album/warframe-the-old-peace-official-soundtrack/1857813791",
           "album_link_url": ""
         }
       ]
