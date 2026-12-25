@@ -2009,7 +2009,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neko Secret: Homecoming | 200647 | [200647-neko-secret-homecoming.json](./200647-neko-secret-homecoming.json) |
 | Neko Shooters | 249990 | [249990-neko-shooters.json](./249990-neko-shooters.json) |
 | Neko Simulator NekoZ | 297632 | [297632-neko-simulator-nekoz.json](./297632-neko-simulator-nekoz.json) |
-| Neko Tissue | 370105 | [370105-neko-tissue.json](./370105-neko-tissue.json) |
 | Neko to Sakana | 188601 | [188601-neko-to-sakana.json](./188601-neko-to-sakana.json) |
 | Neko Tomo | 104255 | [104255-neko-tomo.json](./104255-neko-tomo.json) |
 | Neko Tomo: Smile Mashimashi | 141993 | [141993-neko-tomo-smile-mashimashi.json](./141993-neko-tomo-smile-mashimashi.json) |
