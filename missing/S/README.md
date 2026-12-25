@@ -9373,7 +9373,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shout of Survival | 32857 | [32857-shout-of-survival.json](./32857-shout-of-survival.json) |
 | Shout Seven | 159245 | [159245-shout-seven.json](./159245-shout-seven.json) |
 | Shoutrageous! | 101952 | [101952-shoutrageous.json](./101952-shoutrageous.json) |
-| Shove | 367656 | [367656-shove.json](./367656-shove.json) |
 | Shove It! The Warehouse Game | 4375 | [4375-shove-it-the-warehouse-game.json](./4375-shove-it-the-warehouse-game.json) |
 | Shovel & Swindle | 333262 | [333262-shovel-and-swindle.json](./333262-shovel-and-swindle.json) |
 | Shovel Adventure | 220784 | [220784-shovel-adventure.json](./220784-shovel-adventure.json) |
