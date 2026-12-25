@@ -2959,7 +2959,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untold Stories 6: Horrifeye | 355137 | [355137-untold-stories-6-horrifeye.json](./355137-untold-stories-6-horrifeye.json) |
 | Untold Stories 7: Nova Arcana | 355139 | [355139-untold-stories-7-nova-arcana.json](./355139-untold-stories-7-nova-arcana.json) |
 | Untold Stories 8: Burnout Fantasy | 355141 | [355141-untold-stories-8-burnout-fantasy.json](./355141-untold-stories-8-burnout-fantasy.json) |
-| Untold Stories 9: Castlemania | 355146 | [355146-untold-stories-9-castlemania.json](./355146-untold-stories-9-castlemania.json) |
 | Untold Story | 143205 | [143205-untold-story.json](./143205-untold-story.json) |
 | Untold Story | 311636 | [311636-untold-story.json](./311636-untold-story.json) |
 | Untold Tales of Citadale: The Shadow Maker | 272228 | [272228-untold-tales-of-citadale-the-shadow-maker.json](./272228-untold-tales-of-citadale-the-shadow-maker.json) |
