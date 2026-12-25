@@ -1184,6 +1184,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warcraft Rumble: Season 1 | 275173 | [275173-warcraft-rumble-season-1.json](./275173-warcraft-rumble-season-1.json) |
 | Warcraft: Guardians of Azeroth 2 | 356033 | [356033-warcraft-guardians-of-azeroth-2.json](./356033-warcraft-guardians-of-azeroth-2.json) |
 | Ward 777 | 357460 | [357460-ward-777.json](./357460-ward-777.json) |
+| Ward Zero | 438228 | [438228-ward-zero.json](./438228-ward-zero.json) |
 | Warden | 123819 | [123819-warden.json](./123819-warden.json) |
 | Warden | 324729 | [324729-warden.json](./324729-warden.json) |
 | Warden of the Arcaen | 190265 | [190265-warden-of-the-arcaen.json](./190265-warden-of-the-arcaen.json) |
@@ -4294,6 +4295,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whimside | 319478 | [319478-whimside.json](./319478-whimside.json) |
 | Whimsy | 126214 | [126214-whimsy.json](./126214-whimsy.json) |
 | Whimsy Bake ＆ Craft | 349469 | [349469-whimsy-bake-and-craft.json](./349469-whimsy-bake-and-craft.json) |
+| Whimsy Woods | 438230 | [438230-whimsy-woods.json](./438230-whimsy-woods.json) |
 | Whimzzle | 286896 | [286896-whimzzle.json](./286896-whimzzle.json) |
 | Whip Dummy Crash | 174902 | [174902-whip-dummy-crash.json](./174902-whip-dummy-crash.json) |
 | Whip Rush | 28039 | [28039-whip-rush.json](./28039-whip-rush.json) |
@@ -7619,6 +7621,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WordLeap | 292300 | [292300-wordleap.json](./292300-wordleap.json) |
 | Wordler | 268024 | [268024-wordler.json](./268024-wordler.json) |
 | Wordless | 193830 | [193830-wordless.json](./193830-wordless.json) |
+| WordLex | 438333 | [438333-wordlex.json](./438333-wordlex.json) |
 | Wordlike | 326808 | [326808-wordlike.json](./326808-wordlike.json) |
 | Wordlings | 57529 | [57529-wordlings.json](./57529-wordlings.json) |
 | Wordly | 323327 | [323327-wordly.json](./323327-wordly.json) |
