@@ -34701,7 +34701,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sweet Pea | 145823 | [145823-sweet-pea.json](./145823-sweet-pea.json) |
 | Sweet Pensiveness Christmas | 176257 | [176257-sweet-pensiveness-christmas.json](./176257-sweet-pensiveness-christmas.json) |
 | Sweet Pool | 145909 | [145909-sweet-pool.json](./145909-sweet-pool.json) |
-| Sweet Pool | 368974 | [368974-sweet-pool.json](./368974-sweet-pool.json) |
 | Sweet Pool | 86674 | [86674-sweet-pool.json](./86674-sweet-pool.json) |
 | Sweet Princess Candy Makeup | 104745 | [104745-sweet-princess-candy-makeup.json](./104745-sweet-princess-candy-makeup.json) |
 | Sweet Princess Prom Night | 87613 | [87613-sweet-princess-prom-night.json](./87613-sweet-princess-prom-night.json) |
