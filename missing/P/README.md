@@ -15426,7 +15426,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Death Strikers | 211272 | [211272-project-death-strikers.json](./211272-project-death-strikers.json) |
 | Project Death Wish | 151456 | [151456-project-death-wish.json](./151456-project-death-wish.json) |
 | Project DeepWeb | 120422 | [120422-project-deepweb.json](./120422-project-deepweb.json) |
-| Project DeepWeb: Eternal Nightmare | 366712 | [366712-project-deepweb-eternal-nightmare.json](./366712-project-deepweb-eternal-nightmare.json) |
 | Project Defense | 105243 | [105243-project-defense.json](./105243-project-defense.json) |
 | Project Delta | 189146 | [189146-project-delta.json](./189146-project-delta.json) |
 | Project Demigod | 153945 | [153945-project-demigod.json](./153945-project-demigod.json) |
