@@ -10358,7 +10358,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Ground Gives Way | 109095 | [109095-the-ground-gives-way.json](./109095-the-ground-gives-way.json) |
 | The Grounding | 140506 | [140506-the-grounding.json](./140506-the-grounding.json) |
 | The Groundskeeper | 255836 | [255836-the-groundskeeper.json](./255836-the-groundskeeper.json) |
-| The Groundskeeper | 366885 | [366885-the-groundskeeper.json](./366885-the-groundskeeper.json) |
 | The Groundskeeper | 418580 | [418580-the-groundskeeper.json](./418580-the-groundskeeper.json) |
 | The Groundz | 176086 | [176086-the-groundz.json](./176086-the-groundz.json) |
 | The Growing Pains of Adrian Mole | 28439 | [28439-the-growing-pains-of-adrian-mole.json](./28439-the-growing-pains-of-adrian-mole.json) |
