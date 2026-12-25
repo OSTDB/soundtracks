@@ -11610,7 +11610,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mikuri Sacrament | 314810 | [314810-mikuri-sacrament.json](./314810-mikuri-sacrament.json) |
 | Mil Rosas | 154849 | [154849-mil-rosas.json](./154849-mil-rosas.json) |
 | Milandra | 42306 | [42306-milandra.json](./42306-milandra.json) |
-| Milaneseria | 365300 | [365300-milaneseria.json](./365300-milaneseria.json) |
 | Milano no Arbeit Collection | 64930 | [64930-milano-no-arbeit-collection.json](./64930-milano-no-arbeit-collection.json) |
 | Milano'd | 298746 | [298746-milanod.json](./298746-milanod.json) |
 | Milano’s Odd Job Collection | 347902 | [347902-milano-s-odd-job-collection.json](./347902-milano-s-odd-job-collection.json) |
