@@ -12823,7 +12823,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slack Off Master | 309420 | [309420-slack-off-master.json](./309420-slack-off-master.json) |
 | Slacker Dungeon | 190904 | [190904-slacker-dungeon.json](./190904-slacker-dungeon.json) |
 | Slackers: Carts of Glory | 293685 | [293685-slackers-carts-of-glory.json](./293685-slackers-carts-of-glory.json) |
-| Slackjaw | 355520 | [355520-slackjaw.json](./355520-slackjaw.json) |
 | Slackline VR | 194920 | [194920-slackline-vr.json](./194920-slackline-vr.json) |
 | Slag | 253336 | [253336-slag.json](./253336-slag.json) |
 | Slag | 70398 | [70398-slag.json](./70398-slag.json) |
@@ -12931,7 +12930,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slash of Sword | 112649 | [112649-slash-of-sword.json](./112649-slash-of-sword.json) |
 | Slash of Sword 2 | 254157 | [254157-slash-of-sword-2.json](./254157-slash-of-sword-2.json) |
 | Slash or Die 2 | 105258 | [105258-slash-or-die-2.json](./105258-slash-or-die-2.json) |
-| Slash Quest | 355993 | [355993-slash-quest.json](./355993-slash-quest.json) |
 | Slash Quest! | 171982 | [171982-slash-quest.json](./171982-slash-quest.json) |
 | Slash Roll | 132081 | [132081-slash-roll.json](./132081-slash-roll.json) |
 | Slash Them All | 239626 | [239626-slash-them-all.json](./239626-slash-them-all.json) |
