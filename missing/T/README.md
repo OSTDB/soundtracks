@@ -25595,6 +25595,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Too Small To Matter | 297363 | [297363-too-small-to-matter.json](./297363-too-small-to-matter.json) |
 | Too Tired To Die | 317301 | [317301-too-tired-to-die.json](./317301-too-tired-to-die.json) |
 | Too White Basketball | 119636 | [119636-too-white-basketball.json](./119636-too-white-basketball.json) |
+| TOO: Silver Strider | 438461 | [438461-too-silver-strider.json](./438461-too-silver-strider.json) |
 | Toobin' | 12867 | [12867-toobin.json](./12867-toobin.json) |
 | TooBold 3 | 97102 | [97102-toobold-3.json](./97102-toobold-3.json) |
 | Toobtrix | 96548 | [96548-toobtrix.json](./96548-toobtrix.json) |
