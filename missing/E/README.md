@@ -8224,7 +8224,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eye of the Beholder II: The Legend of Darkmoon | 12071 | [12071-eye-of-the-beholder-ii-the-legend-of-darkmoon.json](./12071-eye-of-the-beholder-ii-the-legend-of-darkmoon.json) |
 | Eye of the Blood | 276446 | [276446-eye-of-the-blood.json](./276446-eye-of-the-blood.json) |
 | Eye of the Commando | 314202 | [314202-eye-of-the-commando.json](./314202-eye-of-the-commando.json) |
-| Eye of the Erime | 365292 | [365292-eye-of-the-erime.json](./365292-eye-of-the-erime.json) |
 | Eye of the Gods | 41172 | [41172-eye-of-the-gods.json](./41172-eye-of-the-gods.json) |
 | Eye of the Kraken | 73542 | [73542-eye-of-the-kraken.json](./73542-eye-of-the-kraken.json) |
 | Eye of the Moon | 177434 | [177434-eye-of-the-moon.json](./177434-eye-of-the-moon.json) |
