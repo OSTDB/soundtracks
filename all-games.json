@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T03:56:22.208Z",
-  "total_soundtracks": 4595,
+  "generated_at": "2026-12-25T04:06:15.808Z",
+  "total_soundtracks": 4598,
   "games": [
     {
       "igdb_id": 292844,
@@ -47185,6 +47185,20 @@
       ]
     },
     {
+      "igdb_id": 364969,
+      "game_name": "Strategic Stalemate",
+      "game_url": "https://ostdb.net/games/strategic-stalemate",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/6d/8b/dc6d8b72-0ca4-e746-e18f-bb1ef2412de8/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Strategic Stalemate (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3Jxl0OllvmLN0s1BysG155",
+          "apple_music_url": "https://music.apple.com/us/album/strategic-stalemate-original-soundtrack-ep/1838866330",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 22893,
       "game_name": "Stratego",
       "game_url": "https://ostdb.net/games/stratego",
@@ -47964,6 +47978,20 @@
           "album_name": "Super Dodgeball Beats (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2e8CXAGsxUlPZqQxYVvnHS",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 364894,
+      "game_name": "Super Hang-On",
+      "game_url": "https://ostdb.net/games/super-hang-on",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/dd/15/59/dd155989-710f-9b4c-b446-534c04d63110/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Super Hang-On (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5Ita4Z3VGTYxLwIkfrIsc4",
+          "apple_music_url": "https://music.apple.com/us/album/super-hang-on-official-game-soundtrack/1620390707",
           "album_link_url": ""
         }
       ]
@@ -59142,6 +59170,20 @@
           "album_name": "Wraith: The Oblivion - Afterlife (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/48cvpFJPI288Le5z5avwmN",
           "apple_music_url": "https://music.apple.com/us/album/wraith-the-oblivion-afterlife-original-soundtrack/1585090061",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 364700,
+      "game_name": "Wrangle Ranch",
+      "game_url": "https://ostdb.net/games/wrangle-ranch",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/19/aa/50/19aa5008-38c4-fa74-c682-d61225250f34/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Wrangle Ranch (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5CXvPGEY7KuvOpw9a2mR4B",
+          "apple_music_url": "https://music.apple.com/us/album/wrangle-ranch-original-game-soundtrack/1871422742",
           "album_link_url": ""
         }
       ]
