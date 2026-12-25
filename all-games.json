@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T04:56:02.264Z",
-  "total_soundtracks": 4611,
+  "generated_at": "2026-12-25T05:06:17.004Z",
+  "total_soundtracks": 4615,
   "games": [
     {
       "igdb_id": 292844,
@@ -3894,6 +3894,20 @@
           "album_name": "Astro's Playroom (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5mVO2ZbuN7Cz6wgeyJPGLH",
           "apple_music_url": "https://music.apple.com/us/album/astros-playroom-original-video-game-soundtrack/1557546700",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 361082,
+      "game_name": "Astrohaulers",
+      "game_url": "https://ostdb.net/games/astrohaulers",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/f6/61/59f6612b-9eba-19c1-9bcb-cd38c03def9c/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Astrohaulers (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2pS1vgQ7WX68ZJdVvMh2ts",
+          "apple_music_url": "https://music.apple.com/us/album/astrohaulers-original-game-soundtrack-ep/1749459656",
           "album_link_url": ""
         }
       ]
@@ -13255,6 +13269,20 @@
       ]
     },
     {
+      "igdb_id": 361071,
+      "game_name": "Dimenshot",
+      "game_url": "https://ostdb.net/games/dimenshot",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/62/d2/c1/62d2c1b2-70eb-9e11-ee7e-e71226d7c80e/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "DIMENSHOT Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2UlXD2Vi9b1Y8swRndBJoM",
+          "apple_music_url": "https://music.apple.com/us/album/dimenshot-original-soundtrack/6816714336",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 373496,
       "game_name": "Dimensional Gates",
       "game_url": "https://ostdb.net/games/dimensional-gates",
@@ -16608,6 +16636,20 @@
           "album_name": "Eye of the Erime (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/21hYQlf6CY1KjsIHHKKcdW",
           "apple_music_url": "https://music.apple.com/us/album/eye-of-the-erime-original-game-soundtrack/1887387950",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 361287,
+      "game_name": "Eyes on Yuki",
+      "game_url": "https://ostdb.net/games/eyes-on-yuki",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c5/2d/95/c52d95ad-a3f9-d40c-8020-385a270a0061/7300347057204.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Eyes on Yuki! (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4H70VI3b1y7fn71Bhx3vTQ",
+          "apple_music_url": "https://music.apple.com/us/album/eyes-on-yuki-original-game-soundtrack-ep/1853118362",
           "album_link_url": ""
         }
       ]
@@ -58488,6 +58530,20 @@
           "album_name": "Wild Blue Skies (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5KDiOwIC4shu1rBsTplB4J",
           "apple_music_url": "https://music.apple.com/us/album/wild-blue-skies-original-game-soundtrack/6823415074",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 360860,
+      "game_name": "Wild Space",
+      "game_url": "https://ostdb.net/games/wild-space",
+      "cover_url": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/e6/6b/07/e66b07a7-c36b-45fa-1c90-d9796e9a6cd6/artwork.jpg/600x600bb.jpg",
+      "albums": [
+        {
+          "album_name": "Wild Space (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5oGm9mBvsJoUutZYzcYVmm",
+          "apple_music_url": "https://music.apple.com/us/album/wild-space-original-game-soundtrack/1713140456",
           "album_link_url": ""
         }
       ]
