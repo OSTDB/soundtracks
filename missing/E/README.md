@@ -2427,7 +2427,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elfenwelt | 73243 | [73243-elfenwelt.json](./73243-elfenwelt.json) |
 | Elfheim: Chapter 1 | 207745 | [207745-elfheim-chapter-1.json](./207745-elfheim-chapter-1.json) |
 | Elfie | 304867 | [304867-elfie.json](./304867-elfie.json) |
-| Elfie: A Sand Plan | 367988 | [367988-elfie-a-sand-plan.json](./367988-elfie-a-sand-plan.json) |
 | Elfin Around | 285436 | [285436-elfin-around.json](./285436-elfin-around.json) |
 | Elfin Clay | 189904 | [189904-elfin-clay.json](./189904-elfin-clay.json) |
 | Elfin National Park | 341877 | [341877-elfin-national-park.json](./341877-elfin-national-park.json) |
