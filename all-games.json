@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T00:26:00.407Z",
-  "total_soundtracks": 4681,
+  "generated_at": "2026-12-26T00:36:19.785Z",
+  "total_soundtracks": 4685,
   "games": [
     {
       "igdb_id": 292844,
@@ -36191,6 +36191,19 @@
       ]
     },
     {
+      "igdb_id": 351592,
+      "game_name": "Pullback Racers",
+      "game_url": "https://ostdb.net/games/pullback-racers",
+      "albums": [
+        {
+          "album_name": "Pullback Racers (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2qfSmBCH06VyuyhGxUObna",
+          "apple_music_url": "https://music.apple.com/us/album/pullback-racers-original-video-game-soundtrack/1826077083",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 16687,
       "game_name": "Pulsar: Lost Colony",
       "game_url": "https://ostdb.net/games/pulsar-lost-colony",
@@ -37203,6 +37216,19 @@
           "album_name": "Rebel Inc. (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0F0hprsJcZpUVCbPT9MoKL",
           "apple_music_url": "https://music.apple.com/us/album/rebel-inc-original-soundtrack/1715319044",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 351807,
+      "game_name": "Rectifier: In Bloom",
+      "game_url": "https://ostdb.net/games/rectifier-in-bloom",
+      "albums": [
+        {
+          "album_name": "Rectifier: In Bloom (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0miDofMfvrU7x6rqOOeCYa",
+          "apple_music_url": "https://music.apple.com/us/album/rectifier-in-bloom-original-game-soundtrack-ep/1813724670",
           "album_link_url": ""
         }
       ]
@@ -40525,6 +40551,19 @@
       ]
     },
     {
+      "igdb_id": 351527,
+      "game_name": "Seven Days Until Morning",
+      "game_url": "https://ostdb.net/games/seven-days-until-morning",
+      "albums": [
+        {
+          "album_name": "Seven Days Until Morning (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1gObQOkfFidSpOG1VdHS2B",
+          "apple_music_url": "https://music.apple.com/us/album/seven-days-until-morning-original-game-soundtrack/1824200482",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 18908,
       "game_name": "Seven: The Days Long Gone",
       "game_url": "https://ostdb.net/games/seven-the-days-long-gone",
@@ -43609,6 +43648,19 @@
           "album_name": "Spore Hero (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/45w0X5yaXdrQJftz3vt9T0",
           "apple_music_url": "https://music.apple.com/us/album/spore-hero-original-soundtrack/1516373606",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 351497,
+      "game_name": "Spore Valley",
+      "game_url": "https://ostdb.net/games/spore-valley",
+      "albums": [
+        {
+          "album_name": "Spore Valley (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/6sCA1TfrIgWl0YKw7AFT3W",
+          "apple_music_url": "https://music.apple.com/us/album/spore-valley-original-game-soundtrack-ep/1787318509",
           "album_link_url": ""
         }
       ]
