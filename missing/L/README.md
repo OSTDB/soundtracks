@@ -4074,6 +4074,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Life One | 114867 | [114867-life-one.json](./114867-life-one.json) |
 | Life or Reach | 293674 | [293674-life-or-reach.json](./293674-life-or-reach.json) |
 | Life Organizer | 214320 | [214320-life-organizer.json](./214320-life-organizer.json) |
+| Life Origins | 437499 | [437499-life-origins.json](./437499-life-origins.json) |
 | Life Overhaul | 436129 | [436129-life-overhaul.json](./436129-life-overhaul.json) |
 | Life Quest | 98154 | [98154-life-quest.json](./98154-life-quest.json) |
 | Life Redemption | 123904 | [123904-life-redemption.json](./123904-life-redemption.json) |
@@ -4413,6 +4414,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lights, Camera, Party! | 52543 | [52543-lights-camera-party.json](./52543-lights-camera-party.json) |
 | Lights, Camera, Reaction! | 129275 | [129275-lights-camera-reaction.json](./129275-lights-camera-reaction.json) |
 | Lights, Camera, Reaction!: IRL Edition | 193578 | [193578-lights-camera-reaction-irl-edition.json](./193578-lights-camera-reaction-irl-edition.json) |
+| Lightseeker | 437381 | [437381-lightseeker.json](./437381-lightseeker.json) |
 | Lightseekers | 76550 | [76550-lightseekers.json](./76550-lightseekers.json) |
 | Lightslayer | 127784 | [127784-lightslayer.json](./127784-lightslayer.json) |
 | LightSlinger Heroes | 100363 | [100363-lightslinger-heroes.json](./100363-lightslinger-heroes.json) |
@@ -8435,6 +8437,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lumen. | 124596 | [124596-lumen.json](./124596-lumen.json) |
 | Lumenals | 434069 | [434069-lumenals.json](./434069-lumenals.json) |
 | Lumencraft | 186294 | [186294-lumencraft.json](./186294-lumencraft.json) |
+| Lumendra | 437380 | [437380-lumendra.json](./437380-lumendra.json) |
 | Lumenflow | 437948 | [437948-lumenflow.json](./437948-lumenflow.json) |
 | Lumenia: Malakor's Void | 433584 | [433584-lumenia-malakors-void.json](./433584-lumenia-malakors-void.json) |
 | Lumenile: Found Footage | 274313 | [274313-lumenile-found-footage.json](./274313-lumenile-found-footage.json) |
