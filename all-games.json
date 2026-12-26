@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T02:56:00.269Z",
-  "total_soundtracks": 4744,
+  "generated_at": "2026-12-26T03:05:56.246Z",
+  "total_soundtracks": 4745,
   "games": [
     {
       "igdb_id": 292844,
@@ -50934,6 +50934,19 @@
           "album_name": "THE TOWER OF DRUAGA(Game Sound Effect) Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1IwRtXwqrWyt6H923rmOi8",
           "apple_music_url": "https://music.apple.com/us/album/the-tower-of-druaga-game-sound-effect-original-soundtrack/1710702119",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 346153,
+      "game_name": "The Tower of Eden",
+      "game_url": "https://ostdb.net/games/the-tower-of-eden",
+      "albums": [
+        {
+          "album_name": "The Tower of Eden (Original Demo Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3jlnhjggNKRoF27ATRGBql",
+          "apple_music_url": "https://music.apple.com/us/album/the-tower-of-eden-original-demo-soundtrack/1819857949",
           "album_link_url": ""
         }
       ]
