@@ -16410,7 +16410,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Somniora: Chapter 1 | 333304 | [333304-somniora-chapter-1.json](./333304-somniora-chapter-1.json) |
 | Somnipathy | 212926 | [212926-somnipathy.json](./212926-somnipathy.json) |
 | Somniphobia | 152472 | [152472-somniphobia.json](./152472-somniphobia.json) |
-| Somniphobia | 340940 | [340940-somniphobia.json](./340940-somniphobia.json) |
 | Somnis: Rumble Rush | 332441 | [332441-somnis-rumble-rush.json](./332441-somnis-rumble-rush.json) |
 | Somnium | 166502 | [166502-somnium.json](./166502-somnium.json) |
 | Somnium | 178152 | [178152-somnium.json](./178152-somnium.json) |
