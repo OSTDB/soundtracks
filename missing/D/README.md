@@ -3764,6 +3764,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deadwater Saloon | 190136 | [190136-deadwater-saloon.json](./190136-deadwater-saloon.json) |
 | DeadWeek | 436104 | [436104-deadweek.json](./436104-deadweek.json) |
 | DeadWire | 332252 | [332252-deadwire.json](./332252-deadwire.json) |
+| Deadwood Contingency | 437531 | [437531-deadwood-contingency.json](./437531-deadwood-contingency.json) |
 | Deadwood: The Forgotten Curse | 22738 | [22738-deadwood-the-forgotten-curse.json](./22738-deadwood-the-forgotten-curse.json) |
 | Deadword | 238301 | [238301-deadword.json](./238301-deadword.json) |
 | DeadZ | 62051 | [62051-deadz.json](./62051-deadz.json) |
@@ -4885,6 +4886,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Defend the Highlands | 35108 | [35108-defend-the-highlands.json](./35108-defend-the-highlands.json) |
 | Defend the Highlands: World Tour | 31325 | [31325-defend-the-highlands-world-tour.json](./31325-defend-the-highlands-world-tour.json) |
 | Defend the Kingdom | 154907 | [154907-defend-the-kingdom.json](./154907-defend-the-kingdom.json) |
+| Defend the Nest | 437526 | [437526-defend-the-nest.json](./437526-defend-the-nest.json) |
 | Defend the Night | 127646 | [127646-defend-the-night.json](./127646-defend-the-night.json) |
 | Defend the planet | 81875 | [81875-defend-the-planet.json](./81875-defend-the-planet.json) |
 | Defend the Rook | 152300 | [152300-defend-the-rook.json](./152300-defend-the-rook.json) |
@@ -5969,6 +5971,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Depth of Consciousness | 114315 | [114315-depth-of-consciousness.json](./114315-depth-of-consciousness.json) |
 | Depth of Extinction: Definitive Edition | 222236 | [222236-depth-of-extinction-definitive-edition.json](./222236-depth-of-extinction-definitive-edition.json) |
 | Depth of Extinction: Mutants Attack! | 433168 | [433168-depth-of-extinction-mutants-attack.json](./433168-depth-of-extinction-mutants-attack.json) |
+| Depth ReCharged! | 437514 | [437514-depth-recharged.json](./437514-depth-recharged.json) |
 | Depth Siege Atlantis | 96521 | [96521-depth-siege-atlantis.json](./96521-depth-siege-atlantis.json) |
 | Depth VR | 31098 | [31098-depth-vr.json](./31098-depth-vr.json) |
 | Depth: Aquatic Stealth | 79194 | [79194-depth-aquatic-stealth.json](./79194-depth-aquatic-stealth.json) |
@@ -15236,6 +15239,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ducklyte | 247475 | [247475-ducklyte.json](./247475-ducklyte.json) |
 | DuckMan | 160043 | [160043-duckman.json](./160043-duckman.json) |
 | Duckman: The Graphic Adventures of a Private Dick | 71418 | [71418-duckman-the-graphic-adventures-of-a-private-dick.json](./71418-duckman-the-graphic-adventures-of-a-private-dick.json) |
+| Ducknami | 437523 | [437523-ducknami.json](./437523-ducknami.json) |
 | Ducks | 141578 | [141578-ducks.json](./141578-ducks.json) |
 | Ducks Ahoy! | 76603 | [76603-ducks-ahoy.json](./76603-ducks-ahoy.json) |
 | Ducks and Gooobers | 108006 | [108006-ducks-and-gooobers.json](./108006-ducks-and-gooobers.json) |
