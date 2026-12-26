@@ -8812,6 +8812,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | LumenTale: Memories of Trey | 231484 | [231484-lumentale-memories-of-trey.json](./231484-lumentale-memories-of-trey.json) |
 | Lumexa | 151115 | [151115-lumexa.json](./151115-lumexa.json) |
 | Lumi | 66495 | [66495-lumi.json](./66495-lumi.json) |
+| Lumi: A Cat in the Mist | 438650 | [438650-lumi-a-cat-in-the-mist.json](./438650-lumi-a-cat-in-the-mist.json) |
 | Lumi: Starbound Adventure | 296523 | [296523-lumi-starbound-adventure.json](./296523-lumi-starbound-adventure.json) |
 | Lumia Saga | 145942 | [145942-lumia-saga.json](./145942-lumia-saga.json) |
 | Lumiel the Awakening | 260165 | [260165-lumiel-the-awakening.json](./260165-lumiel-the-awakening.json) |
