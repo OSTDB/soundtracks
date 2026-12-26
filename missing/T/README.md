@@ -3337,6 +3337,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Teeter | 324975 | [324975-teeter.json](./324975-teeter.json) |
 | Teeter Hero | 177675 | [177675-teeter-hero.json](./177675-teeter-hero.json) |
 | Teeter Torture | 39513 | [39513-teeter-torture.json](./39513-teeter-torture.json) |
+| Teeth Are Money | 438795 | [438795-teeth-are-money.json](./438795-teeth-are-money.json) |
 | Teeth Brushing Simulator | 228730 | [228730-teeth-brushing-simulator.json](./228730-teeth-brushing-simulator.json) |
 | Teeth of Glass | 306769 | [306769-teeth-of-glass.json](./306769-teeth-of-glass.json) |
 | Teeth Simulator | 177187 | [177187-teeth-simulator.json](./177187-teeth-simulator.json) |
@@ -8450,6 +8451,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Ecdysis | 204846 | [204846-the-ecdysis.json](./204846-the-ecdysis.json) |
 | The Echo | 353970 | [353970-the-echo.json](./353970-the-echo.json) |
 | The Echo Escape | 294311 | [294311-the-echo-escape.json](./294311-the-echo-escape.json) |
+| The Echo of the Tunnel | 438853 | [438853-the-echo-of-the-tunnel.json](./438853-the-echo-of-the-tunnel.json) |
 | The Echo Paradox | 285811 | [285811-the-echo-paradox.json](./285811-the-echo-paradox.json) |
 | The Echo Whispers | 261652 | [261652-the-echo-whispers.json](./261652-the-echo-whispers.json) |
 | The Echoes of Mars | 301841 | [301841-the-echoes-of-mars.json](./301841-the-echoes-of-mars.json) |
@@ -16400,6 +16402,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Six Dragons | 82572 | [82572-the-six-dragons.json](./82572-the-six-dragons.json) |
 | The Six Transgender Lesbian Goddesses of Love Are Having A Petty Argument, So They Try To Settle Things Alongside The Three Transgender Gay Gods of Flavor | 318796 | [318796-the-six-transgender-lesbian-goddesses-of-love-are-having-a-petty-argument-so-they-try-to-settle-things-alongside-the-three-transgender-gay-gods-of-flavor.json](./318796-the-six-transgender-lesbian-goddesses-of-love-are-having-a-petty-argument-so-they-try-to-settle-things-alongside-the-three-transgender-gay-gods-of-flavor.json) |
 | The Sixth Faction | 217169 | [217169-the-sixth-faction.json](./217169-the-sixth-faction.json) |
+| The Sixth Plate | 438797 | [438797-the-sixth-plate.json](./438797-the-sixth-plate.json) |
 | The Sixth Prison | 184077 | [184077-the-sixth-prison.json](./184077-the-sixth-prison.json) |
 | The Sixth Sorrow | 337412 | [337412-the-sixth-sorrow.json](./337412-the-sixth-sorrow.json) |
 | The Sixth Station | 179445 | [179445-the-sixth-station.json](./179445-the-sixth-station.json) |
@@ -25096,6 +25099,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Too Angry To Die | 309916 | [309916-too-angry-to-die.json](./309916-too-angry-to-die.json) |
 | Too Angry to Space | 23349 | [23349-too-angry-to-space.json](./23349-too-angry-to-space.json) |
 | Too Bouncy? | 263340 | [263340-too-bouncy.json](./263340-too-bouncy.json) |
+| Too Deep, Too Greedily | 438800 | [438800-too-deep-too-greedily.json](./438800-too-deep-too-greedily.json) |
 | Too Different | 150974 | [150974-too-different.json](./150974-too-different.json) |
 | Too Easy | 238881 | [238881-too-easy.json](./238881-too-easy.json) |
 | Too Far Too Late | 295550 | [295550-too-far-too-late.json](./295550-too-far-too-late.json) |
@@ -26099,6 +26103,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Touge Shakai | 223058 | [223058-touge-shakai.json](./223058-touge-shakai.json) |
 | Tougenkyou | 151807 | [151807-tougenkyou.json](./151807-tougenkyou.json) |
 | Tough Beans | 217681 | [217681-tough-beans.json](./217681-tough-beans.json) |
+| Tough Cookie: A Game About Cracking Fortune Cookies | 438793 | [438793-tough-cookie-a-game-about-cracking-fortune-cookies.json](./438793-tough-cookie-a-game-about-cracking-fortune-cookies.json) |
 | Tough Guy | 80783 | [80783-tough-guy.json](./80783-tough-guy.json) |
 | Tough Law | 187411 | [187411-tough-law.json](./187411-tough-law.json) |
 | Tough Love Arena | 142114 | [142114-tough-love-arena.json](./142114-tough-love-arena.json) |
@@ -26846,6 +26851,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tower Quest | 58626 | [58626-tower-quest.json](./58626-tower-quest.json) |
 | Tower RE | 269896 | [269896-tower-re.json](./269896-tower-re.json) |
 | Tower Revolution | 90941 | [90941-tower-revolution.json](./90941-tower-revolution.json) |
+| Tower Rex | 438851 | [438851-tower-rex.json](./438851-tower-rex.json) |
 | Tower Rumble | 57805 | [57805-tower-rumble.json](./57805-tower-rumble.json) |
 | Tower Sim: Pixel Tycoon City | 174966 | [174966-tower-sim-pixel-tycoon-city.json](./174966-tower-sim-pixel-tycoon-city.json) |
 | Tower Skydiver | 226436 | [226436-tower-skydiver.json](./226436-tower-skydiver.json) |
@@ -32317,6 +32323,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tumbledown Drive | 190043 | [190043-tumbledown-drive.json](./190043-tumbledown-drive.json) |
 | Tumbledrop | 61843 | [61843-tumbledrop.json](./61843-tumbledrop.json) |
 | Tumblefire | 188738 | [188738-tumblefire.json](./188738-tumblefire.json) |
+| Tumblepawns | 438809 | [438809-tumblepawns.json](./438809-tumblepawns.json) |
 | TumblePop | 25694 | [25694-tumblepop.json](./25694-tumblepop.json) |
 | TumbleSeed | 27051 | [27051-tumbleseed.json](./27051-tumbleseed.json) |
 | Tumblestone | 16926 | [16926-tumblestone.json](./16926-tumblestone.json) |
