@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-25T22:35:43.590Z",
-  "total_soundtracks": 4675,
+  "generated_at": "2026-12-26T00:06:03.585Z",
+  "total_soundtracks": 4678,
   "games": [
     {
       "igdb_id": 292844,
@@ -8104,6 +8104,19 @@
           "album_name": "Castle Woodwarf 2 (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7bYzBttchMLqMJOvvLdSQC",
           "apple_music_url": "https://music.apple.com/us/album/castle-woodwarf-2-original-video-game-soundtrack/1463875646",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 353881,
+      "game_name": "CastleOn",
+      "game_url": "https://ostdb.net/games/castleon",
+      "albums": [
+        {
+          "album_name": "Castleon (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4T199wd2DyPIKx4fuQepp1",
+          "apple_music_url": "https://music.apple.com/us/album/castleon-original-game-soundtrack/1823935734",
           "album_link_url": ""
         }
       ]
@@ -26734,6 +26747,19 @@
       ]
     },
     {
+      "igdb_id": 353890,
+      "game_name": "Little Corners",
+      "game_url": "https://ostdb.net/games/little-corners",
+      "albums": [
+        {
+          "album_name": "Little Corners (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0mbGwhqW8pSKAtohBQJvCL",
+          "apple_music_url": "https://music.apple.com/us/album/little-corners-original-soundtrack-ep/1849403766",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1363,
       "game_name": "Little Inferno",
       "game_url": "https://ostdb.net/games/little-inferno",
@@ -43427,6 +43453,19 @@
           "album_name": "SpellForce III Reforced (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0bH2bf9pTCBtWfKiKLUL9X",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 353943,
+      "game_name": "Spica Adventure",
+      "game_url": "https://ostdb.net/games/spica-adventure",
+      "albums": [
+        {
+          "album_name": "Spica Adventure (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/spica-adventure-original-soundtrack/433136162",
           "album_link_url": ""
         }
       ]
