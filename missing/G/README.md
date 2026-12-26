@@ -1002,6 +1002,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gallop Racer Inbreed | 125528 | [125528-gallop-racer-inbreed.json](./125528-gallop-racer-inbreed.json) |
 | Gallows | 95186 | [95186-gallows.json](./95186-gallows.json) |
 | Gallows Choice | 108052 | [108052-gallows-choice.json](./108052-gallows-choice.json) |
+| Gallows Tide | 437543 | [437543-gallows-tide.json](./437543-gallows-tide.json) |
 | GallowsHill | 265529 | [265529-gallowshill.json](./265529-gallowshill.json) |
 | Galmedes | 40147 | [40147-galmedes.json](./40147-galmedes.json) |
 | Galmon Folklore: Monster Girl Galore! | 156791 | [156791-galmon-folklore-monster-girl-galore.json](./156791-galmon-folklore-monster-girl-galore.json) |
@@ -8813,6 +8814,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Growbots: Battle Academy | 161386 | [161386-growbots-battle-academy.json](./161386-growbots-battle-academy.json) |
 | Growers | 264058 | [264058-growers.json](./264058-growers.json) |
 | Growers | 269971 | [269971-growers.json](./269971-growers.json) |
+| Growing Knight | 437546 | [437546-growing-knight.json](./437546-growing-knight.json) |
 | Growing My Grandpa! | 200660 | [200660-growing-my-grandpa.json](./200660-growing-my-grandpa.json) |
 | Growing Pain | 182804 | [182804-growing-pain.json](./182804-growing-pain.json) |
 | Growing Pains | 17203 | [17203-growing-pains.json](./17203-growing-pains.json) |
@@ -9162,6 +9164,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Guest Uncovered | 248990 | [248990-guest-uncovered.json](./248990-guest-uncovered.json) |
 | Gug | 290594 | [290594-gug.json](./290594-gug.json) |
 | Gugong | 291720 | [291720-gugong.json](./291720-gugong.json) |
+| Gugugaga: Peekaboo | 437510 | [437510-gugugaga-peekaboo.json](./437510-gugugaga-peekaboo.json) |
 | Gui Long Chao | 317049 | [317049-gui-long-chao.json](./317049-gui-long-chao.json) |
 | Guǐchù Zhànjì: Jīnkēlā Chuánshuō | 120722 | [120722-guichu-zhanji-jinkela-chuanshuo.json](./120722-guichu-zhanji-jinkela-chuanshuo.json) |
 | Guidance | 211854 | [211854-guidance.json](./211854-guidance.json) |
