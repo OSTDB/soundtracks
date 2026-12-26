@@ -8046,7 +8046,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road Trip Bingo | 26159 | [26159-road-trip-bingo.json](./26159-road-trip-bingo.json) |
 | Road Trip Europe | 229944 | [229944-road-trip-europe.json](./229944-road-trip-europe.json) |
 | Road Trip Games App (Classics) | 102741 | [102741-road-trip-games-app-classics.json](./102741-road-trip-games-app-classics.json) |
-| Road Trip to the End of the World | 350446 | [350446-road-trip-to-the-end-of-the-world.json](./350446-road-trip-to-the-end-of-the-world.json) |
 | Road Trip USA | 88342 | [88342-road-trip-usa.json](./88342-road-trip-usa.json) |
 | Road Trip USA 2: West - Collector's Edition | 239952 | [239952-road-trip-usa-2-west-collectors-edition.json](./239952-road-trip-usa-2-west-collectors-edition.json) |
 | Road Trip USA 3: Central | 338050 | [338050-road-trip-usa-3-central.json](./338050-road-trip-usa-3-central.json) |
