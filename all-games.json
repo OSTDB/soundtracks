@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T03:15:54.889Z",
-  "total_soundtracks": 4746,
+  "generated_at": "2026-12-26T03:26:04.028Z",
+  "total_soundtracks": 4749,
   "games": [
     {
       "igdb_id": 292844,
@@ -7248,6 +7248,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/brokenlore-unfollow-original-soundtrack-feat-shorelle/1711757115?uo=4",
           "album_link_url": "https://album.link/i/1711757115"
+        }
+      ]
+    },
+    {
+      "igdb_id": 345662,
+      "game_name": "BroomSweeper",
+      "game_url": "https://ostdb.net/games/broomsweeper",
+      "albums": [
+        {
+          "album_name": "BroomSweeper (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2zWnCbN1FIjhDQPJpZStRT",
+          "apple_music_url": "https://music.apple.com/us/album/broomsweeper-original-soundtrack/6801786074",
+          "album_link_url": ""
         }
       ]
     },
@@ -17427,6 +17440,19 @@
           "album_name": "Fingered! (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7GZPiPsSDFwU9AXmpOhioI",
           "apple_music_url": "https://music.apple.com/us/album/fingered-original-soundtrack/1600356189",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 345597,
+      "game_name": "Fireside Feelings",
+      "game_url": "https://ostdb.net/games/fireside-feelings",
+      "albums": [
+        {
+          "album_name": "Fireside Feelings (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6NUBGQFLDOW1l26LE3HjYr",
+          "apple_music_url": "https://music.apple.com/us/album/fireside-feelings-original-video-game-soundtrack/1819255038",
           "album_link_url": ""
         }
       ]
@@ -50986,6 +51012,19 @@
           "album_name": "The Tribe Must Survive OST",
           "spotify_url": "https://open.spotify.com/album/5nODbcm84zciwMFrsWbkjb",
           "apple_music_url": "https://music.apple.com/us/album/the-tribe-must-survive-ost/1759649184",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 345954,
+      "game_name": "The Trolley Solution",
+      "game_url": "https://ostdb.net/games/the-trolley-solution",
+      "albums": [
+        {
+          "album_name": "The Trolley Solution (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4dqT5VvTD1iswJkdFiPaR1",
+          "apple_music_url": "https://music.apple.com/us/album/the-trolley-solution-original-soundtrack/6776779512",
           "album_link_url": ""
         }
       ]
