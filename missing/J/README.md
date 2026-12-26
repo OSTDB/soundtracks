@@ -1954,6 +1954,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jingle Balls | 235393 | [235393-jingle-balls.json](./235393-jingle-balls.json) |
 | Jingle Balls | 434936 | [434936-jingle-balls.json](./434936-jingle-balls.json) |
 | Jingle Belts | 436682 | [436682-jingle-belts.json](./436682-jingle-belts.json) |
+| Jingle Boom | 437513 | [437513-jingle-boom.json](./437513-jingle-boom.json) |
 | Jingle Brawl | 210347 | [210347-jingle-brawl.json](./210347-jingle-brawl.json) |
 | Jingle Cats | 63293 | [63293-jingle-cats.json](./63293-jingle-cats.json) |
 | Jingle Flight: Santa's Sleigh | 433710 | [433710-jingle-flight-santas-sleigh.json](./433710-jingle-flight-santas-sleigh.json) |
