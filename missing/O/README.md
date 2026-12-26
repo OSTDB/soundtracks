@@ -5043,6 +5043,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Over Street: Traffic Racer | 259687 | [259687-over-street-traffic-racer.json](./259687-over-street-traffic-racer.json) |
 | Over the Alps: King of the Mountain | 135802 | [135802-over-the-alps-king-of-the-mountain.json](./135802-over-the-alps-king-of-the-mountain.json) |
 | Over the Counter | 186813 | [186813-over-the-counter.json](./186813-over-the-counter.json) |
+| Over the Gnome! | 437661 | [437661-over-the-gnome.json](./437661-over-the-gnome.json) |
 | Over the Hedge | 202105 | [202105-over-the-hedge.json](./202105-over-the-hedge.json) |
 | Over the Hedge | 202122 | [202122-over-the-hedge.json](./202122-over-the-hedge.json) |
 | Over the Hedge | 4059 | [4059-over-the-hedge.json](./4059-over-the-hedge.json) |
