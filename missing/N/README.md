@@ -7424,6 +7424,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nyoki Nyoki: Tabidachi-hen | 57991 | [57991-nyoki-nyoki-tabidachi-hen.json](./57991-nyoki-nyoki-tabidachi-hen.json) |
 | Nyomi Wants a Job! | 259224 | [259224-nyomi-wants-a-job.json](./259224-nyomi-wants-a-job.json) |
 | Nyotai Inkan: Utsurikawaru Chijokuteki Koukishin | 313235 | [313235-nyotai-inkan-utsurikawaru-chijokuteki-koukishin.json](./313235-nyotai-inkan-utsurikawaru-chijokuteki-koukishin.json) |
+| Nyotai Kyouran Princess in Prison | 438532 | [438532-nyotai-kyouran-princess-in-prison.json](./438532-nyotai-kyouran-princess-in-prison.json) |
+| Nyotai Kyouran: Haze Otome | 438526 | [438526-nyotai-kyouran-haze-otome.json](./438526-nyotai-kyouran-haze-otome.json) |
 | Nyran Survivors | 280969 | [280969-nyran-survivors.json](./280969-nyran-survivors.json) |
 | Nyrthos | 120242 | [120242-nyrthos.json](./120242-nyrthos.json) |
 | Nystagmus | 116537 | [116537-nystagmus.json](./116537-nystagmus.json) |
