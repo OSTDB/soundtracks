@@ -589,7 +589,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wander Vyrosa | 220527 | [220527-wander-vyrosa.json](./220527-wander-vyrosa.json) |
 | Wander Wonder | 237514 | [237514-wander-wonder.json](./237514-wander-wonder.json) |
 | Wanderboots | 184220 | [184220-wanderboots.json](./184220-wanderboots.json) |
-| Wanderburg | 348047 | [348047-wanderburg.json](./348047-wanderburg.json) |
 | Wanderer | 185082 | [185082-wanderer.json](./185082-wanderer.json) |
 | Wanderer | 205582 | [205582-wanderer.json](./205582-wanderer.json) |
 | Wanderer | 349715 | [349715-wanderer.json](./349715-wanderer.json) |
