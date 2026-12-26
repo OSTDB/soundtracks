@@ -1623,7 +1623,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sandwich | 352206 | [352206-sandwich.json](./352206-sandwich.json) |
 | Sandwich Runner | 193845 | [193845-sandwich-runner.json](./193845-sandwich-runner.json) |
 | Sandwich Sim | 298133 | [298133-sandwich-sim.json](./298133-sandwich-sim.json) |
-| Sandwich Simulator | 345351 | [345351-sandwich-simulator.json](./345351-sandwich-simulator.json) |
 | Sandwich Sudoku | 153572 | [153572-sandwich-sudoku.json](./153572-sandwich-sudoku.json) |
 | Sandy & Junior: Aventura Virtual | 132863 | [132863-sandy-and-junior-aventura-virtual.json](./132863-sandy-and-junior-aventura-virtual.json) |
 | Sandy at the Telephone Company | 229980 | [229980-sandy-at-the-telephone-company.json](./229980-sandy-at-the-telephone-company.json) |
@@ -12042,6 +12041,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skronchulonch: The Game of Shooting at an Orb | 176375 | [176375-skronchulonch-the-game-of-shooting-at-an-orb.json](./176375-skronchulonch-the-game-of-shooting-at-an-orb.json) |
 | Skrotens Hjältar | 328676 | [328676-skrotens-hjaltar.json](./328676-skrotens-hjaltar.json) |
 | Skroyder Rumble | 436530 | [436530-skroyder-rumble.json](./436530-skroyder-rumble.json) |
+| Skrrrt | 437247 | [437247-skrrrt.json](./437247-skrrrt.json) |
 | Skrunkly Fighters | 327778 | [327778-skrunkly-fighters.json](./327778-skrunkly-fighters.json) |
 | Skrunkly gets a Meal Deal | 332984 | [332984-skrunkly-gets-a-meal-deal.json](./332984-skrunkly-gets-a-meal-deal.json) |
 | Skuf Backrooms | 295219 | [295219-skuf-backrooms.json](./295219-skuf-backrooms.json) |
