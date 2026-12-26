@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T05:25:53.146Z",
-  "total_soundtracks": 4790,
+  "generated_at": "2026-12-26T05:36:05.771Z",
+  "total_soundtracks": 4793,
   "games": [
     {
       "igdb_id": 292844,
@@ -4193,6 +4193,19 @@
           "album_name": "Axiom Verge 2 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2R8t36OwDeDnCCGhUEcC9N",
           "apple_music_url": "https://music.apple.com/us/album/axiom-verge-2-original-soundtrack/1581056651",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 341919,
+      "game_name": "Azhar Erriad: Hamzaoui Is Missing",
+      "game_url": "https://ostdb.net/games/azhar-erriad-hamzaoui-is-missing",
+      "albums": [
+        {
+          "album_name": "Azhar Erriad: Hamzaoui Is Missing (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3DnPWR6uNKDZ9t1BEsTXXp",
+          "apple_music_url": "https://music.apple.com/us/album/azhar-erriad-hamzaoui-is-missing-original-game-soundtrack/1829686107",
           "album_link_url": ""
         }
       ]
@@ -49380,6 +49393,19 @@
       ]
     },
     {
+      "igdb_id": 342161,
+      "game_name": "The Ember Guardian",
+      "game_url": "https://ostdb.net/games/the-ember-guardian",
+      "albums": [
+        {
+          "album_name": "The Ember Guardian (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7BovvJLoWnn2DejYuss4pg",
+          "apple_music_url": "https://music.apple.com/us/album/the-ember-guardian-original-game-soundtrack/1894997527",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 107429,
       "game_name": "The End of the Sun",
       "game_url": "https://ostdb.net/games/the-end-of-the-sun",
@@ -56590,6 +56616,19 @@
           "album_name": "WHAT THE BAT? (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/52LCenkn6RhHRBthhKcTB5",
           "apple_music_url": "https://music.apple.com/us/album/what-the-bat-original-video-game-soundtrack/6824397173",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 341976,
+      "game_name": "What Walks on Four Legs",
+      "game_url": "https://ostdb.net/games/what-walks-on-four-legs",
+      "albums": [
+        {
+          "album_name": "What Walks on Four Legs (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/59FdyRBQ9taIScnkuqNHFG",
+          "apple_music_url": "https://music.apple.com/us/album/what-walks-on-four-legs-original-game-soundtrack-ep/1541226329",
           "album_link_url": ""
         }
       ]
