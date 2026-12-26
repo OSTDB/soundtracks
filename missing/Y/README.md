@@ -187,6 +187,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yamato | 6143 | [6143-yamato.json](./6143-yamato.json) |
 | YamaYama | 33194 | [33194-yamayama.json](./33194-yamayama.json) |
 | Yamb | 252306 | [252306-yamb.json](./252306-yamb.json) |
+| Yambify | 438640 | [438640-yambify.json](./438640-yambify.json) |
 | YAMC: Yet Another Minesweeper Client | 226113 | [226113-yamc-yet-another-minesweeper-client.json](./226113-yamc-yet-another-minesweeper-client.json) |
 | Yamedomo | 332392 | [332392-yamedomo.json](./332392-yamedomo.json) |
 | Yametei | 114842 | [114842-yametei.json](./114842-yametei.json) |
