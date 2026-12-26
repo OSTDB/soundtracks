@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T06:26:16.945Z",
-  "total_soundtracks": 4814,
+  "generated_at": "2026-12-26T06:36:19.262Z",
+  "total_soundtracks": 4818,
   "games": [
     {
       "igdb_id": 292844,
@@ -8701,6 +8701,19 @@
           "album_name": "Champions of Anteria (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1PYBXcA09t9TsT3JRi089I",
           "apple_music_url": "https://music.apple.com/us/album/champions-of-anteria-original-game-soundtrack/1594184289",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 340854,
+      "game_name": "Chance's Lucky Escape",
+      "game_url": "https://ostdb.net/games/chances-lucky-escape",
+      "albums": [
+        {
+          "album_name": "Chance's Lucky Escape (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6yYHxJzM1cOVeoru6JDASy",
+          "apple_music_url": "https://music.apple.com/us/album/chances-lucky-escape-original-soundtrack/1821927749",
           "album_link_url": ""
         }
       ]
@@ -20910,6 +20923,19 @@
           "album_name": "Green Hell (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1DAOXRhkCCdVKMoQW3WbaO",
           "apple_music_url": "https://music.apple.com/us/album/green-hell-official-soundtrack/1546079358",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 340324,
+      "game_name": "Greenhearth Necromancer",
+      "game_url": "https://ostdb.net/games/greenhearth-necromancer",
+      "albums": [
+        {
+          "album_name": "Greenhearth Necromancer (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0pQ8Wgop6QLfwIQWHnplDr",
+          "apple_music_url": "https://music.apple.com/us/album/greenhearth-necromancer-official-soundtrack/1893704397",
           "album_link_url": ""
         }
       ]
@@ -37154,6 +37180,19 @@
       ]
     },
     {
+      "igdb_id": 340289,
+      "game_name": "Providence",
+      "game_url": "https://ostdb.net/games/providence",
+      "albums": [
+        {
+          "album_name": "Providence (Original Motion Design Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/09DLOQlEs8ctdKLMoIdqnp",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 18134,
       "game_name": "Prune",
       "game_url": "https://ostdb.net/games/prune",
@@ -38755,6 +38794,19 @@
           "album_name": "Remorse: The List (Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6iCrBUKV4XBucxuR5I0lRY",
           "apple_music_url": "https://music.apple.com/us/album/remorse-the-list-soundtrack-ep/1622262132",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 340094,
+      "game_name": "Remote Realms",
+      "game_url": "https://ostdb.net/games/remote-realms",
+      "albums": [
+        {
+          "album_name": "Remote Realms (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4nc1Rf2iAEMjqjOPEdhBod",
+          "apple_music_url": "https://music.apple.com/us/album/remote-realms-original-soundtrack/1789814566",
           "album_link_url": ""
         }
       ]
