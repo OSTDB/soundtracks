@@ -98,7 +98,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | I am queer, am I legit ? | 179940 | [179940-i-am-queer-am-i-legit.json](./179940-i-am-queer-am-i-legit.json) |
 | I am Rabbit | 256727 | [256727-i-am-rabbit.json](./256727-i-am-rabbit.json) |
 | I Am Reiko | 283344 | [283344-i-am-reiko.json](./283344-i-am-reiko.json) |
-| I Am Reptile | 345086 | [345086-i-am-reptile.json](./345086-i-am-reptile.json) |
 | I am Rolling | 249108 | [249108-i-am-rolling.json](./249108-i-am-rolling.json) |
 | I am Sakuya VR: Touhou FPS Game | 244477 | [244477-i-am-sakuya-vr-touhou-fps-game.json](./244477-i-am-sakuya-vr-touhou-fps-game.json) |
 | I am Sakuya: Touhou FPS Game | 199475 | [199475-i-am-sakuya-touhou-fps-game.json](./199475-i-am-sakuya-touhou-fps-game.json) |
