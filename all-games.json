@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T00:06:03.585Z",
-  "total_soundtracks": 4678,
+  "generated_at": "2026-12-26T00:15:58.305Z",
+  "total_soundtracks": 4679,
   "games": [
     {
       "igdb_id": 292844,
@@ -14535,6 +14535,19 @@
           "album_name": "Eight Dragons (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7CEAv1Fb8Rjx05pLDNbQIM",
           "apple_music_url": "https://music.apple.com/us/album/eight-dragons-original-game-soundtrack/1639644059",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 352501,
+      "game_name": "Einherjar's Ascent",
+      "game_url": "https://ostdb.net/games/einherjars-ascent",
+      "albums": [
+        {
+          "album_name": "Einherjar's Ascent (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2CHSBBhLfr0qHObCK0FNUZ",
+          "apple_music_url": "https://music.apple.com/us/album/einherjars-ascent-original-game-soundtrack/1838687292",
           "album_link_url": ""
         }
       ]
