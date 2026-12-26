@@ -3629,7 +3629,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cat 'S' Trophy | 91045 | [91045-cat-s-trophy.json](./91045-cat-s-trophy.json) |
 | Cat & Butterfly | 303725 | [303725-cat-and-butterfly.json](./303725-cat-and-butterfly.json) |
 | Cat & Caro | 433341 | [433341-cat-and-caro.json](./433341-cat-and-caro.json) |
-| Cat & Farm Pals | 341294 | [341294-cat-and-farm-pals.json](./341294-cat-and-farm-pals.json) |
 | Cat & Gold | 272369 | [272369-cat-and-gold.json](./272369-cat-and-gold.json) |
 | Cat & Mice | 217774 | [217774-cat-and-mice.json](./217774-cat-and-mice.json) |
 | Cat & Mouse | 123744 | [123744-cat-and-mouse.json](./123744-cat-and-mouse.json) |
