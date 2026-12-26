@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T06:16:17.147Z",
-  "total_soundtracks": 4809,
+  "generated_at": "2026-12-26T06:26:16.945Z",
+  "total_soundtracks": 4814,
   "games": [
     {
       "igdb_id": 292844,
@@ -6067,6 +6067,19 @@
           "album_name": "Black (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6segWEuTWB2XSlBSgaEYqY",
           "apple_music_url": "https://music.apple.com/us/album/black-original-soundtrack/1496860398",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 340852,
+      "game_name": "Black Hole Havoc",
+      "game_url": "https://ostdb.net/games/black-hole-havoc",
+      "albums": [
+        {
+          "album_name": "Black Hole Havoc (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7y07X0rco54sJkKRdhmWda",
+          "apple_music_url": "https://music.apple.com/us/album/black-hole-havoc-original-soundtrack/1823432587",
           "album_link_url": ""
         }
       ]
@@ -18978,6 +18991,19 @@
         {
           "album_name": "Fugue in Void (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1RTKPghOJ5l7WEqsGWCJXq",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 340846,
+      "game_name": "Fulcrum Defender",
+      "game_url": "https://ostdb.net/games/fulcrum-defender",
+      "albums": [
+        {
+          "album_name": "Fulcrum Defender (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3rF6fLmTs7993LFZJSu33L",
           "apple_music_url": "",
           "album_link_url": ""
         }
@@ -34253,6 +34279,19 @@
       ]
     },
     {
+      "igdb_id": 340851,
+      "game_name": "Otto’s Galactic Groove!!",
+      "game_url": "https://ostdb.net/games/otto-s-galactic-groove",
+      "albums": [
+        {
+          "album_name": "Otto's Galactic Groove!! (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/27HicDrdVpb2fzmL4I22uj",
+          "apple_music_url": "https://music.apple.com/us/album/ottos-galactic-groove-original-game-soundtrack/1825321828",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 10646,
       "game_name": "OTTTD",
       "game_url": "https://ostdb.net/games/otttd",
@@ -43787,6 +43826,19 @@
       ]
     },
     {
+      "igdb_id": 340940,
+      "game_name": "Somniphobia",
+      "game_url": "https://ostdb.net/games/somniphobia",
+      "albums": [
+        {
+          "album_name": "Somniphobia (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4E9hAqSingIxNPjjG1Oh8R",
+          "apple_music_url": "https://music.apple.com/us/album/somniphobia-original-game-soundtrack-ep/1773772673",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 132756,
       "game_name": "Song of Iron",
       "game_url": "https://ostdb.net/games/song-of-iron",
@@ -47924,6 +47976,19 @@
           "album_name": "Tank Maniacs Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2aFdXzthXcfhjUS8p3FxVB",
           "apple_music_url": "https://music.apple.com/us/album/tank-maniacs-original-soundtrack/1489116643",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 340849,
+      "game_name": "Taria & Como",
+      "game_url": "https://ostdb.net/games/taria-and-como",
+      "albums": [
+        {
+          "album_name": "Taria and Como (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/57NnIXJ8xihvnC1iM4U3bN",
+          "apple_music_url": "https://music.apple.com/us/album/taria-and-como-original-video-game-soundtrack/1809259009",
           "album_link_url": ""
         }
       ]
