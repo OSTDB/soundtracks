@@ -4794,6 +4794,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deep Aquarium | 124688 | [124688-deep-aquarium.json](./124688-deep-aquarium.json) |
 | Deep Assault | 235816 | [235816-deep-assault.json](./235816-deep-assault.json) |
 | Deep Base | 190805 | [190805-deep-base.json](./190805-deep-base.json) |
+| Deep Beep | 437792 | [437792-deep-beep.json](./437792-deep-beep.json) |
 | Deep Below | 31368 | [31368-deep-below.json](./31368-deep-below.json) |
 | Deep Beyond | 294490 | [294490-deep-beyond.json](./294490-deep-beyond.json) |
 | Deep Black: Reloaded | 52863 | [52863-deep-black-reloaded.json](./52863-deep-black-reloaded.json) |
@@ -10931,6 +10932,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doggy | 304054 | [304054-doggy.json](./304054-doggy.json) |
 | Doggy Dinner Time | 137218 | [137218-doggy-dinner-time.json](./137218-doggy-dinner-time.json) |
 | Doggy Don't Care | 251749 | [251749-doggy-dont-care.json](./251749-doggy-dont-care.json) |
+| Doggy Farmer | 437768 | [437768-doggy-farmer.json](./437768-doggy-farmer.json) |
 | Doggy Up! | 271657 | [271657-doggy-up.json](./271657-doggy-up.json) |
 | Doggy Waiter 2 | 319678 | [319678-doggy-waiter-2.json](./319678-doggy-waiter-2.json) |
 | DogHotel | 101582 | [101582-doghotel.json](./101582-doghotel.json) |
@@ -12639,6 +12641,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dots on Dash | 89800 | [89800-dots-on-dash.json](./89800-dots-on-dash.json) |
 | Dots Pop : Sexy Hentai Girls | 113012 | [113012-dots-pop-sexy-hentai-girls.json](./113012-dots-pop-sexy-hentai-girls.json) |
 | Dots Tails | 57451 | [57451-dots-tails.json](./57451-dots-tails.json) |
+| Dots vs Pixels | 437769 | [437769-dots-vs-pixels.json](./437769-dots-vs-pixels.json) |
 | Dots: Revamped! | 120099 | [120099-dots-revamped.json](./120099-dots-revamped.json) |
 | Dots! | 171484 | [171484-dots.json](./171484-dots.json) |
 | DotsLine | 108188 | [108188-dotsline.json](./108188-dotsline.json) |
@@ -15825,6 +15828,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drumpf 2: Lost, But Not Forgotten! | 120366 | [120366-drumpf-2-lost-but-not-forgotten.json](./120366-drumpf-2-lost-but-not-forgotten.json) |
 | Drumpfy Walls | 116061 | [116061-drumpfy-walls.json](./116061-drumpfy-walls.json) |
 | Drums | 187313 | [187313-drums.json](./187313-drums.json) |
+| Drums & Steel | 437657 | [437657-drums-and-steel.json](./437657-drums-and-steel.json) |
 | Drums Challenge | 202159 | [202159-drums-challenge.json](./202159-drums-challenge.json) |
 | Drums Hero PC | 37398 | [37398-drums-hero-pc.json](./37398-drums-hero-pc.json) |
 | Drums of War | 123803 | [123803-drums-of-war.json](./123803-drums-of-war.json) |
