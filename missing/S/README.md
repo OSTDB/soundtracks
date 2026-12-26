@@ -2182,6 +2182,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SauceLore | 265541 | [265541-saucelore.json](./265541-saucelore.json) |
 | Saucer Attack! | 59645 | [59645-saucer-attack.json](./59645-saucer-attack.json) |
 | Saucer Destruction 3: Armagedon | 337204 | [337204-saucer-destruction-3-armagedon.json](./337204-saucer-destruction-3-armagedon.json) |
+| Saucer Rumble Showdown | 437783 | [437783-saucer-rumble-showdown.json](./437783-saucer-rumble-showdown.json) |
 | Saucer-Like | 29278 | [29278-saucer-like.json](./29278-saucer-like.json) |
 | Saucers | 245744 | [245744-saucers.json](./245744-saucers.json) |
 | Saucy Boy Adventures | 210095 | [210095-saucy-boy-adventures.json](./210095-saucy-boy-adventures.json) |
@@ -6338,6 +6339,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SGS Pacific D-Day | 197415 | [197415-sgs-pacific-d-day.json](./197415-sgs-pacific-d-day.json) |
 | SGS Spain at War | 197187 | [197187-sgs-spain-at-war.json](./197187-sgs-spain-at-war.json) |
 | SGS Taipings | 230923 | [230923-sgs-taipings.json](./230923-sgs-taipings.json) |
+| SGS Vietnam War | 437808 | [437808-sgs-vietnam-war.json](./437808-sgs-vietnam-war.json) |
 | SGS: Heia Safari | 192520 | [192520-sgs-heia-safari.json](./192520-sgs-heia-safari.json) |
 | Sgt. Cruise | 437949 | [437949-sgt-cruise.json](./437949-sgt-cruise.json) |
 | Sgt. Rock: On the Frontline | 62056 | [62056-sgt-rock-on-the-frontline.json](./62056-sgt-rock-on-the-frontline.json) |
@@ -11181,6 +11183,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sinjid: Shadow of the Warrior | 57017 | [57017-sinjid-shadow-of-the-warrior.json](./57017-sinjid-shadow-of-the-warrior.json) |
 | Sink | 169656 | [169656-sink.json](./169656-sink.json) |
 | Sink Again | 140383 | [140383-sink-again.json](./140383-sink-again.json) |
+| Sink My Heart | 437773 | [437773-sink-my-heart.json](./437773-sink-my-heart.json) |
 | Sink or Skim | 76804 | [76804-sink-or-skim.json](./76804-sink-or-skim.json) |
 | Sink or Swim | 238836 | [238836-sink-or-swim.json](./238836-sink-or-swim.json) |
 | Sink the Fish | 282539 | [282539-sink-the-fish.json](./282539-sink-the-fish.json) |
@@ -11690,6 +11693,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skeletal Avenger | 136435 | [136435-skeletal-avenger.json](./136435-skeletal-avenger.json) |
 | Skeletal Dance Party | 101064 | [101064-skeletal-dance-party.json](./101064-skeletal-dance-party.json) |
 | Skeletal Dos Dreams | 176781 | [176781-skeletal-dos-dreams.json](./176781-skeletal-dos-dreams.json) |
+| Skeletal Heroes: Attack of the Slimes | 437655 | [437655-skeletal-heroes-attack-of-the-slimes.json](./437655-skeletal-heroes-attack-of-the-slimes.json) |
 | Skeletal Skism | 186315 | [186315-skeletal-skism.json](./186315-skeletal-skism.json) |
 | Skeletal Skism 2 | 309911 | [309911-skeletal-skism-2.json](./309911-skeletal-skism-2.json) |
 | Skeletery | 236756 | [236756-skeletery.json](./236756-skeletery.json) |
@@ -22725,6 +22729,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Squish and the Corrupted Crystal | 47996 | [47996-squish-and-the-corrupted-crystal.json](./47996-squish-and-the-corrupted-crystal.json) |
 | Squish Machine | 113635 | [113635-squish-machine.json](./113635-squish-machine.json) |
 | Squish Machine | 354184 | [354184-squish-machine.json](./354184-squish-machine.json) |
+| Squish N Pops | 437656 | [437656-squish-n-pops.json](./437656-squish-n-pops.json) |
 | Squish Run | 251204 | [251204-squish-run.json](./251204-squish-run.json) |
 | Squish the Zombies | 257367 | [257367-squish-the-zombies.json](./257367-squish-the-zombies.json) |
 | Squish'ems | 130801 | [130801-squishems.json](./130801-squishems.json) |
@@ -34235,6 +34240,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swingin' | 333700 | [333700-swingin.json](./333700-swingin.json) |
 | Swingin' Beats | 338204 | [338204-swingin-beats.json](./338204-swingin-beats.json) |
 | Swinging Over It with Alin Lucian | 116415 | [116415-swinging-over-it-with-alin-lucian.json](./116415-swinging-over-it-with-alin-lucian.json) |
+| Swinging Pier Clean Simulator | 437786 | [437786-swinging-pier-clean-simulator.json](./437786-swinging-pier-clean-simulator.json) |
 | Swinging Singles | 92158 | [92158-swinging-singles.json](./92158-swinging-singles.json) |
 | Swinging Stupendo | 93874 | [93874-swinging-stupendo.json](./93874-swinging-stupendo.json) |
 | Swinging-Man | 188428 | [188428-swinging-man.json](./188428-swinging-man.json) |
