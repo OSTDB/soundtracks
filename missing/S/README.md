@@ -4897,7 +4897,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sega Driving Simulator | 58382 | [58382-sega-driving-simulator.json](./58382-sega-driving-simulator.json) |
 | Sega Flipper | 308409 | [308409-sega-flipper.json](./308409-sega-flipper.json) |
 | Sega Flipper | 6130 | [6130-sega-flipper.json](./6130-sega-flipper.json) |
-| Sega Football Club Champions | 346196 | [346196-sega-football-club-champions.json](./346196-sega-football-club-champions.json) |
 | Sega Fun Pack: Sonic and the Secret Rings & Super Monkey Ball Banana Blitz | 210299 | [210299-sega-fun-pack-sonic-and-the-secret-rings-and-super-monkey-ball-banana-blitz.json](./210299-sega-fun-pack-sonic-and-the-secret-rings-and-super-monkey-ball-banana-blitz.json) |
 | Sega Game Pack 4 in 1 | 79600 | [79600-sega-game-pack-4-in-1.json](./79600-sega-game-pack-4-in-1.json) |
 | Sega Genesis Classic Collection: Gold Edition | 51261 | [51261-sega-genesis-classic-collection-gold-edition.json](./51261-sega-genesis-classic-collection-gold-edition.json) |
@@ -5950,7 +5949,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seven Seas: Adventures | 321013 | [321013-seven-seas-adventures.json](./321013-seven-seas-adventures.json) |
 | Seven Seasonings | 184449 | [184449-seven-seasonings.json](./184449-seven-seasonings.json) |
 | Seven Second Summer Camp | 283350 | [283350-seven-second-summer-camp.json](./283350-seven-second-summer-camp.json) |
-| Seven Sinners | 346393 | [346393-seven-sinners.json](./346393-seven-sinners.json) |
 | Seven Sins: Academic Version | 112933 | [112933-seven-sins-academic-version.json](./112933-seven-sins-academic-version.json) |
 | Seven Skies to Paradise | 219601 | [219601-seven-skies-to-paradise.json](./219601-seven-skies-to-paradise.json) |
 | Seven Souls Online | 166033 | [166033-seven-souls-online.json](./166033-seven-souls-online.json) |
