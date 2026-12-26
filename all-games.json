@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T05:16:06.161Z",
-  "total_soundtracks": 4789,
+  "generated_at": "2026-12-26T05:25:53.146Z",
+  "total_soundtracks": 4790,
   "games": [
     {
       "igdb_id": 292844,
@@ -24966,6 +24966,19 @@
           "album_name": "Iterum (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0BmMGhOJsIsUpVU4rCaBwq",
           "apple_music_url": "https://music.apple.com/us/album/iterum-original-soundtrack/1755633585",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 342482,
+      "game_name": "Ithya: Magic Studies",
+      "game_url": "https://ostdb.net/games/ithya-magic-studies",
+      "albums": [
+        {
+          "album_name": "Ithya: Magic Studies (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/74Ww1uWu7wgXUuJsPTpq25",
+          "apple_music_url": "https://music.apple.com/us/album/ithya-magic-studies-original-game-soundtrack/1817436153",
           "album_link_url": ""
         }
       ]
