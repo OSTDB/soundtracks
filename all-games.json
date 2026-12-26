@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T06:46:11.936Z",
-  "total_soundtracks": 4822,
+  "generated_at": "2026-12-26T06:56:04.711Z",
+  "total_soundtracks": 4825,
   "games": [
     {
       "igdb_id": 292844,
@@ -6111,6 +6111,19 @@
       ]
     },
     {
+      "igdb_id": 339816,
+      "game_name": "Black Mirror: Thronglets",
+      "game_url": "https://ostdb.net/games/black-mirror-thronglets",
+      "albums": [
+        {
+          "album_name": "Black Mirror: Thronglets (Soundtrack from the Netflix Game)",
+          "spotify_url": "https://open.spotify.com/album/5H9J3GFYzqzEhzcVvQqgJi",
+          "apple_music_url": "https://music.apple.com/us/album/black-mirror-thronglets-soundtrack-from-the-netflix-game/1810300973",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 136879,
       "game_name": "Black Myth: Wukong",
       "game_url": "https://ostdb.net/games/black-myth-wukong",
@@ -8124,6 +8137,19 @@
           "album_name": "Captain ToonHead Vs The Punks From Outer Space (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0oxR99uen2XkyzLpcvtkhd",
           "apple_music_url": "https://music.apple.com/us/album/captain-toonhead-vs-the-punks-from-outer-space/1732382004",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 340031,
+      "game_name": "Captured 2",
+      "game_url": "https://ostdb.net/games/captured-2",
+      "albums": [
+        {
+          "album_name": "CAPTURED 2 (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7tKystxK6ENuuUYDSL58H7",
+          "apple_music_url": "https://music.apple.com/us/album/captured-2-original-soundtrack-ep/6766656617",
           "album_link_url": ""
         }
       ]
@@ -17076,6 +17102,19 @@
           "album_name": "Fight’N Rage Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/52W0Scze6OLKpiFTrVrqZI",
           "apple_music_url": "https://music.apple.com/us/album/fightn-rage-original-soundtrack/1332685896",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 340072,
+      "game_name": "Fightland",
+      "game_url": "https://ostdb.net/games/fightland",
+      "albums": [
+        {
+          "album_name": "FIGHTLAND (Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3nftSvZdqu86qd7lG9kWR8",
+          "apple_music_url": "https://music.apple.com/us/album/fightland-video-game-soundtrack-ep/1851867150",
           "album_link_url": ""
         }
       ]
