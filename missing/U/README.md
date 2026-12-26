@@ -1964,6 +1964,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undying Dusk | 146286 | [146286-undying-dusk.json](./146286-undying-dusk.json) |
 | Undying Flower | 329481 | [329481-undying-flower.json](./329481-undying-flower.json) |
 | Undying Fortress | 258297 | [258297-undying-fortress.json](./258297-undying-fortress.json) |
+| Undying Knights | 437781 | [437781-undying-knights.json](./437781-undying-knights.json) |
 | Undying Lantern | 197131 | [197131-undying-lantern.json](./197131-undying-lantern.json) |
 | Undying Memoir | 270646 | [270646-undying-memoir.json](./270646-undying-memoir.json) |
 | Undying Symphony | 163194 | [163194-undying-symphony.json](./163194-undying-symphony.json) |
@@ -3028,6 +3029,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Upducted | 315982 | [315982-upducted.json](./315982-upducted.json) |
 | Upekkha | 313984 | [313984-upekkha.json](./313984-upekkha.json) |
 | Upg | 323614 | [323614-upg.json](./323614-upg.json) |
+| UPG Cubed | 437798 | [437798-upg-cubed.json](./437798-upg-cubed.json) |
 | Upgrade | 194519 | [194519-upgrade.json](./194519-upgrade.json) |
 | UPgrade | 124754 | [124754-upgrade.json](./124754-upgrade.json) |
 | Upgrade 2021-22: Bionic Traveler | 237792 | [237792-upgrade-2021-22-bionic-traveler.json](./237792-upgrade-2021-22-bionic-traveler.json) |
