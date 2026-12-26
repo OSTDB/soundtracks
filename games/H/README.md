@@ -75,6 +75,7 @@
 | [Heat Signature](https://ostdb.net/games/heat-signature) | **Heat Signature (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/7wc5969CeTDcp4aZdQv44r) |
 | [Heaven Will Be Mine](https://ostdb.net/games/heaven-will-be-mine) | **Heaven Will Be Mine (Original Video Game Soundtrack)** · [Spotify](https://open.spotify.com/album/6JM8Ou8bvyRFn9p914ZOrn) · [Apple Music](https://music.apple.com/us/album/heaven-will-be-mine-original-video-game-soundtrack/1776868558) |
 | [Heavy Metal Machines](https://ostdb.net/games/heavy-metal-machines) | **Heavy Metal Machines (Official Soundtrack)** · [Spotify](https://open.spotify.com/album/5UZUIyYf5fwflCcDfIES83) |
+| [Heist Royale](https://ostdb.net/games/heist-royale) | **Heist Royale (Official Soundtrack) - EP** · [Spotify](https://open.spotify.com/album/7hvQebd4gc9mejxV6VWgxk) · [Apple Music](https://music.apple.com/us/album/heist-royale-official-soundtrack-ep/1787836181) |
 | [HeistGeist](https://ostdb.net/games/heistgeist) | **HeistGeist (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/3NejBDKtVxHVcqoeAhv02O) · [Apple Music](https://music.apple.com/us/album/heistgeist-original-soundtrack/1781445809) |
 | [Hektor](https://ostdb.net/games/hektor) | **Hektor (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/2L0IAniBIKsPLEoLKcEdLP) · [Apple Music](https://music.apple.com/us/album/hektor-original-soundtrack/1192933379) |
 | [Helheim](https://ostdb.net/games/helheim) | **Helheim (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/7Ei6DBblBXYLChvMOsb2k7) |
