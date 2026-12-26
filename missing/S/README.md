@@ -4226,7 +4226,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seasonal Assistant | 147731 | [147731-seasonal-assistant.json](./147731-seasonal-assistant.json) |
 | Seasonal Reset: Christmas Edition | 437666 | [437666-seasonal-reset-christmas-edition.json](./437666-seasonal-reset-christmas-edition.json) |
 | Seasonal Soccer | 90188 | [90188-seasonal-soccer.json](./90188-seasonal-soccer.json) |
-| Seasonala Cemetery | 341995 | [341995-seasonala-cemetery.json](./341995-seasonala-cemetery.json) |
 | SeasonPark | 263440 | [263440-seasonpark.json](./263440-seasonpark.json) |
 | Seasons | 201425 | [201425-seasons.json](./201425-seasons.json) |
 | Seasons | 201524 | [201524-seasons.json](./201524-seasons.json) |
