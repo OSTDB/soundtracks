@@ -9041,7 +9041,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blitzkrieg: Total Challenge | 55955 | [55955-blitzkrieg-total-challenge.json](./55955-blitzkrieg-total-challenge.json) |
 | Blitzkrieg: Toubu Sensen 1941-45 | 242517 | [242517-blitzkrieg-toubu-sensen-1941-45.json](./242517-blitzkrieg-toubu-sensen-1941-45.json) |
 | BlitzPunch | 188123 | [188123-blitzpunch.json](./188123-blitzpunch.json) |
-| Blitzstrike | 345924 | [345924-blitzstrike.json](./345924-blitzstrike.json) |
 | Blix | 41467 | [41467-blix.json](./41467-blix.json) |
 | Blix & Chocolate Mine | 145031 | [145031-blix-and-chocolate-mine.json](./145031-blix-and-chocolate-mine.json) |
 | Blixten Quest | 110917 | [110917-blixten-quest.json](./110917-blixten-quest.json) |
