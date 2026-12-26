@@ -6423,6 +6423,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alien Crush | 12492 | [12492-alien-crush.json](./12492-alien-crush.json) |
 | Alien Crush Returns | 51097 | [51097-alien-crush-returns.json](./51097-alien-crush-returns.json) |
 | Alien Cube | 254779 | [254779-alien-cube.json](./254779-alien-cube.json) |
+| Alien Dating Simulator | 438629 | [438629-alien-dating-simulator.json](./438629-alien-dating-simulator.json) |
 | Alien Dawn | 141582 | [141582-alien-dawn.json](./141582-alien-dawn.json) |
 | Alien Dead | 229715 | [229715-alien-dead.json](./229715-alien-dead.json) |
 | Alien Death Mob | 148317 | [148317-alien-death-mob.json](./148317-alien-death-mob.json) |
@@ -16688,6 +16689,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Awakening of Dragon | 208908 | [208908-awakening-of-dragon.json](./208908-awakening-of-dragon.json) |
 | Awakening of Heroes | 61561 | [61561-awakening-of-heroes.json](./61561-awakening-of-heroes.json) |
 | Awakening of Legend | 219717 | [219717-awakening-of-legend.json](./219717-awakening-of-legend.json) |
+| Awakening of Mono | 438616 | [438616-awakening-of-mono.json](./438616-awakening-of-mono.json) |
 | Awakening of the Eclipse | 299028 | [299028-awakening-of-the-eclipse.json](./299028-awakening-of-the-eclipse.json) |
 | Awakening Sarah | 255727 | [255727-awakening-sarah.json](./255727-awakening-sarah.json) |
 | Awakening the Light | 158553 | [158553-awakening-the-light.json](./158553-awakening-the-light.json) |
