@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T00:45:55.693Z",
-  "total_soundtracks": 4686,
+  "generated_at": "2026-12-26T00:56:13.387Z",
+  "total_soundtracks": 4690,
   "games": [
     {
       "igdb_id": 292844,
@@ -8979,6 +8979,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/cleared-hot-sound-track/1891190047?uo=4",
           "album_link_url": "https://album.link/i/1891190047"
+        }
+      ]
+    },
+    {
+      "igdb_id": 350384,
+      "game_name": "Climate Station",
+      "game_url": "https://ostdb.net/games/climate-station",
+      "albums": [
+        {
+          "album_name": "Climate Station (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5nmxws8rkgRjVQlAyXvmIm",
+          "apple_music_url": "https://music.apple.com/us/album/climate-station-original-soundtrack/1832809085",
+          "album_link_url": ""
         }
       ]
     },
@@ -40915,6 +40928,19 @@
       ]
     },
     {
+      "igdb_id": 350367,
+      "game_name": "Shelter of Sursur",
+      "game_url": "https://ostdb.net/games/shelter-of-sursur",
+      "albums": [
+        {
+          "album_name": "Shelter of Sursur (Original Game Soundtrack) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/shelter-of-sursur-original-game-soundtrack-ep/6810721727",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 11542,
       "game_name": "Shenmue III",
       "game_url": "https://ostdb.net/games/shenmue-iii",
@@ -43497,6 +43523,19 @@
       ]
     },
     {
+      "igdb_id": 350342,
+      "game_name": "Speedrun Simulator",
+      "game_url": "https://ostdb.net/games/speedrun-simulator",
+      "albums": [
+        {
+          "album_name": "Speedrun Simulator (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/6Y0J5gXNdYxlDebObwKQ9x",
+          "apple_music_url": "https://music.apple.com/us/album/speedrun-simulator-original-game-soundtrack-ep/1818378616",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 112870,
       "game_name": "Spellbreak",
       "game_url": "https://ostdb.net/games/spellbreak",
@@ -46000,6 +46039,19 @@
           "album_name": "Swarmlake (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/05G5uRZNYJpc5S5F5JZ2Ac",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 350587,
+      "game_name": "Sweet Calamity",
+      "game_url": "https://ostdb.net/games/sweet-calamity",
+      "albums": [
+        {
+          "album_name": "Sweet Calamity (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4WAr6Rku2XJHUFaP3MEGCt",
+          "apple_music_url": "https://music.apple.com/us/album/sweet-calamity-original-game-soundtrack-ep/1892418146",
           "album_link_url": ""
         }
       ]
