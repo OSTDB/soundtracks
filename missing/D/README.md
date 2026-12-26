@@ -4769,7 +4769,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dee's Nuts | 206876 | [206876-dees-nuts.json](./206876-dees-nuts.json) |
 | Dee's Nuts 2 | 275871 | [275871-dees-nuts-2.json](./275871-dees-nuts-2.json) |
 | Deed: Sustainable Business | 240201 | [240201-deed-sustainable-business.json](./240201-deed-sustainable-business.json) |
-| Deedlee Doo! Carkour! | 342090 | [342090-deedlee-doo-carkour.json](./342090-deedlee-doo-carkour.json) |
 | Deeeep.io | 79267 | [79267-deeeep-io.json](./79267-deeeep-io.json) |
 | Deeeer Simulator | 114764 | [114764-deeeer-simulator.json](./114764-deeeer-simulator.json) |
 | Deeeer Simulator: The Final Evolution of Deeeer | 196067 | [196067-deeeer-simulator-the-final-evolution-of-deeeer.json](./196067-deeeer-simulator-the-final-evolution-of-deeeer.json) |
