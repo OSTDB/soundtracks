@@ -7666,6 +7666,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DGU: Death God University - Finals Week | 165962 | [165962-dgu-death-god-university-finals-week.json](./165962-dgu-death-god-university-finals-week.json) |
 | DGU: Death God University - Midterm Mania | 171457 | [171457-dgu-death-god-university-midterm-mania.json](./171457-dgu-death-god-university-midterm-mania.json) |
 | DGU: Death God University - Sinister Semester | 171337 | [171337-dgu-death-god-university-sinister-semester.json](./171337-dgu-death-god-university-sinister-semester.json) |
+| Dhalool | 438422 | [438422-dhalool.json](./438422-dhalool.json) |
 | Dharma Dojo | 42529 | [42529-dharma-dojo.json](./42529-dharma-dojo.json) |
 | Dharma Dojo | 79948 | [79948-dharma-dojo.json](./79948-dharma-dojo.json) |
 | DHL Box Stacker Pro | 251774 | [251774-dhl-box-stacker-pro.json](./251774-dhl-box-stacker-pro.json) |
@@ -8702,6 +8703,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dinner Bell | 60005 | [60005-dinner-bell.json](./60005-dinner-bell.json) |
 | Dinner Date | 9822 | [9822-dinner-date.json](./9822-dinner-date.json) |
 | Dinner Defenders | 295489 | [295489-dinner-defenders.json](./295489-dinner-defenders.json) |
+| Dinner Disaster | 438535 | [438535-dinner-disaster.json](./438535-dinner-disaster.json) |
 | Dinner Etiquette VR | 160138 | [160138-dinner-etiquette-vr.json](./160138-dinner-etiquette-vr.json) |
 | Dinner for Pigeons | 168385 | [168385-dinner-for-pigeons.json](./168385-dinner-for-pigeons.json) |
 | Dinner Party | 179992 | [179992-dinner-party.json](./179992-dinner-party.json) |
@@ -12242,6 +12244,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doomori | 182208 | [182208-doomori.json](./182208-doomori.json) |
 | Doomori: Eternal | 191364 | [191364-doomori-eternal.json](./191364-doomori-eternal.json) |
 | DOOMpad | 246907 | [246907-doompad.json](./246907-doompad.json) |
+| DoomRL Arsenal | 438391 | [438391-doomrl-arsenal.json](./438391-doomrl-arsenal.json) |
 | Doomscrillion | 435651 | [435651-doomscrillion.json](./435651-doomscrillion.json) |
 | Doomsday | 214070 | [214070-doomsday.json](./214070-doomsday.json) |
 | Doomsday | 219754 | [219754-doomsday.json](./219754-doomsday.json) |
@@ -17780,6 +17783,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dynasty Warriors: Gundam | 6977 | [6977-dynasty-warriors-gundam.json](./6977-dynasty-warriors-gundam.json) |
 | Dynasty Warriors: Gundam 2 | 6978 | [6978-dynasty-warriors-gundam-2.json](./6978-dynasty-warriors-gundam-2.json) |
 | Dynasty Warriors: Gundam 3 | 6982 | [6982-dynasty-warriors-gundam-3.json](./6982-dynasty-warriors-gundam-3.json) |
+| Dynasty Warriors: Gundam 3 Recomp | 438421 | [438421-dynasty-warriors-gundam-3-recomp.json](./438421-dynasty-warriors-gundam-3-recomp.json) |
 | Dynasty Warriors: Origins - Digital Deluxe Edition | 327145 | [327145-dynasty-warriors-origins-digital-deluxe-edition.json](./327145-dynasty-warriors-origins-digital-deluxe-edition.json) |
 | Dynasty Warriors: Overlords | 214093 | [214093-dynasty-warriors-overlords.json](./214093-dynasty-warriors-overlords.json) |
 | Dynasty Warriors: Strikeforce | 6983 | [6983-dynasty-warriors-strikeforce.json](./6983-dynasty-warriors-strikeforce.json) |
