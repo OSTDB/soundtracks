@@ -1132,6 +1132,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Balance The Hat | 252945 | [252945-balance-the-hat.json](./252945-balance-the-hat.json) |
 | Balance The Stick | 255844 | [255844-balance-the-stick.json](./255844-balance-the-stick.json) |
 | Balance Weight | 242397 | [242397-balance-weight.json](./242397-balance-weight.json) |
+| Balance: Number Puzzle | 438530 | [438530-balance-number-puzzle.json](./438530-balance-number-puzzle.json) |
 | Balanced | 320309 | [320309-balanced.json](./320309-balanced.json) |
 | Balancefield | 180826 | [180826-balancefield.json](./180826-balancefield.json) |
 | BalanCity | 25278 | [25278-balancity.json](./25278-balancity.json) |
@@ -4499,6 +4500,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beast Farmer | 233205 | [233205-beast-farmer.json](./233205-beast-farmer.json) |
 | Beast Fighter | 56719 | [56719-beast-fighter.json](./56719-beast-fighter.json) |
 | Beast Fists | 211096 | [211096-beast-fists.json](./211096-beast-fists.json) |
+| Beast Forge | 438514 | [438514-beast-forge.json](./438514-beast-forge.json) |
 | Beast Hour | 151329 | [151329-beast-hour.json](./151329-beast-hour.json) |
 | Beast King | 113488 | [113488-beast-king.json](./113488-beast-king.json) |
 | Beast League | 251206 | [251206-beast-league.json](./251206-beast-league.json) |
@@ -16210,6 +16212,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bus Simulator 27: Deluxe Pack | 438450 | [438450-bus-simulator-27-deluxe-pack.json](./438450-bus-simulator-27-deluxe-pack.json) |
 | Bus Simulator 27: Karsan Bus Pack | 438442 | [438442-bus-simulator-27-karsan-bus-pack.json](./438442-bus-simulator-27-karsan-bus-pack.json) |
 | Bus Simulator 27: Mercedes-Benz Intouro | 438445 | [438445-bus-simulator-27-mercedes-benz-intouro.json](./438445-bus-simulator-27-mercedes-benz-intouro.json) |
+| Bus Simulator 27: Year 1 Edition | 438452 | [438452-bus-simulator-27-year-1-edition.json](./438452-bus-simulator-27-year-1-edition.json) |
 | Bus Simulator 27: Year 1 Season Pass | 438451 | [438451-bus-simulator-27-year-1-season-pass.json](./438451-bus-simulator-27-year-1-season-pass.json) |
 | Bus Simulator 3D | 241060 | [241060-bus-simulator-3d.json](./241060-bus-simulator-3d.json) |
 | Bus Simulator City Ride | 210909 | [210909-bus-simulator-city-ride.json](./210909-bus-simulator-city-ride.json) |
