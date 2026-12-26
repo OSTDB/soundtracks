@@ -1213,6 +1213,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zidane: Football Generation 2002 | 49351 | [49351-zidane-football-generation-2002.json](./49351-zidane-football-generation-2002.json) |
 | ZiDouQianWen | 287677 | [287677-zidouqianwen.json](./287677-zidouqianwen.json) |
 | Ziegel: An Arcade Platformer | 96206 | [96206-ziegel-an-arcade-platformer.json](./96206-ziegel-an-arcade-platformer.json) |
+| Zifir: Cards of the Depths | 437627 | [437627-zifir-cards-of-the-depths.json](./437627-zifir-cards-of-the-depths.json) |
 | Zig | 96695 | [96695-zig.json](./96695-zig.json) |
 | Zig Zag | 179637 | [179637-zig-zag.json](./179637-zig-zag.json) |
 | Zig Zag Ball | 74720 | [74720-zig-zag-ball.json](./74720-zig-zag-ball.json) |
