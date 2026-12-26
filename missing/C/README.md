@@ -12267,7 +12267,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Condition 24 | 159774 | [159774-condition-24.json](./159774-condition-24.json) |
 | Condition Red | 111810 | [111810-condition-red.json](./111810-condition-red.json) |
 | Conditus | 203672 | [203672-conditus.json](./203672-conditus.json) |
-| Condo | 349936 | [349936-condo.json](./349936-condo.json) |
 | Condor | 305434 | [305434-condor.json](./305434-condor.json) |
 | Condor | 305435 | [305435-condor.json](./305435-condor.json) |
 | Condor | 47268 | [47268-condor.json](./47268-condor.json) |
