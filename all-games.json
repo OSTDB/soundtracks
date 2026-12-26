@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T07:05:58.646Z",
-  "total_soundtracks": 4827,
+  "generated_at": "2026-12-26T07:16:03.506Z",
+  "total_soundtracks": 4830,
   "games": [
     {
       "igdb_id": 292844,
@@ -10808,6 +10808,19 @@
       ]
     },
     {
+      "igdb_id": 339352,
+      "game_name": "Cubey Quarry",
+      "game_url": "https://ostdb.net/games/cubey-quarry",
+      "albums": [
+        {
+          "album_name": "Cubey Quarry (Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1cjSrtMEGyVznQWVyZVOD3",
+          "apple_music_url": "https://music.apple.com/us/album/cubey-quarry-game-soundtrack/1797990944",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 94138,
       "game_name": "Cubots: The Origins",
       "game_url": "https://ostdb.net/games/cubots-the-origins",
@@ -13850,6 +13863,19 @@
           "album_name": "Door Kickers: Action Squad (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1dqJ5CApwk5kl1TE3nPOGn",
           "apple_music_url": "https://music.apple.com/us/album/door-kickers-action-squad-original-video-game-soundtrack/1435126446",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 339295,
+      "game_name": "Doors",
+      "game_url": "https://ostdb.net/games/doors",
+      "albums": [
+        {
+          "album_name": "Doors (Original Game Soundtrack), Vol. 5",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/doors-original-game-soundtrack-vol-5/1841963986",
           "album_link_url": ""
         }
       ]
@@ -26030,6 +26056,19 @@
           "album_name": "Kind Words (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0dbOknL5rOAjW665YaVp7n",
           "apple_music_url": "https://music.apple.com/us/album/kind-words-original-game-soundtrack/1486471097",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 339398,
+      "game_name": "Kinder Finders",
+      "game_url": "https://ostdb.net/games/kinder-finders",
+      "albums": [
+        {
+          "album_name": "Kinder Finders (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3Ry0Ulk24XSRxbesvYvEME",
+          "apple_music_url": "https://music.apple.com/us/album/kinder-finders-original-game-soundtrack/1815451285",
           "album_link_url": ""
         }
       ]
