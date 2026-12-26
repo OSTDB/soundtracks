@@ -382,6 +382,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Labyrinthian Lockdown | 290627 | [290627-labyrinthian-lockdown.json](./290627-labyrinthian-lockdown.json) |
 | Labyrinthian: Lost 'til Dawn | 238512 | [238512-labyrinthian-lost-til-dawn.json](./238512-labyrinthian-lost-til-dawn.json) |
 | Labyrinthine | 133409 | [133409-labyrinthine.json](./133409-labyrinthine.json) |
+| Labyrinthine: Lost in the Sands | 437372 | [437372-labyrinthine-lost-in-the-sands.json](./437372-labyrinthine-lost-in-the-sands.json) |
 | Labyrinthion | 92848 | [92848-labyrinthion.json](./92848-labyrinthion.json) |
 | Labyrinths 2 | 27188 | [27188-labyrinths-2.json](./27188-labyrinths-2.json) |
 | Labyrinths of Atlantis | 93788 | [93788-labyrinths-of-atlantis.json](./93788-labyrinths-of-atlantis.json) |
