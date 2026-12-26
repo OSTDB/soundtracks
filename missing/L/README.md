@@ -2185,7 +2185,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Led Zeppelin: Rock Band | 250665 | [250665-led-zeppelin-rock-band.json](./250665-led-zeppelin-rock-band.json) |
 | Leder Panzer | 108318 | [108318-leder-panzer.json](./108318-leder-panzer.json) |
 | Lederzwerge Deluxe XXL Version | 84279 | [84279-lederzwerge-deluxe-xxl-version.json](./84279-lederzwerge-deluxe-xxl-version.json) |
-| Ledgerbound | 347856 | [347856-ledgerbound.json](./347856-ledgerbound.json) |
 | Ledoliel | 128629 | [128629-ledoliel.json](./128629-ledoliel.json) |
 | Lèdòng Dárén HD | 101473 | [101473-ledong-daren-hd.json](./101473-ledong-daren-hd.json) |
 | Leds! | 84414 | [84414-leds.json](./84414-leds.json) |
