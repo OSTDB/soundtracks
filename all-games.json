@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T00:36:19.785Z",
-  "total_soundtracks": 4685,
+  "generated_at": "2026-12-26T00:45:55.693Z",
+  "total_soundtracks": 4686,
   "games": [
     {
       "igdb_id": 292844,
@@ -49726,6 +49726,19 @@
           "album_name": "The Red Strings Club Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/3PiMG7hNXg92FIfbyjWg8p",
           "apple_music_url": "https://music.apple.com/us/album/the-red-strings-club-original-soundtrack/1341968223",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 350554,
+      "game_name": "The Regreening",
+      "game_url": "https://ostdb.net/games/the-regreening",
+      "albums": [
+        {
+          "album_name": "The Regreening (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6EeO8Jb15VROGLLHYwPbwa",
+          "apple_music_url": "https://music.apple.com/us/album/the-regreening-original-game-soundtrack/6842643496",
           "album_link_url": ""
         }
       ]
