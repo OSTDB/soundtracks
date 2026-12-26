@@ -20932,7 +20932,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sphizofrenia: Concept of Horror | 251129 | [251129-sphizofrenia-concept-of-horror.json](./251129-sphizofrenia-concept-of-horror.json) |
 | Sphoxie | 102512 | [102512-sphoxie.json](./102512-sphoxie.json) |
 | SPi's Nightmare | 294059 | [294059-spis-nightmare.json](./294059-spis-nightmare.json) |
-| Spica Adventure | 353943 | [353943-spica-adventure.json](./353943-spica-adventure.json) |
 | Spica Adventure | 60051 | [60051-spica-adventure.json](./60051-spica-adventure.json) |
 | Spice and Wolf VR 2 | 124305 | [124305-spice-and-wolf-vr-2.json](./124305-spice-and-wolf-vr-2.json) |
 | Spice and Wolf: The Wind that Spans the Sea | 123448 | [123448-spice-and-wolf-the-wind-that-spans-the-sea.json](./123448-spice-and-wolf-the-wind-that-spans-the-sea.json) |
