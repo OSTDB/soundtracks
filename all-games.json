@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T02:16:13.219Z",
-  "total_soundtracks": 4724,
+  "generated_at": "2026-12-26T02:26:18.786Z",
+  "total_soundtracks": 4730,
   "games": [
     {
       "igdb_id": 292844,
@@ -6935,6 +6935,19 @@
           "album_name": "Bound (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4SzHEr9IsLYY0SznFkWoJQ",
           "apple_music_url": "https://music.apple.com/us/album/bound-original-soundtrack/1553231325",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 347765,
+      "game_name": "Bound Between Desks",
+      "game_url": "https://ostdb.net/games/bound-between-desks",
+      "albums": [
+        {
+          "album_name": "Bound Between Desks (Original Soundtrack for Bound Between Desks Game)",
+          "spotify_url": "https://open.spotify.com/album/5CBcc1PVZxG7iIFO74pL98",
+          "apple_music_url": "https://music.apple.com/us/album/bound-between-desks-original-soundtrack-for-bound-between/1793795474",
           "album_link_url": ""
         }
       ]
@@ -19987,6 +20000,19 @@
       ]
     },
     {
+      "igdb_id": 348046,
+      "game_name": "Golgalian",
+      "game_url": "https://ostdb.net/games/golgalian",
+      "albums": [
+        {
+          "album_name": "Golgalian Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/5ZrA6gMEi2DVm813DFra7c",
+          "apple_music_url": "https://music.apple.com/us/album/golgalian-soundtrack-ep/1843481411",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 410260,
       "game_name": "Goliath",
       "game_url": "https://ostdb.net/games/goliath",
@@ -30790,6 +30816,19 @@
           "album_name": "Mordheim: City of the Damned (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5qVZBwKiHMRIG1X75kzb8R",
           "apple_music_url": "https://music.apple.com/us/album/mordheim-city-of-the-damned-original-soundtrack/1745066272",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 347798,
+      "game_name": "Morituria",
+      "game_url": "https://ostdb.net/games/morituria",
+      "albums": [
+        {
+          "album_name": "Morituria (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6EVq05aYjKHjtF6LMjzz6s",
+          "apple_music_url": "https://music.apple.com/us/album/morituria-original-video-game-soundtrack/6838982656",
           "album_link_url": ""
         }
       ]
@@ -45090,6 +45129,19 @@
       ]
     },
     {
+      "igdb_id": 347781,
+      "game_name": "Stickman Adventures",
+      "game_url": "https://ostdb.net/games/stickman-adventures",
+      "albums": [
+        {
+          "album_name": "Stickman Adventures Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1I2KlcRkw85YOtdlcMdlpI",
+          "apple_music_url": "https://music.apple.com/us/album/stickman-adventures-original-soundtrack/1776691981",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 240514,
       "game_name": "Sticky Business",
       "game_url": "https://ostdb.net/games/sticky-business",
@@ -54172,6 +54224,19 @@
       ]
     },
     {
+      "igdb_id": 347747,
+      "game_name": "Vending Machine Co.",
+      "game_url": "https://ostdb.net/games/vending-machine-co",
+      "albums": [
+        {
+          "album_name": "Vending Machine Co. (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6RVFQEp6PyuYvkeWbTv4yS",
+          "apple_music_url": "https://music.apple.com/us/album/vending-machine-co-original-soundtrack/6764864716",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 213741,
       "game_name": "Vengeful Guardian: Moonrider",
       "game_url": "https://ostdb.net/games/vengeful-guardian-moonrider",
@@ -54674,6 +54739,19 @@
           "album_name": "Wand Wars (Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5eobpxUK30fUuLwx90IDdj",
           "apple_music_url": "https://music.apple.com/us/album/wand-wars-soundtrack-ep/1107314976",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 348047,
+      "game_name": "Wanderburg",
+      "game_url": "https://ostdb.net/games/wanderburg",
+      "albums": [
+        {
+          "album_name": "Wanderburg (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1PbBgpcZHsbaRE6y10Z0VE",
+          "apple_music_url": "https://music.apple.com/us/album/wanderburg-original-game-soundtrack/6822366063",
           "album_link_url": ""
         }
       ]
