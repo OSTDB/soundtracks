@@ -11,6 +11,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Y-Tiles | 58248 | [58248-y-tiles.json](./58248-y-tiles.json) |
 | Y: The Game | 171098 | [171098-y-the-game.json](./171098-y-the-game.json) |
 | Y. Village: The Visitors | 272873 | [272873-y-village-the-visitors.json](./272873-y-village-the-visitors.json) |
+| Y.A.R.N. | 437932 | [437932-y-a-r-n.json](./437932-y-a-r-n.json) |
 | Y.A.S.G | 84935 | [84935-y-a-s-g.json](./84935-y-a-s-g.json) |
 | Y.A.W: You Are Weaponized | 140939 | [140939-y-a-w-you-are-weaponized.json](./140939-y-a-w-you-are-weaponized.json) |
 | Y.E.T.I | 148646 | [148646-y-e-t-i.json](./148646-y-e-t-i.json) |
@@ -215,6 +216,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YamYam | 37760 | [37760-yamyam.json](./37760-yamyam.json) |
 | Yan Love Remake | 296727 | [296727-yan-love-remake.json](./296727-yan-love-remake.json) |
 | Yan's World | 322103 | [322103-yans-world.json](./322103-yans-world.json) |
+| YANA: You Are Not Alone | 438679 | [438679-yana-you-are-not-alone.json](./438679-yana-you-are-not-alone.json) |
 | Yanchat | 333080 | [333080-yanchat.json](./333080-yanchat.json) |
 | Yancy | 312516 | [312516-yancy.json](./312516-yancy.json) |
 | Yanderain | 314821 | [314821-yanderain.json](./314821-yanderain.json) |
