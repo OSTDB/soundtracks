@@ -2532,7 +2532,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Baseless | 236192 | [236192-baseless.json](./236192-baseless.json) |
 | Baseline | 295218 | [295218-baseline.json](./295218-baseline.json) |
 | Basement | 19376 | [19376-basement.json](./19376-basement.json) |
-| Basement | 348383 | [348383-basement.json](./348383-basement.json) |
 | Basement | 433075 | [433075-basement.json](./433075-basement.json) |
 | Basement | 68654 | [68654-basement.json](./68654-basement.json) |
 | Basement Crawl | 19916 | [19916-basement-crawl.json](./19916-basement-crawl.json) |
