@@ -7690,7 +7690,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amanatsu | 210505 | [210505-amanatsu.json](./210505-amanatsu.json) |
 | Amanatsu: Perfect Edition | 297063 | [297063-amanatsu-perfect-edition.json](./297063-amanatsu-perfect-edition.json) |
 | Amanda Stories | 262405 | [262405-amanda-stories.json](./262405-amanda-stories.json) |
-| Amanda the Adventurer 3 | 341815 | [341815-amanda-the-adventurer-3.json](./341815-amanda-the-adventurer-3.json) |
 | Amanda the Adventurer: Pilot Episode | 256410 | [256410-amanda-the-adventurer-pilot-episode.json](./256410-amanda-the-adventurer-pilot-episode.json) |
 | Amanda's Magic Book | 214019 | [214019-amandas-magic-book.json](./214019-amandas-magic-book.json) |
 | Amanda's Magic Book 4: True Love | 201499 | [201499-amandas-magic-book-4-true-love.json](./201499-amandas-magic-book-4-true-love.json) |
