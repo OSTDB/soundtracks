@@ -8099,6 +8099,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Folcroft Monastery | 257699 | [257699-folcroft-monastery.json](./257699-folcroft-monastery.json) |
 | Fold | 115403 | [115403-fold.json](./115403-fold.json) |
 | Fold | 263926 | [263926-fold.json](./263926-fold.json) |
+| Fold | 438528 | [438528-fold.json](./438528-fold.json) |
 | Fold & Cut | 255744 | [255744-fold-and-cut.json](./255744-fold-and-cut.json) |
 | Fold Stories | 215576 | [215576-fold-stories.json](./215576-fold-stories.json) |
 | Folded Flyer | 239243 | [239243-folded-flyer.json](./239243-folded-flyer.json) |
