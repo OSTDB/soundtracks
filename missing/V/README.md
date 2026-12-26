@@ -1334,7 +1334,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vending Dokan!: Kozy Kiosk | 331218 | [331218-vending-dokan-kozy-kiosk.json](./331218-vending-dokan-kozy-kiosk.json) |
 | Vending Machine Business Simulator | 312420 | [312420-vending-machine-business-simulator.json](./312420-vending-machine-business-simulator.json) |
 | Vending Machine Champ | 362162 | [362162-vending-machine-champ.json](./362162-vending-machine-champ.json) |
-| Vending Machine Co. | 347747 | [347747-vending-machine-co.json](./347747-vending-machine-co.json) |
 | Vending Mayhem | 276737 | [276737-vending-mayhem.json](./276737-vending-mayhem.json) |
 | Vendir: Plague of Lies | 190212 | [190212-vendir-plague-of-lies.json](./190212-vendir-plague-of-lies.json) |
 | Vendrán las aves | 329630 | [329630-vendran-las-aves.json](./329630-vendran-las-aves.json) |
