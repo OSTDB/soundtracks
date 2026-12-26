@@ -4251,6 +4251,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reg Mortus | 433922 | [433922-reg-mortus.json](./433922-reg-mortus.json) |
 | Regain Earth: First Strike | 139229 | [139229-regain-earth-first-strike.json](./139229-regain-earth-first-strike.json) |
 | Regal Tails | 177122 | [177122-regal-tails.json](./177122-regal-tails.json) |
+| Regalia Chess | 437545 | [437545-regalia-chess.json](./437545-regalia-chess.json) |
 | Regalia: Of Men and Monarchs - Paragons and Pajamas | 172162 | [172162-regalia-of-men-and-monarchs-paragons-and-pajamas.json](./172162-regalia-of-men-and-monarchs-paragons-and-pajamas.json) |
 | Regalia: Of Men and Monarchs - The Unending Grimoire | 84829 | [84829-regalia-of-men-and-monarchs-the-unending-grimoire.json](./84829-regalia-of-men-and-monarchs-the-unending-grimoire.json) |
 | Regalia: Royal Edition | 78118 | [78118-regalia-royal-edition.json](./78118-regalia-royal-edition.json) |
@@ -11523,6 +11524,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Run-Sprint-Parkour! | 336768 | [336768-run-sprint-parkour.json](./336768-run-sprint-parkour.json) |
 | Run, chicken, run! | 113885 | [113885-run-chicken-run.json](./113885-run-chicken-run.json) |
 | Run, Doodleguy! | 211293 | [211293-run-doodleguy.json](./211293-run-doodleguy.json) |
+| Run, Flávio! | 437533 | [437533-run-flavio.json](./437533-run-flavio.json) |
 | Run, Goo, Run | 37544 | [37544-run-goo-run.json](./37544-run-goo-run.json) |
 | Run, Gun, Key, Fun | 232224 | [232224-run-gun-key-fun.json](./232224-run-gun-key-fun.json) |
 | Run, Jesus Run! | 242900 | [242900-run-jesus-run.json](./242900-run-jesus-run.json) |
