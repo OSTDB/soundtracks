@@ -18092,7 +18092,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soul Shifter | 149631 | [149631-soul-shifter.json](./149631-soul-shifter.json) |
 | Soul Shifters: Online | 288949 | [288949-soul-shifters-online.json](./288949-soul-shifters-online.json) |
 | Soul Shuffler | 326786 | [326786-soul-shuffler.json](./326786-soul-shuffler.json) |
-| Soul Sight | 349015 | [349015-soul-sight.json](./349015-soul-sight.json) |
 | Soul Sipper | 307632 | [307632-soul-sipper.json](./307632-soul-sipper.json) |
 | Soul Slasher | 353781 | [353781-soul-slasher.json](./353781-soul-slasher.json) |
 | Soul Slayer | 212007 | [212007-soul-slayer.json](./212007-soul-slayer.json) |
@@ -27779,7 +27778,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stuck In Paris | 182132 | [182132-stuck-in-paris.json](./182132-stuck-in-paris.json) |
 | Stuck in the Airport | 357186 | [357186-stuck-in-the-airport.json](./357186-stuck-in-the-airport.json) |
 | Stuck in the Dark | 184359 | [184359-stuck-in-the-dark.json](./184359-stuck-in-the-dark.json) |
-| Stuck in the Present | 348763 | [348763-stuck-in-the-present.json](./348763-stuck-in-the-present.json) |
 | Stuck in Time | 185744 | [185744-stuck-in-time.json](./185744-stuck-in-time.json) |
 | Stuck Inside | 329404 | [329404-stuck-inside.json](./329404-stuck-inside.json) |
 | Stuck Like a Stone | 276731 | [276731-stuck-like-a-stone.json](./276731-stuck-like-a-stone.json) |
