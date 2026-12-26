@@ -5,6 +5,7 @@
 | Game | Albums |
 |---|---|
 | [I Am Dead](https://ostdb.net/games/i-am-dead) | **I Am Dead (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/2GkaFODWCCn9YTkj4kW9lO) · [Apple Music](https://music.apple.com/us/album/i-am-dead-original-soundtrack/1534413012) |
+| [I Am Reptile](https://ostdb.net/games/i-am-reptile) | **I Am Reptile (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/0n1EquP47mY506Le8ZN9Ec) · [Apple Music](https://music.apple.com/us/album/i-am-reptile-original-game-soundtrack/1836142686) |
 | [I Can't Escape: Darkness](https://ostdb.net/games/i-cant-escape-darkness) | **I Can't Escape : Darkness Original Soundtrack** · [Spotify](https://open.spotify.com/album/0axCdxvu4CYD1hiF4IOIU8) · [Apple Music](https://music.apple.com/us/album/i-cant-escape-darkness-original-soundtrack/1041242641) |
 | [I Wanna Be a Supernova](https://ostdb.net/games/i-wanna-be-a-supernova) | **I Wanna Be a Supernova (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/34zPExlZ6QfZV3vop979Na) · [Apple Music](https://music.apple.com/us/album/i-wanna-be-a-supernova-original-game-soundtrack/6842906063) |
 | [I Wanna Be the Cat](https://ostdb.net/games/i-wanna-be-the-cat) | **I Wanna Be the Cat (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/1rXCnzsp7HWkEB9rqHCfR2) · [Apple Music](https://music.apple.com/us/album/i-wanna-be-the-cat-original-soundtrack/1326697708) |
