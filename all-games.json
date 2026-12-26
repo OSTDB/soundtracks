@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T00:15:58.305Z",
-  "total_soundtracks": 4679,
+  "generated_at": "2026-12-26T00:26:00.407Z",
+  "total_soundtracks": 4681,
   "games": [
     {
       "igdb_id": 292844,
@@ -14755,6 +14755,19 @@
           "album_name": "Elsinore (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6hIuy1V93a0j51srQmiNq6",
           "apple_music_url": "https://music.apple.com/us/album/elsinore-original-game-soundtrack/6813286015",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 351637,
+      "game_name": "Elysian Siege",
+      "game_url": "https://ostdb.net/games/elysian-siege",
+      "albums": [
+        {
+          "album_name": "Elysian Siege (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4cCjUTjMe8ydQBPnENgRFD",
+          "apple_music_url": "https://music.apple.com/us/album/elysian-siege-original-soundtrack/1889693566",
           "album_link_url": ""
         }
       ]
@@ -47501,6 +47514,19 @@
           "album_name": "The Binding of Isaac: Repentance (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7mWeSocrNQ0OvsWauMDSHq",
           "apple_music_url": "https://music.apple.com/us/album/the-binding-of-isaac-repentance-original-soundtrack/1563249045",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 351709,
+      "game_name": "The Black Signal",
+      "game_url": "https://ostdb.net/games/the-black-signal",
+      "albums": [
+        {
+          "album_name": "The Black Signal (Complete Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5FqZsFtKWp2sTwjwpm64e2",
+          "apple_music_url": "https://music.apple.com/us/album/the-black-signal-complete-game-soundtrack/1823472630",
           "album_link_url": ""
         }
       ]
