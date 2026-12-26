@@ -4379,7 +4379,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eric's Ultimate Solitaire | 170342 | [170342-erics-ultimate-solitaire.json](./170342-erics-ultimate-solitaire.json) |
 | Ericanskinsmonsters | 277444 | [277444-ericanskinsmonsters.json](./277444-ericanskinsmonsters.json) |
 | Erich Sann | 227248 | [227248-erich-sann.json](./227248-erich-sann.json) |
-| Eridani Survivors | 347925 | [347925-eridani-survivors.json](./347925-eridani-survivors.json) |
 | Eridu | 180684 | [180684-eridu.json](./180684-eridu.json) |
 | Erie | 63380 | [63380-erie.json](./63380-erie.json) |
 | Eriguns | 202844 | [202844-eriguns.json](./202844-eriguns.json) |
