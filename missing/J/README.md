@@ -802,7 +802,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jaw Evolution | 307559 | [307559-jaw-evolution.json](./307559-jaw-evolution.json) |
 | Jawa: Mammoth to Himitsu no Ishi | 4939 | [4939-jawa-mammoth-to-himitsu-no-ishi.json](./4939-jawa-mammoth-to-himitsu-no-ishi.json) |
 | Jawaker | 315697 | [315697-jawaker.json](./315697-jawaker.json) |
-| Jawbone Hollow | 343734 | [343734-jawbone-hollow.json](./343734-jawbone-hollow.json) |
 | Jawbreak | 271803 | [271803-jawbreak.json](./271803-jawbreak.json) |
 | Jawbreaker | 177551 | [177551-jawbreaker.json](./177551-jawbreaker.json) |
 | Jawbreaker | 18757 | [18757-jawbreaker.json](./18757-jawbreaker.json) |
