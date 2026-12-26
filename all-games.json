@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T01:56:28.886Z",
-  "total_soundtracks": 4711,
+  "generated_at": "2026-12-26T02:06:30.760Z",
+  "total_soundtracks": 4719,
   "games": [
     {
       "igdb_id": 292844,
@@ -7343,6 +7343,19 @@
       ]
     },
     {
+      "igdb_id": 348131,
+      "game_name": "Burial of Shortcake",
+      "game_url": "https://ostdb.net/games/burial-of-shortcake",
+      "albums": [
+        {
+          "album_name": "Burial of Shortcake Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/1BZykFLJKUnuSYMdNX9TqL",
+          "apple_music_url": "https://music.apple.com/us/album/burial-of-shortcake-soundtrack-ep/1825036873",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 398736,
       "game_name": "Buried Below",
       "game_url": "https://ostdb.net/games/buried-below",
@@ -14509,6 +14522,19 @@
           "album_name": "Echobreaker (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3rcgnOqYVY9awrPP1zemR5",
           "apple_music_url": "https://music.apple.com/us/album/echobreaker-original-soundtrack-ep/6813410217",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 348221,
+      "game_name": "Echoes Below",
+      "game_url": "https://ostdb.net/games/echoes-below",
+      "albums": [
+        {
+          "album_name": "Echoes Below (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3mYaa497EUYhbqmblJjw3W",
+          "apple_music_url": "https://music.apple.com/us/album/echoes-below-original-game-soundtrack/6834065791",
           "album_link_url": ""
         }
       ]
@@ -26247,6 +26273,19 @@
       ]
     },
     {
+      "igdb_id": 347856,
+      "game_name": "Ledgerbound",
+      "game_url": "https://ostdb.net/games/ledgerbound",
+      "albums": [
+        {
+          "album_name": "Ledgerbound (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/75gXG7GOsGFkIFt9tZWn62",
+          "apple_music_url": "https://music.apple.com/us/album/ledgerbound-original-game-soundtrack/6813229114",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 389453,
       "game_name": "Legacy of Kain: Ascendance",
       "game_url": "https://ostdb.net/games/legacy-of-kain-ascendance",
@@ -34087,6 +34126,19 @@
       ]
     },
     {
+      "igdb_id": 347847,
+      "game_name": "PancitoMerge",
+      "game_url": "https://ostdb.net/games/pancitomerge",
+      "albums": [
+        {
+          "album_name": "PancitoMerge (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/54A4WYEfKekIl3chqfbNgj",
+          "apple_music_url": "https://music.apple.com/us/album/pancitomerge-original-game-soundtrack/1878402221",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1667,
       "game_name": "Panzer Dragoon",
       "game_url": "https://ostdb.net/games/panzer-dragoon",
@@ -34581,6 +34633,19 @@
           "album_name": "Perfect Vermin (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2UWUCGl7F3aSve4eHlrPoY",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 348215,
+      "game_name": "Periapsis: Eclipse",
+      "game_url": "https://ostdb.net/games/periapsis-eclipse",
+      "albums": [
+        {
+          "album_name": "Periapsis: Eclipse (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2BJgUD3olmhgSaUZtaK94s",
+          "apple_music_url": "https://music.apple.com/us/album/periapsis-eclipse-original-game-soundtrack-ep/1845877042",
           "album_link_url": ""
         }
       ]
@@ -43135,6 +43200,19 @@
       ]
     },
     {
+      "igdb_id": 348163,
+      "game_name": "Soul Cards",
+      "game_url": "https://ostdb.net/games/soul-cards",
+      "albums": [
+        {
+          "album_name": "Soul Cards (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6a5ZfxxTZZyozXE6hkx6cm",
+          "apple_music_url": "https://music.apple.com/us/album/soul-cards-original-soundtrack/1818919315",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 349015,
       "game_name": "Soul Sight",
       "game_url": "https://ostdb.net/games/soul-sight",
@@ -46560,6 +46638,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/tactical-breach-wizards-original-game-soundtrack/1769289561?uo=4",
           "album_link_url": "https://album.link/i/1769289561"
+        }
+      ]
+    },
+    {
+      "igdb_id": 348125,
+      "game_name": "Tactical Ghost",
+      "game_url": "https://ostdb.net/games/tactical-ghost",
+      "albums": [
+        {
+          "album_name": "Tactical Ghost (The Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7KTVbYB9jINjGPttoXdmSb",
+          "apple_music_url": "https://music.apple.com/us/album/tactical-ghost-the-official-soundtrack/1789903169",
+          "album_link_url": ""
         }
       ]
     },
@@ -52919,6 +53010,19 @@
           "album_name": "Ultra Space Battle Brawl (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7vNJQpW2Iy8uAeGqs1uFkI",
           "apple_music_url": "https://music.apple.com/us/album/ultra-space-battle-brawl-original-soundtrack/1387255122",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 348122,
+      "game_name": "UltraGirl Alters",
+      "game_url": "https://ostdb.net/games/ultragirl-alters",
+      "albums": [
+        {
+          "album_name": "Ultragirl Alters (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/27Be0mTNu5csLdldNlEeRL",
+          "apple_music_url": "https://music.apple.com/us/album/ultragirl-alters-original-video-game-soundtrack/6791398891",
           "album_link_url": ""
         }
       ]
