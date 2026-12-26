@@ -17008,7 +17008,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Azera Online | 76612 | [76612-azera-online.json](./76612-azera-online.json) |
 | Azeri: Journey's End | 135350 | [135350-azeri-journeys-end.json](./135350-azeri-journeys-end.json) |
 | Azerion | 193671 | [193671-azerion.json](./193671-azerion.json) |
-| Azhar Erriad: Hamzaoui Is Missing | 341919 | [341919-azhar-erriad-hamzaoui-is-missing.json](./341919-azhar-erriad-hamzaoui-is-missing.json) |
 | Azimech | 156220 | [156220-azimech.json](./156220-azimech.json) |
 | Azimuth | 252655 | [252655-azimuth.json](./252655-azimuth.json) |
 | Azimuth: Head Alignment Kit | 13829 | [13829-azimuth-head-alignment-kit.json](./13829-azimuth-head-alignment-kit.json) |
