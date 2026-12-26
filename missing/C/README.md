@@ -474,6 +474,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cale Quest | 90198 | [90198-cale-quest.json](./90198-cale-quest.json) |
 | Caleb Will Have His Revenge On Toronto | 276433 | [276433-caleb-will-have-his-revenge-on-toronto.json](./276433-caleb-will-have-his-revenge-on-toronto.json) |
 | Caleb's Dream | 276400 | [276400-calebs-dream.json](./276400-calebs-dream.json) |
+| Calendar Crunch | 438653 | [438653-calendar-crunch.json](./438653-calendar-crunch.json) |
 | Calendula | 33905 | [33905-calendula.json](./33905-calendula.json) |
 | Caleuche | 289656 | [289656-caleuche.json](./289656-caleuche.json) |
 | CaliaQuest | 303722 | [303722-caliaquest.json](./303722-caliaquest.json) |
@@ -6950,6 +6951,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chipper Boss | 437208 | [437208-chipper-boss.json](./437208-chipper-boss.json) |
 | Chippy & Noppo | 240228 | [240228-chippy-and-noppo.json](./240228-chippy-and-noppo.json) |
 | Chippy's Escape from Seaberry Keep | 224681 | [224681-chippys-escape-from-seaberry-keep.json](./224681-chippys-escape-from-seaberry-keep.json) |
+| Chipstorm: Circuit Autobattler | 438618 | [438618-chipstorm-circuit-autobattler.json](./438618-chipstorm-circuit-autobattler.json) |
 | Chiptune DJ | 106409 | [106409-chiptune-dj.json](./106409-chiptune-dj.json) |
 | Chiptune Runner | 52741 | [52741-chiptune-runner.json](./52741-chiptune-runner.json) |
 | Chipwits | 318923 | [318923-chipwits.json](./318923-chipwits.json) |
@@ -8890,6 +8892,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clash | 55033 | [55033-clash.json](./55033-clash.json) |
 | Clash Arena | 101118 | [101118-clash-arena.json](./101118-clash-arena.json) |
 | Clash at Demonhead | 19118 | [19118-clash-at-demonhead.json](./19118-clash-at-demonhead.json) |
+| Clash at Nightfall: Bloodlines | 438662 | [438662-clash-at-nightfall-bloodlines.json](./438662-clash-at-nightfall-bloodlines.json) |
 | Clash Battle Simulator | 326450 | [326450-clash-battle-simulator.json](./326450-clash-battle-simulator.json) |
 | Clash Caddie | 104495 | [104495-clash-caddie.json](./104495-clash-caddie.json) |
 | Clash Cards | 228194 | [228194-clash-cards.json](./228194-clash-cards.json) |
@@ -17417,6 +17420,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cuber 3: Schmidt | 284357 | [284357-cuber-3-schmidt.json](./284357-cuber-3-schmidt.json) |
 | CubeRace | 114953 | [114953-cuberace.json](./114953-cuberace.json) |
 | CubeRealm.io | 328117 | [328117-cuberealm-io.json](./328117-cuberealm-io.json) |
+| Cuberog | 438630 | [438630-cuberog.json](./438630-cuberog.json) |
 | CuberPunk 2089 | 139031 | [139031-cuberpunk-2089.json](./139031-cuberpunk-2089.json) |
 | CuberPunk 2090 | 173942 | [173942-cuberpunk-2090.json](./173942-cuberpunk-2090.json) |
 | Cubers: Arena | 138918 | [138918-cubers-arena.json](./138918-cubers-arena.json) |
