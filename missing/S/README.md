@@ -4680,6 +4680,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seed. | 182906 | [182906-seed.json](./182906-seed.json) |
 | Seed's End | 339088 | [339088-seeds-end.json](./339088-seeds-end.json) |
 | Seedbo And That Time The Sun Exploded | 325829 | [325829-seedbo-and-that-time-the-sun-exploded.json](./325829-seedbo-and-that-time-the-sun-exploded.json) |
+| Seedborne Chronicle | 437626 | [437626-seedborne-chronicle.json](./437626-seedborne-chronicle.json) |
 | Seeders Puzzle Reboot | 123411 | [123411-seeders-puzzle-reboot.json](./123411-seeders-puzzle-reboot.json) |
 | SeedHero | 342709 | [342709-seedhero.json](./342709-seedhero.json) |
 | Seedless Light | 237149 | [237149-seedless-light.json](./237149-seedless-light.json) |
@@ -7273,6 +7274,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shark Attack | 281026 | [281026-shark-attack.json](./281026-shark-attack.json) |
 | Shark Attack Deathmatch | 80057 | [80057-shark-attack-deathmatch.json](./80057-shark-attack-deathmatch.json) |
 | Shark Attack: Fish Predator Ocean Sea Adventure Survival | 233794 | [233794-shark-attack-fish-predator-ocean-sea-adventure-survival.json](./233794-shark-attack-fish-predator-ocean-sea-adventure-survival.json) |
+| Shark Bait | 437650 | [437650-shark-bait.json](./437650-shark-bait.json) |
 | Shark Bridge Card Game | 87120 | [87120-shark-bridge-card-game.json](./87120-shark-bridge-card-game.json) |
 | Shark Castle | 123556 | [123556-shark-castle.json](./123556-shark-castle.json) |
 | Shark Cave | 433469 | [433469-shark-cave.json](./433469-shark-cave.json) |
@@ -13845,6 +13847,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smash Drums: Pop Rock Legends | 306954 | [306954-smash-drums-pop-rock-legends.json](./306954-smash-drums-pop-rock-legends.json) |
 | Smash Dude | 93875 | [93875-smash-dude.json](./93875-smash-dude.json) |
 | Smash Dungeon | 115189 | [115189-smash-dungeon.json](./115189-smash-dungeon.json) |
+| Smash Eden | 437641 | [437641-smash-eden.json](./437641-smash-eden.json) |
 | Smash Frenzy | 54373 | [54373-smash-frenzy.json](./54373-smash-frenzy.json) |
 | Smash Frenzy 2 | 54374 | [54374-smash-frenzy-2.json](./54374-smash-frenzy-2.json) |
 | Smash Frenzy 3 | 54375 | [54375-smash-frenzy-3.json](./54375-smash-frenzy-3.json) |
@@ -22857,6 +22860,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stampede | 5704 | [5704-stampede.json](./5704-stampede.json) |
 | Stampede Racing Royale | 252849 | [252849-stampede-racing-royale.json](./252849-stampede-racing-royale.json) |
 | Stampede Run | 60471 | [60471-stampede-run.json](./60471-stampede-run.json) |
+| Stampgram: Little Album | 437933 | [437933-stampgram-little-album.json](./437933-stampgram-little-album.json) |
 | Stan | 326277 | [326277-stan.json](./326277-stan.json) |
 | Stan Lee's Verticus | 148860 | [148860-stan-lees-verticus.json](./148860-stan-lees-verticus.json) |
 | Stan Skates | 227649 | [227649-stan-skates.json](./227649-stan-skates.json) |
@@ -30435,6 +30439,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Maou Land | 124443 | [124443-super-maou-land.json](./124443-super-maou-land.json) |
 | Super Marathon | 72986 | [72986-super-marathon.json](./72986-super-marathon.json) |
 | Super Marble Brothers | 169352 | [169352-super-marble-brothers.json](./169352-super-marble-brothers.json) |
+| Super Marble Machine | 437642 | [437642-super-marble-machine.json](./437642-super-marble-machine.json) |
 | Super Marine | 234929 | [234929-super-marine.json](./234929-super-marine.json) |
 | Super Mario | 238096 | [238096-super-mario.json](./238096-super-mario.json) |
 | Super Mario /v/orld 2: Moot Point | 333702 | [333702-super-mario-v-orld-2-moot-point.json](./333702-super-mario-v-orld-2-moot-point.json) |
@@ -33935,6 +33940,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swing Away Golf | 43585 | [43585-swing-away-golf.json](./43585-swing-away-golf.json) |
 | Swing Copters | 7672 | [7672-swing-copters.json](./7672-swing-copters.json) |
 | Swing Copters 2 | 58984 | [58984-swing-copters-2.json](./58984-swing-copters-2.json) |
+| Swing Droid. | 437940 | [437940-swing-droid.json](./437940-swing-droid.json) |
 | Swing dungeon | 161326 | [161326-swing-dungeon.json](./161326-swing-dungeon.json) |
 | Swing Dunk | 128908 | [128908-swing-dunk.json](./128908-swing-dunk.json) |
 | Swing Fall | 246483 | [246483-swing-fall.json](./246483-swing-fall.json) |
