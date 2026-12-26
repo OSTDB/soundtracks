@@ -79,6 +79,7 @@
 | [Deathtrap](https://ostdb.net/games/deathtrap) | **DeathTrap (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/7e1mEHkbTAutqtaaGwOpVn) |
 | [Deceive Inc.](https://ostdb.net/games/deceive-inc) | **Deceive Inc. Official Soundtrack** · [Spotify](https://open.spotify.com/album/5LdXQGPHZAJ6K4FtJuHAJw) · [Apple Music](https://music.apple.com/us/album/deceive-inc-official-soundtrack/1689645645) |
 | [Decker](https://ostdb.net/games/decker) | **Decker Official Soundtrack** · [Spotify](https://open.spotify.com/album/0ia2ootdD5wOlD1IyktG6A) |
+| [Deedlee Doo! Carkour!](https://ostdb.net/games/deedlee-doo-carkour) | **Deedlee Doo! Carkour! (Soundtrack)** · [Spotify](https://open.spotify.com/album/2wdwuOD9dbs0P3b8iVJwLC) · [Apple Music](https://music.apple.com/us/album/deedlee-doo-carkour-soundtrack/1813438925) |
 | [Deemo: Reborn](https://ostdb.net/games/deemo-reborn) | **Deemo Reborn (Original Soundtrack), Vol.1** · [Spotify](https://open.spotify.com/album/6KtKCVB5V0o1DUr6c8lH3k) |
 | [Deep Diving Simulator](https://ostdb.net/games/deep-diving-simulator) | **Deep Diving Simulator (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/7DyMw2mjAsb6rV71RnrKvC) · [Apple Music](https://music.apple.com/us/album/deep-diving-simulator-original-game-soundtrack-ep/1547793061) |
 | [Deep Frost](https://ostdb.net/games/deep-frost) | **Deep Frost (Video Game Soundtrack)** · [Spotify](https://open.spotify.com/album/3u71HoWOfMJjRpJPhQZ62l) · [Apple Music](https://music.apple.com/us/album/deep-frost-video-game-soundtrack-ep/6826436360) |
