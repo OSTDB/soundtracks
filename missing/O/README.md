@@ -222,7 +222,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Obscula | 341293 | [341293-obscula.json](./341293-obscula.json) |
 | Obscura | 162841 | [162841-obscura.json](./162841-obscura.json) |
 | Obscura | 213178 | [213178-obscura.json](./213178-obscura.json) |
-| Obscura | 341492 | [341492-obscura.json](./341492-obscura.json) |
 | Obscurant | 175520 | [175520-obscurant.json](./175520-obscurant.json) |
 | Obscurant | 195837 | [195837-obscurant.json](./195837-obscurant.json) |
 | ObsCure | 5941 | [5941-obscure.json](./5941-obscure.json) |
