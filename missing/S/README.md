@@ -3451,6 +3451,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scrap the Giant | 433171 | [433171-scrap-the-giant.json](./433171-scrap-the-giant.json) |
 | Scrap to Shelf | 435947 | [435947-scrap-to-shelf.json](./435947-scrap-to-shelf.json) |
 | Scrap Warden | 258752 | [258752-scrap-warden.json](./258752-scrap-warden.json) |
+| Scrapbloom | 437529 | [437529-scrapbloom.json](./437529-scrapbloom.json) |
 | Scrapbook Memories | 302605 | [302605-scrapbook-memories.json](./302605-scrapbook-memories.json) |
 | Scrapbooking | 270909 | [270909-scrapbooking.json](./270909-scrapbooking.json) |
 | Scrapchasers | 258578 | [258578-scrapchasers.json](./258578-scrapchasers.json) |
@@ -9088,6 +9089,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shot One | 130767 | [130767-shot-one.json](./130767-shot-one.json) |
 | Shot Online: Golf Battle | 233119 | [233119-shot-online-golf-battle.json](./233119-shot-online-golf-battle.json) |
 | Shot Put | 287556 | [287556-shot-put.json](./287556-shot-put.json) |
+| Shot Rock | 437548 | [437548-shot-rock.json](./437548-shot-rock.json) |
 | Shot Shot Shoot | 253242 | [253242-shot-shot-shoot.json](./253242-shot-shot-shoot.json) |
 | Shot Shot Tactic | 30344 | [30344-shot-shot-tactic.json](./30344-shot-shot-tactic.json) |
 | Shot Supreme | 253856 | [253856-shot-supreme.json](./253856-shot-supreme.json) |
@@ -9580,6 +9582,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sibijicheon M | 233547 | [233547-sibijicheon-m.json](./233547-sibijicheon-m.json) |
 | Sibling Steelers: Forge & Family | 437994 | [437994-sibling-steelers-forge-and-family.json](./437994-sibling-steelers-forge-and-family.json) |
 | Siblings | 282607 | [282607-siblings.json](./282607-siblings.json) |
+| Siblings Rivalry | 437538 | [437538-siblings-rivalry.json](./437538-siblings-rivalry.json) |
 | Siblings Role-play | 332706 | [332706-siblings-role-play.json](./332706-siblings-role-play.json) |
 | SIC-1 | 216526 | [216526-sic-1.json](./216526-sic-1.json) |
 | Sicari 2: The Brink of Time | 209077 | [209077-sicari-2-the-brink-of-time.json](./209077-sicari-2-the-brink-of-time.json) |
@@ -20841,6 +20844,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spider Lander | 111723 | [111723-spider-lander.json](./111723-spider-lander.json) |
 | Spider Mall! | 267820 | [267820-spider-mall.json](./267820-spider-mall.json) |
 | Spider Maze | 282788 | [282788-spider-maze.json](./282788-spider-maze.json) |
+| Spider Monkey | 437534 | [437534-spider-monkey.json](./437534-spider-monkey.json) |
 | Spider Ponds | 129571 | [129571-spider-ponds.json](./129571-spider-ponds.json) |
 | Spider Pro | 90738 | [90738-spider-pro.json](./90738-spider-pro.json) |
 | Spider Queen Cave | 240029 | [240029-spider-queen-cave.json](./240029-spider-queen-cave.json) |
@@ -23149,6 +23153,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Star Gunner AR | 207971 | [207971-star-gunner-ar.json](./207971-star-gunner-ar.json) |
 | Star Hacker | 197364 | [197364-star-hacker.json](./197364-star-hacker.json) |
 | Star Hammer Tactics | 52860 | [52860-star-hammer-tactics.json](./52860-star-hammer-tactics.json) |
+| Star Harvester | 437524 | [437524-star-harvester.json](./437524-star-harvester.json) |
 | Star Haven | 434429 | [434429-star-haven.json](./434429-star-haven.json) |
 | Star Hawk | 40445 | [40445-star-hawk.json](./40445-star-hawk.json) |
 | Star Head | 214117 | [214117-star-head.json](./214117-star-head.json) |
@@ -26774,6 +26779,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Strawberry Sweet Pop | 214960 | [214960-strawberry-sweet-pop.json](./214960-strawberry-sweet-pop.json) |
 | Strawberry Test | 351491 | [351491-strawberry-test.json](./351491-strawberry-test.json) |
 | Strawberry Vinegar | 34341 | [34341-strawberry-vinegar.json](./34341-strawberry-vinegar.json) |
+| Strawberry: Extermination | 437501 | [437501-strawberry-extermination.json](./437501-strawberry-extermination.json) |
 | Strawberry's Flowers | 297414 | [297414-strawberrys-flowers.json](./297414-strawberrys-flowers.json) |
 | Strawhart | 123365 | [123365-strawhart.json](./123365-strawhart.json) |
 | Stray | 177394 | [177394-stray.json](./177394-stray.json) |
