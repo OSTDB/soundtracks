@@ -3515,6 +3515,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enter Digiton | 133084 | [133084-enter-digiton.json](./133084-enter-digiton.json) |
 | Enter Digiton: Heart of Corruption | 159377 | [159377-enter-digiton-heart-of-corruption.json](./159377-enter-digiton-heart-of-corruption.json) |
 | Enter Falconry | 295515 | [295515-enter-falconry.json](./295515-enter-falconry.json) |
+| Enter Netai | 438719 | [438719-enter-netai.json](./438719-enter-netai.json) |
 | Enter Passcode | 301453 | [301453-enter-passcode.json](./301453-enter-passcode.json) |
 | Enter Synapse | 116093 | [116093-enter-synapse.json](./116093-enter-synapse.json) |
 | Enter the Backrooms | 157710 | [157710-enter-the-backrooms.json](./157710-enter-the-backrooms.json) |
