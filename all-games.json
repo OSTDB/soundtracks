@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T03:45:59.258Z",
-  "total_soundtracks": 4754,
+  "generated_at": "2026-12-26T03:56:06.698Z",
+  "total_soundtracks": 4758,
   "games": [
     {
       "igdb_id": 292844,
@@ -662,6 +662,19 @@
           "album_name": "Above Average Guy (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6wctEZiVntjYrWayvFbIIx",
           "apple_music_url": "https://music.apple.com/us/album/above-average-guy-original-game-soundtrack-ep/6840555192",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 344811,
+      "game_name": "Absence of Light",
+      "game_url": "https://ostdb.net/games/absence-of-light",
+      "albums": [
+        {
+          "album_name": "Absence of Light (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4TMvON7R8HpAXjwWFCoUM8",
+          "apple_music_url": "https://music.apple.com/us/album/absence-of-light-original-game-soundtrack/1726340124",
           "album_link_url": ""
         }
       ]
@@ -23509,6 +23522,19 @@
       ]
     },
     {
+      "igdb_id": 345086,
+      "game_name": "I Am Reptile",
+      "game_url": "https://ostdb.net/games/i-am-reptile",
+      "albums": [
+        {
+          "album_name": "I Am Reptile (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0n1EquP47mY506Le8ZN9Ec",
+          "apple_music_url": "https://music.apple.com/us/album/i-am-reptile-original-game-soundtrack/1836142686",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 35861,
       "game_name": "I Can't Escape: Darkness",
       "game_url": "https://ostdb.net/games/i-cant-escape-darkness",
@@ -27391,6 +27417,19 @@
           "album_name": "Littlewood (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1QU5JAN7UKL35beHhiEGe7",
           "apple_music_url": "https://music.apple.com/us/album/littlewood-original-soundtrack/1527601729",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 344732,
+      "game_name": "Livber: Smoke and Mirrors",
+      "game_url": "https://ostdb.net/games/livber-smoke-and-mirrors",
+      "albums": [
+        {
+          "album_name": "Livber: Smoke and Mirrors (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5VqKzfWkdPsGZBoykKeJeX",
+          "apple_music_url": "https://music.apple.com/us/album/livber-smoke-and-mirrors-official-game-soundtrack/1857894896",
           "album_link_url": ""
         }
       ]
@@ -41872,6 +41911,19 @@
           "album_name": "Showgunners (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1LsLssSQvOUNIJVwXIaBze",
           "apple_music_url": "https://music.apple.com/us/album/showgunners-original-soundtrack/1745076318",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 344797,
+      "game_name": "Shroom and Gloom",
+      "game_url": "https://ostdb.net/games/shroom-and-gloom",
+      "albums": [
+        {
+          "album_name": "Shroom and Gloom (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1n13BSvOEg94ODfQnz7Y57",
+          "apple_music_url": "https://music.apple.com/us/album/shroom-and-gloom-original-soundtrack/6809790116",
           "album_link_url": ""
         }
       ]
