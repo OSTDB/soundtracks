@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T04:55:57.797Z",
-  "total_soundtracks": 4781,
+  "generated_at": "2026-12-26T05:06:24.246Z",
+  "total_soundtracks": 4785,
   "games": [
     {
       "igdb_id": 292844,
@@ -32853,6 +32853,19 @@
       ]
     },
     {
+      "igdb_id": 343086,
+      "game_name": "No Alibi",
+      "game_url": "https://ostdb.net/games/no-alibi",
+      "albums": [
+        {
+          "album_name": "No Alibi (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3aw6jdcSEOOAF50sR1Uo4c",
+          "apple_music_url": "https://music.apple.com/us/album/no-alibi-original-soundtrack/6834111188",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 275392,
       "game_name": "No Case Should Remain Unsolved",
       "game_url": "https://ostdb.net/games/no-case-should-remain-unsolved",
@@ -38280,6 +38293,19 @@
       ]
     },
     {
+      "igdb_id": 343148,
+      "game_name": "Reflections of the Void",
+      "game_url": "https://ostdb.net/games/reflections-of-the-void",
+      "albums": [
+        {
+          "album_name": "Reflections of the Void (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3GEi6qCoDmem7NcJgNdMLz",
+          "apple_music_url": "https://music.apple.com/us/album/reflections-of-the-void-original-soundtrack/1886531072",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 30205,
       "game_name": "Regalia: Of Men and Monarchs",
       "game_url": "https://ostdb.net/games/regalia-of-men-and-monarchs",
@@ -41248,6 +41274,19 @@
           "album_name": "Sektori (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/54051ljVRlyTs0bc9OhmlV",
           "apple_music_url": "https://music.apple.com/us/album/sektori-official-soundtrack/1854545010",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 343102,
+      "game_name": "Self Simulated",
+      "game_url": "https://ostdb.net/games/self-simulated",
+      "albums": [
+        {
+          "album_name": "Self Simulated (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/18AsVR9J1Qc9XbiqAxjq3h",
+          "apple_music_url": "https://music.apple.com/us/album/self-simulated-original-soundtrack/1860067277",
           "album_link_url": ""
         }
       ]
@@ -44636,6 +44675,19 @@
           "album_name": "Splodey (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3LuwqtWyqMHSAhlBxAi4db",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 343116,
+      "game_name": "Spooky Express",
+      "game_url": "https://ostdb.net/games/spooky-express",
+      "albums": [
+        {
+          "album_name": "Spooky Express (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/spooky-express-original-soundtrack/1848230792",
           "album_link_url": ""
         }
       ]
