@@ -3672,6 +3672,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aetolia | 122895 | [122895-aetolia.json](./122895-aetolia.json) |
 | Aeve:Zero Gravity | 83540 | [83540-aeve-zero-gravity.json](./83540-aeve-zero-gravity.json) |
 | Aevenn | 185113 | [185113-aevenn.json](./185113-aevenn.json) |
+| AEvil | 438716 | [438716-aevil.json](./438716-aevil.json) |
 | Aevitas | 262227 | [262227-aevitas.json](./262227-aevitas.json) |
 | Aevum Obscurum | 69604 | [69604-aevum-obscurum.json](./69604-aevum-obscurum.json) |
 | Aevumblade Chronicles | 219686 | [219686-aevumblade-chronicles.json](./219686-aevumblade-chronicles.json) |
@@ -5235,6 +5236,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Akakuro | 223961 | [223961-akakuro.json](./223961-akakuro.json) |
 | Akalabeth: World of Doom | 131719 | [131719-akalabeth-world-of-doom.json](./131719-akalabeth-world-of-doom.json) |
 | Akalabeth: World of Doom | 2417 | [2417-akalabeth-world-of-doom.json](./2417-akalabeth-world-of-doom.json) |
+| Akami Karubi's Hectic Burger Shop | 438705 | [438705-akami-karubis-hectic-burger-shop.json](./438705-akami-karubis-hectic-burger-shop.json) |
 | Akanbe Dragon | 71363 | [71363-akanbe-dragon.json](./71363-akanbe-dragon.json) |
 | Akane Chan-bara | 204685 | [204685-akane-chan-bara.json](./204685-akane-chan-bara.json) |
 | Akane Maniax: Nagareboshi Densetsu Gouda | 62627 | [62627-akane-maniax-nagareboshi-densetsu-gouda.json](./62627-akane-maniax-nagareboshi-densetsu-gouda.json) |
@@ -5628,6 +5630,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alder's Blood: Definitive Edition | 173167 | [173167-alders-blood-definitive-edition.json](./173167-alders-blood-definitive-edition.json) |
 | Alder's Blood: Prologue | 129232 | [129232-alders-blood-prologue.json](./129232-alders-blood-prologue.json) |
 | Alderford | 436149 | [436149-alderford.json](./436149-alderford.json) |
+| Alderic | 438692 | [438692-alderic.json](./438692-alderic.json) |
 | Aldo Again | 50087 | [50087-aldo-again.json](./50087-aldo-again.json) |
 | Aldo: Memory of the Kingdom | 318114 | [318114-aldo-memory-of-the-kingdom.json](./318114-aldo-memory-of-the-kingdom.json) |
 | Aldo's Adventure | 14475 | [14475-aldos-adventure.json](./14475-aldos-adventure.json) |
