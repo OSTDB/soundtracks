@@ -5377,6 +5377,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fireboy & Watergirl: Elements | 113679 | [113679-fireboy-and-watergirl-elements.json](./113679-fireboy-and-watergirl-elements.json) |
 | Fireboy & Watergirl: Fairy Tales | 195980 | [195980-fireboy-and-watergirl-fairy-tales.json](./195980-fireboy-and-watergirl-fairy-tales.json) |
 | Fireboy and Watergirl: Online | 88769 | [88769-fireboy-and-watergirl-online.json](./88769-fireboy-and-watergirl-online.json) |
+| Fireboy Watergirl Kiss | 438687 | [438687-fireboy-watergirl-kiss.json](./438687-fireboy-watergirl-kiss.json) |
 | Firebreak: Strike Team | 137211 | [137211-firebreak-strike-team.json](./137211-firebreak-strike-team.json) |
 | Firebug | 13714 | [13714-firebug.json](./13714-firebug.json) |
 | Firebug | 194777 | [194777-firebug.json](./194777-firebug.json) |
@@ -6207,6 +6208,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Five Nights at Old Toy Factory | 239951 | [239951-five-nights-at-old-toy-factory.json](./239951-five-nights-at-old-toy-factory.json) |
 | Five Nights at Pinkie's | 228654 | [228654-five-nights-at-pinkies.json](./228654-five-nights-at-pinkies.json) |
 | Five Nights at Roblox 2 RePartyin | 262219 | [262219-five-nights-at-roblox-2-repartyin.json](./262219-five-nights-at-roblox-2-repartyin.json) |
+| Five Nights at Ronald's | 438718 | [438718-five-nights-at-ronalds.json](./438718-five-nights-at-ronalds.json) |
 | Five Nights at Ronald’s: Remastered | 438039 | [438039-five-nights-at-ronald-s-remastered.json](./438039-five-nights-at-ronald-s-remastered.json) |
 | Five Nights at Roner's 2 | 302308 | [302308-five-nights-at-roners-2.json](./302308-five-nights-at-roners-2.json) |
 | Five Nights at SCP | 274256 | [274256-five-nights-at-scp.json](./274256-five-nights-at-scp.json) |
