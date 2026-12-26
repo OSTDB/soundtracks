@@ -4993,7 +4993,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Escape the Ayuwoki Demake | 201146 | [201146-escape-the-ayuwoki-demake.json](./201146-escape-the-ayuwoki-demake.json) |
 | Escape The Ayuwoki Horror Fort | 242011 | [242011-escape-the-ayuwoki-horror-fort.json](./242011-escape-the-ayuwoki-horror-fort.json) |
 | Escape the Ayuwoki: The Summoning | 171347 | [171347-escape-the-ayuwoki-the-summoning.json](./171347-escape-the-ayuwoki-the-summoning.json) |
-| Escape the Baby Alarm | 344625 | [344625-escape-the-baby-alarm.json](./344625-escape-the-baby-alarm.json) |
 | Escape the Barn | 169509 | [169509-escape-the-barn.json](./169509-escape-the-barn.json) |
 | Escape the Challenge | 120973 | [120973-escape-the-challenge.json](./120973-escape-the-challenge.json) |
 | Escape the Chambers | 294762 | [294762-escape-the-chambers.json](./294762-escape-the-chambers.json) |
