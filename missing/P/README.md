@@ -6928,6 +6928,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pirates Things | 204118 | [204118-pirates-things.json](./204118-pirates-things.json) |
 | Pirates Treasure II | 128312 | [128312-pirates-treasure-ii.json](./128312-pirates-treasure-ii.json) |
 | Pirates VR: Jolly Roger | 158805 | [158805-pirates-vr-jolly-roger.json](./158805-pirates-vr-jolly-roger.json) |
+| Pirates vs Aliens | 437527 | [437527-pirates-vs-aliens.json](./437527-pirates-vs-aliens.json) |
 | Pirates vs Corsairs: Davy Jones's Gold | 35613 | [35613-pirates-vs-corsairs-davy-joness-gold.json](./35613-pirates-vs-corsairs-davy-joness-gold.json) |
 | Pirates vs monkeys | 162851 | [162851-pirates-vs-monkeys.json](./162851-pirates-vs-monkeys.json) |
 | Pirates vs. Ninjas | 280391 | [280391-pirates-vs-ninjas.json](./280391-pirates-vs-ninjas.json) |
@@ -14750,6 +14751,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Proun | 80558 | [80558-proun.json](./80558-proun.json) |
 | Proun+ A Journey Through Modern Art | 246968 | [246968-proun-a-journey-through-modern-art.json](./246968-proun-a-journey-through-modern-art.json) |
 | Prove It and Move It | 312717 | [312717-prove-it-and-move-it.json](./312717-prove-it-and-move-it.json) |
+| Prove It Blob! | 437528 | [437528-prove-it-blob.json](./437528-prove-it-blob.json) |
 | Prove You Can Win | 341441 | [341441-prove-you-can-win.json](./341441-prove-you-can-win.json) |
 | Proven: A Math RPG | 158059 | [158059-proven-a-math-rpg.json](./158059-proven-a-math-rpg.json) |
 | Provenance | 287603 | [287603-provenance.json](./287603-provenance.json) |
@@ -14767,6 +14769,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Provisional Detective | 188796 | [188796-provisional-detective.json](./188796-provisional-detective.json) |
 | Provocator | 37223 | [37223-provocator.json](./37223-provocator.json) |
 | Provoron | 258977 | [258977-provoron.json](./258977-provoron.json) |
+| Prowler | 437503 | [437503-prowler.json](./437503-prowler.json) |
 | Prowler | 55085 | [55085-prowler.json](./55085-prowler.json) |
 | Proxball | 125852 | [125852-proxball.json](./125852-proxball.json) |
 | Proxi | 94984 | [94984-proxi.json](./94984-proxi.json) |
