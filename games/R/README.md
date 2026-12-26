@@ -139,6 +139,7 @@
 | [Reus](https://ostdb.net/games/reus) | **Reus (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/4PwqSZtNeeGStMRQPStXPA) · [Apple Music](https://music.apple.com/us/album/reus-original-soundtrack/1384969215) |
 | [Reveil](https://ostdb.net/games/reveil) | **REVEIL (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/06arOF8MOlZ4i1hNKzo8EL) |
 | [Revenge of the Savage Planet](https://ostdb.net/games/revenge-of-the-savage-planet) | **Revenge of the Savage Planet (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/02U6f9sP05MAkvKzoy8wQb) |
+| [Reverie in the Moonlight](https://ostdb.net/games/reverie-in-the-moonlight) | **Reverie in the Moonlight Original Soundtrack** · [Apple Music](https://music.apple.com/us/album/reverie-in-the-moonlight-original-soundtrack/1867063420) |
 | [Revhead](https://ostdb.net/games/revhead) | **Revhead (Original Video Game Soundtrack)** · [Spotify](https://open.spotify.com/album/3KGiqv27vcB9TEeBc4ZVG1) · [Apple Music](https://music.apple.com/us/album/revhead-original-video-game-soundtrack-ep/1807359800) |
 | [Revita](https://ostdb.net/games/revita) | **Revita (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/2g8d3OuEacKcrZeyJNvZnf) · [Apple Music](https://music.apple.com/us/album/revita-original-soundtrack/1615868347) |
 | [Revolve](https://ostdb.net/games/revolve) | **Revolve (Original Soundtrack)** · [Apple Music](https://music.apple.com/us/album/revolve-original-soundtrack/1734453034) |
