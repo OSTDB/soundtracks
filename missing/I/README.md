@@ -5788,7 +5788,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isle TD | 81006 | [81006-isle-td.json](./81006-isle-td.json) |
 | Isle Vatra | 161521 | [161521-isle-vatra.json](./161521-isle-vatra.json) |
 | Isles | 209323 | [209323-isles.json](./209323-isles.json) |
-| Isles & Tiles | 347931 | [347931-isles-and-tiles.json](./347931-isles-and-tiles.json) |
 | Isles of Corvus | 435101 | [435101-isles-of-corvus.json](./435101-isles-of-corvus.json) |
 | Isles of Cubes | 155276 | [155276-isles-of-cubes.json](./155276-isles-of-cubes.json) |
 | Isles of Derek | 73726 | [73726-isles-of-derek.json](./73726-isles-of-derek.json) |
