@@ -1018,6 +1018,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tale of Wuxia: The Pre-Sequel - The Way to Nether | 168201 | [168201-tale-of-wuxia-the-pre-sequel-the-way-to-nether.json](./168201-tale-of-wuxia-the-pre-sequel-the-way-to-nether.json) |
 | Tale's Casino Escape | 130711 | [130711-tales-casino-escape.json](./130711-tales-casino-escape.json) |
 | Taleans Hansel and Gretel story | 98575 | [98575-taleans-hansel-and-gretel-story.json](./98575-taleans-hansel-and-gretel-story.json) |
+| Talebinder | 437382 | [437382-talebinder.json](./437382-talebinder.json) |
 | Talent Club: Match 3 Puzzle | 224939 | [224939-talent-club-match-3-puzzle.json](./224939-talent-club-match-3-puzzle.json) |
 | Talent Not Included | 32469 | [32469-talent-not-included.json](./32469-talent-not-included.json) |
 | Talented | 260636 | [260636-talented.json](./260636-talented.json) |
@@ -11125,6 +11126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Journey of Piggy | 287092 | [287092-the-journey-of-piggy.json](./287092-the-journey-of-piggy.json) |
 | The Journey of Salem | 184852 | [184852-the-journey-of-salem.json](./184852-the-journey-of-salem.json) |
 | The Journey of the King | 146204 | [146204-the-journey-of-the-king.json](./146204-the-journey-of-the-king.json) |
+| The Journey of the Relics | 437509 | [437509-the-journey-of-the-relics.json](./437509-the-journey-of-the-relics.json) |
 | The Journey to Fairytales | 104896 | [104896-the-journey-to-fairytales.json](./104896-the-journey-to-fairytales.json) |
 | The Journey to Life | 325067 | [325067-the-journey-to-life.json](./325067-the-journey-to-life.json) |
 | The journey to the party | 179743 | [179743-the-journey-to-the-party.json](./179743-the-journey-to-the-party.json) |
@@ -14514,6 +14516,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Peresmeshnik | 136800 | [136800-the-peresmeshnik.json](./136800-the-peresmeshnik.json) |
 | The Perfect Bowl | 306390 | [306390-the-perfect-bowl.json](./306390-the-perfect-bowl.json) |
 | The Perfect Concept | 129241 | [129241-the-perfect-concept.json](./129241-the-perfect-concept.json) |
+| The Perfect Crime | 437516 | [437516-the-perfect-crime.json](./437516-the-perfect-crime.json) |
 | The Perfect Garden | 211923 | [211923-the-perfect-garden.json](./211923-the-perfect-garden.json) |
 | The Perfect General | 4328 | [4328-the-perfect-general.json](./4328-the-perfect-general.json) |
 | The Perfect General II | 12459 | [12459-the-perfect-general-ii.json](./12459-the-perfect-general-ii.json) |
@@ -15884,6 +15887,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Seven Cities of Gold | 8994 | [8994-the-seven-cities-of-gold.json](./8994-the-seven-cities-of-gold.json) |
 | The Seven Cities of Gold: Commemorative Edition | 8996 | [8996-the-seven-cities-of-gold-commemorative-edition.json](./8996-the-seven-cities-of-gold-commemorative-edition.json) |
 | The Seven Colors: Legend of Psys City | 137903 | [137903-the-seven-colors-legend-of-psys-city.json](./137903-the-seven-colors-legend-of-psys-city.json) |
+| The Seven Crowns -Fantasy- | 437542 | [437542-the-seven-crowns-fantasy.json](./437542-the-seven-crowns-fantasy.json) |
 | The seven deadly seas | 122396 | [122396-the-seven-deadly-seas.json](./122396-the-seven-deadly-seas.json) |
 | The Seven Deadly Sins: Grand Cross | 131768 | [131768-the-seven-deadly-sins-grand-cross.json](./131768-the-seven-deadly-sins-grand-cross.json) |
 | The Seven Deadly Sins: Idle Adventure | 315273 | [315273-the-seven-deadly-sins-idle-adventure.json](./315273-the-seven-deadly-sins-idle-adventure.json) |
@@ -16040,6 +16044,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Showdown Effect: Deluxe Edition | 53779 | [53779-the-showdown-effect-deluxe-edition.json](./53779-the-showdown-effect-deluxe-edition.json) |
 | The Showdown Effect: Reloaded | 289807 | [289807-the-showdown-effect-reloaded.json](./289807-the-showdown-effect-reloaded.json) |
 | The Shrimp Crematorium | 341418 | [341418-the-shrimp-crematorium.json](./341418-the-shrimp-crematorium.json) |
+| The Shrink Gun Game | 437549 | [437549-the-shrink-gun-game.json](./437549-the-shrink-gun-game.json) |
 | The Shroom Project | 320236 | [320236-the-shroom-project.json](./320236-the-shroom-project.json) |
 | The Shrouded Isle | 25661 | [25661-the-shrouded-isle.json](./25661-the-shrouded-isle.json) |
 | The Shrouded Isle: Sunken Sins | 76892 | [76892-the-shrouded-isle-sunken-sins.json](./76892-the-shrouded-isle-sunken-sins.json) |
@@ -33278,6 +33283,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Two | 357458 | [357458-two.json](./357458-two.json) |
 | Two & One Hundred Ways Bundle | 188020 | [188020-two-and-one-hundred-ways-bundle.json](./188020-two-and-one-hundred-ways-bundle.json) |
 | Two Against the Legion | 158509 | [158509-two-against-the-legion.json](./158509-two-against-the-legion.json) |
+| Two Ants | 437540 | [437540-two-ants.json](./437540-two-ants.json) |
 | Two Atmospheric Atrocities | 331685 | [331685-two-atmospheric-atrocities.json](./331685-two-atmospheric-atrocities.json) |
 | Two Bad Fellas | 298215 | [298215-two-bad-fellas.json](./298215-two-bad-fellas.json) |
 | Two Billion Chimneys | 436220 | [436220-two-billion-chimneys.json](./436220-two-billion-chimneys.json) |
