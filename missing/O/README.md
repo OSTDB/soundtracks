@@ -4315,7 +4315,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Otto Roof | 250977 | [250977-otto-roof.json](./250977-otto-roof.json) |
 | Otto the Odd Ostrich | 67934 | [67934-otto-the-odd-ostrich.json](./67934-otto-the-odd-ostrich.json) |
 | Otto's Escape | 291699 | [291699-ottos-escape.json](./291699-ottos-escape.json) |
-| Otto’s Galactic Groove!! | 340851 | [340851-otto-s-galactic-groove.json](./340851-otto-s-galactic-groove.json) |
 | Otto's Magic Blocks | 208926 | [208926-ottos-magic-blocks.json](./208926-ottos-magic-blocks.json) |
 | Otto's Ottifanten: Baby Bruno's Nightmare | 49042 | [49042-ottos-ottifanten-baby-brunos-nightmare.json](./49042-ottos-ottifanten-baby-brunos-nightmare.json) |
 | Otto's Ottifanten: Kommando Stortebeker | 50559 | [50559-ottos-ottifanten-kommando-stortebeker.json](./50559-ottos-ottifanten-kommando-stortebeker.json) |
