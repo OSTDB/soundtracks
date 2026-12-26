@@ -16026,7 +16026,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aurora Memoria: Philosophical Data Session 2093 | 75146 | [75146-aurora-memoria-philosophical-data-session-2093.json](./75146-aurora-memoria-philosophical-data-session-2093.json) |
 | Aurora Nights | 32720 | [32720-aurora-nights.json](./32720-aurora-nights.json) |
 | Aurora Nova | 269044 | [269044-aurora-nova.json](./269044-aurora-nova.json) |
-| Aurora Polaris | 341690 | [341690-aurora-polaris.json](./341690-aurora-polaris.json) |
 | Aurora Quest: Otaku no Seiza in Another World | 69765 | [69765-aurora-quest-otaku-no-seiza-in-another-world.json](./69765-aurora-quest-otaku-no-seiza-in-another-world.json) |
 | Aurora Trail | 80991 | [80991-aurora-trail.json](./80991-aurora-trail.json) |
 | Aurora: A Child's Journey | 145891 | [145891-aurora-a-childs-journey.json](./145891-aurora-a-childs-journey.json) |
