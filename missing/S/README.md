@@ -3639,6 +3639,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scrolling Survivor | 177163 | [177163-scrolling-survivor.json](./177163-scrolling-survivor.json) |
 | Scrolling Walls | 73423 | [73423-scrolling-walls.json](./73423-scrolling-walls.json) |
 | Scrollonoid | 41112 | [41112-scrollonoid.json](./41112-scrollonoid.json) |
+| Scrolls of Alexandria | 438651 | [438651-scrolls-of-alexandria.json](./438651-scrolls-of-alexandria.json) |
 | Scrolls of Fire | 247161 | [247161-scrolls-of-fire.json](./247161-scrolls-of-fire.json) |
 | Scrolls of Gloom | 238976 | [238976-scrolls-of-gloom.json](./238976-scrolls-of-gloom.json) |
 | Scrolls of Sengoku Dynasty | 195606 | [195606-scrolls-of-sengoku-dynasty.json](./195606-scrolls-of-sengoku-dynasty.json) |
@@ -18371,6 +18372,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soup | 188612 | [188612-soup.json](./188612-soup.json) |
 | Soup Boy Goes to the Soup Convention | 320712 | [320712-soup-boy-goes-to-the-soup-convention.json](./320712-soup-boy-goes-to-the-soup-convention.json) |
 | Soup Pot | 145087 | [145087-soup-pot.json](./145087-soup-pot.json) |
+| Soup Weather | 438625 | [438625-soup-weather.json](./438625-soup-weather.json) |
 | Soup: The Game | 58899 | [58899-soup-the-game.json](./58899-soup-the-game.json) |
 | Soup! | 161612 | [161612-soup.json](./161612-soup.json) |
 | Soupcosis | 342510 | [342510-soupcosis.json](./342510-soupcosis.json) |
@@ -27713,6 +27715,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stronghold Kingdoms | 15030 | [15030-stronghold-kingdoms.json](./15030-stronghold-kingdoms.json) |
 | Stronghold Legends | 9932 | [9932-stronghold-legends.json](./9932-stronghold-legends.json) |
 | Stronghold Siege | 266292 | [266292-stronghold-siege.json](./266292-stronghold-siege.json) |
+| Stronghold Survivor | 438632 | [438632-stronghold-survivor.json](./438632-stronghold-survivor.json) |
 | Stronghold: Caverns of Sorcery | 339654 | [339654-stronghold-caverns-of-sorcery.json](./339654-stronghold-caverns-of-sorcery.json) |
 | Stronghold: Crusader - Definitive Edition | 328611 | [328611-stronghold-crusader-definitive-edition.json](./328611-stronghold-crusader-definitive-edition.json) |
 | Stronghold: Crusader Extreme | 9462 | [9462-stronghold-crusader-extreme.json](./9462-stronghold-crusader-extreme.json) |
