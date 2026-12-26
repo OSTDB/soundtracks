@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T03:56:06.698Z",
-  "total_soundtracks": 4758,
+  "generated_at": "2026-12-26T04:06:01.606Z",
+  "total_soundtracks": 4761,
   "games": [
     {
       "igdb_id": 292844,
@@ -15611,6 +15611,19 @@
       ]
     },
     {
+      "igdb_id": 344625,
+      "game_name": "Escape the Baby Alarm",
+      "game_url": "https://ostdb.net/games/escape-the-baby-alarm",
+      "albums": [
+        {
+          "album_name": "Escape the Baby Alarm (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4njaJGsTaZqh8un6SHoW5G",
+          "apple_music_url": "https://music.apple.com/us/album/escape-the-baby-alarm-original-game-soundtrack/6835413322",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 197202,
       "game_name": "Escape the Backrooms",
       "game_url": "https://ostdb.net/games/escape-the-backrooms",
@@ -16777,6 +16790,19 @@
           "album_name": "Felvidék (OST)",
           "spotify_url": "https://open.spotify.com/album/7yYUW5HULOYozYX5qMCm5X",
           "apple_music_url": "https://music.apple.com/us/album/felvid%C3%A9k-ost/1740193325",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 344591,
+      "game_name": "Fenced In",
+      "game_url": "https://ostdb.net/games/fenced-in",
+      "albums": [
+        {
+          "album_name": "Fenced In (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2xAgcOyOtwc9s08tJ36HJY",
+          "apple_music_url": "https://music.apple.com/us/album/fenced-in-original-soundtrack/1821709417",
           "album_link_url": ""
         }
       ]
@@ -22078,6 +22104,19 @@
           "album_name": "Heavy Metal Machines (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5UZUIyYf5fwflCcDfIES83",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 344532,
+      "game_name": "Heist Royale",
+      "game_url": "https://ostdb.net/games/heist-royale",
+      "albums": [
+        {
+          "album_name": "Heist Royale (Official Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7hvQebd4gc9mejxV6VWgxk",
+          "apple_music_url": "https://music.apple.com/us/album/heist-royale-official-soundtrack-ep/1787836181",
           "album_link_url": ""
         }
       ]
