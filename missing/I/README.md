@@ -1648,6 +1648,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | If we meet after the ending | 283029 | [283029-if-we-meet-after-the-ending.json](./283029-if-we-meet-after-the-ending.json) |
 | If you became a beautiful doll and were picked up by a perverted nerd | 82703 | [82703-if-you-became-a-beautiful-doll-and-were-picked-up-by-a-perverted-nerd.json](./82703-if-you-became-a-beautiful-doll-and-were-picked-up-by-a-perverted-nerd.json) |
 | If you became a toyboy doll and were picked up by a girl with perverted personality | 83028 | [83028-if-you-became-a-toyboy-doll-and-were-picked-up-by-a-girl-with-perverted-personality.json](./83028-if-you-became-a-toyboy-doll-and-were-picked-up-by-a-girl-with-perverted-personality.json) |
+| If You Flip a Bear: A Hangul Puzzle | 437766 | [437766-if-you-flip-a-bear-a-hangul-puzzle.json](./437766-if-you-flip-a-bear-a-hangul-puzzle.json) |
 | If You Go Down in the Woods Today | 152703 | [152703-if-you-go-down-in-the-woods-today.json](./152703-if-you-go-down-in-the-woods-today.json) |
 | If You Joined the Rugby Club... | 82698 | [82698-if-you-joined-the-rugby-club.json](./82698-if-you-joined-the-rugby-club.json) |
 | If you know what I mean | 88004 | [88004-if-you-know-what-i-mean.json](./88004-if-you-know-what-i-mean.json) |
@@ -5130,6 +5131,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ion Racer | 251261 | [251261-ion-racer.json](./251261-ion-racer.json) |
 | Ion Shift | 257941 | [257941-ion-shift.json](./257941-ion-shift.json) |
 | Ion Stormfire | 211012 | [211012-ion-stormfire.json](./211012-ion-stormfire.json) |
+| Ion: Corebreak | 437653 | [437653-ion-corebreak.json](./437653-ion-corebreak.json) |
 | Ion.A | 290541 | [290541-ion-a.json](./290541-ion-a.json) |
 | IonAxxia | 61882 | [61882-ionaxxia.json](./61882-ionaxxia.json) |
 | Ionball 3 | 98844 | [98844-ionball-3.json](./98844-ionball-3.json) |
@@ -5838,6 +5840,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Isolation | 293242 | [293242-isolation.json](./293242-isolation.json) |
 | Isolation | 29945 | [29945-isolation.json](./29945-isolation.json) |
 | Isolation | 331609 | [331609-isolation.json](./331609-isolation.json) |
+| Isolation Dolphin Tank | 437803 | [437803-isolation-dolphin-tank.json](./437803-isolation-dolphin-tank.json) |
 | Isolation Instinct: Farming, Craft, Survival | 312980 | [312980-isolation-instinct-farming-craft-survival.json](./312980-isolation-instinct-farming-craft-survival.json) |
 | Isolation One | 274385 | [274385-isolation-one.json](./274385-isolation-one.json) |
 | Isolation Simulator | 156773 | [156773-isolation-simulator.json](./156773-isolation-simulator.json) |
