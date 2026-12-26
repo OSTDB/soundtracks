@@ -4481,7 +4481,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pest Apocalypse | 297182 | [297182-pest-apocalypse.json](./297182-pest-apocalypse.json) |
 | Pest Control | 120123 | [120123-pest-control.json](./120123-pest-control.json) |
 | Pest Control | 214069 | [214069-pest-control.json](./214069-pest-control.json) |
-| Pest Control | 343758 | [343758-pest-control.json](./343758-pest-control.json) |
 | Pest Control | 68159 | [68159-pest-control.json](./68159-pest-control.json) |
 | Pest Control VR | 434355 | [434355-pest-control-vr.json](./434355-pest-control-vr.json) |
 | Pest Patrol | 85815 | [85815-pest-patrol.json](./85815-pest-patrol.json) |
@@ -7112,6 +7111,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pirates! Showdown: Enhanced Edition | 289318 | [289318-pirates-showdown-enhanced-edition.json](./289318-pirates-showdown-enhanced-edition.json) |
 | Pirates? Pirates! | 132375 | [132375-pirates-pirates.json](./132375-pirates-pirates.json) |
 | Pirates. Naval battle | 290600 | [290600-pirates-naval-battle.json](./290600-pirates-naval-battle.json) |
+| Pirates' Spat | 437239 | [437239-pirates-spat.json](./437239-pirates-spat.json) |
 | PiratesBattle | 176302 | [176302-piratesbattle.json](./176302-piratesbattle.json) |
 | Pirateville | 201889 | [201889-pirateville.json](./201889-pirateville.json) |
 | PirateWar | 312156 | [312156-piratewar.json](./312156-piratewar.json) |
