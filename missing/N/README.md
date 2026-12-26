@@ -2810,6 +2810,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeuraGun | 187699 | [187699-neuragun.json](./187699-neuragun.json) |
 | Neural Cloud | 219969 | [219969-neural-cloud.json](./219969-neural-cloud.json) |
 | Neural Construct | 261580 | [261580-neural-construct.json](./261580-neural-construct.json) |
+| Neural Defense | 437793 | [437793-neural-defense.json](./437793-neural-defense.json) |
 | Neural Dominion | 318543 | [318543-neural-dominion.json](./318543-neural-dominion.json) |
 | Neural Gear | 93545 | [93545-neural-gear.json](./93545-neural-gear.json) |
 | Neural Goblins | 435672 | [435672-neural-goblins.json](./435672-neural-goblins.json) |
