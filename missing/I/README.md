@@ -2692,6 +2692,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Incandescent 2 | 113713 | [113713-incandescent-2.json](./113713-incandescent-2.json) |
 | Incantation | 278670 | [278670-incantation.json](./278670-incantation.json) |
 | Incantation | 44454 | [44454-incantation.json](./44454-incantation.json) |
+| Incanters | 438723 | [438723-incanters.json](./438723-incanters.json) |
 | Incarna: Broken | 118143 | [118143-incarna-broken.json](./118143-incarna-broken.json) |
 | Incarna: Raid | 155830 | [155830-incarna-raid.json](./155830-incarna-raid.json) |
 | Incarnage | 210120 | [210120-incarnage.json](./210120-incarnage.json) |
