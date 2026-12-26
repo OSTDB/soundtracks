@@ -466,16 +466,23 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Amsterdam Cats | 351683 | [351683-100-amsterdam-cats.json](./351683-100-amsterdam-cats.json) |
 | 100 Animalease | 236902 | [236902-100-animalease.json](./236902-100-animalease.json) |
 | 100 Animals on an Island | 325501 | [325501-100-animals-on-an-island.json](./325501-100-animals-on-an-island.json) |
+| 100 Anomaly Cats | 438393 | [438393-100-anomaly-cats.json](./438393-100-anomaly-cats.json) |
 | 100 Asian Cats | 274380 | [274380-100-asian-cats.json](./274380-100-asian-cats.json) |
 | 100 Asian Cats: Extra Content | 283046 | [283046-100-asian-cats-extra-content.json](./283046-100-asian-cats-extra-content.json) |
 | 100 Aztec Cats | 306020 | [306020-100-aztec-cats.json](./306020-100-aztec-cats.json) |
 | 100 Balls | 331350 | [331350-100-balls.json](./331350-100-balls.json) |
 | 100 Balls: Tap to Drop in Cup | 100152 | [100152-100-balls-tap-to-drop-in-cup.json](./100152-100-balls-tap-to-drop-in-cup.json) |
 | 100 Berlin Cats | 334118 | [334118-100-berlin-cats.json](./334118-100-berlin-cats.json) |
+| 100 Bird Cats | 438418 | [438418-100-bird-cats.json](./438418-100-bird-cats.json) |
+| 100 Botanical Cats | 438412 | [438412-100-botanical-cats.json](./438412-100-botanical-cats.json) |
 | 100 Bullets | 90935 | [90935-100-bullets.json](./90935-100-bullets.json) |
+| 100 Burrow Cats | 438403 | [438403-100-burrow-cats.json](./438403-100-burrow-cats.json) |
+| 100 Calavera Cats | 438400 | [438400-100-calavera-cats.json](./438400-100-calavera-cats.json) |
 | 100 Caliber Dash | 334119 | [334119-100-caliber-dash.json](./334119-100-caliber-dash.json) |
 | 100 Camp Cats | 351684 | [351684-100-camp-cats.json](./351684-100-camp-cats.json) |
 | 100 Capitalist Cats: Extra Content | 282836 | [282836-100-capitalist-cats-extra-content.json](./282836-100-capitalist-cats-extra-content.json) |
+| 100 Capybara Cats | 438417 | [438417-100-capybara-cats.json](./438417-100-capybara-cats.json) |
+| 100 Carnival Cats | 438407 | [438407-100-carnival-cats.json](./438407-100-carnival-cats.json) |
 | 100 Cats Argentina | 283865 | [283865-100-cats-argentina.json](./283865-100-cats-argentina.json) |
 | 100 Cats Beijing | 284620 | [284620-100-cats-beijing.json](./284620-100-cats-beijing.json) |
 | 100 Cats Belgrade | 284619 | [284619-100-cats-belgrade.json](./284619-100-cats-belgrade.json) |
@@ -517,12 +524,15 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Cats Philippines | 335191 | [335191-100-cats-philippines.json](./335191-100-cats-philippines.json) |
 | 100 Cats Singapore | 284618 | [284618-100-cats-singapore.json](./284618-100-cats-singapore.json) |
 | 100 Cats World | 352494 | [352494-100-cats-world.json](./352494-100-cats-world.json) |
+| 100 Chess Cats | 438416 | [438416-100-chess-cats.json](./438416-100-chess-cats.json) |
 | 100 Chests | 101332 | [101332-100-chests.json](./101332-100-chests.json) |
 | 100 China Cats | 315289 | [315289-100-china-cats.json](./315289-100-china-cats.json) |
 | 100 Christmas Cats: Extra Content | 276705 | [276705-100-christmas-cats-extra-content.json](./276705-100-christmas-cats-extra-content.json) |
 | 100 Classic Games | 97232 | [97232-100-classic-games.json](./97232-100-classic-games.json) |
 | 100 Closes | 358057 | [358057-100-closes.json](./358057-100-closes.json) |
 | 100 Crime Cats | 301028 | [301028-100-crime-cats.json](./301028-100-crime-cats.json) |
+| 100 Crypto Cats | 438414 | [438414-100-crypto-cats.json](./438414-100-crypto-cats.json) |
+| 100 Cyberpunk Cats | 438395 | [438395-100-cyberpunk-cats.json](./438395-100-cyberpunk-cats.json) |
 | 100 Cyprus Cats | 334121 | [334121-100-cyprus-cats.json](./334121-100-cyprus-cats.json) |
 | 100 Day Term | 359555 | [359555-100-day-term.json](./359555-100-day-term.json) |
 | 100 Days | 164599 | [164599-100-days.json](./164599-100-days.json) |
@@ -596,6 +606,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Hiddensaurs: Greece | 318394 | [318394-100-hiddensaurs-greece.json](./318394-100-hiddensaurs-greece.json) |
 | 100 Hiddensaurs: Medieval | 359558 | [359558-100-hiddensaurs-medieval.json](./359558-100-hiddensaurs-medieval.json) |
 | 100 Hiddensaurs: Renaissance | 359557 | [359557-100-hiddensaurs-renaissance.json](./359557-100-hiddensaurs-renaissance.json) |
+| 100 Holi Cats | 438409 | [438409-100-holi-cats.json](./438409-100-holi-cats.json) |
 | 100 Hong Kong Cats | 351681 | [351681-100-hong-kong-cats.json](./351681-100-hong-kong-cats.json) |
 | 100 Humans vs. Gorilla | 358056 | [358056-100-humans-vs-gorilla.json](./358056-100-humans-vs-gorilla.json) |
 | 100 in 1 Game Collection | 324693 | [324693-100-in-1-game-collection.json](./324693-100-in-1-game-collection.json) |
@@ -618,6 +629,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Logic Games: Time Killers | 232531 | [232531-100-logic-games-time-killers.json](./232531-100-logic-games-time-killers.json) |
 | 100 London Cats | 282722 | [282722-100-london-cats.json](./282722-100-london-cats.json) |
 | 100 Los Angeles Cats | 334125 | [334125-100-los-angeles-cats.json](./334125-100-los-angeles-cats.json) |
+| 100 Lucky Cats | 438411 | [438411-100-lucky-cats.json](./438411-100-lucky-cats.json) |
+| 100 Lunar Cats | 438396 | [438396-100-lunar-cats.json](./438396-100-lunar-cats.json) |
 | 100 Man-Yen Quiz Hunter | 265908 | [265908-100-man-yen-quiz-hunter.json](./265908-100-man-yen-quiz-hunter.json) |
 | 100 Manri no Winning Post | 57801 | [57801-100-manri-no-winning-post.json](./57801-100-manri-no-winning-post.json) |
 | 100 March Cats | 288728 | [288728-100-march-cats.json](./288728-100-march-cats.json) |
@@ -626,7 +639,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Miami Cats | 334126 | [334126-100-miami-cats.json](./334126-100-miami-cats.json) |
 | 100 Mind Game | 104235 | [104235-100-mind-game.json](./104235-100-mind-game.json) |
 | 100 Minutes of /vr/ | 300030 | [300030-100-minutes-of-vr.json](./300030-100-minutes-of-vr.json) |
+| 100 Monster Cats | 438420 | [438420-100-monster-cats.json](./438420-100-monster-cats.json) |
 | 100 Mystery Buttons | 220155 | [220155-100-mystery-buttons.json](./220155-100-mystery-buttons.json) |
+| 100 Native Cats | 438413 | [438413-100-native-cats.json](./438413-100-native-cats.json) |
+| 100 Neon Cats | 438394 | [438394-100-neon-cats.json](./438394-100-neon-cats.json) |
 | 100 New Year Cats | 324238 | [324238-100-new-year-cats.json](./324238-100-new-year-cats.json) |
 | 100 New Year Cats: Extra Content | 325506 | [325506-100-new-year-cats-extra-content.json](./325506-100-new-year-cats-extra-content.json) |
 | 100 Ninja Cats | 283034 | [283034-100-ninja-cats.json](./283034-100-ninja-cats.json) |
@@ -650,28 +666,37 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Rounds | 270067 | [270067-100-rounds.json](./270067-100-rounds.json) |
 | 100 Rub: Operation Global Denomination | 169676 | [169676-100-rub-operation-global-denomination.json](./169676-100-rub-operation-global-denomination.json) |
 | 100 Rules (To Live By) | 309763 | [309763-100-rules-to-live-by.json](./309763-100-rules-to-live-by.json) |
+| 100 Scout Cats | 438402 | [438402-100-scout-cats.json](./438402-100-scout-cats.json) |
 | 100 Screamers | 325498 | [325498-100-screamers.json](./325498-100-screamers.json) |
 | 100 Sea Cats | 315291 | [315291-100-sea-cats.json](./315291-100-sea-cats.json) |
 | 100 Seconds | 89387 | [89387-100-seconds.json](./89387-100-seconds.json) |
 | 100 Singapore Cats | 335192 | [335192-100-singapore-cats.json](./335192-100-singapore-cats.json) |
+| 100 Skyport Cats | 438401 | [438401-100-skyport-cats.json](./438401-100-skyport-cats.json) |
+| 100 Songkran Cats | 438399 | [438399-100-songkran-cats.json](./438399-100-songkran-cats.json) |
 | 100 Space Cats | 288398 | [288398-100-space-cats.json](./288398-100-space-cats.json) |
 | 100 Space Cats: Extra Content | 305629 | [305629-100-space-cats-extra-content.json](./305629-100-space-cats-extra-content.json) |
+| 100 Spirit Cats | 438398 | [438398-100-spirit-cats.json](./438398-100-spirit-cats.json) |
 | 100 Sri Lanka Cats | 335193 | [335193-100-sri-lanka-cats.json](./335193-100-sri-lanka-cats.json) |
 | 100 Steps | 265505 | [265505-100-steps.json](./265505-100-steps.json) |
+| 100 Terrarium Cats | 438419 | [438419-100-terrarium-cats.json](./438419-100-terrarium-cats.json) |
 | 100 Thailand Cats | 315293 | [315293-100-thailand-cats.json](./315293-100-thailand-cats.json) |
 | 100 Tokyo Cats | 274297 | [274297-100-tokyo-cats.json](./274297-100-tokyo-cats.json) |
 | 100 Tokyo Cats: Extra Content | 274585 | [274585-100-tokyo-cats-extra-content.json](./274585-100-tokyo-cats-extra-content.json) |
 | 100 Trials | 22854 | [22854-100-trials.json](./22854-100-trials.json) |
 | 100 Trials | 355069 | [355069-100-trials.json](./355069-100-trials.json) |
 | 100 Vacas | 138729 | [138729-100-vacas.json](./138729-100-vacas.json) |
+| 100 Vendor Cats | 438404 | [438404-100-vendor-cats.json](./438404-100-vendor-cats.json) |
+| 100 Volcano Cats | 438408 | [438408-100-volcano-cats.json](./438408-100-volcano-cats.json) |
 | 100 Waiting Cats | 306017 | [306017-100-waiting-cats.json](./306017-100-waiting-cats.json) |
 | 100 Waiting Cats: Extra Content | 321593 | [321593-100-waiting-cats-extra-content.json](./321593-100-waiting-cats-extra-content.json) |
 | 100 Wars | 316430 | [316430-100-wars.json](./316430-100-wars.json) |
 | 100 Ways to Kill the Crazy Frog | 330714 | [330714-100-ways-to-kill-the-crazy-frog.json](./330714-100-ways-to-kill-the-crazy-frog.json) |
+| 100 Western Cats | 438410 | [438410-100-western-cats.json](./438410-100-western-cats.json) |
 | 100 Worlds: Escape Room Game | 169674 | [169674-100-worlds-escape-room-game.json](./169674-100-worlds-escape-room-game.json) |
 | 100 Years War Online | 64270 | [64270-100-years-war-online.json](./64270-100-years-war-online.json) |
 | 100 Years: Life Simulator | 212457 | [212457-100-years-life-simulator.json](./212457-100-years-life-simulator.json) |
 | 100 Years' War | 96687 | [96687-100-years-war.json](./96687-100-years-war.json) |
+| 100 Yokai Cats | 438405 | [438405-100-yokai-cats.json](./438405-100-yokai-cats.json) |
 | 100 Zombie Cats | 335195 | [335195-100-zombie-cats.json](./335195-100-zombie-cats.json) |
 | 100-Go de Start! Ei Kaiwa | 341830 | [341830-100-go-de-start-ei-kaiwa.json](./341830-100-go-de-start-ei-kaiwa.json) |
 | 100-hito Taisen Bomberman | 198060 | [198060-100-hito-taisen-bomberman.json](./198060-100-hito-taisen-bomberman.json) |
