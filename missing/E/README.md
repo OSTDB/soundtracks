@@ -2594,7 +2594,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elysian Echoes | 265093 | [265093-elysian-echoes.json](./265093-elysian-echoes.json) |
 | Elysian Eclipse | 236282 | [236282-elysian-eclipse.json](./236282-elysian-eclipse.json) |
 | Elysian Shadows | 61829 | [61829-elysian-shadows.json](./61829-elysian-shadows.json) |
-| Elysian Siege | 351637 | [351637-elysian-siege.json](./351637-elysian-siege.json) |
 | Elysion | 100062 | [100062-elysion.json](./100062-elysion.json) |
 | Elysion | 48509 | [48509-elysion.json](./48509-elysion.json) |
 | Elysion 2: Genes of the saints | 225882 | [225882-elysion-2-genes-of-the-saints.json](./225882-elysion-2-genes-of-the-saints.json) |
