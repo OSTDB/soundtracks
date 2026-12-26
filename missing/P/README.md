@@ -2802,6 +2802,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Path of Evil: Immortal Hunter | 174758 | [174758-path-of-evil-immortal-hunter.json](./174758-path-of-evil-immortal-hunter.json) |
 | Path of Exile 2 | 125642 | [125642-path-of-exile-2.json](./125642-path-of-exile-2.json) |
 | Path of Exile 2: Archon of Ash Supporter Pack | 438466 | [438466-path-of-exile-2-archon-of-ash-supporter-pack.json](./438466-path-of-exile-2-archon-of-ash-supporter-pack.json) |
+| Path of Exile 2: Eternal Bloodreaver Supporter Pack | 438469 | [438469-path-of-exile-2-eternal-bloodreaver-supporter-pack.json](./438469-path-of-exile-2-eternal-bloodreaver-supporter-pack.json) |
 | Path of Exile 2: Kalguuran Supporter Pack | 435331 | [435331-path-of-exile-2-kalguuran-supporter-pack.json](./435331-path-of-exile-2-kalguuran-supporter-pack.json) |
 | Path of Exile 2: Knight of Divinity Supporter Pack | 438470 | [438470-path-of-exile-2-knight-of-divinity-supporter-pack.json](./438470-path-of-exile-2-knight-of-divinity-supporter-pack.json) |
 | Path of Exile Mobile | 125735 | [125735-path-of-exile-mobile.json](./125735-path-of-exile-mobile.json) |
