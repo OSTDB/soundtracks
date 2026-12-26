@@ -6137,7 +6137,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Iterria Zone | 171609 | [171609-iterria-zone.json](./171609-iterria-zone.json) |
 | Iterum | 237231 | [237231-iterum.json](./237231-iterum.json) |
 | ITGmania | 297623 | [297623-itgmania.json](./297623-itgmania.json) |
-| Ithya: Magic Studies | 342482 | [342482-ithya-magic-studies.json](./342482-ithya-magic-studies.json) |
 | Itoi Shigesato no Bass Tsuri No. 1 | 3518 | [3518-itoi-shigesato-no-bass-tsuri-no-1.json](./3518-itoi-shigesato-no-bass-tsuri-no-1.json) |
 | Itoi Shigesato no Bass Tsuri No. 1: Definitive Edition! | 37976 | [37976-itoi-shigesato-no-bass-tsuri-no-1-definitive-edition.json](./37976-itoi-shigesato-no-bass-tsuri-no-1-definitive-edition.json) |
 | Itoi Shigesato no Bass Tsuri No.1: Aki no Zenkoku Tournament | 151884 | [151884-itoi-shigesato-no-bass-tsuri-no-1-aki-no-zenkoku-tournament.json](./151884-itoi-shigesato-no-bass-tsuri-no-1-aki-no-zenkoku-tournament.json) |
