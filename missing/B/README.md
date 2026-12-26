@@ -7809,7 +7809,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Black Mirror | 54699 | [54699-black-mirror.json](./54699-black-mirror.json) |
 | Black Mirror III: Final Fear | 10049 | [10049-black-mirror-iii-final-fear.json](./10049-black-mirror-iii-final-fear.json) |
 | Black Mirror: Bandersnatch | 136096 | [136096-black-mirror-bandersnatch.json](./136096-black-mirror-bandersnatch.json) |
-| Black Mirror: Thronglets | 339816 | [339816-black-mirror-thronglets.json](./339816-black-mirror-thronglets.json) |
 | Black Mist | 51515 | [51515-black-mist.json](./51515-black-mist.json) |
 | Black Monday | 94217 | [94217-black-monday.json](./94217-black-monday.json) |
 | Black Moon | 80958 | [80958-black-moon.json](./80958-black-moon.json) |
