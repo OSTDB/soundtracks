@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,818" src="https://img.shields.io/badge/soundtracks-4%2C818-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 4,312" src="https://img.shields.io/badge/games-4%2C312-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 297,590" src="https://img.shields.io/badge/missing-297%2C590-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 296,274" src="https://img.shields.io/badge/missing-296%2C274-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/seven-days-until-morning"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/fe/6f/cafe6fc7-f438-d474-a700-7e66f8977d44/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Seven Days Until Morning</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/pullback-racers"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/d1/a5/56d1a587-896b-4ffa-e31d-f921bff4e386/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Pullback Racers</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rectifier-in-bloom"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/bf/72/82bf7232-330c-2f91-0c2b-ea141145baab/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Rectifier: In Bloom</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/spore-valley"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/e2/dd/86e2dd35-a0c7-64fa-338c-27cd65e9c27e/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Spore Valley</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-black-signal"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/ba/53/1cba5338-6f45-ff25-ea91-fec5f554f669/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>The Black Signal</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/elysian-siege"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/06/46/8106461b-1e15-b192-8954-b6f4ab72cc2c/823000138944.png/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Elysian Siege</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/greenhearth-necromancer"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0a/3c/3a/0a3c3a71-19b2-6364-249b-a13ccf8e4eda/823000276202.png/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Greenhearth Necromancer</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/remote-realms"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/88/d3/5f88d321-23c0-ae7b-984e-753990ad5d47/198999731460.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Remote Realms</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/chances-lucky-escape"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/30/e6/ee/30e6ee8c-edc8-3f13-a291-b127e370ebb2/1963623455383_cover.png/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Chance's Lucky Escape</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/taria-and-como"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/22/a2/1d22a2b5-ca4b-d0be-eeea-69b907e5f876/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Taria &amp; Como</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/otto-s-galactic-groove"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/db/32/bddb32b1-0218-25f7-172f-d3796442493e/199350663253.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Otto’s Galactic Groove!!</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/black-hole-havoc"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/23/93/eb239363-76da-cfb2-de15-0c4dec9aff9b/199199898748.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Black Hole Havoc</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/einherjars-ascent"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/b0/b1/4db0b14c-39a0-80a6-20f2-8de2c300eda8/7300346028564.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Einherjar's Ascent</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/castleon"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/5d/ac/d65dacf9-bd1f-144c-86f9-0cdd355120fc/199800005954.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>CastleOn</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/little-corners"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/1f/f9/381ff98d-3b5e-03c3-ae17-38095f1781ba/199806329887.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Little Corners</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/spica-adventure"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music/bd/16/39/mzi.upaxcwdl.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Spica Adventure</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/untold-stories-9-castlemania"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/8b/72/f48b7239-5288-28c4-75b0-ca251c3caeb6/859770818397_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Untold Stories 9: Castlemania</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/capsule-guy"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e2/9c/89/e29c89ba-14df-ddc3-d9e8-1035ebb7130b/197999016553_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Capsule Guy</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/somniphobia"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/c4/51/e1c451ae-0144-ea78-0a77-51ffff22a81f/5063535301443_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Somniphobia</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/prophecrawl"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3a/44/4a/3a444a4f-4b17-3946-439a-3db67c1c1883/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Prophecrawl</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lanesplitterz"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/98/ae/f198aee2-9418-53e7-6350-be86955e9f60/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Lanesplitterz</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/obscura"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/69/4f/07694fea-df35-29d5-f160-1ae3cc026821/057829524545.png/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Obscura</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/my-dear-delirium"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/30/d1/96/30d196e6-d662-8c62-b199-9b52882a8759/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>My Dear Delirium</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tom-clancys-h-a-w-x-2"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/80/e2/b6/80e2b6c7-82ec-c945-0faa-492b18c4caaf/3700551709816_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Tom Clancy's H.A.W.X 2</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (297,590 games).
+More in **[missing/](missing/README.md)** (296,274 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -111,4 +111,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,818 soundtracks &middot; last updated 2026-12-26T06:36:13.946Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,818 soundtracks &middot; last updated 2026-12-26T06:41:12.759Z</sub>
