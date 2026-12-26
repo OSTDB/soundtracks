@@ -810,6 +810,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vanilium | 276897 | [276897-vanilium.json](./276897-vanilium.json) |
 | Vanilla | 399755 | [399755-vanilla.json](./399755-vanilla.json) |
 | Vanilla Click | 157177 | [157177-vanilla-click.json](./157177-vanilla-click.json) |
+| Vanilla Deluxe | 438665 | [438665-vanilla-deluxe.json](./438665-vanilla-deluxe.json) |
 | Vanilla Inspector | 154019 | [154019-vanilla-inspector.json](./154019-vanilla-inspector.json) |
 | Vanilla Sky | 274224 | [274224-vanilla-sky.json](./274224-vanilla-sky.json) |
 | Vanilla Wafers | 275215 | [275215-vanilla-wafers.json](./275215-vanilla-wafers.json) |
