@@ -23871,7 +23871,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | To The Mars | 264573 | [264573-to-the-mars.json](./264573-to-the-mars.json) |
 | To the Mars! | 59074 | [59074-to-the-mars.json](./59074-to-the-mars.json) |
 | To the Max | 164242 | [164242-to-the-max.json](./164242-to-the-max.json) |
-| To the Moon | 339932 | [339932-to-the-moon.json](./339932-to-the-moon.json) |
 | To the Moon and Beyond | 203832 | [203832-to-the-moon-and-beyond.json](./203832-to-the-moon-and-beyond.json) |
 | To the Moon: Sigmund Minisode 1 | 191336 | [191336-to-the-moon-sigmund-minisode-1.json](./191336-to-the-moon-sigmund-minisode-1.json) |
 | To the Moon: Sigmund Minisode 1 (Holiday Special) | 327443 | [327443-to-the-moon-sigmund-minisode-1-holiday-special.json](./327443-to-the-moon-sigmund-minisode-1-holiday-special.json) |
