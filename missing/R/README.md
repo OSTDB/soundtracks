@@ -2559,6 +2559,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Re.wired | 270937 | [270937-re-wired.json](./270937-re-wired.json) |
 | Re[Map] | 117999 | [117999-re-map.json](./117999-re-map.json) |
 | Re/terra | 259049 | [259049-re-terra.json](./259049-re-terra.json) |
+| Re+pray Signals: Echoes Still Wait | 437922 | [437922-re-pray-signals-echoes-still-wait.json](./437922-re-pray-signals-echoes-still-wait.json) |
 | Re≒Connect Exit Loop | 288224 | [288224-re-connect-exit-loop.json](./288224-re-connect-exit-loop.json) |
 | Reach | 129315 | [129315-reach.json](./129315-reach.json) |
 | Reach | 130790 | [130790-reach.json](./130790-reach.json) |
@@ -2970,6 +2971,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Realm Grinder | 36721 | [36721-realm-grinder.json](./36721-realm-grinder.json) |
 | Realm Hacker | 132271 | [132271-realm-hacker.json](./132271-realm-hacker.json) |
 | Realm Lands | 125686 | [125686-realm-lands.json](./125686-realm-lands.json) |
+| Realm Lords | 437918 | [437918-realm-lords.json](./437918-realm-lords.json) |
 | Realm of Abhorrus | 182747 | [182747-realm-of-abhorrus.json](./182747-realm-of-abhorrus.json) |
 | Realm of Alters | 169397 | [169397-realm-of-alters.json](./169397-realm-of-alters.json) |
 | Realm of Chaos | 313868 | [313868-realm-of-chaos.json](./313868-realm-of-chaos.json) |
@@ -4668,6 +4670,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Remnants in the Water | 434026 | [434026-remnants-in-the-water.json](./434026-remnants-in-the-water.json) |
 | Remnants of a Beautiful Day | 94055 | [94055-remnants-of-a-beautiful-day.json](./94055-remnants-of-a-beautiful-day.json) |
 | Remnants of Dawn | 258273 | [258273-remnants-of-dawn.json](./258273-remnants-of-dawn.json) |
+| Remnants of Fear | 437644 | [437644-remnants-of-fear.json](./437644-remnants-of-fear.json) |
 | Remnants of Naezith | 29520 | [29520-remnants-of-naezith.json](./29520-remnants-of-naezith.json) |
 | Remnants Of Nightfall | 301688 | [301688-remnants-of-nightfall.json](./301688-remnants-of-nightfall.json) |
 | Remnants of R'lyeh | 195825 | [195825-remnants-of-rlyeh.json](./195825-remnants-of-rlyeh.json) |
@@ -7911,6 +7914,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road to Empress I | 351103 | [351103-road-to-empress-i.json](./351103-road-to-empress-i.json) |
 | Road to Exotics! | 275337 | [275337-road-to-exotics.json](./275337-road-to-exotics.json) |
 | Road to Fame | 54326 | [54326-road-to-fame.json](./54326-road-to-fame.json) |
+| Road to FIRE | 437645 | [437645-road-to-fire.json](./437645-road-to-fire.json) |
 | Road to Guangdong | 114520 | [114520-road-to-guangdong.json](./114520-road-to-guangdong.json) |
 | Road to Hades | 306867 | [306867-road-to-hades.json](./306867-road-to-hades.json) |
 | Road to Hollow Hills | 154038 | [154038-road-to-hollow-hills.json](./154038-road-to-hollow-hills.json) |
