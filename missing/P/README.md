@@ -3770,6 +3770,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Penguin Puzzle | 208883 | [208883-penguin-puzzle.json](./208883-penguin-puzzle.json) |
 | Penguin Quest | 167194 | [167194-penguin-quest.json](./167194-penguin-quest.json) |
 | Penguin Quest | 76165 | [76165-penguin-quest.json](./76165-penguin-quest.json) |
+| Penguin RPG Reunion | 438792 | [438792-penguin-rpg-reunion.json](./438792-penguin-rpg-reunion.json) |
 | Penguin Slide | 197457 | [197457-penguin-slide.json](./197457-penguin-slide.json) |
 | Penguin Take-Off!! | 305515 | [305515-penguin-take-off.json](./305515-penguin-take-off.json) |
 | Penguin Trails Together | 437852 | [437852-penguin-trails-together.json](./437852-penguin-trails-together.json) |
@@ -6808,6 +6809,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pirate Mosaic Puzzle: Caribbean Treasures | 97144 | [97144-pirate-mosaic-puzzle-caribbean-treasures.json](./97144-pirate-mosaic-puzzle-caribbean-treasures.json) |
 | Pirate of Madagascar Island | 158600 | [158600-pirate-of-madagascar-island.json](./158600-pirate-of-madagascar-island.json) |
 | Pirate Patrol | 244592 | [244592-pirate-patrol.json](./244592-pirate-patrol.json) |
+| Pirate Pawn Shop Simulator | 438794 | [438794-pirate-pawn-shop-simulator.json](./438794-pirate-pawn-shop-simulator.json) |
 | Pirate Pete | 154810 | [154810-pirate-pete.json](./154810-pirate-pete.json) |
 | Pirate Planet | 135556 | [135556-pirate-planet.json](./135556-pirate-planet.json) |
 | Pirate Plight | 245911 | [245911-pirate-plight.json](./245911-pirate-plight.json) |
@@ -9808,6 +9810,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Giovanni Origins | 252055 | [252055-pokemon-giovanni-origins.json](./252055-pokemon-giovanni-origins.json) |
 | Pokémon Giratina Strikes Back | 129820 | [129820-pokemon-giratina-strikes-back.json](./129820-pokemon-giratina-strikes-back.json) |
 | Pokémon Glazed | 147055 | [147055-pokemon-glazed.json](./147055-pokemon-glazed.json) |
+| Pokémon Glory | 438791 | [438791-pokemon-glory.json](./438791-pokemon-glory.json) |
 | Pokémon Go: Max Out | 316620 | [316620-pokemon-go-max-out.json](./316620-pokemon-go-max-out.json) |
 | Pokémon Go: Mythical Wishes | 227940 | [227940-pokemon-go-mythical-wishes.json](./227940-pokemon-go-mythical-wishes.json) |
 | Pokémon Go: Rising Heroes | 240151 | [240151-pokemon-go-rising-heroes.json](./240151-pokemon-go-rising-heroes.json) |
@@ -9947,6 +9950,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Pokopia Expansion Pass | 433992 | [433992-pokemon-pokopia-expansion-pass.json](./433992-pokemon-pokopia-expansion-pass.json) |
 | Pokémon Pokopia: Bubbly Basin | 405436 | [405436-pokemon-pokopia-bubbly-basin.json](./405436-pokemon-pokopia-bubbly-basin.json) |
 | Pokémon Polished Crystal | 220866 | [220866-pokemon-polished-crystal.json](./220866-pokemon-polished-crystal.json) |
+| Pokémon Prime Purple | 438839 | [438839-pokemon-prime-purple.json](./438839-pokemon-prime-purple.json) |
 | Pokémon Prism | 129588 | [129588-pokemon-prism.json](./129588-pokemon-prism.json) |
 | Pokémon Prisme | 180957 | [180957-pokemon-prisme.json](./180957-pokemon-prisme.json) |
 | Pokémon Pro | 314722 | [314722-pokemon-pro.json](./314722-pokemon-pro.json) |
