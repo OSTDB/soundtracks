@@ -4673,6 +4673,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Become A History Explorer | 251391 | [251391-become-a-history-explorer.json](./251391-become-a-history-explorer.json) |
 | Become a pig | 205244 | [205244-become-a-pig.json](./205244-become-a-pig.json) |
 | Become a Queen | 213675 | [213675-become-a-queen.json](./213675-become-a-queen.json) |
+| Become a Real Estate Tycoon | 437652 | [437652-become-a-real-estate-tycoon.json](./437652-become-a-real-estate-tycoon.json) |
 | Become A science Explorer | 251392 | [251392-become-a-science-explorer.json](./251392-become-a-science-explorer.json) |
 | Become a Star | 244547 | [244547-become-a-star.json](./244547-become-a-star.json) |
 | Become an Adventurer | 281949 | [281949-become-an-adventurer.json](./281949-become-an-adventurer.json) |
@@ -10680,6 +10681,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BoneCraft | 51268 | [51268-bonecraft.json](./51268-bonecraft.json) |
 | BoneD: Dead Men Don't Jump | 66163 | [66163-boned-dead-men-dont-jump.json](./66163-boned-dead-men-dont-jump.json) |
 | BoneField: Bodycam Horror | 275414 | [275414-bonefield-bodycam-horror.json](./275414-bonefield-bodycam-horror.json) |
+| BoneForged: Legion | 437638 | [437638-boneforged-legion.json](./437638-boneforged-legion.json) |
 | Bonegard | 159952 | [159952-bonegard.json](./159952-bonegard.json) |
 | Bonelab | 198230 | [198230-bonelab.json](./198230-bonelab.json) |
 | Boneless VR | 302352 | [302352-boneless-vr.json](./302352-boneless-vr.json) |
@@ -10753,6 +10755,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bonk's Revenge | 228469 | [228469-bonks-revenge.json](./228469-bonks-revenge.json) |
 | Bonk's Revenge | 7795 | [7795-bonks-revenge.json](./7795-bonks-revenge.json) |
 | Bonka | 92944 | [92944-bonka.json](./92944-bonka.json) |
+| Bonkabind | 437631 | [437631-bonkabind.json](./437631-bonkabind.json) |
 | Bonkers | 177539 | [177539-bonkers.json](./177539-bonkers.json) |
 | Bonkers | 78677 | [78677-bonkers.json](./78677-bonkers.json) |
 | Bonkey Trek Quimdung Edition | 154696 | [154696-bonkey-trek-quimdung-edition.json](./154696-bonkey-trek-quimdung-edition.json) |
@@ -10889,6 +10892,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bookers: Underground Chapter | 104085 | [104085-bookers-underground-chapter.json](./104085-bookers-underground-chapter.json) |
 | Booking Revolution | 76991 | [76991-booking-revolution.json](./76991-booking-revolution.json) |
 | Booking Revolution HD | 89018 | [89018-booking-revolution-hd.json](./89018-booking-revolution-hd.json) |
+| Bookish Buddies: Bookstore Simulator | 437624 | [437624-bookish-buddies-bookstore-simulator.json](./437624-bookish-buddies-bookstore-simulator.json) |
 | Bookkrillion.org | 435937 | [435937-bookkrillion-org.json](./435937-bookkrillion-org.json) |
 | Books | 55327 | [55327-books.json](./55327-books.json) |
 | Books in Wrong Places | 216622 | [216622-books-in-wrong-places.json](./216622-books-in-wrong-places.json) |
@@ -12321,6 +12325,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brave and Desire | 272782 | [272782-brave-and-desire.json](./272782-brave-and-desire.json) |
 | Brave Arms | 65527 | [65527-brave-arms.json](./65527-brave-arms.json) |
 | Brave Ball | 166953 | [166953-brave-ball.json](./166953-brave-ball.json) |
+| Brave Bastion | 437628 | [437628-brave-bastion.json](./437628-brave-bastion.json) |
 | Brave Battle Saga the Space Fighter | 45542 | [45542-brave-battle-saga-the-space-fighter.json](./45542-brave-battle-saga-the-space-fighter.json) |
 | Brave Battle Saga: Legend of the Magic Warrior | 45696 | [45696-brave-battle-saga-legend-of-the-magic-warrior.json](./45696-brave-battle-saga-legend-of-the-magic-warrior.json) |
 | Brave Blade | 39494 | [39494-brave-blade.json](./39494-brave-blade.json) |
@@ -15013,6 +15018,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Burn It Down | 47991 | [47991-burn-it-down.json](./47991-burn-it-down.json) |
 | Burn Me Alive | 165929 | [165929-burn-me-alive.json](./165929-burn-me-alive.json) |
 | Burn Me Twice | 132057 | [132057-burn-me-twice.json](./132057-burn-me-twice.json) |
+| Burn Rate | 437935 | [437935-burn-rate.json](./437935-burn-rate.json) |
 | Burn the City | 254344 | [254344-burn-the-city.json](./254344-burn-the-city.json) |
 | Burn the Corn | 254345 | [254345-burn-the-corn.json](./254345-burn-the-corn.json) |
 | Burn the Rope | 6577 | [6577-burn-the-rope.json](./6577-burn-the-rope.json) |
