@@ -2414,6 +2414,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farm Slider | 243993 | [243993-farm-slider.json](./243993-farm-slider.json) |
 | Farm Station | 244639 | [244639-farm-station.json](./244639-farm-station.json) |
 | Farm Story | 80579 | [80579-farm-story.json](./80579-farm-story.json) |
+| Farm Tidy Up | 437799 | [437799-farm-tidy-up.json](./437799-farm-tidy-up.json) |
 | Farm Tiles | 101772 | [101772-farm-tiles.json](./101772-farm-tiles.json) |
 | Farm Together | 86737 | [86737-farm-together.json](./86737-farm-together.json) |
 | Farm Together 2 | 295197 | [295197-farm-together-2.json](./295197-farm-together-2.json) |
@@ -9709,6 +9710,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fossil League | 21393 | [21393-fossil-league.json](./21393-fossil-league.json) |
 | Fossil Skater | 318214 | [318214-fossil-skater.json](./318214-fossil-skater.json) |
 | Fossil Sweeper | 247462 | [247462-fossil-sweeper.json](./247462-fossil-sweeper.json) |
+| Fossile Loading | 437765 | [437765-fossile-loading.json](./437765-fossile-loading.json) |
 | Fossilfuel | 148665 | [148665-fossilfuel.json](./148665-fossilfuel.json) |
 | Fossilfuel 2 | 249025 | [249025-fossilfuel-2.json](./249025-fossilfuel-2.json) |
 | Fossilfuel VR: Raptor Isolation | 192777 | [192777-fossilfuel-vr-raptor-isolation.json](./192777-fossilfuel-vr-raptor-isolation.json) |
