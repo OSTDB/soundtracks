@@ -1892,6 +1892,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Harmony 2 | 175050 | [175050-harmony-2.json](./175050-harmony-2.json) |
 | Harmony 3 | 89350 | [89350-harmony-3.json](./89350-harmony-3.json) |
 | Harmony Islands | 237179 | [237179-harmony-islands.json](./237179-harmony-islands.json) |
+| Harmony of Tea | 437806 | [437806-harmony-of-tea.json](./437806-harmony-of-tea.json) |
 | Harmony of the bravest | 102408 | [102408-harmony-of-the-bravest.json](./102408-harmony-of-the-bravest.json) |
 | Harmony Overture | 199997 | [199997-harmony-overture.json](./199997-harmony-overture.json) |
 | Harmony Summer Hardpack Tape 11-in-1 | 279203 | [279203-harmony-summer-hardpack-tape-11-in-1.json](./279203-harmony-summer-hardpack-tape-11-in-1.json) |
@@ -3735,6 +3736,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hell Cab | 57625 | [57625-hell-cab.json](./57625-hell-cab.json) |
 | Hell Can Wait | 133412 | [133412-hell-can-wait.json](./133412-hell-can-wait.json) |
 | Hell Can Wait | 436258 | [436258-hell-can-wait.json](./436258-hell-can-wait.json) |
+| Hell Control | 437790 | [437790-hell-control.json](./437790-hell-control.json) |
 | Hell Corp | 154568 | [154568-hell-corp.json](./154568-hell-corp.json) |
 | Hell Court | 179534 | [179534-hell-court.json](./179534-hell-court.json) |
 | Hell Crusher | 202845 | [202845-hell-crusher.json](./202845-hell-crusher.json) |
@@ -9765,6 +9767,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hotdogs: Kids War | 437890 | [437890-hotdogs-kids-war.json](./437890-hotdogs-kids-war.json) |
 | Hotel | 10417 | [10417-hotel.json](./10417-hotel.json) |
 | Hotel 12th | 317970 | [317970-hotel-12th.json](./317970-hotel-12th.json) |
+| Hotel 13 | 437767 | [437767-hotel-13.json](./437767-hotel-13.json) |
 | Hotel 188 | 323008 | [323008-hotel-188.json](./323008-hotel-188.json) |
 | Hotel 19-95 | 37004 | [37004-hotel-19-95.json](./37004-hotel-19-95.json) |
 | Hotel 626 | 62712 | [62712-hotel-626.json](./62712-hotel-626.json) |
