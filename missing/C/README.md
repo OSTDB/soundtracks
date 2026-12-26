@@ -5061,6 +5061,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chachamaru Panic | 248823 | [248823-chachamaru-panic.json](./248823-chachamaru-panic.json) |
 | Chack'n Pop | 273703 | [273703-chackn-pop.json](./273703-chackn-pop.json) |
 | Chack'n Pop | 6103 | [6103-chackn-pop.json](./6103-chackn-pop.json) |
+| Chad Billionaire | 437778 | [437778-chad-billionaire.json](./437778-chad-billionaire.json) |
 | Chadboy | 241618 | [241618-chadboy.json](./241618-chadboy.json) |
 | Chadgeon: Enjoyers Edition+ | 296635 | [296635-chadgeon-enjoyers-edition.json](./296635-chadgeon-enjoyers-edition.json) |
 | Chaffinch Challenge | 94583 | [94583-chaffinch-challenge.json](./94583-chaffinch-challenge.json) |
@@ -5871,6 +5872,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cheapskate | 371493 | [371493-cheapskate.json](./371493-cheapskate.json) |
 | Cheat Day | 190778 | [190778-cheat-day.json](./190778-cheat-day.json) |
 | Cheat or Die | 160031 | [160031-cheat-or-die.json](./160031-cheat-or-die.json) |
+| Cheat the Chess | 437654 | [437654-cheat-the-chess.json](./437654-cheat-the-chess.json) |
 | Cheatbusters | 52497 | [52497-cheatbusters.json](./52497-cheatbusters.json) |
 | Cheaters Blackjack 21 | 32431 | [32431-cheaters-blackjack-21.json](./32431-cheaters-blackjack-21.json) |
 | Cheating Death | 177392 | [177392-cheating-death.json](./177392-cheating-death.json) |
@@ -8196,6 +8198,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Circuit Breakout: Dual Polarity | 250544 | [250544-circuit-breakout-dual-polarity.json](./250544-circuit-breakout-dual-polarity.json) |
 | Circuit City | 188676 | [188676-circuit-city.json](./188676-circuit-city.json) |
 | Circuit Defender | 211197 | [211197-circuit-defender.json](./211197-circuit-defender.json) |
+| Circuit Manager | 437794 | [437794-circuit-manager.json](./437794-circuit-manager.json) |
 | Circuit Puzzle | 270402 | [270402-circuit-puzzle.json](./270402-circuit-puzzle.json) |
 | Circuit Racer | 26656 | [26656-circuit-racer.json](./26656-circuit-racer.json) |
 | Circuit Racer 2: Race and Chase | 88499 | [88499-circuit-racer-2-race-and-chase.json](./88499-circuit-racer-2-race-and-chase.json) |
@@ -9604,6 +9607,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clocked | 284827 | [284827-clocked.json](./284827-clocked.json) |
 | Clocker | 110816 | [110816-clocker.json](./110816-clocker.json) |
 | Clocker & Mr. Pumpkin Adventure & Alien Cruise Bundle | 276450 | [276450-clocker-and-mr-pumpkin-adventure-and-alien-cruise-bundle.json](./276450-clocker-and-mr-pumpkin-adventure-and-alien-cruise-bundle.json) |
+| Clocklooped: Prison 12 | 437772 | [437772-clocklooped-prison-12.json](./437772-clocklooped-prison-12.json) |
 | Clockmachine Chaos | 240570 | [240570-clockmachine-chaos.json](./240570-clockmachine-chaos.json) |
 | Clockmaker | 242306 | [242306-clockmaker.json](./242306-clockmaker.json) |
 | Clocknockers | 190393 | [190393-clocknockers.json](./190393-clocknockers.json) |
