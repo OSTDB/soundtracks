@@ -9168,6 +9168,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shounen Onmyouji: Tsubasa yo Ima, Sora he Kaere | 181523 | [181523-shounen-onmyouji-tsubasa-yo-ima-sora-he-kaere.json](./181523-shounen-onmyouji-tsubasa-yo-ima-sora-he-kaere.json) |
 | Shounen Tantei-dan to Oka no Ue no Kimyou na Karakuri Yashiki | 251623 | [251623-shounen-tantei-dan-to-oka-no-ue-no-kimyou-na-karakuri-yashiki.json](./251623-shounen-tantei-dan-to-oka-no-ue-no-kimyou-na-karakuri-yashiki.json) |
 | Shounin yo, Taishi wo Idake!! | 42380 | [42380-shounin-yo-taishi-wo-idake.json](./42380-shounin-yo-taishi-wo-idake.json) |
+| Shout of Jianghu | 438675 | [438675-shout-of-jianghu.json](./438675-shout-of-jianghu.json) |
 | Shout of Survival | 32857 | [32857-shout-of-survival.json](./32857-shout-of-survival.json) |
 | Shout Seven | 159245 | [159245-shout-seven.json](./159245-shout-seven.json) |
 | Shoutrageous! | 101952 | [101952-shoutrageous.json](./101952-shoutrageous.json) |
@@ -12894,6 +12895,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sleight: Nerve Wracking Espionage Party Game | 110740 | [110740-sleight-nerve-wracking-espionage-party-game.json](./110740-sleight-nerve-wracking-espionage-party-game.json) |
 | Slemmings | 184383 | [184383-slemmings.json](./184383-slemmings.json) |
 | Slender | 435807 | [435807-slender.json](./435807-slender.json) |
+| Slender 2D | 438699 | [438699-slender-2d.json](./438699-slender-2d.json) |
 | Slender Girl Dash: Scared Nightmare Pursuit in Jungle Darkness | 62293 | [62293-slender-girl-dash-scared-nightmare-pursuit-in-jungle-darkness.json](./62293-slender-girl-dash-scared-nightmare-pursuit-in-jungle-darkness.json) |
 | Slender Hentai Edition | 173814 | [173814-slender-hentai-edition.json](./173814-slender-hentai-edition.json) |
 | Slender Killer | 327021 | [327021-slender-killer.json](./327021-slender-killer.json) |
@@ -18509,6 +18511,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Battles | 80631 | [80631-space-battles.json](./80631-space-battles.json) |
 | Space Battleship Yamato: Eiyuu no Kiseki | 278227 | [278227-space-battleship-yamato-eiyuu-no-kiseki.json](./278227-space-battleship-yamato-eiyuu-no-kiseki.json) |
 | Space Beam | 277882 | [277882-space-beam.json](./277882-space-beam.json) |
+| Space Beans: Crystal Calamity | 438706 | [438706-space-beans-crystal-calamity.json](./438706-space-beans-crystal-calamity.json) |
 | Space Bear | 128946 | [128946-space-bear.json](./128946-space-bear.json) |
 | Space Beastz | 195078 | [195078-space-beastz.json](./195078-space-beastz.json) |
 | Space Bee | 223115 | [223115-space-bee.json](./223115-space-bee.json) |
@@ -21500,6 +21503,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Split the Ball | 256753 | [256753-split-the-ball.json](./256753-split-the-ball.json) |
 | Split-Second Samurai | 183670 | [183670-split-second-samurai.json](./183670-split-second-samurai.json) |
 | Split/Second | 2150 | [2150-split-second.json](./2150-split-second.json) |
+| Splitbeat | 438696 | [438696-splitbeat.json](./438696-splitbeat.json) |
 | Splitfire | 149132 | [149132-splitfire.json](./149132-splitfire.json) |
 | Splitgate | 114684 | [114684-splitgate.json](./114684-splitgate.json) |
 | Splitgate: Arena Reloaded | 308978 | [308978-splitgate-arena-reloaded.json](./308978-splitgate-arena-reloaded.json) |
@@ -26154,6 +26158,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stones Throw | 196371 | [196371-stones-throw.json](./196371-stones-throw.json) |
 | Stonescape | 156221 | [156221-stonescape.json](./156221-stonescape.json) |
 | Stoneshard | 28649 | [28649-stoneshard.json](./28649-stoneshard.json) |
+| Stonestack: Skysplit | 438693 | [438693-stonestack-skysplit.json](./438693-stonestack-skysplit.json) |
 | StoneStory | 339662 | [339662-stonestory.json](./339662-stonestory.json) |
 | Stonetowers | 96868 | [96868-stonetowers.json](./96868-stonetowers.json) |
 | Stoneway | 436549 | [436549-stoneway.json](./436549-stoneway.json) |
@@ -26438,6 +26443,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | StoryKingdom | 255706 | [255706-storykingdom.json](./255706-storykingdom.json) |
 | Storyngton Hall | 320291 | [320291-storyngton-hall.json](./320291-storyngton-hall.json) |
 | Storynth | 137568 | [137568-storynth.json](./137568-storynth.json) |
+| Storypick | 438681 | [438681-storypick.json](./438681-storypick.json) |
 | Storyscape | 130554 | [130554-storyscape.json](./130554-storyscape.json) |
 | Storyseeker | 135252 | [135252-storyseeker.json](./135252-storyseeker.json) |
 | Storyshift Asriel Battle! | 306665 | [306665-storyshift-asriel-battle.json](./306665-storyshift-asriel-battle.json) |
@@ -30992,6 +30998,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Mario: The Power Star Journey | 260836 | [260836-super-mario-the-power-star-journey.json](./260836-super-mario-the-power-star-journey.json) |
 | Super Mario: The Project | 318027 | [318027-super-mario-the-project.json](./318027-super-mario-the-project.json) |
 | Super Mario: The Trip | 277045 | [277045-super-mario-the-trip.json](./277045-super-mario-the-trip.json) |
+| Super Mario: Time Attack Remix | 438690 | [438690-super-mario-time-attack-remix.json](./438690-super-mario-time-attack-remix.json) |
 | Super Mario: Tree of Dreams | 338845 | [338845-super-mario-tree-of-dreams.json](./338845-super-mario-tree-of-dreams.json) |
 | Super Mario's Jammin' Journey 64 | 135163 | [135163-super-marios-jammin-journey-64.json](./135163-super-marios-jammin-journey-64.json) |
 | Super Mario's Wacky Worlds | 14738 | [14738-super-marios-wacky-worlds.json](./14738-super-marios-wacky-worlds.json) |
@@ -31167,6 +31174,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Monkie Bounce Fatal | 252809 | [252809-super-monkie-bounce-fatal.json](./252809-super-monkie-bounce-fatal.json) |
 | Super Monster | 101108 | [101108-super-monster.json](./101108-super-monster.json) |
 | Super Monster Bros by Adventure Time Pocket Free Games | 25017 | [25017-super-monster-bros-by-adventure-time-pocket-free-games.json](./25017-super-monster-bros-by-adventure-time-pocket-free-games.json) |
+| Super Monster Tag | 438722 | [438722-super-monster-tag.json](./438722-super-monster-tag.json) |
 | Super Monster-Legend | 96567 | [96567-super-monster-legend.json](./96567-super-monster-legend.json) |
 | Super Monsters | 295015 | [295015-super-monsters.json](./295015-super-monsters.json) |
 | Super Monsters Ate My Condo | 296801 | [296801-super-monsters-ate-my-condo.json](./296801-super-monsters-ate-my-condo.json) |
@@ -34066,6 +34074,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Swivel Shooter | 176150 | [176150-swivel-shooter.json](./176150-swivel-shooter.json) |
 | SWmud | 228912 | [228912-swmud.json](./228912-swmud.json) |
 | Swole Mole | 278125 | [278125-swole-mole.json](./278125-swole-mole.json) |
+| Swoledozers | 438695 | [438695-swoledozers.json](./438695-swoledozers.json) |
 | Swolemochao 1 & 2: Gym of the Year Edition | 265882 | [265882-swolemochao-1-and-2-gym-of-the-year-edition.json](./265882-swolemochao-1-and-2-gym-of-the-year-edition.json) |
 | Swollen to Bursting Until I am Disappearing on Purpose | 260374 | [260374-swollen-to-bursting-until-i-am-disappearing-on-purpose.json](./260374-swollen-to-bursting-until-i-am-disappearing-on-purpose.json) |
 | Swoon! | 153998 | [153998-swoon.json](./153998-swoon.json) |
