@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T05:55:54.230Z",
-  "total_soundtracks": 4799,
+  "generated_at": "2026-12-26T06:06:20.332Z",
+  "total_soundtracks": 4805,
   "games": [
     {
       "igdb_id": 292844,
@@ -4012,6 +4012,19 @@
           "album_name": "Auridia (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/349L4uhMKZnID1Fpzq1yQw",
           "apple_music_url": "https://music.apple.com/us/album/auridia-original-soundtrack/1843958506",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 341690,
+      "game_name": "Aurora Polaris",
+      "game_url": "https://ostdb.net/games/aurora-polaris",
+      "albums": [
+        {
+          "album_name": "Aurora Polaris (Original Game Soundtrack) - Single",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/aurora-polaris-original-game-soundtrack-single/1811138095",
           "album_link_url": ""
         }
       ]
@@ -31692,6 +31705,19 @@
       ]
     },
     {
+      "igdb_id": 341349,
+      "game_name": "My Dear Delirium",
+      "game_url": "https://ostdb.net/games/my-dear-delirium",
+      "albums": [
+        {
+          "album_name": "My Dear Delirium (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2V4TWYeRCyYs7GhFNltkvq",
+          "apple_music_url": "https://music.apple.com/us/album/my-dear-delirium-original-video-game-soundtrack-ep/1598372541",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 207161,
       "game_name": "My Little Universe",
       "game_url": "https://ostdb.net/games/my-little-universe",
@@ -32433,6 +32459,19 @@
       ]
     },
     {
+      "igdb_id": 341365,
+      "game_name": "Nephilim",
+      "game_url": "https://ostdb.net/games/nephilim",
+      "albums": [
+        {
+          "album_name": "Nephilim (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7uNy4R464LnDjSyLVrzwsm",
+          "apple_music_url": "https://music.apple.com/us/album/nephilim-original-soundtrack/1788893819",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 126492,
       "game_name": "NetHack: Legacy",
       "game_url": "https://ostdb.net/games/nethack-legacy",
@@ -32757,6 +32796,19 @@
           "album_name": "Nightmare Boy (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0tUE7bHJVlr7DztJUxulno",
           "apple_music_url": "https://music.apple.com/us/album/nightmare-boy-original-soundtrack/1466803666",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 341699,
+      "game_name": "Nightmare Creatures",
+      "game_url": "https://ostdb.net/games/nightmare-creatures",
+      "albums": [
+        {
+          "album_name": "Nightmare Creatures (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/24W1uekBzAf3B5jaU7e61Q",
+          "apple_music_url": "https://music.apple.com/us/album/nightmare-creatures-original-game-soundtrack/1787169716",
           "album_link_url": ""
         }
       ]
@@ -36152,6 +36204,19 @@
           "album_name": "PlayStation Move Heroes (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4fV9dHXwZs98vudc4l6Q4n",
           "apple_music_url": "https://music.apple.com/us/album/playstation-move-heroes-original-video-game-soundtrack/1795969141",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 341567,
+      "game_name": "Plentiful",
+      "game_url": "https://ostdb.net/games/plentiful",
+      "albums": [
+        {
+          "album_name": "Plentiful (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6llQAMYoKegdv97PpOfv08",
+          "apple_music_url": "https://music.apple.com/us/album/plentiful-original-game-soundtrack/1895676851",
           "album_link_url": ""
         }
       ]
@@ -52700,6 +52765,19 @@
           "album_name": "Tom Clancy's Ghost Recon Wildlands (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/070T6VGF62h9yxjyZpBBAe",
           "apple_music_url": "https://music.apple.com/us/album/tom-clancys-ghost-recon-wildlands-original-game-soundtrack/1594419715",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 341328,
+      "game_name": "Tom Clancy's H.A.W.X 2",
+      "game_url": "https://ostdb.net/games/tom-clancys-h-a-w-x-2",
+      "albums": [
+        {
+          "album_name": "Tom Clancy's H.A.W.X. 2 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5zO9MFJPq7Lm01G5mn9PnY",
+          "apple_music_url": "https://music.apple.com/us/album/tom-clancys-h-a-w-x-2-original-game-soundtrack/401427751",
           "album_link_url": ""
         }
       ]
