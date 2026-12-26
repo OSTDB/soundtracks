@@ -6476,6 +6476,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Medieval Merge: Epic Adventure | 248158 | [248158-medieval-merge-epic-adventure.json](./248158-medieval-merge-epic-adventure.json) |
 | Medieval Mystery Match | 46473 | [46473-medieval-mystery-match.json](./46473-medieval-mystery-match.json) |
 | Medieval Nightt: Part 1 | 311804 | [311804-medieval-nightt-part-1.json](./311804-medieval-nightt-part-1.json) |
+| Medieval Peasant Simulator | 437240 | [437240-medieval-peasant-simulator.json](./437240-medieval-peasant-simulator.json) |
 | Medieval Questionnaire | 288816 | [288816-medieval-questionnaire.json](./288816-medieval-questionnaire.json) |
 | Medieval Real Estate | 81773 | [81773-medieval-real-estate.json](./81773-medieval-real-estate.json) |
 | Medieval Remembrance | 189945 | [189945-medieval-remembrance.json](./189945-medieval-remembrance.json) |
@@ -16174,6 +16175,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Movafort | 212190 | [212190-movafort.json](./212190-movafort.json) |
 | Move 'n' Bloom | 158361 | [158361-move-n-bloom.json](./158361-move-n-bloom.json) |
 | Move 78 | 157207 | [157207-move-78.json](./157207-move-78.json) |
+| Move a Mountain | 436744 | [436744-move-a-mountain.json](./436744-move-a-mountain.json) |
 | Move Animals | 220160 | [220160-move-animals.json](./220160-move-animals.json) |
 | Move Ball to Green | 291518 | [291518-move-ball-to-green.json](./291518-move-ball-to-green.json) |
 | Move Blocks | 285454 | [285454-move-blocks.json](./285454-move-blocks.json) |
@@ -18140,7 +18142,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Dear Boss | 286570 | [286570-my-dear-boss.json](./286570-my-dear-boss.json) |
 | My Dear Brother Jeff | 268660 | [268660-my-dear-brother-jeff.json](./268660-my-dear-brother-jeff.json) |
 | My Dear Dad | 243529 | [243529-my-dear-dad.json](./243529-my-dear-dad.json) |
-| My Dear Delirium | 341349 | [341349-my-dear-delirium.json](./341349-my-dear-delirium.json) |
 | My Dear Farm | 199968 | [199968-my-dear-farm.json](./199968-my-dear-farm.json) |
 | My Dear Frankenstein | 157289 | [157289-my-dear-frankenstein.json](./157289-my-dear-frankenstein.json) |
 | My Dear Hatchet Man | 251074 | [251074-my-dear-hatchet-man.json](./251074-my-dear-hatchet-man.json) |
