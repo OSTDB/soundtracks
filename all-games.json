@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T02:06:30.760Z",
-  "total_soundtracks": 4719,
+  "generated_at": "2026-12-26T02:16:13.219Z",
+  "total_soundtracks": 4724,
   "games": [
     {
       "igdb_id": 292844,
@@ -15390,6 +15390,19 @@
       ]
     },
     {
+      "igdb_id": 347925,
+      "game_name": "Eridani Survivors",
+      "game_url": "https://ostdb.net/games/eridani-survivors",
+      "albums": [
+        {
+          "album_name": "Eridani Survivors (Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0Ego8QiDdNSgOssnjbOEha",
+          "apple_music_url": "https://music.apple.com/us/album/eridani-survivors-game-soundtrack/1829941251",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 194464,
       "game_name": "Escape Academy",
       "game_url": "https://ostdb.net/games/escape-academy",
@@ -16073,6 +16086,19 @@
           "album_name": "Factory Town (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0I6T0bXoKT0OST8F7gzVBN",
           "apple_music_url": "https://music.apple.com/us/album/factory-town-original-soundtrack/1474343013",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 347887,
+      "game_name": "Fading Echo",
+      "game_url": "https://ostdb.net/games/fading-echo",
+      "albums": [
+        {
+          "album_name": "Fading Echo (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2cXiAcrg3WxFQHhDOcjmp0",
+          "apple_music_url": "https://music.apple.com/us/album/fading-echo-original-soundtrack/6793126054",
           "album_link_url": ""
         }
       ]
@@ -24459,6 +24485,19 @@
           "album_name": "Isle of Jura (Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5KLqXnQNwx5bEEsBLjPibQ",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 347931,
+      "game_name": "Isles & Tiles",
+      "game_url": "https://ostdb.net/games/isles-and-tiles",
+      "albums": [
+        {
+          "album_name": "Isles & Tiles (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3UQ9MVfR5XXjNtnj2tMylR",
+          "apple_music_url": "https://music.apple.com/us/album/isles-tiles-original-game-soundtrack/1838597501",
           "album_link_url": ""
         }
       ]
@@ -53670,6 +53709,19 @@
       ]
     },
     {
+      "igdb_id": 347867,
+      "game_name": "Upin & Ipin Universe",
+      "game_url": "https://ostdb.net/games/upin-and-ipin-universe",
+      "albums": [
+        {
+          "album_name": "Upin & Ipin Universe (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3APR4lHNDp2zPkzHsLd9nb",
+          "apple_music_url": "https://music.apple.com/us/album/upin-ipin-universe-original-soundtrack/6767403891",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 216784,
       "game_name": "Urban Myth Dissolution Center",
       "game_url": "https://ostdb.net/games/urban-myth-dissolution-center",
@@ -54336,6 +54388,19 @@
           "album_name": "Vintage Story (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/22ZrsjdeHrS2VFrK7CEIMB",
           "apple_music_url": "https://music.apple.com/us/album/vintage-story-original-video-game-soundtrack/6804366691",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 348040,
+      "game_name": "Viral Reload EX",
+      "game_url": "https://ostdb.net/games/viral-reload-ex",
+      "albums": [
+        {
+          "album_name": "Viral Reload EX Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0iJPI722GFOiHNRrHOhNoT",
+          "apple_music_url": "https://music.apple.com/us/album/viral-reload-ex-original-soundtrack/6791814510",
           "album_link_url": ""
         }
       ]
