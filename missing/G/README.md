@@ -4741,6 +4741,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Globox 2001 | 193370 | [193370-globox-2001.json](./193370-globox-2001.json) |
 | Globs | 322758 | [322758-globs.json](./322758-globs.json) |
 | Globs & Ghosts | 255454 | [255454-globs-and-ghosts.json](./255454-globs-and-ghosts.json) |
+| Globul | 437800 | [437800-globul.json](./437800-globul.json) |
 | Globulation 2 | 124609 | [124609-globulation-2.json](./124609-globulation-2.json) |
 | Globulos Mania | 62447 | [62447-globulos-mania.json](./62447-globulos-mania.json) |
 | Globulos Party | 66981 | [66981-globulos-party.json](./66981-globulos-party.json) |
@@ -7590,6 +7591,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grashers | 124247 | [124247-grashers.json](./124247-grashers.json) |
 | Grasp of Dread | 303958 | [303958-grasp-of-dread.json](./303958-grasp-of-dread.json) |
 | Grasping | 239848 | [239848-grasping.json](./239848-grasping.json) |
+| Grass and Cash | 437802 | [437802-grass-and-cash.json](./437802-grass-and-cash.json) |
 | Grass Cut | 189917 | [189917-grass-cut.json](./189917-grass-cut.json) |
 | Grass Cutter | 277648 | [277648-grass-cutter.json](./277648-grass-cutter.json) |
 | Grass Cutter: Mutated Lawns | 120257 | [120257-grass-cutter-mutated-lawns.json](./120257-grass-cutter-mutated-lawns.json) |
@@ -7685,7 +7687,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Graveblight | 436305 | [436305-graveblight.json](./436305-graveblight.json) |
 | GraveBond | 272390 | [272390-gravebond.json](./272390-gravebond.json) |
 | Gravebound | 345195 | [345195-gravebound.json](./345195-gravebound.json) |
-| Gravebound | 347427 | [347427-gravebound.json](./347427-gravebound.json) |
 | Gravebreak | 437975 | [437975-gravebreak.json](./437975-gravebreak.json) |
 | Gravedigger | 94557 | [94557-gravedigger.json](./94557-gravedigger.json) |
 | Gravediggers | 262169 | [262169-gravediggers.json](./262169-gravediggers.json) |
@@ -9023,6 +9024,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Groovy Bunch of Games | 70512 | [70512-groovy-bunch-of-games.json](./70512-groovy-bunch-of-games.json) |
 | Grordbattle | 116386 | [116386-grordbattle.json](./116386-grordbattle.json) |
 | Gross | 150091 | [150091-gross.json](./150091-gross.json) |
+| Grossery Game | 437791 | [437791-grossery-game.json](./437791-grossery-game.json) |
 | Grot Slasher | 203668 | [203668-grot-slasher.json](./203668-grot-slasher.json) |
 | Grotesque Insight | 258622 | [258622-grotesque-insight.json](./258622-grotesque-insight.json) |
 | Grotesque Realm | 225205 | [225205-grotesque-realm.json](./225205-grotesque-realm.json) |
