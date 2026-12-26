@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T04:06:01.606Z",
-  "total_soundtracks": 4761,
+  "generated_at": "2026-12-26T04:16:17.328Z",
+  "total_soundtracks": 4767,
   "games": [
     {
       "igdb_id": 292844,
@@ -21120,6 +21120,19 @@
       ]
     },
     {
+      "igdb_id": 344475,
+      "game_name": "Hablet",
+      "game_url": "https://ostdb.net/games/hablet",
+      "albums": [
+        {
+          "album_name": "Hablet (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0fOod43BYxrEWQG0qaDWZU",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 314731,
       "game_name": "Habromania",
       "game_url": "https://ostdb.net/games/habromania",
@@ -22900,6 +22913,19 @@
           "album_name": "Homeshift (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/60pts9WzjpIfC5kxtw3iDx",
           "apple_music_url": "https://music.apple.com/us/album/homeshift-original-soundtrack/1885634913",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 344341,
+      "game_name": "Homesickness",
+      "game_url": "https://ostdb.net/games/homesickness",
+      "albums": [
+        {
+          "album_name": "HOMESICKNESS (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2imZ5qcRo8B25RCsjclEgU",
+          "apple_music_url": "https://music.apple.com/us/album/homesickness-original-soundtrack/1825975153",
           "album_link_url": ""
         }
       ]
@@ -37955,6 +37981,19 @@
       ]
     },
     {
+      "igdb_id": 344707,
+      "game_name": "Redbeard's Recoil",
+      "game_url": "https://ostdb.net/games/redbeards-recoil",
+      "albums": [
+        {
+          "album_name": "Redbeard's Recoil (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/60rBR9RIGiqm5dli8GT7s4",
+          "apple_music_url": "https://music.apple.com/us/album/redbeards-recoil-original-video-game-soundtrack/1807973555",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 27217,
       "game_name": "Redeemer",
       "game_url": "https://ostdb.net/games/redeemer",
@@ -38889,6 +38928,19 @@
           "album_name": "Revolve (Original Soundtrack)",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/revolve-original-soundtrack/1734453034",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 344397,
+      "game_name": "Revolvermen",
+      "game_url": "https://ostdb.net/games/revolvermen",
+      "albums": [
+        {
+          "album_name": "Revolvermen (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/735eLGWqAySKiHYQ6bWnry",
+          "apple_music_url": "https://music.apple.com/us/album/revolvermen-original-soundtrack/1814480596",
           "album_link_url": ""
         }
       ]
@@ -50725,6 +50777,19 @@
       ]
     },
     {
+      "igdb_id": 344231,
+      "game_name": "The Shift",
+      "game_url": "https://ostdb.net/games/the-shift",
+      "albums": [
+        {
+          "album_name": "The Shift (Original Animation Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/51f4UD5hQ19kKETZBsffH9",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 223,
       "game_name": "The Sims",
       "game_url": "https://ostdb.net/games/the-sims",
@@ -53191,6 +53256,19 @@
         {
           "album_name": "Trover Saves the Universe (Official Soundtrack) [Deluxe Edition]",
           "spotify_url": "https://open.spotify.com/album/6GJQ4mCR4OXIlWm0QDOcIO",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 344661,
+      "game_name": "Truth Scrapper",
+      "game_url": "https://ostdb.net/games/truth-scrapper",
+      "albums": [
+        {
+          "album_name": "Truth Scrapper Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/579jGylB1dIMzM2SSNtXRc",
           "apple_music_url": "",
           "album_link_url": ""
         }
