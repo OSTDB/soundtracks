@@ -1995,8 +1995,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elf Kicker | 285417 | [285417-elf-kicker.json](./285417-elf-kicker.json) |
 | Elf Kicker: Level Pack (10 Levels) | 293446 | [293446-elf-kicker-level-pack-10-levels.json](./293446-elf-kicker-level-pack-10-levels.json) |
 | Elf Manor | 126422 | [126422-elf-manor.json](./126422-elf-manor.json) |
+| Elf Ops | 437547 | [437547-elf-ops.json](./437547-elf-ops.json) |
 | Elf Pets Pup - Christmas Run | 91275 | [91275-elf-pets-pup-christmas-run.json](./91275-elf-pets-pup-christmas-run.json) |
 | Elf Pets: Virtual Reindeer | 95345 | [95345-elf-pets-virtual-reindeer.json](./95345-elf-pets-virtual-reindeer.json) |
+| Elf Raid! | 437537 | [437537-elf-raid.json](./437537-elf-raid.json) |
 | Elf Shield | 279891 | [279891-elf-shield.json](./279891-elf-shield.json) |
 | Elf Wives Cheat to Ride my Meat | 210394 | [210394-elf-wives-cheat-to-ride-my-meat.json](./210394-elf-wives-cheat-to-ride-my-meat.json) |
 | Elf World Adventure: Part 1 | 193612 | [193612-elf-world-adventure-part-1.json](./193612-elf-world-adventure-part-1.json) |
@@ -3668,6 +3670,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ep. Kazoku | 266005 | [266005-ep-kazoku.json](./266005-ep-kazoku.json) |
 | Ep3 | 229588 | [229588-ep3.json](./229588-ep3.json) |
 | Epanalepsis | 11425 | [11425-epanalepsis.json](./11425-epanalepsis.json) |
+| Epeiros: A Time for War | 437530 | [437530-epeiros-a-time-for-war.json](./437530-epeiros-a-time-for-war.json) |
 | Epejsodion Dodgeball Attack | 172323 | [172323-epejsodion-dodgeball-attack.json](./172323-epejsodion-dodgeball-attack.json) |
 | Epejsodion Dodgeball Defense | 166748 | [166748-epejsodion-dodgeball-defense.json](./166748-epejsodion-dodgeball-defense.json) |
 | Epejsodion Lodge | 150455 | [150455-epejsodion-lodge.json](./150455-epejsodion-lodge.json) |
@@ -6632,6 +6635,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exorcist Simulator | 259005 | [259005-exorcist-simulator.json](./259005-exorcist-simulator.json) |
 | Exorcizamuste | 258537 | [258537-exorcizamuste.json](./258537-exorcizamuste.json) |
 | Exorcize Me | 432747 | [432747-exorcize-me.json](./432747-exorcize-me.json) |
+| Exord: Cosmic Talis | 437511 | [437511-exord-cosmic-talis.json](./437511-exord-cosmic-talis.json) |
 | Exorder | 69440 | [69440-exorder.json](./69440-exorder.json) |
 | Exorkízein | 297828 | [297828-exorkizein.json](./297828-exorkizein.json) |
 | Exorsister | 67579 | [67579-exorsister.json](./67579-exorsister.json) |
