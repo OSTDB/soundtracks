@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T07:16:03.506Z",
-  "total_soundtracks": 4830,
+  "generated_at": "2026-12-26T07:26:01.205Z",
+  "total_soundtracks": 4832,
   "games": [
     {
       "igdb_id": 292844,
@@ -49209,6 +49209,19 @@
       ]
     },
     {
+      "igdb_id": 339215,
+      "game_name": "The Black Knight Chronicles: The Widow without Time",
+      "game_url": "https://ostdb.net/games/the-black-knight-chronicles-the-widow-without-time",
+      "albums": [
+        {
+          "album_name": "The Black Knight Chronicles - The Widow without Time (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/49Lxbw1m9SEUQHprijWdLd",
+          "apple_music_url": "https://music.apple.com/us/album/the-black-knight-chronicles-the-widow-without/1753975339",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 351709,
       "game_name": "The Black Signal",
       "game_url": "https://ostdb.net/games/the-black-signal",
@@ -52825,6 +52838,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/tiny-glade-original-video-game-soundtrack/1770531849?uo=4",
           "album_link_url": "https://album.link/i/1770531849"
+        }
+      ]
+    },
+    {
+      "igdb_id": 338928,
+      "game_name": "Tiny Pixels Vol. 2: Stormy Knights",
+      "game_url": "https://ostdb.net/games/tiny-pixels-vol-2-stormy-knights",
+      "albums": [
+        {
+          "album_name": "Tiny Pixels Vol. 2 Stormy Knights (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1ZQIDcaQqzkuP6ufSzdC2i",
+          "apple_music_url": "https://music.apple.com/us/album/tiny-pixels-vol-2-stormy-knights-original-game-soundtrack/1837585487",
+          "album_link_url": ""
         }
       ]
     },
