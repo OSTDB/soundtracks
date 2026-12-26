@@ -5894,7 +5894,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seven Days | 219619 | [219619-seven-days.json](./219619-seven-days.json) |
 | Seven Days | 25709 | [25709-seven-days.json](./25709-seven-days.json) |
 | Seven Days in Purgatory | 182566 | [182566-seven-days-in-purgatory.json](./182566-seven-days-in-purgatory.json) |
-| Seven Days Until Morning | 351527 | [351527-seven-days-until-morning.json](./351527-seven-days-until-morning.json) |
 | Seven Days: Anata to Sugosu Nanokakan | 240072 | [240072-seven-days-anata-to-sugosu-nanokakan.json](./240072-seven-days-anata-to-sugosu-nanokakan.json) |
 | Seven Deadly Dates | 201436 | [201436-seven-deadly-dates.json](./201436-seven-deadly-dates.json) |
 | Seven Deadly Sins | 269851 | [269851-seven-deadly-sins.json](./269851-seven-deadly-sins.json) |
@@ -21924,7 +21923,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spore Hero Arena | 21214 | [21214-spore-hero-arena.json](./21214-spore-hero-arena.json) |
 | Spore Monsters.io 3D | 105810 | [105810-spore-monsters-io-3d.json](./105810-spore-monsters-io-3d.json) |
 | Spore Origins | 78885 | [78885-spore-origins.json](./78885-spore-origins.json) |
-| Spore Valley | 351497 | [351497-spore-valley.json](./351497-spore-valley.json) |
 | Spore: Creepy and Cute | 70680 | [70680-spore-creepy-and-cute.json](./70680-spore-creepy-and-cute.json) |
 | Spore: Galactic Adventures | 4218 | [4218-spore-galactic-adventures.json](./4218-spore-galactic-adventures.json) |
 | Spore: Galactic Edition | 46617 | [46617-spore-galactic-edition.json](./46617-spore-galactic-edition.json) |
