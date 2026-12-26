@@ -3576,6 +3576,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Whait Bandana | 55415 | [55415-whait-bandana.json](./55415-whait-bandana.json) |
 | Whale | 193580 | [193580-whale.json](./193580-whale.json) |
 | Whale Captain | 294906 | [294906-whale-captain.json](./294906-whale-captain.json) |
+| Whale Community | 437770 | [437770-whale-community.json](./437770-whale-community.json) |
 | Whale Eater | 183981 | [183981-whale-eater.json](./183981-whale-eater.json) |
 | Whale Fall | 255458 | [255458-whale-fall.json](./255458-whale-fall.json) |
 | Whale Flesh | 331053 | [331053-whale-flesh.json](./331053-whale-flesh.json) |
@@ -5912,6 +5913,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Winterland | 249062 | [249062-winterland.json](./249062-winterland.json) |
 | Winterlore I | 134730 | [134730-winterlore-i.json](./134730-winterlore-i.json) |
 | Winterlore II | 174284 | [174284-winterlore-ii.json](./174284-winterlore-ii.json) |
+| Wintermarkt | 437795 | [437795-wintermarkt.json](./437795-wintermarkt.json) |
 | Winterpack 2005-2006 | 271438 | [271438-winterpack-2005-2006.json](./271438-winterpack-2005-2006.json) |
 | Wintersands | 183851 | [183851-wintersands.json](./183851-wintersands.json) |
 | Wintersdawn in the Deep | 183591 | [183591-wintersdawn-in-the-deep.json](./183591-wintersdawn-in-the-deep.json) |
