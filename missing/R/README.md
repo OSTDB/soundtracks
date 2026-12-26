@@ -2764,6 +2764,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Real Dodger 3D | 256355 | [256355-real-dodger-3d.json](./256355-real-dodger-3d.json) |
 | Real Dominoes | 209275 | [209275-real-dominoes.json](./209275-real-dominoes.json) |
 | Real Drags | 24992 | [24992-real-drags.json](./24992-real-drags.json) |
+| Real Drift | 438529 | [438529-real-drift.json](./438529-real-drift.json) |
 | Real Drift Multiplayer | 256564 | [256564-real-drift-multiplayer.json](./256564-real-drift-multiplayer.json) |
 | Real Drift Multiplayer 2 | 265586 | [265586-real-drift-multiplayer-2.json](./265586-real-drift-multiplayer-2.json) |
 | Real Drift Racing | 119444 | [119444-real-drift-racing.json](./119444-real-drift-racing.json) |
@@ -5395,6 +5396,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Residue | 16871 | [16871-residue.json](./16871-residue.json) |
 | Residue: Final Cut | 30250 | [30250-residue-final-cut.json](./30250-residue-final-cut.json) |
 | Residuum | 239752 | [239752-residuum.json](./239752-residuum.json) |
+| Resign to Ascend | 438423 | [438423-resign-to-ascend.json](./438423-resign-to-ascend.json) |
 | Resigned | 154288 | [154288-resigned.json](./154288-resigned.json) |
 | Resilience | 185338 | [185338-resilience.json](./185338-resilience.json) |
 | Resilience | 273443 | [273443-resilience.json](./273443-resilience.json) |
@@ -8137,6 +8139,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roanoke | 260561 | [260561-roanoke.json](./260561-roanoke.json) |
 | Roanoke | 86233 | [86233-roanoke.json](./86233-roanoke.json) |
 | Roar | 179078 | [179078-roar.json](./179078-roar.json) |
+| Roar | 438537 | [438537-roar.json](./438537-roar.json) |
 | Roar of Revenge | 167595 | [167595-roar-of-revenge.json](./167595-roar-of-revenge.json) |
 | Roaring Streets | 136136 | [136136-roaring-streets.json](./136136-roaring-streets.json) |
 | Roaring Streets! | 181293 | [181293-roaring-streets.json](./181293-roaring-streets.json) |
