@@ -1256,6 +1256,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Old School | 264914 | [264914-old-school.json](./264914-old-school.json) |
 | Old School | 61167 | [61167-old-school.json](./61167-old-school.json) |
 | Old School 8-in-1 bundle | 32557 | [32557-old-school-8-in-1-bundle.json](./32557-old-school-8-in-1-bundle.json) |
+| Old School Golf | 437928 | [437928-old-school-golf.json](./437928-old-school-golf.json) |
 | Old School Horror Game : Bright Day | 125679 | [125679-old-school-horror-game-bright-day.json](./125679-old-school-horror-game-bright-day.json) |
 | Old School Maze | 122582 | [122582-old-school-maze.json](./122582-old-school-maze.json) |
 | Old School Musical | 51408 | [51408-old-school-musical.json](./51408-old-school-musical.json) |
@@ -2080,6 +2081,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One Million Cubes | 433238 | [433238-one-million-cubes.json](./433238-one-million-cubes.json) |
 | One Million Miles | 223610 | [223610-one-million-miles.json](./223610-one-million-miles.json) |
 | One Million Pounds of Snow | 436733 | [436733-one-million-pounds-of-snow.json](./436733-one-million-pounds-of-snow.json) |
+| One Million Shots | 437623 | [437623-one-million-shots.json](./437623-one-million-shots.json) |
 | One Million Worlds | 114599 | [114599-one-million-worlds.json](./114599-one-million-worlds.json) |
 | One minute of death | 112936 | [112936-one-minute-of-death.json](./112936-one-minute-of-death.json) |
 | One Monster RPG: Running out of slime | 121819 | [121819-one-monster-rpg-running-out-of-slime.json](./121819-one-monster-rpg-running-out-of-slime.json) |
