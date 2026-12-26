@@ -1740,6 +1740,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elder Sister's Love Training | 256065 | [256065-elder-sisters-love-training.json](./256065-elder-sisters-love-training.json) |
 | Elder Story | 269371 | [269371-elder-story.json](./269371-elder-story.json) |
 | Elder Trial | 236370 | [236370-elder-trial.json](./236370-elder-trial.json) |
+| Elder Valley: Sobrevivência | 438628 | [438628-elder-valley-sobrevivencia.json](./438628-elder-valley-sobrevivencia.json) |
 | Elder Village | 123490 | [123490-elder-village.json](./123490-elder-village.json) |
 | Elder's Grace: Rise of the Mobley | 248667 | [248667-elders-grace-rise-of-the-mobley.json](./248667-elders-grace-rise-of-the-mobley.json) |
 | Elder's Grace: Unchained | 266309 | [266309-elders-grace-unchained.json](./266309-elders-grace-unchained.json) |
@@ -2937,6 +2938,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Empire of the Golden Witch | 277241 | [277241-empire-of-the-golden-witch.json](./277241-empire-of-the-golden-witch.json) |
 | Empire of the Over-Mind | 18470 | [18470-empire-of-the-over-mind.json](./18470-empire-of-the-over-mind.json) |
 | Empire of the Wicked | 157982 | [157982-empire-of-the-wicked.json](./157982-empire-of-the-wicked.json) |
+| Empire on Fire | 438620 | [438620-empire-on-fire.json](./438620-empire-on-fire.json) |
 | Empire Origin: Rise | 258204 | [258204-empire-origin-rise.json](./258204-empire-origin-rise.json) |
 | Empire Patron | 116696 | [116696-empire-patron.json](./116696-empire-patron.json) |
 | Empire Run | 248648 | [248648-empire-run.json](./248648-empire-run.json) |
@@ -6188,6 +6190,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Everlong Swansong | 257086 | [257086-everlong-swansong.json](./257086-everlong-swansong.json) |
 | Everlords | 295299 | [295299-everlords.json](./295299-everlords.json) |
 | Everlove: Rose | 224346 | [224346-everlove-rose.json](./224346-everlove-rose.json) |
+| Everlume | 438655 | [438655-everlume.json](./438655-everlume.json) |
 | Everlune | 256056 | [256056-everlune.json](./256056-everlune.json) |
 | EverMatch | 237672 | [237672-evermatch.json](./237672-evermatch.json) |
 | EverMerge | 135600 | [135600-evermerge.json](./135600-evermerge.json) |
