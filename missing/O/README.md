@@ -959,6 +959,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ogre Tale | 136628 | [136628-ogre-tale.json](./136628-ogre-tale.json) |
 | Ogre: Console Edition | 202050 | [202050-ogre-console-edition.json](./202050-ogre-console-edition.json) |
 | Ogre's Ambition 2 | 82775 | [82775-ogres-ambition-2.json](./82775-ogres-ambition-2.json) |
+| Ogrewhelmed | 437515 | [437515-ogrewhelmed.json](./437515-ogrewhelmed.json) |
 | Ogrez | 119605 | [119605-ogrez.json](./119605-ogrez.json) |
 | Ogriesh Flower | 247079 | [247079-ogriesh-flower.json](./247079-ogriesh-flower.json) |
 | OGSR Mod | 139745 | [139745-ogsr-mod.json](./139745-ogsr-mod.json) |
@@ -2115,6 +2116,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One More Night: BiO Clinic | 90867 | [90867-one-more-night-bio-clinic.json](./90867-one-more-night-bio-clinic.json) |
 | One More Nugget | 433717 | [433717-one-more-nugget.json](./433717-one-more-nugget.json) |
 | One More Plate | 322091 | [322091-one-more-plate.json](./322091-one-more-plate.json) |
+| One More Pop | 437504 | [437504-one-more-pop.json](./437504-one-more-pop.json) |
 | One More Potato | 437907 | [437907-one-more-potato.json](./437907-one-more-potato.json) |
 | One More Question | 341506 | [341506-one-more-question.json](./341506-one-more-question.json) |
 | One More Run | 338534 | [338534-one-more-run.json](./338534-one-more-run.json) |
