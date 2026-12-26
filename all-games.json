@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T05:36:05.771Z",
-  "total_soundtracks": 4793,
+  "generated_at": "2026-12-26T05:46:15.037Z",
+  "total_soundtracks": 4798,
   "games": [
     {
       "igdb_id": 292844,
@@ -5378,6 +5378,19 @@
           "album_name": "Beat Slayer (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3MfWLyb5awbk4eBfeLIhy2",
           "apple_music_url": "https://music.apple.com/us/album/beat-slayer-original-game-soundtrack/1734781845",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 342096,
+      "game_name": "Beatable",
+      "game_url": "https://ostdb.net/games/beatable",
+      "albums": [
+        {
+          "album_name": "BEATABLE, Vol. 1 (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0Bwrzj0mn8t817CDBw2Fl7",
+          "apple_music_url": "https://music.apple.com/us/album/beatable-vol-1-original-game-soundtrack-ep/1807653484",
           "album_link_url": ""
         }
       ]
@@ -12012,6 +12025,19 @@
           "album_name": "Decker Official Soundtrack",
           "spotify_url": "https://open.spotify.com/album/0ia2ootdD5wOlD1IyktG6A",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 342090,
+      "game_name": "Deedlee Doo! Carkour!",
+      "game_url": "https://ostdb.net/games/deedlee-doo-carkour",
+      "albums": [
+        {
+          "album_name": "Deedlee Doo! Carkour! (Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2wdwuOD9dbs0P3b8iVJwLC",
+          "apple_music_url": "https://music.apple.com/us/album/deedlee-doo-carkour-soundtrack/1813438925",
           "album_link_url": ""
         }
       ]
@@ -38436,6 +38462,19 @@
       ]
     },
     {
+      "igdb_id": 342079,
+      "game_name": "Rekindled Trails",
+      "game_url": "https://ostdb.net/games/rekindled-trails",
+      "albums": [
+        {
+          "album_name": "Rekindled Trails (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/568WPdFPv1f0kt9CI9Bd3a",
+          "apple_music_url": "https://music.apple.com/us/album/rekindled-trails-original-game-soundtrack/1840873779",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 376100,
       "game_name": "Relapse",
       "game_url": "https://ostdb.net/games/relapse",
@@ -41209,6 +41248,19 @@
           "album_name": "Season's Beatings (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1cDuCs6AaqWFD9xgnKYxGL",
           "apple_music_url": "https://music.apple.com/us/album/seasons-beatings-original-game-soundtrack-ep/1566922708",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 341995,
+      "game_name": "Seasonala Cemetery",
+      "game_url": "https://ostdb.net/games/seasonala-cemetery",
+      "albums": [
+        {
+          "album_name": "Seasonala Cemetery (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/49XNvkrkJn4m2eX16emUWj",
+          "apple_music_url": "https://music.apple.com/us/album/seasonala-cemetery-original-soundtrack-ep/1819395607",
           "album_link_url": ""
         }
       ]
@@ -56655,6 +56707,19 @@
           "album_name": "Wheels of Aurelia Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7FZ4jzBZOJRIMBvUMAO501",
           "apple_music_url": "https://music.apple.com/us/album/wheels-of-aurelia-original-soundtrack/1200333123",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 341748,
+      "game_name": "When the Crow Sings",
+      "game_url": "https://ostdb.net/games/when-the-crow-sings",
+      "albums": [
+        {
+          "album_name": "When the Crow Sings (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6ey3usFPAnwSC2u1kAFiM7",
+          "apple_music_url": "https://music.apple.com/us/album/when-the-crow-sings-original-soundtrack/1811260877",
           "album_link_url": ""
         }
       ]
