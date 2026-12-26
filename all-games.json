@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T02:36:32.083Z",
-  "total_soundtracks": 4736,
+  "generated_at": "2026-12-26T02:51:10.778Z",
+  "total_soundtracks": 4742,
   "games": [
     {
       "igdb_id": 292844,
@@ -3965,6 +3965,19 @@
       ]
     },
     {
+      "igdb_id": 346867,
+      "game_name": "Auridia",
+      "game_url": "https://ostdb.net/games/auridia",
+      "albums": [
+        {
+          "album_name": "Auridia (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/349L4uhMKZnID1Fpzq1yQw",
+          "apple_music_url": "https://music.apple.com/us/album/auridia-original-soundtrack/1843958506",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 68768,
       "game_name": "Austen Translation",
       "game_url": "https://ostdb.net/games/austen-translation",
@@ -6637,6 +6650,19 @@
           "album_name": "BOBA Original Soundtrack - EP",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/boba-original-soundtrack-ep/1566762209",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 346850,
+      "game_name": "Bobbies Evolution",
+      "game_url": "https://ostdb.net/games/bobbies-evolution",
+      "albums": [
+        {
+          "album_name": "Bobbies Evolution (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3ZPtYS1brgE9iHeBAJxwEX",
+          "apple_music_url": "https://music.apple.com/us/album/bobbies-evolution-original-video-game-soundtrack-ep/1834906531",
           "album_link_url": ""
         }
       ]
@@ -15883,6 +15909,19 @@
       ]
     },
     {
+      "igdb_id": 346991,
+      "game_name": "Exark",
+      "game_url": "https://ostdb.net/games/exark",
+      "albums": [
+        {
+          "album_name": "Exark (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1DdhG3Z8lETvd21rWyNZzA",
+          "apple_music_url": "https://music.apple.com/us/album/exark-original-game-soundtrack/6800987093",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 110573,
       "game_name": "Executive Assault 2",
       "game_url": "https://ostdb.net/games/executive-assault-2",
@@ -18732,6 +18771,19 @@
           "album_name": "Galactic Civilizations III (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7vJ7Wc9HoICz4AMC7hmDBY",
           "apple_music_url": "https://music.apple.com/us/album/galactic-civilizations-iii-original-soundtrack/1133273003",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 346852,
+      "game_name": "Galactic Prospectors",
+      "game_url": "https://ostdb.net/games/galactic-prospectors",
+      "albums": [
+        {
+          "album_name": "Galactic Prospectors (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5Ich5ly6wT3CJpltb63HCt",
+          "apple_music_url": "https://music.apple.com/us/album/galactic-prospectors-original-game-soundtrack-ep/1883980293",
           "album_link_url": ""
         }
       ]
@@ -40528,6 +40580,19 @@
       ]
     },
     {
+      "igdb_id": 346971,
+      "game_name": "Scrubbin' Trubble",
+      "game_url": "https://ostdb.net/games/scrubbin-trubble",
+      "albums": [
+        {
+          "album_name": "Scrubbin' Trubble (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/06dYNMu2seXUqSnDjas8Fg",
+          "apple_music_url": "https://music.apple.com/us/album/scrubbin-trubble-original-game-soundtrack/1875391234",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 419846,
       "game_name": "Sea Monkeys",
       "game_url": "https://ostdb.net/games/sea-monkeys",
@@ -46138,6 +46203,19 @@
           "album_name": "Super Dodgeball Beats (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2e8CXAGsxUlPZqQxYVvnHS",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 346724,
+      "game_name": "Super Flappy Golf",
+      "game_url": "https://ostdb.net/games/super-flappy-golf",
+      "albums": [
+        {
+          "album_name": "Super Flappy Golf (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2Vr8SfGUO0Huu1iBrT6k5Z",
+          "apple_music_url": "https://music.apple.com/us/album/super-flappy-golf-original-game-soundtrack/1822061775",
           "album_link_url": ""
         }
       ]
