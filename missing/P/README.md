@@ -4399,6 +4399,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pet Dog | 247268 | [247268-pet-dog.json](./247268-pet-dog.json) |
 | Pet Dragon Girl | 230892 | [230892-pet-dragon-girl.json](./230892-pet-dragon-girl.json) |
 | Pet Evolution | 174765 | [174765-pet-evolution.json](./174765-pet-evolution.json) |
+| Pet Ferris Wheel Arena | 437651 | [437651-pet-ferris-wheel-arena.json](./437651-pet-ferris-wheel-arena.json) |
 | Pet Furball | 180451 | [180451-pet-furball.json](./180451-pet-furball.json) |
 | Pet Grooming Studio | 293207 | [293207-pet-grooming-studio.json](./293207-pet-grooming-studio.json) |
 | Pet Hero vs. Zombie | 341119 | [341119-pet-hero-vs-zombie.json](./341119-pet-hero-vs-zombie.json) |
@@ -7319,6 +7320,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pixel Pirate | 195572 | [195572-pixel-pirate.json](./195572-pixel-pirate.json) |
 | Pixel Pirates | 53460 | [53460-pixel-pirates.json](./53460-pixel-pirates.json) |
 | Pixel Pixie | 312770 | [312770-pixel-pixie.json](./312770-pixel-pixie.json) |
+| Pixel Platoons | 437648 | [437648-pixel-platoons.json](./437648-pixel-platoons.json) |
 | Pixel Playground | 304437 | [304437-pixel-playground.json](./304437-pixel-playground.json) |
 | Pixel Poops | 157054 | [157054-pixel-poops.json](./157054-pixel-poops.json) |
 | Pixel Poops: Number Two | 143480 | [143480-pixel-poops-number-two.json](./143480-pixel-poops-number-two.json) |
