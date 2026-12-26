@@ -3008,6 +3008,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Castelo Negro | 242123 | [242123-castelo-negro.json](./242123-castelo-negro.json) |
 | Castelo Rá-Tim-Bum | 84302 | [84302-castelo-ra-tim-bum.json](./84302-castelo-ra-tim-bum.json) |
 | Caster | 9793 | [9793-caster.json](./9793-caster.json) |
+| Caster's Cup Online | 437931 | [437931-casters-cup-online.json](./437931-casters-cup-online.json) |
 | Caster's Trap | 130339 | [130339-casters-trap.json](./130339-casters-trap.json) |
 | CasterLords | 120116 | [120116-casterlords.json](./120116-casterlords.json) |
 | Castillo: Shattered Mirror | 195850 | [195850-castillo-shattered-mirror.json](./195850-castillo-shattered-mirror.json) |
@@ -13549,6 +13550,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crabmania | 196446 | [196446-crabmania.json](./196446-crabmania.json) |
 | CrabMania | 267665 | [267665-crabmania.json](./267665-crabmania.json) |
 | Crabmeat | 351084 | [351084-crabmeat.json](./351084-crabmeat.json) |
+| Crabs in a Bucket | 437921 | [437921-crabs-in-a-bucket.json](./437921-crabs-in-a-bucket.json) |
 | Crabs: Chef's Story | 197089 | [197089-crabs-chefs-story.json](./197089-crabs-chefs-story.json) |
 | Crabs! | 179118 | [179118-crabs.json](./179118-crabs.json) |
 | Crack | 420601 | [420601-crack.json](./420601-crack.json) |
@@ -16319,6 +16321,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cubether | 221232 | [221232-cubether.json](./221232-cubether.json) |
 | Cubethon | 289542 | [289542-cubethon.json](./289542-cubethon.json) |
 | CubeTime | 110616 | [110616-cubetime.json](./110616-cubetime.json) |
+| Cubetoria Pentomino Challenge | 437925 | [437925-cubetoria-pentomino-challenge.json](./437925-cubetoria-pentomino-challenge.json) |
 | Cubetractor | 9811 | [9811-cubetractor.json](./9811-cubetractor.json) |
 | Cubetris - A Block Puzzle Tangram Game | 69446 | [69446-cubetris-a-block-puzzle-tangram-game.json](./69446-cubetris-a-block-puzzle-tangram-game.json) |
 | Cubeventure | 144865 | [144865-cubeventure.json](./144865-cubeventure.json) |
