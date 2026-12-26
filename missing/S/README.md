@@ -7668,7 +7668,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shelter in the Doomsday | 268247 | [268247-shelter-in-the-doomsday.json](./268247-shelter-in-the-doomsday.json) |
 | Shelter Manager | 133219 | [133219-shelter-manager.json](./133219-shelter-manager.json) |
 | Shelter of Exiles | 276821 | [276821-shelter-of-exiles.json](./276821-shelter-of-exiles.json) |
-| Shelter of Sursur | 350367 | [350367-shelter-of-sursur.json](./350367-shelter-of-sursur.json) |
 | Shelter of Sursur 2 | 350606 | [350606-shelter-of-sursur-2.json](./350606-shelter-of-sursur-2.json) |
 | Shelter SCG | 175056 | [175056-shelter-scg.json](./175056-shelter-scg.json) |
 | Shelter War | 141458 | [141458-shelter-war.json](./141458-shelter-war.json) |
@@ -20517,7 +20516,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Speedrun Academie | 329490 | [329490-speedrun-academie.json](./329490-speedrun-academie.json) |
 | Speedrun Maker | 340187 | [340187-speedrun-maker.json](./340187-speedrun-maker.json) |
 | Speedrun Ninja | 116204 | [116204-speedrun-ninja.json](./116204-speedrun-ninja.json) |
-| Speedrun Simulator | 350342 | [350342-speedrun-simulator.json](./350342-speedrun-simulator.json) |
 | Speedrun Squad | 117911 | [117911-speedrun-squad.json](./117911-speedrun-squad.json) |
 | Speedrun Squid | 185133 | [185133-speedrun-squid.json](./185133-speedrun-squid.json) |
 | Speedrun the Game | 159309 | [159309-speedrun-the-game.json](./159309-speedrun-the-game.json) |
@@ -33963,7 +33961,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sweet Blast | 174788 | [174788-sweet-blast.json](./174788-sweet-blast.json) |
 | Sweet Blend | 298510 | [298510-sweet-blend.json](./298510-sweet-blend.json) |
 | Sweet Cafe | 239881 | [239881-sweet-cafe.json](./239881-sweet-cafe.json) |
-| Sweet Calamity | 350587 | [350587-sweet-calamity.json](./350587-sweet-calamity.json) |
 | Sweet Candy | 165910 | [165910-sweet-candy.json](./165910-sweet-candy.json) |
 | Sweet Candy Mahjong | 31055 | [31055-sweet-candy-mahjong.json](./31055-sweet-candy-mahjong.json) |
 | Sweet Candy Maker Games | 96608 | [96608-sweet-candy-maker-games.json](./96608-sweet-candy-maker-games.json) |
