@@ -3055,7 +3055,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uphill Stunt Driver: Extreme Racing Simulator | 306535 | [306535-uphill-stunt-driver-extreme-racing-simulator.json](./306535-uphill-stunt-driver-extreme-racing-simulator.json) |
 | UpHill! | 435794 | [435794-uphill.json](./435794-uphill.json) |
 | Uphold the Realm | 142626 | [142626-uphold-the-realm.json](./142626-uphold-the-realm.json) |
-| Upin & Ipin Universe | 347867 | [347867-upin-and-ipin-universe.json](./347867-upin-and-ipin-universe.json) |
 | Upin Dash | 174232 | [174232-upin-dash.json](./174232-upin-dash.json) |
 | Upirja | 202499 | [202499-upirja.json](./202499-upirja.json) |
 | UPIXO In Action: Mission in Snowdriftland | 57957 | [57957-upixo-in-action-mission-in-snowdriftland.json](./57957-upixo-in-action-mission-in-snowdriftland.json) |
