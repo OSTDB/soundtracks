@@ -633,7 +633,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampire Saga: Welcome to Hell Lock | 53934 | [53934-vampire-saga-welcome-to-hell-lock.json](./53934-vampire-saga-welcome-to-hell-lock.json) |
 | Vampire Savior: The Lord of Vampire | 206672 | [206672-vampire-savior-the-lord-of-vampire.json](./206672-vampire-savior-the-lord-of-vampire.json) |
 | Vampire Skills | 316939 | [316939-vampire-skills.json](./316939-vampire-skills.json) |
-| Vampire Skuf | 345378 | [345378-vampire-skuf.json](./345378-vampire-skuf.json) |
 | Vampire Slasher Hero | 208955 | [208955-vampire-slasher-hero.json](./208955-vampire-slasher-hero.json) |
 | Vampire Slave: A Yaoi Visual Novel | 154122 | [154122-vampire-slave-a-yaoi-visual-novel.json](./154122-vampire-slave-a-yaoi-visual-novel.json) |
 | Vampire Slayer | 229227 | [229227-vampire-slayer.json](./229227-vampire-slayer.json) |
@@ -2238,6 +2237,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vilundia | 131658 | [131658-vilundia.json](./131658-vilundia.json) |
 | Vilzam: Cosmic Struggle | 265649 | [265649-vilzam-cosmic-struggle.json](./265649-vilzam-cosmic-struggle.json) |
 | Vimana | 39997 | [39997-vimana.json](./39997-vimana.json) |
+| Vinaigrette 3 | 437248 | [437248-vinaigrette-3.json](./437248-vinaigrette-3.json) |
 | Vincemus: Air Combat | 195259 | [195259-vincemus-air-combat.json](./195259-vincemus-air-combat.json) |
 | Vincent | 242243 | [242243-vincent.json](./242243-vincent.json) |
 | Vincent | 310751 | [310751-vincent.json](./310751-vincent.json) |
@@ -3111,6 +3111,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VoiceOS | 284741 | [284741-voiceos.json](./284741-voiceos.json) |
 | Voiceover | 275372 | [275372-voiceover.json](./275372-voiceover.json) |
 | Voices from the Sea | 35784 | [35784-voices-from-the-sea.json](./35784-voices-from-the-sea.json) |
+| Voices Lie | 437249 | [437249-voices-lie.json](./437249-voices-lie.json) |
 | Voices of a Hidden Star | 183530 | [183530-voices-of-a-hidden-star.json](./183530-voices-of-a-hidden-star.json) |
 | Voices of Authority | 270719 | [270719-voices-of-authority.json](./270719-voices-of-authority.json) |
 | Voices of the Void | 224415 | [224415-voices-of-the-void.json](./224415-voices-of-the-void.json) |
