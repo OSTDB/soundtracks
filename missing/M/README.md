@@ -3252,6 +3252,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mare Nostrvm | 137077 | [137077-mare-nostrvm.json](./137077-mare-nostrvm.json) |
 | Marée Noire | 179012 | [179012-maree-noire.json](./179012-maree-noire.json) |
 | Mareld | 272748 | [272748-mareld.json](./272748-mareld.json) |
+| Marelza's Cauldron | 438727 | [438727-marelzas-cauldron.json](./438727-marelzas-cauldron.json) |
 | Marenian Tavern Story: Patty and the Hungry God | 111816 | [111816-marenian-tavern-story-patty-and-the-hungry-god.json](./111816-marenian-tavern-story-patty-and-the-hungry-god.json) |
 | MareQuest | 230240 | [230240-marequest.json](./230240-marequest.json) |
 | MareQuest: An Interactive Tail | 262795 | [262795-marequest-an-interactive-tail.json](./262795-marequest-an-interactive-tail.json) |
@@ -3614,6 +3615,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mario Royale Deluxe | 262665 | [262665-mario-royale-deluxe.json](./262665-mario-royale-deluxe.json) |
 | Mario Royale Legacy | 322238 | [322238-mario-royale-legacy.json](./322238-mario-royale-legacy.json) |
 | Mario Saves Christmas | 268346 | [268346-mario-saves-christmas.json](./268346-mario-saves-christmas.json) |
+| Mario Snow | 438697 | [438697-mario-snow.json](./438697-mario-snow.json) |
 | Mario Sports Complex: Barrel Blast | 231644 | [231644-mario-sports-complex-barrel-blast.json](./231644-mario-sports-complex-barrel-blast.json) |
 | Mario Sports Mix | 3989 | [3989-mario-sports-mix.json](./3989-mario-sports-mix.json) |
 | Mario Spy | 318030 | [318030-mario-spy.json](./318030-mario-spy.json) |
@@ -5190,6 +5192,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Max, an Autistic Journey | 31744 | [31744-max-an-autistic-journey.json](./31744-max-an-autistic-journey.json) |
 | Max, an Autistic Journey: Max's Birthday | 168321 | [168321-max-an-autistic-journey-maxs-birthday.json](./168321-max-an-autistic-journey-maxs-birthday.json) |
 | Max: The Curse of Brotherhood | 4848 | [4848-max-the-curse-of-brotherhood.json](./4848-max-the-curse-of-brotherhood.json) |
+| Max's Adventures: Christmas Edition | 438702 | [438702-maxs-adventures-christmas-edition.json](./438702-maxs-adventures-christmas-edition.json) |
 | Max's Big Bust 2 - Max's Bigger Bust | 140626 | [140626-maxs-big-bust-2-maxs-bigger-bust.json](./140626-maxs-big-bust-2-maxs-bigger-bust.json) |
 | Max's Tales | 255151 | [255151-maxs-tales.json](./255151-maxs-tales.json) |
 | MaxControl | 31928 | [31928-maxcontrol.json](./31928-maxcontrol.json) |
@@ -6880,6 +6883,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MegaWars | 57974 | [57974-megawars.json](./57974-megawars.json) |
 | MegaWorld | 286568 | [286568-megaworld.json](./286568-megaworld.json) |
 | MegaZeux | 60709 | [60709-megazeux.json](./60709-megazeux.json) |
+| Megazomp | 438682 | [438682-megazomp.json](./438682-megazomp.json) |
 | Megazone 23: Aoi Garland | 7366 | [7366-megazone-23-aoi-garland.json](./7366-megazone-23-aoi-garland.json) |
 | Megdan | 298549 | [298549-megdan.json](./298549-megdan.json) |
 | Megi Amantes | 314833 | [314833-megi-amantes.json](./314833-megi-amantes.json) |
@@ -8753,6 +8757,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Micro Battles | 233172 | [233172-micro-battles.json](./233172-micro-battles.json) |
 | Micro Battles 2 | 235137 | [235137-micro-battles-2.json](./235137-micro-battles-2.json) |
 | Micro Battles 3 | 240845 | [240845-micro-battles-3.json](./240845-micro-battles-3.json) |
+| Micro Bench | 438724 | [438724-micro-bench.json](./438724-micro-bench.json) |
 | Micro Breaker | 234382 | [234382-micro-breaker.json](./234382-micro-breaker.json) |
 | Micro Car Crash Online Le Go! | 123943 | [123943-micro-car-crash-online-le-go.json](./123943-micro-car-crash-online-le-go.json) |
 | Micro Commandos | 71460 | [71460-micro-commandos.json](./71460-micro-commandos.json) |
@@ -12966,6 +12971,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Monkey GO Happy Four Worlds 2 | 435601 | [435601-monkey-go-happy-four-worlds-2.json](./435601-monkey-go-happy-four-worlds-2.json) |
 | Monkey GO Happy Four Worlds 3 | 435840 | [435840-monkey-go-happy-four-worlds-3.json](./435840-monkey-go-happy-four-worlds-3.json) |
 | Monkey GO Happy Maze | 435844 | [435844-monkey-go-happy-maze.json](./435844-monkey-go-happy-maze.json) |
+| Monkey GO Happy Xmas Mini Game | 438707 | [438707-monkey-go-happy-xmas-mini-game.json](./438707-monkey-go-happy-xmas-mini-game.json) |
 | Monkey Hero | 21643 | [21643-monkey-hero.json](./21643-monkey-hero.json) |
 | Monkey Hit | 147757 | [147757-monkey-hit.json](./147757-monkey-hit.json) |
 | Monkey Island 2 Special Edition: LeChuck's Revenge | 66 | [66-monkey-island-2-special-edition-lechucks-revenge.json](./66-monkey-island-2-special-edition-lechucks-revenge.json) |
@@ -13902,6 +13908,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MonSweeper | 179095 | [179095-monsweeper.json](./179095-monsweeper.json) |
 | Montague's Mount | 10555 | [10555-montagues-mount.json](./10555-montagues-mount.json) |
 | MonTamer | 236197 | [236197-montamer.json](./236197-montamer.json) |
+| Montamon | 438712 | [438712-montamon.json](./438712-montamon.json) |
 | Montana Jones | 246423 | [246423-montana-jones.json](./246423-montana-jones.json) |
 | Montana Solitaire | 89470 | [89470-montana-solitaire.json](./89470-montana-solitaire.json) |
 | MontanaBlack Kylo's Rescue | 174274 | [174274-montanablack-kylos-rescue.json](./174274-montanablack-kylos-rescue.json) |
@@ -15187,6 +15194,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MotoHeroz | 22863 | [22863-motoheroz.json](./22863-motoheroz.json) |
 | Motoko Hime Adventure | 259489 | [259489-motoko-hime-adventure.json](./259489-motoko-hime-adventure.json) |
 | Motoko-chan no Wonder Kitchen | 37920 | [37920-motoko-chan-no-wonder-kitchen.json](./37920-motoko-chan-no-wonder-kitchen.json) |
+| Motoline | 438673 | [438673-motoline.json](./438673-motoline.json) |
 | Motomancer: Auto Battle | 181939 | [181939-motomancer-auto-battle.json](./181939-motomancer-auto-battle.json) |
 | Motor Assailant | 148058 | [148058-motor-assailant.json](./148058-motor-assailant.json) |
 | Motor City | 72195 | [72195-motor-city.json](./72195-motor-city.json) |
@@ -16234,6 +16242,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mulite Spellsword | 188395 | [188395-mulite-spellsword.json](./188395-mulite-spellsword.json) |
 | Mulite Sword Man | 126849 | [126849-mulite-sword-man.json](./126849-mulite-sword-man.json) |
 | Mulk & Swank: Great Adventure in Magic World | 209289 | [209289-mulk-and-swank-great-adventure-in-magic-world.json](./209289-mulk-and-swank-great-adventure-in-magic-world.json) |
+| Mulle Meck Bygger Båtar | 438672 | [438672-mulle-meck-bygger-batar.json](./438672-mulle-meck-bygger-batar.json) |
 | Mulle Meck Bygger Bilar | 438670 | [438670-mulle-meck-bygger-bilar.json](./438670-mulle-meck-bygger-bilar.json) |
 | Mullet Hell | 233596 | [233596-mullet-hell.json](./233596-mullet-hell.json) |
 | Mullet Madjack: Deluxe Edition | 318218 | [318218-mullet-madjack-deluxe-edition.json](./318218-mullet-madjack-deluxe-edition.json) |
