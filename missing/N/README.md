@@ -2559,7 +2559,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nephew's Vendetta | 282985 | [282985-nephews-vendetta.json](./282985-nephews-vendetta.json) |
 | Nephi's Quest | 71937 | [71937-nephis-quest.json](./71937-nephis-quest.json) |
 | Nephilim | 270973 | [270973-nephilim.json](./270973-nephilim.json) |
-| Nephilim | 341365 | [341365-nephilim.json](./341365-nephilim.json) |
 | Nephilim | 341366 | [341366-nephilim.json](./341366-nephilim.json) |
 | Nephilim Resurrection | 323233 | [323233-nephilim-resurrection.json](./323233-nephilim-resurrection.json) |
 | Nephilim Saga | 204793 | [204793-nephilim-saga.json](./204793-nephilim-saga.json) |
@@ -4384,7 +4383,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightmare Collection: Telephone Call | 293657 | [293657-nightmare-collection-telephone-call.json](./293657-nightmare-collection-telephone-call.json) |
 | Nightmare Cops | 51522 | [51522-nightmare-cops.json](./51522-nightmare-cops.json) |
 | Nightmare Creatures | 3414 | [3414-nightmare-creatures.json](./3414-nightmare-creatures.json) |
-| Nightmare Creatures | 341699 | [341699-nightmare-creatures.json](./341699-nightmare-creatures.json) |
 | Nightmare Diary | 229703 | [229703-nightmare-diary.json](./229703-nightmare-diary.json) |
 | Nightmare Diary: Chapter One | 235576 | [235576-nightmare-diary-chapter-one.json](./235576-nightmare-diary-chapter-one.json) |
 | Nightmare Drive | 179679 | [179679-nightmare-drive.json](./179679-nightmare-drive.json) |
