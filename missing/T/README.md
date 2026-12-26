@@ -2298,6 +2298,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tap! Dig! My Museum! | 197353 | [197353-tap-dig-my-museum.json](./197353-tap-dig-my-museum.json) |
 | Tap! Tap! Faraway Kingdom | 199936 | [199936-tap-tap-faraway-kingdom.json](./199936-tap-tap-faraway-kingdom.json) |
 | Tapan Kaikki 4: Bloodshed | 47108 | [47108-tapan-kaikki-4-bloodshed.json](./47108-tapan-kaikki-4-bloodshed.json) |
+| TapCap: The Game | 438691 | [438691-tapcap-the-game.json](./438691-tapcap-the-game.json) |
 | TapDefense | 67023 | [67023-tapdefense.json](./67023-tapdefense.json) |
 | Tape 101: Liminal Descent | 310309 | [310309-tape-101-liminal-descent.json](./310309-tape-101-liminal-descent.json) |
 | Tape Denial | 339415 | [339415-tape-denial.json](./339415-tape-denial.json) |
@@ -5556,6 +5557,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Aftermath | 209800 | [209800-the-aftermath.json](./209800-the-aftermath.json) |
 | The Aftermath: Unnatural Selection | 127011 | [127011-the-aftermath-unnatural-selection.json](./127011-the-aftermath-unnatural-selection.json) |
 | The Afterwoods | 72352 | [72352-the-afterwoods.json](./72352-the-afterwoods.json) |
+| The Age of Airlines | 438720 | [438720-the-age-of-airlines.json](./438720-the-age-of-airlines.json) |
 | The Age of Bhaarat | 342228 | [342228-the-age-of-bhaarat.json](./342228-the-age-of-bhaarat.json) |
 | The Age of Decadence | 4641 | [4641-the-age-of-decadence.json](./4641-the-age-of-decadence.json) |
 | The Age of Gods Return | 173271 | [173271-the-age-of-gods-return.json](./173271-the-age-of-gods-return.json) |
@@ -7201,6 +7203,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Clockwork Prince | 282958 | [282958-the-clockwork-prince.json](./282958-the-clockwork-prince.json) |
 | The Closed Circle | 226313 | [226313-the-closed-circle.json](./226313-the-closed-circle.json) |
 | The Closer: Game of the Year Edition | 141591 | [141591-the-closer-game-of-the-year-edition.json](./141591-the-closer-game-of-the-year-edition.json) |
+| The Closing Act of Détour: Birdcage of Butterfly Blossoms | 438677 | [438677-the-closing-act-of-detour-birdcage-of-butterfly-blossoms.json](./438677-the-closing-act-of-detour-birdcage-of-butterfly-blossoms.json) |
 | The Closing Shift | 187715 | [187715-the-closing-shift.json](./187715-the-closing-shift.json) |
 | The Closing Shift | 329849 | [329849-the-closing-shift.json](./329849-the-closing-shift.json) |
 | The Closing Walls | 241687 | [241687-the-closing-walls.json](./241687-the-closing-walls.json) |
@@ -12261,6 +12264,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Legend Of Perchta | 290003 | [290003-the-legend-of-perchta.json](./290003-the-legend-of-perchta.json) |
 | The Legend of Pirates Online | 140587 | [140587-the-legend-of-pirates-online.json](./140587-the-legend-of-pirates-online.json) |
 | The Legend of Piss Boy 2 | 309787 | [309787-the-legend-of-piss-boy-2.json](./309787-the-legend-of-piss-boy-2.json) |
+| The Legend of Pokémon Fantasy | 438684 | [438684-the-legend-of-pokemon-fantasy.json](./438684-the-legend-of-pokemon-fantasy.json) |
 | The Legend of Pomodoro | 193657 | [193657-the-legend-of-pomodoro.json](./193657-the-legend-of-pomodoro.json) |
 | The Legend of Prince Valiant | 372406 | [372406-the-legend-of-prince-valiant.json](./372406-the-legend-of-prince-valiant.json) |
 | The Legend of Prince Valiant | 48187 | [48187-the-legend-of-prince-valiant.json](./48187-the-legend-of-prince-valiant.json) |
@@ -14934,6 +14938,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Pyramids of Egypt | 62671 | [62671-the-pyramids-of-egypt.json](./62671-the-pyramids-of-egypt.json) |
 | The Pyraplex | 124082 | [124082-the-pyraplex.json](./124082-the-pyraplex.json) |
 | The Pyrite Talisman | 314535 | [314535-the-pyrite-talisman.json](./314535-the-pyrite-talisman.json) |
+| The Pyroxene Ages | 438711 | [438711-the-pyroxene-ages.json](./438711-the-pyroxene-ages.json) |
 | The Q - Live Trivia Network | 105863 | [105863-the-q-live-trivia-network.json](./105863-the-q-live-trivia-network.json) |
 | The Qaedon Wars - The Story Begins | 110829 | [110829-the-qaedon-wars-the-story-begins.json](./110829-the-qaedon-wars-the-story-begins.json) |
 | The Qin Empire | 148081 | [148081-the-qin-empire.json](./148081-the-qin-empire.json) |
@@ -25590,6 +25595,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tornado Outbreak | 5237 | [5237-tornado-outbreak.json](./5237-tornado-outbreak.json) |
 | Tornado Raid / Tornado Blade | 297722 | [297722-tornado-raid-tornado-blade.json](./297722-tornado-raid-tornado-blade.json) |
 | Tornado Ranch | 435859 | [435859-tornado-ranch.json](./435859-tornado-ranch.json) |
+| Tornado Time | 438714 | [438714-tornado-time.json](./438714-tornado-time.json) |
 | Tornado: Low Level | 23052 | [23052-tornado-low-level.json](./23052-tornado-low-level.json) |
 | Tornado: Operation Desert Storm | 73725 | [73725-tornado-operation-desert-storm.json](./73725-tornado-operation-desert-storm.json) |
 | Tornado: Research and Rescue | 249891 | [249891-tornado-research-and-rescue.json](./249891-tornado-research-and-rescue.json) |
