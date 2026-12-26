@@ -4733,7 +4733,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beat!: After the Summer - Another Season Episode | 241326 | [241326-beat-after-the-summer-another-season-episode.json](./241326-beat-after-the-summer-another-season-episode.json) |
 | Beat.R. | 72484 | [72484-beat-r.json](./72484-beat-r.json) |
 | Beat'n Groovy | 84325 | [84325-beatn-groovy.json](./84325-beatn-groovy.json) |
-| Beatable | 342096 | [342096-beatable.json](./342096-beatable.json) |
 | BeatAim | 126945 | [126945-beataim.json](./126945-beataim.json) |
 | BeatBeat | 129290 | [129290-beatbeat.json](./129290-beatbeat.json) |
 | BeatBlast: Rhythm Rampage | 325006 | [325006-beatblast-rhythm-rampage.json](./325006-beatblast-rhythm-rampage.json) |
