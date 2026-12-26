@@ -2288,6 +2288,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Data-Fly | 91848 | [91848-data-fly.json](./91848-data-fly.json) |
 | Data.Expand | 260146 | [260146-data-expand.json](./260146-data-expand.json) |
 | Databugs | 267764 | [267764-databugs.json](./267764-databugs.json) |
+| DataFactory | 437634 | [437634-datafactory.json](./437634-datafactory.json) |
 | Dataflow | 112353 | [112353-dataflow.json](./112353-dataflow.json) |
 | Datahit | 185560 | [185560-datahit.json](./185560-datahit.json) |
 | DataJack | 64783 | [64783-datajack.json](./64783-datajack.json) |
@@ -4281,6 +4282,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Debris Infinity | 76331 | [76331-debris-infinity.json](./76331-debris-infinity.json) |
 | Debrysis - an Awesome Badtrip | 30498 | [30498-debrysis-an-awesome-badtrip.json](./30498-debrysis-an-awesome-badtrip.json) |
 | Debt | 192816 | [192816-debt.json](./192816-debt.json) |
+| Debt Crystal Adventure | 437938 | [437938-debt-crystal-adventure.json](./437938-debt-crystal-adventure.json) |
 | Debt Deadline | 272383 | [272383-debt-deadline.json](./272383-debt-deadline.json) |
 | Debteh | 133035 | [133035-debteh.json](./133035-debteh.json) |
 | Debtor | 86756 | [86756-debtor.json](./86756-debtor.json) |
@@ -13752,6 +13754,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dread Rune | 199982 | [199982-dread-rune.json](./199982-dread-rune.json) |
 | Dread Station | 86760 | [86760-dread-station.json](./86760-dread-station.json) |
 | Dread the Rabbit | 183595 | [183595-dread-the-rabbit.json](./183595-dread-the-rabbit.json) |
+| Dread Unexplained: The Unlit Tavern | 437929 | [437929-dread-unexplained-the-unlit-tavern.json](./437929-dread-unexplained-the-unlit-tavern.json) |
 | Dread Weight | 249334 | [249334-dread-weight.json](./249334-dread-weight.json) |
 | Dread X Collection | 137056 | [137056-dread-x-collection.json](./137056-dread-x-collection.json) |
 | Dread X Collection 2 | 137297 | [137297-dread-x-collection-2.json](./137297-dread-x-collection-2.json) |
@@ -15177,6 +15180,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Duck Hunting Challenge | 115333 | [115333-duck-hunting-challenge.json](./115333-duck-hunting-challenge.json) |
 | Duck HuntR | 110634 | [110634-duck-huntr.json](./110634-duck-huntr.json) |
 | Duck in Town: A Rising Knight | 121803 | [121803-duck-in-town-a-rising-knight.json](./121803-duck-in-town-a-rising-knight.json) |
+| Duck It | 437640 | [437640-duck-it.json](./437640-duck-it.json) |
 | Duck Jam | 168546 | [168546-duck-jam.json](./168546-duck-jam.json) |
 | Duck Life | 210659 | [210659-duck-life.json](./210659-duck-life.json) |
 | Duck Life | 58367 | [58367-duck-life.json](./58367-duck-life.json) |
@@ -15228,6 +15232,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ducklin | 141319 | [141319-ducklin.json](./141319-ducklin.json) |
 | Ducklings | 176319 | [176319-ducklings.json](./176319-ducklings.json) |
 | Ducklings IO | 150020 | [150020-ducklings-io.json](./150020-ducklings-io.json) |
+| Duckload | 437625 | [437625-duckload.json](./437625-duckload.json) |
 | Ducklyte | 247475 | [247475-ducklyte.json](./247475-ducklyte.json) |
 | DuckMan | 160043 | [160043-duckman.json](./160043-duckman.json) |
 | Duckman: The Graphic Adventures of a Private Dick | 71418 | [71418-duckman-the-graphic-adventures-of-a-private-dick.json](./71418-duckman-the-graphic-adventures-of-a-private-dick.json) |
