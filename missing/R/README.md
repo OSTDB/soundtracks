@@ -3409,6 +3409,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Recollect: Coloring Book | 106002 | [106002-recollect-coloring-book.json](./106002-recollect-coloring-book.json) |
 | Recollection | 203747 | [203747-recollection.json](./203747-recollection.json) |
 | Recollection Gloaming | 183217 | [183217-recollection-gloaming.json](./183217-recollection-gloaming.json) |
+| Recollections of Soup | 438635 | [438635-recollections-of-soup.json](./438635-recollections-of-soup.json) |
 | Recolorize | 357104 | [357104-recolorize.json](./357104-recolorize.json) |
 | Recommendation Dog!! | 151983 | [151983-recommendation-dog.json](./151983-recommendation-dog.json) |
 | Recompile | 115915 | [115915-recompile.json](./115915-recompile.json) |
@@ -4975,6 +4976,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Replika | 92274 | [92274-replika.json](./92274-replika.json) |
 | Replikant Chat | 326657 | [326657-replikant-chat.json](./326657-replikant-chat.json) |
 | Replikator | 145251 | [145251-replikator.json](./145251-replikator.json) |
+| Replumbed | 438645 | [438645-replumbed.json](./438645-replumbed.json) |
 | Repo Man | 117403 | [117403-repo-man.json](./117403-repo-man.json) |
 | Repo Man VR | 127412 | [127412-repo-man-vr.json](./127412-repo-man-vr.json) |
 | Report II | 322812 | [322812-report-ii.json](./322812-report-ii.json) |
@@ -7047,6 +7049,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rig or Skill: PC Brawl | 89327 | [89327-rig-or-skill-pc-brawl.json](./89327-rig-or-skill-pc-brawl.json) |
 | Rig Riot | 337384 | [337384-rig-riot.json](./337384-rig-riot.json) |
 | Rig Score | 158255 | [158255-rig-score.json](./158255-rig-score.json) |
+| Rig the Health Bar | 438643 | [438643-rig-the-health-bar.json](./438643-rig-the-health-bar.json) |
 | Rig'n' Roll: Cut-Throat Highway | 209162 | [209162-rign-roll-cut-throat-highway.json](./209162-rign-roll-cut-throat-highway.json) |
 | Rig'n'Roll | 10769 | [10769-rignroll.json](./10769-rignroll.json) |
 | Rig'n'Roll: Gold | 433592 | [433592-rignroll-gold.json](./433592-rignroll-gold.json) |
@@ -7380,6 +7383,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rise of Enigmas | 286780 | [286780-rise-of-enigmas.json](./286780-rise-of-enigmas.json) |
 | Rise of Eros | 218247 | [218247-rise-of-eros.json](./218247-rise-of-eros.json) |
 | Rise of Eros: Desire | 325742 | [325742-rise-of-eros-desire.json](./325742-rise-of-eros-desire.json) |
+| Rise of Finance Ninja | 438621 | [438621-rise-of-finance-ninja.json](./438621-rise-of-finance-ninja.json) |
 | Rise of Flight United: Battle of Saint-Mihiel | 162751 | [162751-rise-of-flight-united-battle-of-saint-mihiel.json](./162751-rise-of-flight-united-battle-of-saint-mihiel.json) |
 | Rise of Flight United: Birth of Warbirds | 162750 | [162750-rise-of-flight-united-birth-of-warbirds.json](./162750-rise-of-flight-united-birth-of-warbirds.json) |
 | Rise of Flight United: ILYA Muromets | 162752 | [162752-rise-of-flight-united-ilya-muromets.json](./162752-rise-of-flight-united-ilya-muromets.json) |
@@ -9349,6 +9353,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rocococo: Audiogame Fantastique | 258700 | [258700-rocococo-audiogame-fantastique.json](./258700-rocococo-audiogame-fantastique.json) |
 | Rocpain: Rock Paper Scissors | 226366 | [226366-rocpain-rock-paper-scissors.json](./226366-rocpain-rock-paper-scissors.json) |
 | Rod | 121136 | [121136-rod.json](./121136-rod.json) |
+| Rod Hand | 438654 | [438654-rod-hand.json](./438654-rod-hand.json) |
 | Rod Multiplayer Car Driving | 226146 | [226146-rod-multiplayer-car-driving.json](./226146-rod-multiplayer-car-driving.json) |
 | Rod-Land | 12845 | [12845-rod-land.json](./12845-rod-land.json) |
 | Rod-Land | 292796 | [292796-rod-land.json](./292796-rod-land.json) |
