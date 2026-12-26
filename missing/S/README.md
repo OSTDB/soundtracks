@@ -5735,6 +5735,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Serpent Showdown | 137698 | [137698-serpent-showdown.json](./137698-serpent-showdown.json) |
 | Serpent Wine | 332401 | [332401-serpent-wine.json](./332401-serpent-wine.json) |
 | Serpent: Resurrection | 268877 | [268877-serpent-resurrection.json](./268877-serpent-resurrection.json) |
+| Serpent's Snow Trail | 438522 | [438522-serpents-snow-trail.json](./438522-serpents-snow-trail.json) |
 | Serpent's Wake | 263361 | [263361-serpents-wake.json](./263361-serpents-wake.json) |
 | Serpentes | 141594 | [141594-serpentes.json](./141594-serpentes.json) |
 | Serpentes | 230668 | [230668-serpentes.json](./230668-serpentes.json) |
@@ -13999,6 +14000,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smash Up: Pretty Pretty | 172147 | [172147-smash-up-pretty-pretty.json](./172147-smash-up-pretty-pretty.json) |
 | Smash Your PC | 318267 | [318267-smash-your-pc.json](./318267-smash-your-pc.json) |
 | Smash Zombies | 328174 | [328174-smash-zombies.json](./328174-smash-zombies.json) |
+| Smash-Cut | 438392 | [438392-smash-cut.json](./438392-smash-cut.json) |
 | Smash'em | 158703 | [158703-smashem.json](./158703-smashem.json) |
 | Smash'em | 185543 | [185543-smashem.json](./185543-smashem.json) |
 | Smashball | 193456 | [193456-smashball.json](./193456-smashball.json) |
