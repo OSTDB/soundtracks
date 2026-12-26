@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T01:36:10.591Z",
-  "total_soundtracks": 4703,
+  "generated_at": "2026-12-26T01:46:06.400Z",
+  "total_soundtracks": 4706,
   "games": [
     {
       "igdb_id": 292844,
@@ -26747,6 +26747,19 @@
       ]
     },
     {
+      "igdb_id": 348596,
+      "game_name": "Light Up the Town",
+      "game_url": "https://ostdb.net/games/light-up-the-town",
+      "albums": [
+        {
+          "album_name": "Light Up The Town (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1DgoAaz0Ux5BM1vK5owzHf",
+          "apple_music_url": "https://music.apple.com/us/album/light-up-the-town-original-game-soundtrack/1859059877",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 113150,
       "game_name": "Lightmatter",
       "game_url": "https://ostdb.net/games/lightmatter",
@@ -43070,6 +43083,19 @@
       ]
     },
     {
+      "igdb_id": 349015,
+      "game_name": "Soul Sight",
+      "game_url": "https://ostdb.net/games/soul-sight",
+      "albums": [
+        {
+          "album_name": "Soul Sight (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4XhZLef5GLQlYHwJIUti9A",
+          "apple_music_url": "https://music.apple.com/us/album/soul-sight-original-video-game-soundtrack/1823367715",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1565,
       "game_name": "SoulCalibur II",
       "game_url": "https://ostdb.net/games/soulcalibur-ii",
@@ -45397,6 +45423,19 @@
           "album_name": "Stubborn Shibas Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7cG1g1vwYAq1rEy5MgeDEs",
           "apple_music_url": "https://music.apple.com/us/album/stubborn-shibas-original-soundtrack/1895186184",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 348763,
+      "game_name": "Stuck in the Present",
+      "game_url": "https://ostdb.net/games/stuck-in-the-present",
+      "albums": [
+        {
+          "album_name": "Stuck in the Present (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4fJydyTe9l5J40boZ9CsNv",
+          "apple_music_url": "https://music.apple.com/us/album/stuck-in-the-present-original-game-soundtrack-ep/1847775822",
           "album_link_url": ""
         }
       ]
