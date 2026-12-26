@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T01:15:53.949Z",
-  "total_soundtracks": 4695,
+  "generated_at": "2026-12-26T01:26:16.863Z",
+  "total_soundtracks": 4700,
   "games": [
     {
       "igdb_id": 292844,
@@ -9567,6 +9567,19 @@
       ]
     },
     {
+      "igdb_id": 349936,
+      "game_name": "Condo",
+      "game_url": "https://ostdb.net/games/condo",
+      "albums": [
+        {
+          "album_name": "Condo (Original Game Soundtrack) - Single",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/condo-original-game-soundtrack-single/1807782868",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 258950,
       "game_name": "Constance",
       "game_url": "https://ostdb.net/games/constance",
@@ -11943,6 +11956,19 @@
       ]
     },
     {
+      "igdb_id": 349994,
+      "game_name": "Delving The Depths",
+      "game_url": "https://ostdb.net/games/delving-the-depths",
+      "albums": [
+        {
+          "album_name": "Delving The Depths (Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/delving-the-depths-game-soundtrack/6851372605",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 346959,
       "game_name": "Demeo x Dungeons & Dragons: Battlemarked",
       "game_url": "https://ostdb.net/games/demeo-x-dungeons-and-dragons-battlemarked",
@@ -14219,6 +14245,19 @@
           "album_name": "Dye (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2xxR9JyLKbNTVkexkHjrHD",
           "apple_music_url": "https://music.apple.com/us/album/dye-original-soundtrack/1212570615",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 349389,
+      "game_name": "Dyebreaker",
+      "game_url": "https://ostdb.net/games/dyebreaker",
+      "albums": [
+        {
+          "album_name": "Dyebreaker Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5oLX1KTfOLUFYMhs5PFELH",
+          "apple_music_url": "https://music.apple.com/us/album/dyebreaker-original-soundtrack/6791267994",
           "album_link_url": ""
         }
       ]
@@ -34948,6 +34987,19 @@
       ]
     },
     {
+      "igdb_id": 349712,
+      "game_name": "Pixel Par",
+      "game_url": "https://ostdb.net/games/pixel-par",
+      "albums": [
+        {
+          "album_name": "Pixel Par (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0vyMaWDWDHtosT7zrzXO1e",
+          "apple_music_url": "https://music.apple.com/us/album/pixel-par-original-game-soundtrack/1871233892",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 5590,
       "game_name": "Pixel Piracy",
       "game_url": "https://ostdb.net/games/pixel-piracy",
@@ -41456,6 +41508,19 @@
           "album_name": "Signs of the Sojourner (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6iDIzZ4Z3rPL9A28sLRC7b",
           "apple_music_url": "https://music.apple.com/us/album/signs-of-the-sojourner-original-video-game-soundtrack/1512606154",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 349441,
+      "game_name": "Silent Hill",
+      "game_url": "https://ostdb.net/games/silent-hill",
+      "albums": [
+        {
+          "album_name": "Silent Hill (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/silent-hill-original-soundtrack/163299454",
           "album_link_url": ""
         }
       ]
