@@ -3610,7 +3610,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FEN: Prologue | 83812 | [83812-fen-prologue.json](./83812-fen-prologue.json) |
 | Fenakkumura Monogatari | 166145 | [166145-fenakkumura-monogatari.json](./166145-fenakkumura-monogatari.json) |
 | Fence | 270169 | [270169-fence.json](./270169-fence.json) |
-| Fenced In | 344591 | [344591-fenced-in.json](./344591-fenced-in.json) |
 | Fencing | 169743 | [169743-fencing.json](./169743-fencing.json) |
 | Fencing | 246182 | [246182-fencing.json](./246182-fencing.json) |
 | Fencing Champ | 247044 | [247044-fencing-champ.json](./247044-fencing-champ.json) |
