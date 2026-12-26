@@ -5244,6 +5244,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The 6-Digit Computer | 288924 | [288924-the-6-digit-computer.json](./288924-the-6-digit-computer.json) |
 | The 64 kb challenge: Limitless | 260140 | [260140-the-64-kb-challenge-limitless.json](./260140-the-64-kb-challenge-limitless.json) |
 | The 64 kb challenge: Vanilla | 260139 | [260139-the-64-kb-challenge-vanilla.json](./260139-the-64-kb-challenge-vanilla.json) |
+| The 66th Depth | 437238 | [437238-the-66th-depth.json](./437238-the-66th-depth.json) |
 | The 7 Cents Deal | 183558 | [183558-the-7-cents-deal.json](./183558-the-7-cents-deal.json) |
 | The 7 Second Challenge | 89175 | [89175-the-7-second-challenge.json](./89175-the-7-second-challenge.json) |
 | The 7D Mine Train | 89163 | [89163-the-7d-mine-train.json](./89163-the-7d-mine-train.json) |
@@ -6188,6 +6189,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Battle of Polytopia: Skin Pack 4 | 285059 | [285059-the-battle-of-polytopia-skin-pack-4.json](./285059-the-battle-of-polytopia-skin-pack-4.json) |
 | The Battle of Polytopia+ | 357407 | [357407-the-battle-of-polytopia.json](./357407-the-battle-of-polytopia.json) |
 | The Battle of Sacred Heart | 239700 | [239700-the-battle-of-sacred-heart.json](./239700-the-battle-of-sacred-heart.json) |
+| The Battle of Santa Claus | 437244 | [437244-the-battle-of-santa-claus.json](./437244-the-battle-of-santa-claus.json) |
 | The Battle of Shiloh | 18743 | [18743-the-battle-of-shiloh.json](./18743-the-battle-of-shiloh.json) |
 | The Battle of the Bulge: Tigers in the Snow | 24450 | [24450-the-battle-of-the-bulge-tigers-in-the-snow.json](./24450-the-battle-of-the-bulge-tigers-in-the-snow.json) |
 | The Battle of Visby | 164139 | [164139-the-battle-of-visby.json](./164139-the-battle-of-visby.json) |
@@ -7555,6 +7557,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Cruel kings | 166629 | [166629-the-cruel-kings.json](./166629-the-cruel-kings.json) |
 | The Cruel One 2 | 437318 | [437318-the-cruel-one-2.json](./437318-the-cruel-one-2.json) |
 | The Cruise 2 | 174385 | [174385-the-cruise-2.json](./174385-the-cruise-2.json) |
+| The Crumbling Town | 437245 | [437245-the-crumbling-town.json](./437245-the-crumbling-town.json) |
 | The Crusade Is Nigh | 303943 | [303943-the-crusade-is-nigh.json](./303943-the-crusade-is-nigh.json) |
 | The Crust | 176109 | [176109-the-crust.json](./176109-the-crust.json) |
 | The Cruxis Sword | 126723 | [126723-the-cruxis-sword.json](./126723-the-cruxis-sword.json) |
@@ -11792,6 +11795,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Knife | 320118 | [320118-the-last-knife.json](./320118-the-last-knife.json) |
 | The Last Knight | 310061 | [310061-the-last-knight.json](./310061-the-last-knight.json) |
 | The Last Knight: Day One | 83194 | [83194-the-last-knight-day-one.json](./83194-the-last-knight-day-one.json) |
+| The Last Laugh | 437241 | [437241-the-last-laugh.json](./437241-the-last-laugh.json) |
 | The Last Letter | 115111 | [115111-the-last-letter.json](./115111-the-last-letter.json) |
 | The Last Librarian | 134827 | [134827-the-last-librarian.json](./134827-the-last-librarian.json) |
 | The Last Librarian | 266816 | [266816-the-last-librarian.json](./266816-the-last-librarian.json) |
@@ -15902,6 +15906,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Several Journeys of Reemus Chapter 1: The Royal Journey | 341818 | [341818-the-several-journeys-of-reemus-chapter-1-the-royal-journey.json](./341818-the-several-journeys-of-reemus-chapter-1-the-royal-journey.json) |
 | The Several Journeys of Reemus Chapter 2: The All-Knowing Parasite | 110311 | [110311-the-several-journeys-of-reemus-chapter-2-the-all-knowing-parasite.json](./110311-the-several-journeys-of-reemus-chapter-2-the-all-knowing-parasite.json) |
 | The Several Journeys of Reemus Prologue: Lair of the Ant Queen | 341822 | [341822-the-several-journeys-of-reemus-prologue-lair-of-the-ant-queen.json](./341822-the-several-journeys-of-reemus-prologue-lair-of-the-ant-queen.json) |
+| The Severed | 437250 | [437250-the-severed.json](./437250-the-severed.json) |
 | The Severn Rising 2222 | 260436 | [260436-the-severn-rising-2222.json](./260436-the-severn-rising-2222.json) |
 | The Sewer Goblet: The Wu-Tang Clan and the Wu-Tang Baby | 93504 | [93504-the-sewer-goblet-the-wu-tang-clan-and-the-wu-tang-baby.json](./93504-the-sewer-goblet-the-wu-tang-clan-and-the-wu-tang-baby.json) |
 | The Sewer Job | 240669 | [240669-the-sewer-job.json](./240669-the-sewer-job.json) |
@@ -17468,7 +17473,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Tower of Cabin: Cabin Panic | 92139 | [92139-the-tower-of-cabin-cabin-panic.json](./92139-the-tower-of-cabin-cabin-panic.json) |
 | The Tower of Druaga | 239167 | [239167-the-tower-of-druaga.json](./239167-the-tower-of-druaga.json) |
 | The Tower of Druaga | 433966 | [433966-the-tower-of-druaga.json](./433966-the-tower-of-druaga.json) |
-| The Tower of Eden | 346153 | [346153-the-tower-of-eden.json](./346153-the-tower-of-eden.json) |
 | The Tower of Egbert | 197982 | [197982-the-tower-of-egbert.json](./197982-the-tower-of-egbert.json) |
 | The Tower of Luminus | 217494 | [217494-the-tower-of-luminus.json](./217494-the-tower-of-luminus.json) |
 | The Tower of Mimi | 338770 | [338770-the-tower-of-mimi.json](./338770-the-tower-of-mimi.json) |
