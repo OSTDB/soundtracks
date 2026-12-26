@@ -17818,7 +17818,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Troll Sides | 317097 | [317097-the-troll-sides.json](./317097-the-troll-sides.json) |
 | The Trolley | 134996 | [134996-the-trolley.json](./134996-the-trolley.json) |
 | The Trolley Problem Game | 172138 | [172138-the-trolley-problem-game.json](./172138-the-trolley-problem-game.json) |
-| The Trolley Solution | 345954 | [345954-the-trolley-solution.json](./345954-the-trolley-solution.json) |
 | The Trolls in Crazyland | 48706 | [48706-the-trolls-in-crazyland.json](./48706-the-trolls-in-crazyland.json) |
 | The Troma Project | 17092 | [17092-the-troma-project.json](./17092-the-troma-project.json) |
 | The Troop | 160046 | [160046-the-troop.json](./160046-the-troop.json) |
