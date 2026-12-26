@@ -84,7 +84,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Habitrail Hamster Ball | 9606 | [9606-habitrail-hamster-ball.json](./9606-habitrail-hamster-ball.json) |
 | Habitus | 34647 | [34647-habitus.json](./34647-habitus.json) |
 | Habla Kadabla | 310639 | [310639-habla-kadabla.json](./310639-habla-kadabla.json) |
-| Hablet | 344475 | [344475-hablet.json](./344475-hablet.json) |
 | Hablon Dawani | 293319 | [293319-hablon-dawani.json](./293319-hablon-dawani.json) |
 | Habroxia | 122654 | [122654-habroxia.json](./122654-habroxia.json) |
 | Habroxia 2: Limited Edition | 166242 | [166242-habroxia-2-limited-edition.json](./166242-habroxia-2-limited-edition.json) |
@@ -8509,7 +8508,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Homesick Starring Markiplier | 435568 | [435568-homesick-starring-markiplier.json](./435568-homesick-starring-markiplier.json) |
 | Homesickened | 244991 | [244991-homesickened.json](./244991-homesickened.json) |
 | Homesickness | 284787 | [284787-homesickness.json](./284787-homesickness.json) |
-| Homesickness | 344341 | [344341-homesickness.json](./344341-homesickness.json) |
 | Homespace | 106474 | [106474-homespace.json](./106474-homespace.json) |
 | Homestar Portable | 56828 | [56828-homestar-portable.json](./56828-homestar-portable.json) |
 | Homestar Runner: Halloween Hide n' Seek | 251780 | [251780-homestar-runner-halloween-hide-n-seek.json](./251780-homestar-runner-halloween-hide-n-seek.json) |
