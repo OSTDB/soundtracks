@@ -8334,6 +8334,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Luigi Run | 203387 | [203387-luigi-run.json](./203387-luigi-run.json) |
 | Luigi Stardust Adventure | 218069 | [218069-luigi-stardust-adventure.json](./218069-luigi-stardust-adventure.json) |
 | Luigi vs. Wario | 222971 | [222971-luigi-vs-wario.json](./222971-luigi-vs-wario.json) |
+| Luigi: Castle on Fire | 438725 | [438725-luigi-castle-on-fire.json](./438725-luigi-castle-on-fire.json) |
 | Luigi's Adventure OSE | 276786 | [276786-luigis-adventure-ose.json](./276786-luigis-adventure-ose.json) |
 | Luigi's Final Ghost Hunt | 259267 | [259267-luigis-final-ghost-hunt.json](./259267-luigis-final-ghost-hunt.json) |
 | Luigi's Game | 318029 | [318029-luigis-game.json](./318029-luigis-game.json) |
@@ -8602,6 +8603,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lunar Leeper | 23497 | [23497-lunar-leeper.json](./23497-lunar-leeper.json) |
 | Lunar Legacy | 248041 | [248041-lunar-legacy.json](./248041-lunar-legacy.json) |
 | Lunar Legend | 13907 | [13907-lunar-legend.json](./13907-lunar-legend.json) |
+| Lunar Legend | 438717 | [438717-lunar-legend.json](./438717-lunar-legend.json) |
 | Lunar Lich | 155274 | [155274-lunar-lich.json](./155274-lunar-lich.json) |
 | Lunar Loot | 289692 | [289692-lunar-loot.json](./289692-lunar-loot.json) |
 | Lunar Magic School | 46093 | [46093-lunar-magic-school.json](./46093-lunar-magic-school.json) |
