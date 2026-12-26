@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T02:51:10.778Z",
-  "total_soundtracks": 4742,
+  "generated_at": "2026-12-26T02:56:00.269Z",
+  "total_soundtracks": 4744,
   "games": [
     {
       "igdb_id": 292844,
@@ -40837,6 +40837,19 @@
       ]
     },
     {
+      "igdb_id": 346196,
+      "game_name": "Sega Football Club Champions",
+      "game_url": "https://ostdb.net/games/sega-football-club-champions",
+      "albums": [
+        {
+          "album_name": "Sega Football Club Champions (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/70gdEaJXzc6Tbf9nW8upwa",
+          "apple_music_url": "https://music.apple.com/us/album/sega-football-club-champions-official-soundtrack/1878564050",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 217363,
       "game_name": "Sektori",
       "game_url": "https://ostdb.net/games/sektori",
@@ -41040,6 +41053,19 @@
           "album_name": "Seven Days Until Morning (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1gObQOkfFidSpOG1VdHS2B",
           "apple_music_url": "https://music.apple.com/us/album/seven-days-until-morning-original-game-soundtrack/1824200482",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 346393,
+      "game_name": "Seven Sinners",
+      "game_url": "https://ostdb.net/games/seven-sinners",
+      "albums": [
+        {
+          "album_name": "Seven Sinners OST",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/seven-sinners-ost/6776286370",
           "album_link_url": ""
         }
       ]
