@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,685" src="https://img.shields.io/badge/soundtracks-4%2C685-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 4,179" src="https://img.shields.io/badge/games-4%2C179-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 304,964" src="https://img.shields.io/badge/missing-304%2C964-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 297,590" src="https://img.shields.io/badge/missing-297%2C590-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tryangle-shapes-warfare"><img src="https://ostdb.net/media/albums/5LTyU0gHNKHv0ltljclFmJ/640.jpg" width="120" height="120" alt="" /></a><br /><sub><b>TryAngle: Shapes Warfare</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/age-of-wonders-4-rise-from-ruin"><img src="https://ostdb.net/media/albums/24BSstCzQK793nIs83HKfs/640.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Age of Wonders 4: Rise from Ruin</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/blood-west-scavengers"><img src="https://ostdb.net/media/albums/2YLQAtJYZFiIlfz4a0kzmB/640.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Blood West: Scavengers</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/beetle-barrage"><img src="https://ostdb.net/media/albums/3BJKDvdkG4DSRsMnysWdPO/640.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Beetle Barrage</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/neko-tissue"><img src="https://ostdb.net/media/albums/4UdDbMdKrQOQMR5BMdBUOR/640.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Neko Tissue</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/back-in-time"><img src="https://ostdb.net/media/albums/0uMbn2vK7BwhTZqm4Egata/640.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Back in Time</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/seven-days-until-morning"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/fe/6f/cafe6fc7-f438-d474-a700-7e66f8977d44/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Seven Days Until Morning</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/pullback-racers"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/56/d1/a5/56d1a587-896b-4ffa-e31d-f921bff4e386/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Pullback Racers</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rectifier-in-bloom"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/bf/72/82bf7232-330c-2f91-0c2b-ea141145baab/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Rectifier: In Bloom</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/spore-valley"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/e2/dd/86e2dd35-a0c7-64fa-338c-27cd65e9c27e/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Spore Valley</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-black-signal"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/ba/53/1cba5338-6f45-ff25-ea91-fec5f554f669/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>The Black Signal</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/elysian-siege"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/81/06/46/8106461b-1e15-b192-8954-b6f4ab72cc2c/823000138944.png/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Elysian Siege</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/decker"><img src="https://ostdb.net/media/albums/0ia2ootdD5wOlD1IyktG6A/640.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Decker</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/pro-player-life"><img src="https://ostdb.net/media/albums/2QOKOqvsXQbFgBkRZm8Woo/640.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Pro Player Life</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/line-defense"><img src="https://ostdb.net/media/albums/6iAHV4na2xrJEJ7FjrHfhG/640.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Line Defense</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/banana-of-doom"><img src="https://ostdb.net/media/albums/1rXDupUJxwF2SwdKFk3aW8/640.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Banana of Doom</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/ichorless"><img src="https://ostdb.net/media/albums/6MiDRtf0w4bzyyTxb0LSYJ/640.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Ichorless</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/siatys-return"><img src="https://ostdb.net/media/albums/74zf3HsPRGE2mZSJpUzWDU/640.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Siaty's Return</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/einherjars-ascent"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/b0/b1/4db0b14c-39a0-80a6-20f2-8de2c300eda8/7300346028564.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Einherjar's Ascent</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/castleon"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/5d/ac/d65dacf9-bd1f-144c-86f9-0cdd355120fc/199800005954.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>CastleOn</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/little-corners"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/1f/f9/381ff98d-3b5e-03c3-ae17-38095f1781ba/199806329887.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Little Corners</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/spica-adventure"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music/bd/16/39/mzi.upaxcwdl.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Spica Adventure</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/untold-stories-9-castlemania"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/8b/72/f48b7239-5288-28c4-75b0-ca251c3caeb6/859770818397_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Untold Stories 9: Castlemania</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/capsule-guy"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/e2/9c/89/e29c89ba-14df-ddc3-d9e8-1035ebb7130b/197999016553_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Capsule Guy</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (304,964 games).
+More in **[missing/](missing/README.md)** (297,590 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -111,4 +111,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,685 soundtracks &middot; last updated 2026-12-26T00:36:14.358Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,685 soundtracks &middot; last updated 2026-12-26T00:41:07.713Z</sub>
