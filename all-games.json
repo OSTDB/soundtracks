@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T02:26:18.786Z",
-  "total_soundtracks": 4730,
+  "generated_at": "2026-12-26T02:36:32.083Z",
+  "total_soundtracks": 4736,
   "games": [
     {
       "igdb_id": 292844,
@@ -2233,6 +2233,19 @@
           "spotify_url": "https://open.spotify.com/album/723enP78JetX37xpL5NcbG",
           "apple_music_url": "https://music.apple.com/us/album/angry-birds-original-game-soundtrack-extended-edition-ep/1530256320",
           "album_link_url": "https://album.link/i/1530256320"
+        }
+      ]
+    },
+    {
+      "igdb_id": 347237,
+      "game_name": "Angry Birds Bounce",
+      "game_url": "https://ostdb.net/games/angry-birds-bounce",
+      "albums": [
+        {
+          "album_name": "Angry Birds Bounce (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4uRhxplKB3vanckoM1pLOS",
+          "apple_music_url": "https://music.apple.com/us/album/angry-birds-bounce-original-game-soundtrack/1819667024",
+          "album_link_url": ""
         }
       ]
     },
@@ -5365,6 +5378,19 @@
           "album_name": "Beetle Barrage (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3BJKDvdkG4DSRsMnysWdPO",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 347541,
+      "game_name": "Beetleball",
+      "game_url": "https://ostdb.net/games/beetleball",
+      "albums": [
+        {
+          "album_name": "Beetleball Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3uBu1qBb6I8gB2fbMQkkda",
+          "apple_music_url": "https://music.apple.com/us/album/beetleball-soundtrack/6817601892",
           "album_link_url": ""
         }
       ]
@@ -20364,6 +20390,19 @@
           "album_name": "Grapples Galore (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7dbKgDzNamPSbQZZwy3RUT",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 347427,
+      "game_name": "Gravebound",
+      "game_url": "https://ostdb.net/games/gravebound",
+      "albums": [
+        {
+          "album_name": "Gravebound (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1w7ADxOUIK3wUixgiZYS4z",
+          "apple_music_url": "https://music.apple.com/us/album/gravebound-original-game-soundtrack/1811616228",
           "album_link_url": ""
         }
       ]
@@ -38595,6 +38634,19 @@
       ]
     },
     {
+      "igdb_id": 347433,
+      "game_name": "Reverie in the Moonlight",
+      "game_url": "https://ostdb.net/games/reverie-in-the-moonlight",
+      "albums": [
+        {
+          "album_name": "Reverie in the Moonlight Original Soundtrack",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/reverie-in-the-moonlight-original-soundtrack/1867063420",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 26728,
       "game_name": "Revhead",
       "game_url": "https://ostdb.net/games/revhead",
@@ -39588,6 +39640,19 @@
           "album_name": "Rounds (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2BgeyU7HV1iOjKKeMvYChh",
           "apple_music_url": "https://music.apple.com/us/album/rounds-original-video-game-soundtrack/1559305745",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 347405,
+      "game_name": "Royal Vermin",
+      "game_url": "https://ostdb.net/games/royal-vermin",
+      "albums": [
+        {
+          "album_name": "Royal Vermin (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7FOzXG0fovnvyrHU5VxsPi",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -54635,6 +54700,19 @@
           "album_name": "Voidwrought (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6zR97gOTN6SMMj8xzt2jmx",
           "apple_music_url": "https://music.apple.com/us/album/voidwrought-original-game-soundtrack/1773654926",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 347170,
+      "game_name": "Volontés",
+      "game_url": "https://ostdb.net/games/volontes",
+      "albums": [
+        {
+          "album_name": "Volontés (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1hMMkcQLa92sXCangalavB",
+          "apple_music_url": "https://music.apple.com/us/album/volont%C3%A9s-original-video-game-soundtrack/1807520181",
           "album_link_url": ""
         }
       ]
