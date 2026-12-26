@@ -8886,7 +8886,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Expanse: A Telltale Series - Episode 5: Europa's Folly | 265834 | [265834-the-expanse-a-telltale-series-episode-5-europas-folly.json](./265834-the-expanse-a-telltale-series-episode-5-europas-folly.json) |
 | The Expedition | 114562 | [114562-the-expedition.json](./114562-the-expedition.json) |
 | The Expedition | 197577 | [197577-the-expedition.json](./197577-the-expedition.json) |
-| The Expedition | 343022 | [343022-the-expedition.json](./343022-the-expedition.json) |
 | The Expedition Squad | 223187 | [223187-the-expedition-squad.json](./223187-the-expedition-squad.json) |
 | The Expendables | 23368 | [23368-the-expendables.json](./23368-the-expendables.json) |
 | The Expendables 2: The Videogame | 9397 | [9397-the-expendables-2-the-videogame.json](./9397-the-expendables-2-the-videogame.json) |
