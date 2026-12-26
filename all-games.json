@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T01:46:06.400Z",
-  "total_soundtracks": 4706,
+  "generated_at": "2026-12-26T01:56:28.886Z",
+  "total_soundtracks": 4711,
   "games": [
     {
       "igdb_id": 292844,
@@ -4595,6 +4595,19 @@
           "album_name": "Bartlow's Dread Machine (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7KW5VcJnHv4TVyBnsBPfdc",
           "apple_music_url": "https://music.apple.com/us/album/bartlows-dread-machine-original-video-game-soundtrack/1765355685",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 348383,
+      "game_name": "Basement",
+      "game_url": "https://ostdb.net/games/basement",
+      "albums": [
+        {
+          "album_name": "Basement (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/6ZMBeeTJ86PfkzSVG4axWP",
+          "apple_music_url": "https://music.apple.com/us/album/basement-original-game-soundtrack-ep/6813366580",
           "album_link_url": ""
         }
       ]
@@ -12150,6 +12163,19 @@
           "album_name": "DESCENT DOWN INFINITY (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/13cAaU0vbgzNoh8Wkn0UUL",
           "apple_music_url": "https://music.apple.com/us/album/descent-down-infinity-original-game-soundtrack/6790563798",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 348359,
+      "game_name": "Desert Angels",
+      "game_url": "https://ostdb.net/games/desert-angels",
+      "albums": [
+        {
+          "album_name": "Desert Angels (Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2uzuxVkjBlGL32000m9iZ2",
+          "apple_music_url": "https://music.apple.com/us/album/desert-angels-soundtrack/1812230151",
           "album_link_url": ""
         }
       ]
@@ -31705,6 +31731,19 @@
       ]
     },
     {
+      "igdb_id": 348625,
+      "game_name": "Neon Cipher",
+      "game_url": "https://ostdb.net/games/neon-cipher",
+      "albums": [
+        {
+          "album_name": "Neon Cipher (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5OXsUnV8JTUcsNTaxhdqOl",
+          "apple_music_url": "https://music.apple.com/us/album/neon-cipher-original-soundtrack-ep/1818683022",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 322701,
       "game_name": "Neon Inferno",
       "game_url": "https://ostdb.net/games/neon-inferno",
@@ -41448,6 +41487,19 @@
       ]
     },
     {
+      "igdb_id": 348079,
+      "game_name": "Shrooms! Tower Defence",
+      "game_url": "https://ostdb.net/games/shrooms-tower-defence",
+      "albums": [
+        {
+          "album_name": "Shrooms! Tower Defence (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6zmXlP4hLlJSsRaYKLEOpx",
+          "apple_music_url": "https://music.apple.com/us/album/shrooms-tower-defence-official-game-soundtrack/1862658123",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 378644,
       "game_name": "Shroomwood",
       "game_url": "https://ostdb.net/games/shroomwood",
@@ -45358,6 +45410,19 @@
           "album_name": "Streets of Rogue (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0Cwh9mjFHsjMoxJckNgsEQ",
           "apple_music_url": "https://music.apple.com/us/album/streets-of-rogue-original-game-soundtrack/1472249972",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 348099,
+      "game_name": "Strife Lords",
+      "game_url": "https://ostdb.net/games/strife-lords",
+      "albums": [
+        {
+          "album_name": "Strife Lords (The Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2W5qb2MVLfwKQ85Mq8zQJP",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
