@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T04:16:17.328Z",
-  "total_soundtracks": 4767,
+  "generated_at": "2026-12-26T04:26:02.975Z",
+  "total_soundtracks": 4770,
   "games": [
     {
       "igdb_id": 292844,
@@ -10413,6 +10413,19 @@
           "album_name": "Crusader Kings III: By God Alone (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2HDyfKhoB6wMG9712a2gXr",
           "apple_music_url": "https://music.apple.com/us/album/crusader-kings-iii-by-god-alone-original-game-soundtrack-ep/6822754940",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 343945,
+      "game_name": "Crusader Kings III: Khans of the Steppe",
+      "game_url": "https://ostdb.net/games/crusader-kings-iii-khans-of-the-steppe",
+      "albums": [
+        {
+          "album_name": "Crusader Kings III: Khans of the Steppe (Original Deluxe Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1XQsZbSYA2rEwSbmmIa4NG",
+          "apple_music_url": "https://music.apple.com/us/album/crusader-kings-iii-khans-of-the-steppe-original/1816185021",
           "album_link_url": ""
         }
       ]
@@ -24919,6 +24932,19 @@
       ]
     },
     {
+      "igdb_id": 343734,
+      "game_name": "Jawbone Hollow",
+      "game_url": "https://ostdb.net/games/jawbone-hollow",
+      "albums": [
+        {
+          "album_name": "Jawbone Hollow (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3YmbsbiZPUIaZGjU0UNSrR",
+          "apple_music_url": "https://music.apple.com/us/album/jawbone-hollow-original-game-soundtrack/1813296719",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 28284,
       "game_name": "Jay and Silent Bob: Chronic Blunt Punch",
       "game_url": "https://ostdb.net/games/jay-and-silent-bob-chronic-blunt-punch",
@@ -35152,6 +35178,19 @@
           "album_name": "Perspective Remastered (Official Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1u4CvZb2qrGDpWrnIVxzx9",
           "apple_music_url": "https://music.apple.com/us/album/perspective-remastered-official-game-soundtrack/1795750500",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 343758,
+      "game_name": "Pest Control",
+      "game_url": "https://ostdb.net/games/pest-control",
+      "albums": [
+        {
+          "album_name": "Pest Control (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5eppwi9VOglrtL5nehowzY",
+          "apple_music_url": "https://music.apple.com/us/album/pest-control-original-game-soundtrack/1575018763",
           "album_link_url": ""
         }
       ]
