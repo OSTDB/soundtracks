@@ -517,6 +517,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valley Peaks | 177031 | [177031-valley-peaks.json](./177031-valley-peaks.json) |
 | Valley Run | 120022 | [120022-valley-run.json](./120022-valley-run.json) |
 | Valleys Between | 106993 | [106993-valleys-between.json](./106993-valleys-between.json) |
+| Vallr | 437532 | [437532-vallr.json](./437532-vallr.json) |
 | Valor | 173314 | [173314-valor.json](./173314-valor.json) |
 | Valor | 299145 | [299145-valor.json](./299145-valor.json) |
 | Valor | 368260 | [368260-valor.json](./368260-valor.json) |
@@ -942,6 +943,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vast | 116103 | [116103-vast.json](./116103-vast.json) |
 | Vast | 184787 | [184787-vast.json](./184787-vast.json) |
 | Vast | 265785 | [265785-vast.json](./265785-vast.json) |
+| Vast | 437522 | [437522-vast.json](./437522-vast.json) |
 | Vast Haven-1 VR | 350495 | [350495-vast-haven-1-vr.json](./350495-vast-haven-1-vr.json) |
 | Vast Survival | 174774 | [174774-vast-survival.json](./174774-vast-survival.json) |
 | Vast Trivia of the Void | 166459 | [166459-vast-trivia-of-the-void.json](./166459-vast-trivia-of-the-void.json) |
