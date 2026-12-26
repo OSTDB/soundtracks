@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T06:36:19.262Z",
-  "total_soundtracks": 4818,
+  "generated_at": "2026-12-26T06:46:11.936Z",
+  "total_soundtracks": 4822,
   "games": [
     {
       "igdb_id": 292844,
@@ -10725,6 +10725,19 @@
           "album_name": "Crystal Catacombs (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0MlwRTJOCwVimhOX9ZJ2mH",
           "apple_music_url": "https://music.apple.com/us/album/crystal-catacombs-original-soundtrack/886448363",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 340159,
+      "game_name": "Crystal Commanders",
+      "game_url": "https://ostdb.net/games/crystal-commanders",
+      "albums": [
+        {
+          "album_name": "Crystal Commanders (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5jxkxo2hUSG9pnXBtjLh9I",
+          "apple_music_url": "https://music.apple.com/us/album/crystal-commanders-original-game-soundtrack/1807683427",
           "album_link_url": ""
         }
       ]
@@ -23685,6 +23698,19 @@
       ]
     },
     {
+      "igdb_id": 339994,
+      "game_name": "Hyke: Northern Light(s)",
+      "game_url": "https://ostdb.net/games/hyke-northern-light-s",
+      "albums": [
+        {
+          "album_name": "HYKE:Northern Light(s) Original Soundtrack",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/hyke-northern-light-s-original-soundtrack/1856791043",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 98469,
       "game_name": "Hylics 2",
       "game_url": "https://ostdb.net/games/hylics-2",
@@ -36282,6 +36308,19 @@
           "album_name": "Plasmaborne (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5x5vOxaymeYDywmr0oX6f8",
           "apple_music_url": "https://music.apple.com/us/album/plasmaborne-original-game-soundtrack/1886129440",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 339987,
+      "game_name": "Platina: Lab",
+      "game_url": "https://ostdb.net/games/platina-lab",
+      "albums": [
+        {
+          "album_name": "PLATiNA :: Lab (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0GyjO4hbFNIlLsslk7rgRx",
+          "apple_music_url": "https://music.apple.com/us/album/platina-lab-original-soundtrack/1845471083",
           "album_link_url": ""
         }
       ]
@@ -52837,6 +52876,19 @@
           "album_name": "To the End of Days (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1rvXVfVrWg4p70ccFyEln9",
           "apple_music_url": "https://music.apple.com/us/album/to-the-end-of-days-original-video-game-soundtrack/1528993299",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 339932,
+      "game_name": "To the Moon",
+      "game_url": "https://ostdb.net/games/to-the-moon",
+      "albums": [
+        {
+          "album_name": "To the Moon (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4lIqSWD2wT1Qngnr2KskBk",
+          "apple_music_url": "https://music.apple.com/us/album/to-the-moon-original-game-soundtrack/1534979454",
           "album_link_url": ""
         }
       ]
