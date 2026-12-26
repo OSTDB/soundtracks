@@ -2438,7 +2438,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TargetPop | 212156 | [212156-targetpop.json](./212156-targetpop.json) |
 | Targets | 234656 | [234656-targets.json](./234656-targets.json) |
 | Targhan | 10849 | [10849-targhan.json](./10849-targhan.json) |
-| Taria & Como | 340849 | [340849-taria-and-como.json](./340849-taria-and-como.json) |
 | Tarifas | 438536 | [438536-tarifas.json](./438536-tarifas.json) |
 | Tarinaimono | 108142 | [108142-tarinaimono.json](./108142-tarinaimono.json) |
 | Tarisland | 254235 | [254235-tarisland.json](./254235-tarisland.json) |
