@@ -30060,7 +30060,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Fishing: Big Fight | 38109 | [38109-super-fishing-big-fight.json](./38109-super-fishing-big-fight.json) |
 | Super Fists | 303828 | [303828-super-fists.json](./303828-super-fists.json) |
 | Super Flail | 105387 | [105387-super-flail.json](./105387-super-flail.json) |
-| Super Flappy Golf | 346724 | [346724-super-flappy-golf.json](./346724-super-flappy-golf.json) |
 | Super Flash Mario Bros. | 302759 | [302759-super-flash-mario-bros.json](./302759-super-flash-mario-bros.json) |
 | Super Flip | 25306 | [25306-super-flip.json](./25306-super-flip.json) |
 | Super Flipman Adventure World | 25887 | [25887-super-flipman-adventure-world.json](./25887-super-flipman-adventure-world.json) |
