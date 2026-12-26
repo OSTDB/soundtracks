@@ -10103,7 +10103,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Silent grill | 179878 | [179878-silent-grill.json](./179878-silent-grill.json) |
 | Silent Harbor | 236748 | [236748-silent-harbor.json](./236748-silent-harbor.json) |
 | Silent Heroes: Elite Troups of WWII | 62302 | [62302-silent-heroes-elite-troups-of-wwii.json](./62302-silent-heroes-elite-troups-of-wwii.json) |
-| Silent Hill | 349441 | [349441-silent-hill.json](./349441-silent-hill.json) |
 | Silent Hill 2: 20th Anniversary Demake | 286880 | [286880-silent-hill-2-20th-anniversary-demake.json](./286880-silent-hill-2-20th-anniversary-demake.json) |
 | Silent Hill 2: Born From A Wish Demake | 342983 | [342983-silent-hill-2-born-from-a-wish-demake.json](./342983-silent-hill-2-born-from-a-wish-demake.json) |
 | Silent Hill 2: Deluxe Edition | 303813 | [303813-silent-hill-2-deluxe-edition.json](./303813-silent-hill-2-deluxe-edition.json) |
