@@ -2146,6 +2146,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombiology | 301638 | [301638-zombiology.json](./301638-zombiology.json) |
 | Zombion: Survival | 283071 | [283071-zombion-survival.json](./283071-zombion-survival.json) |
 | Zombiotik | 117446 | [117446-zombiotik.json](./117446-zombiotik.json) |
+| ZomBits | 437774 | [437774-zombits.json](./437774-zombits.json) |
 | Zombitsu | 23484 | [23484-zombitsu.json](./23484-zombitsu.json) |
 | ZombiU 2 | 284514 | [284514-zombiu-2.json](./284514-zombiu-2.json) |
 | ZombLabs | 31891 | [31891-zomblabs.json](./31891-zomblabs.json) |
