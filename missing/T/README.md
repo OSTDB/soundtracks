@@ -6435,7 +6435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Black Knight | 113170 | [113170-the-black-knight.json](./113170-the-black-knight.json) |
 | The Black Knight | 249146 | [249146-the-black-knight.json](./249146-the-black-knight.json) |
 | The Black Knight | 371875 | [371875-the-black-knight.json](./371875-the-black-knight.json) |
-| The Black Knight Chronicles: The Widow without Time | 339215 | [339215-the-black-knight-chronicles-the-widow-without-time.json](./339215-the-black-knight-chronicles-the-widow-without-time.json) |
 | The Black Knight: Halloween | 274639 | [274639-the-black-knight-halloween.json](./274639-the-black-knight-halloween.json) |
 | The Black Lamb | 329937 | [329937-the-black-lamb.json](./329937-the-black-lamb.json) |
 | The Black Maple Anomaly | 323065 | [323065-the-black-maple-anomaly.json](./323065-the-black-maple-anomaly.json) |
@@ -23300,7 +23299,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Pixel Planets | 318328 | [318328-tiny-pixel-planets.json](./318328-tiny-pixel-planets.json) |
 | Tiny Pixel Wars | 185618 | [185618-tiny-pixel-wars.json](./185618-tiny-pixel-wars.json) |
 | Tiny Pixels Vol. 1: Ninpo Blast | 308625 | [308625-tiny-pixels-vol-1-ninpo-blast.json](./308625-tiny-pixels-vol-1-ninpo-blast.json) |
-| Tiny Pixels Vol. 2: Stormy Knights | 338928 | [338928-tiny-pixels-vol-2-stormy-knights.json](./338928-tiny-pixels-vol-2-stormy-knights.json) |
 | Tiny Plane | 62613 | [62613-tiny-plane.json](./62613-tiny-plane.json) |
 | Tiny Planet | 296398 | [296398-tiny-planet.json](./296398-tiny-planet.json) |
 | Tiny Planet Airship Captain | 434259 | [434259-tiny-planet-airship-captain.json](./434259-tiny-planet-airship-captain.json) |
