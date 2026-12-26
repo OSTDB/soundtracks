@@ -3645,6 +3645,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Peekazoo | 211284 | [211284-peekazoo.json](./211284-peekazoo.json) |
 | Peeking at the peak | 278387 | [278387-peeking-at-the-peak.json](./278387-peeking-at-the-peak.json) |
 | Peeko | 98739 | [98739-peeko.json](./98739-peeko.json) |
+| Peel the Earth | 438660 | [438660-peel-the-earth.json](./438660-peel-the-earth.json) |
 | Peel These Walls | 437295 | [437295-peel-these-walls.json](./437295-peel-these-walls.json) |
 | Peen Peen | 57852 | [57852-peen-peen.json](./57852-peen-peen.json) |
 | Peep | 120658 | [120658-peep.json](./120658-peep.json) |
@@ -15566,6 +15567,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pull Him Up: Pull the Pin Out | 227952 | [227952-pull-him-up-pull-the-pin-out.json](./227952-pull-him-up-pull-the-pin-out.json) |
 | Pull Me Out | 105618 | [105618-pull-me-out.json](./105618-pull-me-out.json) |
 | Pull My Tongue | 100500 | [100500-pull-my-tongue.json](./100500-pull-my-tongue.json) |
+| Pull or Panic | 438646 | [438646-pull-or-panic.json](./438646-pull-or-panic.json) |
 | Pull Pull Pullpy | 210780 | [210780-pull-pull-pullpy.json](./210780-pull-pull-pullpy.json) |
 | Pull Stay | 126994 | [126994-pull-stay.json](./126994-pull-stay.json) |
 | Pull the Pin | 227513 | [227513-pull-the-pin.json](./227513-pull-the-pin.json) |
