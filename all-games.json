@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T05:06:24.246Z",
-  "total_soundtracks": 4785,
+  "generated_at": "2026-12-26T05:16:06.161Z",
+  "total_soundtracks": 4789,
   "games": [
     {
       "igdb_id": 292844,
@@ -14626,6 +14626,19 @@
       ]
     },
     {
+      "igdb_id": 342964,
+      "game_name": "Éalú",
+      "game_url": "https://ostdb.net/games/ealu",
+      "albums": [
+        {
+          "album_name": "éalú (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/011AKpcst6ILRQXkrYBmyg",
+          "apple_music_url": "https://music.apple.com/us/album/%C3%A9al%C3%BA-original-game-soundtrack/1843411076",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 80895,
       "game_name": "Earthlock",
       "game_url": "https://ostdb.net/games/earthlock",
@@ -17791,6 +17804,19 @@
           "album_name": "Flaghead Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/0eQyli1MIE5lDWfIMeAGvH",
           "apple_music_url": "https://music.apple.com/us/album/flaghead-original-soundtrack/1895543277",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 342916,
+      "game_name": "Flamecraft",
+      "game_url": "https://ostdb.net/games/flamecraft",
+      "albums": [
+        {
+          "album_name": "Flamecraft (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4tmIe7rznVAyYvJSNW2wi1",
+          "apple_music_url": "https://music.apple.com/us/album/flamecraft-original-video-game-soundtrack/6836428504",
           "album_link_url": ""
         }
       ]
@@ -37413,6 +37439,19 @@
       ]
     },
     {
+      "igdb_id": 342993,
+      "game_name": "Raging Bill",
+      "game_url": "https://ostdb.net/games/raging-bill",
+      "albums": [
+        {
+          "album_name": "Raging Bill Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3nY7fHLkpDOIV2bx7Y5q2G",
+          "apple_music_url": "https://music.apple.com/us/album/raging-bill-soundtrack/6775772165",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 111880,
       "game_name": "Ragnarok M: Eternal Love",
       "game_url": "https://ostdb.net/games/ragnarok-m-eternal-love",
@@ -49388,6 +49427,19 @@
           "album_name": "The Executioner (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4yDm62zl1AcjZsZOpHDXNc",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 343022,
+      "game_name": "The Expedition",
+      "game_url": "https://ostdb.net/games/the-expedition",
+      "albums": [
+        {
+          "album_name": "The Expedition (Original Soundtrack) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-expedition-original-soundtrack-ep/1804504123",
           "album_link_url": ""
         }
       ]
