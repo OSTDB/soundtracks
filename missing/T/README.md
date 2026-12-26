@@ -6999,6 +6999,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Chains That Bound Me | 125693 | [125693-the-chains-that-bound-me.json](./125693-the-chains-that-bound-me.json) |
 | The Chainsaw Incident | 52920 | [52920-the-chainsaw-incident.json](./52920-the-chainsaw-incident.json) |
 | The Chainsmokers Piano Tiles | 225399 | [225399-the-chainsmokers-piano-tiles.json](./225399-the-chainsmokers-piano-tiles.json) |
+| The Chairman's Quest | 438521 | [438521-the-chairmans-quest.json](./438521-the-chairmans-quest.json) |
 | The Chalet | 100436 | [100436-the-chalet.json](./100436-the-chalet.json) |
 | The Chalice of Illusion | 285547 | [285547-the-chalice-of-illusion.json](./285547-the-chalice-of-illusion.json) |
 | The Chalice of Mostania | 122986 | [122986-the-chalice-of-mostania.json](./122986-the-chalice-of-mostania.json) |
@@ -20040,6 +20041,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Three Skies | 207736 | [207736-three-skies.json](./207736-three-skies.json) |
 | Three Skies Ascension | 318398 | [318398-three-skies-ascension.json](./318398-three-skies-ascension.json) |
 | Three Sons | 192968 | [192968-three-sons.json](./192968-three-sons.json) |
+| Three Suns | 438516 | [438516-three-suns.json](./438516-three-suns.json) |
 | Three Thousand Worlds | 276576 | [276576-three-thousand-worlds.json](./276576-three-thousand-worlds.json) |
 | Three Towers And A Sick Base | 271513 | [271513-three-towers-and-a-sick-base.json](./271513-three-towers-and-a-sick-base.json) |
 | Three Treason Theories | 110787 | [110787-three-treason-theories.json](./110787-three-treason-theories.json) |
