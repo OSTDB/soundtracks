@@ -448,7 +448,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fading Afternoon | 166734 | [166734-fading-afternoon.json](./166734-fading-afternoon.json) |
 | Fading City | 188378 | [188378-fading-city.json](./188378-fading-city.json) |
 | Fading Earth | 260704 | [260704-fading-earth.json](./260704-fading-earth.json) |
-| Fading Echo | 347887 | [347887-fading-echo.json](./347887-fading-echo.json) |
 | Fading Echoes | 291213 | [291213-fading-echoes.json](./291213-fading-echoes.json) |
 | Fading Existence | 179029 | [179029-fading-existence.json](./179029-fading-existence.json) |
 | Fading Faith | 312218 | [312218-fading-faith.json](./312218-fading-faith.json) |
