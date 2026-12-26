@@ -1050,7 +1050,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PanChira Concentration | 186452 | [186452-panchira-concentration.json](./186452-panchira-concentration.json) |
 | Panchito Chepas | 325639 | [325639-panchito-chepas.json](./325639-panchito-chepas.json) |
 | Pancho's Mission | 278140 | [278140-panchos-mission.json](./278140-panchos-mission.json) |
-| PancitoMerge | 347847 | [347847-pancitomerge.json](./347847-pancitomerge.json) |
 | Panco's Journey | 109680 | [109680-pancos-journey.json](./109680-pancos-journey.json) |
 | PanCom OS | 178704 | [178704-pancom-os.json](./178704-pancom-os.json) |
 | Panda | 287539 | [287539-panda.json](./287539-panda.json) |
@@ -4229,7 +4228,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perfumare | 179864 | [179864-perfumare.json](./179864-perfumare.json) |
 | Perhaps When We Dream | 114945 | [114945-perhaps-when-we-dream.json](./114945-perhaps-when-we-dream.json) |
 | Peria Chronicles | 61692 | [61692-peria-chronicles.json](./61692-peria-chronicles.json) |
-| Periapsis: Eclipse | 348215 | [348215-periapsis-eclipse.json](./348215-periapsis-eclipse.json) |
 | Perico Delgado Maillot Amarillo | 71406 | [71406-perico-delgado-maillot-amarillo.json](./71406-perico-delgado-maillot-amarillo.json) |
 | Periculum | 317542 | [317542-periculum.json](./317542-periculum.json) |
 | Peridium | 54895 | [54895-peridium.json](./54895-peridium.json) |
