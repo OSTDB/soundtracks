@@ -5079,6 +5079,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Channel 3 | 276042 | [276042-channel-3.json](./276042-channel-3.json) |
 | Channel 7 | 240313 | [240313-channel-7.json](./240313-channel-7.json) |
 | Channel 83 | 185440 | [185440-channel-83.json](./185440-channel-83.json) |
+| Chans Up: Chained Together | 437505 | [437505-chans-up-chained-together.json](./437505-chans-up-chained-together.json) |
 | Chant | 125948 | [125948-chant.json](./125948-chant.json) |
 | Chantelise - A Tale of Two Sisters | 12525 | [12525-chantelise-a-tale-of-two-sisters.json](./12525-chantelise-a-tale-of-two-sisters.json) |
 | Chanter: Kimi no Uta ga Todoitara | 77906 | [77906-chanter-kimi-no-uta-ga-todoitara.json](./77906-chanter-kimi-no-uta-ga-todoitara.json) |
@@ -13336,6 +13337,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Covemount | 281779 | [281779-covemount.json](./281779-covemount.json) |
 | Coven | 146649 | [146649-coven.json](./146649-coven.json) |
 | Coven of Ebony | 300672 | [300672-coven-of-ebony.json](./300672-coven-of-ebony.json) |
+| Coven of Thorns | 437544 | [437544-coven-of-thorns.json](./437544-coven-of-thorns.json) |
 | Covenant Blade | 183188 | [183188-covenant-blade.json](./183188-covenant-blade.json) |
 | Covenant of Solitude | 200936 | [200936-covenant-of-solitude.json](./200936-covenant-of-solitude.json) |
 | Covenant: Project Zero | 236368 | [236368-covenant-project-zero.json](./236368-covenant-project-zero.json) |
