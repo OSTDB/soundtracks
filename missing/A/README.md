@@ -1942,7 +1942,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Absence | 33571 | [33571-absence.json](./33571-absence.json) |
 | Absence Makes... | 242500 | [242500-absence-makes.json](./242500-absence-makes.json) |
 | Absence of Light | 244523 | [244523-absence-of-light.json](./244523-absence-of-light.json) |
-| Absence of Light | 344811 | [344811-absence-of-light.json](./344811-absence-of-light.json) |
 | Absence Request | 76618 | [76618-absence-request.json](./76618-absence-request.json) |
 | Absence: Verdict of Silence | 185002 | [185002-absence-verdict-of-silence.json](./185002-absence-verdict-of-silence.json) |
 | Absent | 34564 | [34564-absent.json](./34564-absent.json) |
