@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T03:26:04.028Z",
-  "total_soundtracks": 4749,
+  "generated_at": "2026-12-26T03:36:03.955Z",
+  "total_soundtracks": 4752,
   "games": [
     {
       "igdb_id": 292844,
@@ -11181,6 +11181,19 @@
           "album_name": "Darksiders II (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/08vgxsLn3ePjc4ktuc8Ohf",
           "apple_music_url": "https://music.apple.com/us/album/darksiders-ii-original-soundtrack/1725360456",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 345416,
+      "game_name": "DarkSwitch",
+      "game_url": "https://ostdb.net/games/darkswitch",
+      "albums": [
+        {
+          "album_name": "DarkSwitch (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/03hJWVe6CeSGVvj3IGkO9O",
+          "apple_music_url": "https://music.apple.com/us/album/darkswitch-original-game-soundtrack/6830823914",
           "album_link_url": ""
         }
       ]
@@ -40282,6 +40295,19 @@
       ]
     },
     {
+      "igdb_id": 345351,
+      "game_name": "Sandwich Simulator",
+      "game_url": "https://ostdb.net/games/sandwich-simulator",
+      "albums": [
+        {
+          "album_name": "Sandwich Simulator (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2IlP8sJu5aWaF9qqihBpVH",
+          "apple_music_url": "https://music.apple.com/us/album/sandwich-simulator-original-game-soundtrack-ep/1824931637",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 430904,
       "game_name": "Sardoinky",
       "game_url": "https://ostdb.net/games/sardoinky",
@@ -54194,6 +54220,19 @@
           "album_name": "in my zone",
           "spotify_url": "https://open.spotify.com/album/6oCnO4qhtZbg6goxg14jqu",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 345378,
+      "game_name": "Vampire Skuf",
+      "game_url": "https://ostdb.net/games/vampire-skuf",
+      "albums": [
+        {
+          "album_name": "Vampire Skuf (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7EZWlZigrvr1WQo3sDGtv2",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
