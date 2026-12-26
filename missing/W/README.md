@@ -9218,6 +9218,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WWII Airplane Fight: Battle War Squad | 292928 | [292928-wwii-airplane-fight-battle-war-squad.json](./292928-wwii-airplane-fight-battle-war-squad.json) |
 | WWII Airplane Fight: Battle War Squad - Cash Injection | 317287 | [317287-wwii-airplane-fight-battle-war-squad-cash-injection.json](./317287-wwii-airplane-fight-battle-war-squad-cash-injection.json) |
 | WWII Airplane Fight: Battle War Squad - Master | 317288 | [317288-wwii-airplane-fight-battle-war-squad-master.json](./317288-wwii-airplane-fight-battle-war-squad-master.json) |
+| WWII Commanders | 437639 | [437639-wwii-commanders.json](./437639-wwii-commanders.json) |
 | WWII Eiyuu Retsuden: Doro no Naka no Tora - Otto Carius | 84092 | [84092-wwii-eiyuu-retsuden-doro-no-naka-no-tora-otto-carius.json](./84092-wwii-eiyuu-retsuden-doro-no-naka-no-tora-otto-carius.json) |
 | WWII Eiyuu Retsuden: Saikyou no Tora - Kurt Knispel | 91407 | [91407-wwii-eiyuu-retsuden-saikyou-no-tora-kurt-knispel.json](./91407-wwii-eiyuu-retsuden-saikyou-no-tora-kurt-knispel.json) |
 | WWII Online | 20487 | [20487-wwii-online.json](./20487-wwii-online.json) |
