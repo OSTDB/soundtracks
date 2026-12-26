@@ -3245,6 +3245,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VoidExpanse: Pariahs' Bane | 171331 | [171331-voidexpanse-pariahs-bane.json](./171331-voidexpanse-pariahs-bane.json) |
 | Voidface | 332424 | [332424-voidface.json](./332424-voidface.json) |
 | VoidGate | 111447 | [111447-voidgate.json](./111447-voidgate.json) |
+| VoidHorde | 437780 | [437780-voidhorde.json](./437780-voidhorde.json) |
 | Voidhunter | 184221 | [184221-voidhunter.json](./184221-voidhunter.json) |
 | Voidhunter | 216851 | [216851-voidhunter.json](./216851-voidhunter.json) |
 | Voidigo | 143639 | [143639-voidigo.json](./143639-voidigo.json) |
@@ -3368,7 +3369,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vollun | 120048 | [120048-vollun.json](./120048-vollun.json) |
 | Volly | 130859 | [130859-volly.json](./130859-volly.json) |
 | Volo Airsport | 17957 | [17957-volo-airsport.json](./17957-volo-airsport.json) |
-| Volontés | 347170 | [347170-volontes.json](./347170-volontes.json) |
 | Volos | 93070 | [93070-volos.json](./93070-volos.json) |
 | Volot: Red Odyssey | 157120 | [157120-volot-red-odyssey.json](./157120-volot-red-odyssey.json) |
 | Volotic | 89439 | [89439-volotic.json](./89439-volotic.json) |
