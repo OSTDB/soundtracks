@@ -5123,6 +5123,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chaos Chess: Definitive Edition | 435554 | [435554-chaos-chess-definitive-edition.json](./435554-chaos-chess-definitive-edition.json) |
 | Chaos Chronicle | 57893 | [57893-chaos-chronicle.json](./57893-chaos-chronicle.json) |
 | Chaos Chronicles | 63923 | [63923-chaos-chronicles.json](./63923-chaos-chronicles.json) |
+| Chaos Cinema | 438726 | [438726-chaos-cinema.json](./438726-chaos-cinema.json) |
 | Chaos Code | 78605 | [78605-chaos-code.json](./78605-chaos-code.json) |
 | Chaos Code: Nemesis Experiment | 128906 | [128906-chaos-code-nemesis-experiment.json](./128906-chaos-code-nemesis-experiment.json) |
 | Chaos Code: New Sign of Catastrophe | 27718 | [27718-chaos-code-new-sign-of-catastrophe.json](./27718-chaos-code-new-sign-of-catastrophe.json) |
@@ -6955,6 +6956,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Girls | 279522 | [279522-christmas-girls.json](./279522-christmas-girls.json) |
 | Christmas Griddlers | 168903 | [168903-christmas-griddlers.json](./168903-christmas-griddlers.json) |
 | Christmas Griddlers: Journey to Santa | 88653 | [88653-christmas-griddlers-journey-to-santa.json](./88653-christmas-griddlers-journey-to-santa.json) |
+| Christmas Hack 2 | 438688 | [438688-christmas-hack-2.json](./438688-christmas-hack-2.json) |
 | Christmas Hair Salon | 96837 | [96837-christmas-hair-salon.json](./96837-christmas-hair-salon.json) |
 | Christmas Hidden Objects | 102729 | [102729-christmas-hidden-objects.json](./102729-christmas-hidden-objects.json) |
 | Christmas Horror | 185877 | [185877-christmas-horror.json](./185877-christmas-horror.json) |
@@ -10854,6 +10856,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Combo Queen | 46500 | [46500-combo-queen.json](./46500-combo-queen.json) |
 | Combo Quest 2 | 102768 | [102768-combo-quest-2.json](./102768-combo-quest-2.json) |
 | Combo Racer | 12547 | [12547-combo-racer.json](./12547-combo-racer.json) |
+| Combo Smith | 438698 | [438698-combo-smith.json](./438698-combo-smith.json) |
 | Combo! | 184405 | [184405-combo.json](./184405-combo.json) |
 | Combohead | 167368 | [167368-combohead.json](./167368-combohead.json) |
 | Comboio Espacial | 247354 | [247354-comboio-espacial.json](./247354-comboio-espacial.json) |
@@ -11965,6 +11968,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Contra Demake | 284299 | [284299-contra-demake.json](./284299-contra-demake.json) |
 | Contra Evolution | 50333 | [50333-contra-evolution.json](./50333-contra-evolution.json) |
 | Contra Force | 24978 | [24978-contra-force.json](./24978-contra-force.json) |
+| Contra Force SNES | 438671 | [438671-contra-force-snes.json](./438671-contra-force-snes.json) |
 | Contra Online | 306610 | [306610-contra-online.json](./306610-contra-online.json) |
 | Contra Return | 123094 | [123094-contra-return.json](./123094-contra-return.json) |
 | Contra Returns | 174697 | [174697-contra-returns.json](./174697-contra-returns.json) |
