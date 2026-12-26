@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T01:26:16.863Z",
-  "total_soundtracks": 4700,
+  "generated_at": "2026-12-26T01:36:10.591Z",
+  "total_soundtracks": 4703,
   "games": [
     {
       "igdb_id": 292844,
@@ -4522,6 +4522,19 @@
       ]
     },
     {
+      "igdb_id": 348887,
+      "game_name": "Banpo's Bridge Wondrous Worlds",
+      "game_url": "https://ostdb.net/games/banpos-bridge-wondrous-worlds",
+      "albums": [
+        {
+          "album_name": "Banpo's Bridge Wondrous Worlds (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5QcDVUxv1sDvn65bDKMqhg",
+          "apple_music_url": "https://music.apple.com/us/album/banpos-bridge-wondrous-worlds-original-video-game-soundtrack/1822656060",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 90157,
       "game_name": "Barbearian",
       "game_url": "https://ostdb.net/games/barbearian",
@@ -5339,6 +5352,19 @@
           "album_name": "Beetle Barrage (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3BJKDvdkG4DSRsMnysWdPO",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 349038,
+      "game_name": "Before Exit: Gas Station",
+      "game_url": "https://ostdb.net/games/before-exit-gas-station",
+      "albums": [
+        {
+          "album_name": "Before Exit: Gas Station (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/18GZABJis2vzv9vmYchXvA",
+          "apple_music_url": "https://music.apple.com/us/album/before-exit-gas-station-original-soundtrack/1895433196",
           "album_link_url": ""
         }
       ]
@@ -24343,6 +24369,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/is-this-seat-taken-original-game-soundtrack-ep/1830248552?uo=4",
           "album_link_url": "https://album.link/i/1830248552"
+        }
+      ]
+    },
+    {
+      "igdb_id": 349004,
+      "game_name": "Island Market Simulator",
+      "game_url": "https://ostdb.net/games/island-market-simulator",
+      "albums": [
+        {
+          "album_name": "Island Market Simulator (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0SqvX2TM0VIvDNdVtdKTJF",
+          "apple_music_url": "https://music.apple.com/us/album/island-market-simulator-original-video-game-soundtrack/1802479318",
+          "album_link_url": ""
         }
       ]
     },
