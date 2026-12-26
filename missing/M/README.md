@@ -14829,6 +14829,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mortimer Beckett and the Secrets of Spooky Manor | 8326 | [8326-mortimer-beckett-and-the-secrets-of-spooky-manor.json](./8326-mortimer-beckett-and-the-secrets-of-spooky-manor.json) |
 | Mortimer Beckett and the Time Paradox | 8327 | [8327-mortimer-beckett-and-the-time-paradox.json](./8327-mortimer-beckett-and-the-time-paradox.json) |
 | Mortis Chronicles: Tale of Cowardice | 190012 | [190012-mortis-chronicles-tale-of-cowardice.json](./190012-mortis-chronicles-tale-of-cowardice.json) |
+| Mortis Survivors: Blood Arena | 437646 | [437646-mortis-survivors-blood-arena.json](./437646-mortis-survivors-blood-arena.json) |
 | Mortisomem | 272604 | [272604-mortisomem.json](./272604-mortisomem.json) |
 | Mortmentum | 202473 | [202473-mortmentum.json](./202473-mortmentum.json) |
 | Morto: Chapter 1 | 163700 | [163700-morto-chapter-1.json](./163700-morto-chapter-1.json) |
@@ -16205,6 +16206,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Muhammad Ali Heavyweight Boxing | 288070 | [288070-muhammad-ali-heavyweight-boxing.json](./288070-muhammad-ali-heavyweight-boxing.json) |
 | Muhammad Ali Heavyweight Boxing | 46269 | [46269-muhammad-ali-heavyweight-boxing.json](./46269-muhammad-ali-heavyweight-boxing.json) |
 | Muhammad Ali: Puzzle King | 57914 | [57914-muhammad-ali-puzzle-king.json](./57914-muhammad-ali-puzzle-king.json) |
+| Muhit | 437632 | [437632-muhit.json](./437632-muhit.json) |
 | Mühle-Online | 84275 | [84275-muhle-online.json](./84275-muhle-online.json) |
 | Muito, Muito Minimalista: FES | 284377 | [284377-muito-muito-minimalista-fes.json](./284377-muito-muito-minimalista-fes.json) |
 | Mujaffa-Spillet | 257039 | [257039-mujaffa-spillet.json](./257039-mujaffa-spillet.json) |
