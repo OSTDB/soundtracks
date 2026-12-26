@@ -4,6 +4,7 @@
 
 | Game | Albums |
 |---|---|
+| [Hablet](https://ostdb.net/games/hablet) | **Hablet (Official Soundtrack)** · [Spotify](https://open.spotify.com/album/0fOod43BYxrEWQG0qaDWZU) |
 | [Habromania](https://ostdb.net/games/habromania) | **HABROMANIA (Original Game Soundtrack)** · [Apple Music](https://music.apple.com/us/album/habromania-original-game-soundtrack/1846580881?uo=4) · [Album](https://album.link/i/1846580881) |
 | [Habroxia 2](https://ostdb.net/games/habroxia-2) | **Habroxia 2 (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/2ti1XSYeL2CZ7mkS1oZALk) · [Apple Music](https://music.apple.com/us/album/habroxia-2-original-game-soundtrack/1551658674) |
 | [Hacker.exe](https://ostdb.net/games/hacker-exe) | **Hacker.Exe (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/39QwS2A4mUPoIrMFLLmFKk) · [Apple Music](https://music.apple.com/us/album/hacker-exe-original-soundtrack-ep/1410494713) |
