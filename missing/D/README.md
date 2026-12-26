@@ -2130,7 +2130,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DarkStorm | 286330 | [286330-darkstorm.json](./286330-darkstorm.json) |
 | DarkStory Online | 122155 | [122155-darkstory-online.json](./122155-darkstory-online.json) |
 | DarkSwarm | 244073 | [244073-darkswarm.json](./244073-darkswarm.json) |
-| DarkSwitch | 345416 | [345416-darkswitch.json](./345416-darkswitch.json) |
 | Darksword: Battle Eternity | 252955 | [252955-darksword-battle-eternity.json](./252955-darksword-battle-eternity.json) |
 | Darksword: Nephilim | 296883 | [296883-darksword-nephilim.json](./296883-darksword-nephilim.json) |
 | Darksy's Adventure | 242604 | [242604-darksys-adventure.json](./242604-darksys-adventure.json) |
@@ -11503,6 +11502,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Don't Forget | 296879 | [296879-dont-forget.json](./296879-dont-forget.json) |
 | Don't Forget Me | 134834 | [134834-dont-forget-me.json](./134834-dont-forget-me.json) |
 | Don't Forget Me: Deluxe Edition | 154519 | [154519-dont-forget-me-deluxe-edition.json](./154519-dont-forget-me-deluxe-edition.json) |
+| Don't Forget Your Belongings | 437237 | [437237-dont-forget-your-belongings.json](./437237-dont-forget-your-belongings.json) |
 | Don't Fraud My Heart! | 213306 | [213306-dont-fraud-my-heart.json](./213306-dont-fraud-my-heart.json) |
 | Don't freak out | 191069 | [191069-dont-freak-out.json](./191069-dont-freak-out.json) |
 | Don't Freeze | 244985 | [244985-dont-freeze.json](./244985-dont-freeze.json) |
