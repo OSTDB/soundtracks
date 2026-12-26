@@ -352,6 +352,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jaguar | 427499 | [427499-jaguar.json](./427499-jaguar.json) |
 | Jaguar Bomber | 138625 | [138625-jaguar-bomber.json](./138625-jaguar-bomber.json) |
 | Jaguar Drift Simulator | 104589 | [104589-jaguar-drift-simulator.json](./104589-jaguar-drift-simulator.json) |
+| Jaguar Survivor | 437658 | [437658-jaguar-survivor.json](./437658-jaguar-survivor.json) |
 | Jaguar XJ220 | 5395 | [5395-jaguar-xj220.json](./5395-jaguar-xj220.json) |
 | Jagun: Clash of Kingdoms | 120350 | [120350-jagun-clash-of-kingdoms.json](./120350-jagun-clash-of-kingdoms.json) |
 | Jagur 5 | 69557 | [69557-jagur-5.json](./69557-jagur-5.json) |
