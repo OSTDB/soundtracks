@@ -4471,7 +4471,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rekesh Gaal | 292232 | [292232-rekesh-gaal.json](./292232-rekesh-gaal.json) |
 | Rekindle | 155922 | [155922-rekindle.json](./155922-rekindle.json) |
 | Rekindle | 318709 | [318709-rekindle.json](./318709-rekindle.json) |
-| Rekindled Trails | 342079 | [342079-rekindled-trails.json](./342079-rekindled-trails.json) |
 | Rekindling | 117059 | [117059-rekindling.json](./117059-rekindling.json) |
 | Rekindling The Flame | 276833 | [276833-rekindling-the-flame.json](./276833-rekindling-the-flame.json) |
 | Rekisen TCG | 437796 | [437796-rekisen-tcg.json](./437796-rekisen-tcg.json) |
