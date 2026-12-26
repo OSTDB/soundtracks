@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T06:56:04.711Z",
-  "total_soundtracks": 4825,
+  "generated_at": "2026-12-26T07:05:58.646Z",
+  "total_soundtracks": 4827,
   "games": [
     {
       "igdb_id": 292844,
@@ -13135,6 +13135,19 @@
       ]
     },
     {
+      "igdb_id": 339524,
+      "game_name": "Dinos TD",
+      "game_url": "https://ostdb.net/games/dinos-td",
+      "albums": [
+        {
+          "album_name": "Dinos TD (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3gmuhHfkfMuYLiLXdaGfxW",
+          "apple_music_url": "https://music.apple.com/us/album/dinos-td-original-soundtrack-ep/1810124916",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 237780,
       "game_name": "Directive 8020",
       "game_url": "https://ostdb.net/games/directive-8020",
@@ -14623,6 +14636,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/good-ways-to-cry-from-dustborn-single/1762847076?uo=4",
           "album_link_url": "https://album.link/i/1762847076"
+        }
+      ]
+    },
+    {
+      "igdb_id": 339580,
+      "game_name": "Dusty",
+      "game_url": "https://ostdb.net/games/dusty",
+      "albums": [
+        {
+          "album_name": "Dusty (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/dusty-original-game-soundtrack/1773793347",
+          "album_link_url": ""
         }
       ]
     },
