@@ -4238,7 +4238,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reflections of Life: Tree of Dreams - Collector's Edition | 107703 | [107703-reflections-of-life-tree-of-dreams-collectors-edition.json](./107703-reflections-of-life-tree-of-dreams-collectors-edition.json) |
 | Reflections of Life: Utopia | 140143 | [140143-reflections-of-life-utopia.json](./140143-reflections-of-life-utopia.json) |
 | Reflections of Life: Utopia - Collector's Edition | 132632 | [132632-reflections-of-life-utopia-collectors-edition.json](./132632-reflections-of-life-utopia-collectors-edition.json) |
-| Reflections of the Void | 343148 | [343148-reflections-of-the-void.json](./343148-reflections-of-the-void.json) |
 | Reflections on the River | 124681 | [124681-reflections-on-the-river.json](./124681-reflections-on-the-river.json) |
 | Reflections Path | 211951 | [211951-reflections-path.json](./211951-reflections-path.json) |
 | Reflections: Dreams and Reality | 115625 | [115625-reflections-dreams-and-reality.json](./115625-reflections-dreams-and-reality.json) |
