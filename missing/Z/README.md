@@ -2609,6 +2609,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zvezda | 111791 | [111791-zvezda.json](./111791-zvezda.json) |
 | Zwaard | 235973 | [235973-zwaard.json](./235973-zwaard.json) |
 | Zwackery | 40975 | [40975-zwackery.json](./40975-zwackery.json) |
+| Zwanzigseiter | 438796 | [438796-zwanzigseiter.json](./438796-zwanzigseiter.json) |
 | Zwart Wit | 187044 | [187044-zwart-wit.json](./187044-zwart-wit.json) |
 | Zwei: The Ilvard Insurrection | 36701 | [36701-zwei-the-ilvard-insurrection.json](./36701-zwei-the-ilvard-insurrection.json) |
 | Zwei!! Online | 84366 | [84366-zwei-online.json](./84366-zwei-online.json) |
