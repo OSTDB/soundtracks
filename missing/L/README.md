@@ -3763,7 +3763,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Letter Land 2 | 97146 | [97146-letter-land-2.json](./97146-letter-land-2.json) |
 | Letter Lattice | 174190 | [174190-letter-lattice.json](./174190-letter-lattice.json) |
 | Letter League | 254445 | [254445-letter-league.json](./254445-letter-league.json) |
-| Letter Lost | 343275 | [343275-letter-lost.json](./343275-letter-lost.json) |
 | Letter Master | 108552 | [108552-letter-master.json](./108552-letter-master.json) |
 | Letter Match / Spell N Score / Crosswords | 169790 | [169790-letter-match-spell-n-score-crosswords.json](./169790-letter-match-spell-n-score-crosswords.json) |
 | Letter Pick | 232123 | [232123-letter-pick.json](./232123-letter-pick.json) |
