@@ -3068,6 +3068,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cashier of Grocery Shop: Profession | 102772 | [102772-cashier-of-grocery-shop-profession.json](./102772-cashier-of-grocery-shop-profession.json) |
 | Cashier Sim | 296450 | [296450-cashier-sim.json](./296450-cashier-sim.json) |
 | Cashier Simulator | 261723 | [261723-cashier-simulator.json](./261723-cashier-simulator.json) |
+| Casia | 438523 | [438523-casia.json](./438523-casia.json) |
 | Casina: A Visual Novel set in Ancient Greece | 144016 | [144016-casina-a-visual-novel-set-in-ancient-greece.json](./144016-casina-a-visual-novel-set-in-ancient-greece.json) |
 | Casino | 206887 | [206887-casino.json](./206887-casino.json) |
 | Casino | 54797 | [54797-casino.json](./54797-casino.json) |
@@ -12238,6 +12239,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Concluse | 95239 | [95239-concluse.json](./95239-concluse.json) |
 | Concluse 2: The Drifting Prefecture | 116553 | [116553-concluse-2-the-drifting-prefecture.json](./116553-concluse-2-the-drifting-prefecture.json) |
 | Concord | 107972 | [107972-concord.json](./107972-concord.json) |
+| Concordia Eternal | 438518 | [438518-concordia-eternal.json](./438518-concordia-eternal.json) |
 | Concordia: Digital Edition | 140392 | [140392-concordia-digital-edition.json](./140392-concordia-digital-edition.json) |
 | Concordia: Digital Edition - Aegyptus & Creta | 193169 | [193169-concordia-digital-edition-aegyptus-and-creta.json](./193169-concordia-digital-edition-aegyptus-and-creta.json) |
 | Concordia: Digital Edition - Britannia & Germania | 193171 | [193171-concordia-digital-edition-britannia-and-germania.json](./193171-concordia-digital-edition-britannia-and-germania.json) |
