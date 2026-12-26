@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T04:45:59.580Z",
-  "total_soundtracks": 4779,
+  "generated_at": "2026-12-26T04:55:57.797Z",
+  "total_soundtracks": 4781,
   "games": [
     {
       "igdb_id": 292844,
@@ -27087,6 +27087,19 @@
           "album_name": "Lethis - Path Of Progress (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0gT1j3ivEA1BYOXyNBR2Te",
           "apple_music_url": "https://music.apple.com/us/album/lethis-path-of-progress-original-game-soundtrack/1001514272",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 343275,
+      "game_name": "Letter Lost",
+      "game_url": "https://ostdb.net/games/letter-lost",
+      "albums": [
+        {
+          "album_name": "Letter Lost (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7Ajb6kTtuWV5Y1RUCPii1r",
+          "apple_music_url": "https://music.apple.com/us/album/letter-lost-original-soundtrack/6801782598",
           "album_link_url": ""
         }
       ]
@@ -54258,6 +54271,19 @@
           "spotify_url": "https://open.spotify.com/album/0b86d8bwDsAlT8ucnsTkCN",
           "apple_music_url": "https://music.apple.com/us/album/unravel-two-original-soundtrack/1456001341",
           "album_link_url": "https://album.link/i/1456001341"
+        }
+      ]
+    },
+    {
+      "igdb_id": 343314,
+      "game_name": "Unsent",
+      "game_url": "https://ostdb.net/games/unsent",
+      "albums": [
+        {
+          "album_name": "Unsent (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1b8YF2C0qU5paXTHCoCMYq",
+          "apple_music_url": "https://music.apple.com/us/album/unsent-original-soundtrack/1847490414",
+          "album_link_url": ""
         }
       ]
     },
