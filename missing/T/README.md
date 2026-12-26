@@ -1059,6 +1059,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tales from the Commonwealth | 356619 | [356619-tales-from-the-commonwealth.json](./356619-tales-from-the-commonwealth.json) |
 | Tales from the Crossing: The Captain's Chair | 195126 | [195126-tales-from-the-crossing-the-captains-chair.json](./195126-tales-from-the-crossing-the-captains-chair.json) |
 | Tales from the Dancing Moon | 200840 | [200840-tales-from-the-dancing-moon.json](./200840-tales-from-the-dancing-moon.json) |
+| Tales from the Dead Below | 438652 | [438652-tales-from-the-dead-below.json](./438652-tales-from-the-dead-below.json) |
 | Tales from the Dragon Mountain: the Lair | 89102 | [89102-tales-from-the-dragon-mountain-the-lair.json](./89102-tales-from-the-dragon-mountain-the-lair.json) |
 | Tales From the Herd | 277296 | [277296-tales-from-the-herd.json](./277296-tales-from-the-herd.json) |
 | Tales From the Mabinogion | 433473 | [433473-tales-from-the-mabinogion.json](./433473-tales-from-the-mabinogion.json) |
@@ -3105,6 +3106,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Techpack | 164189 | [164189-techpack.json](./164189-techpack.json) |
 | Techpack Adventure | 335752 | [335752-techpack-adventure.json](./335752-techpack-adventure.json) |
 | Techpack Collection | 265900 | [265900-techpack-collection.json](./265900-techpack-collection.json) |
+| TechRunners | 438659 | [438659-techrunners.json](./438659-techrunners.json) |
 | TechStop Simulator | 326340 | [326340-techstop-simulator.json](./326340-techstop-simulator.json) |
 | Techtonica | 194465 | [194465-techtonica.json](./194465-techtonica.json) |
 | TechWars | 47562 | [47562-techwars.json](./47562-techwars.json) |
@@ -18751,6 +18753,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Wizard's Apprentice | 205783 | [205783-the-wizards-apprentice.json](./205783-the-wizards-apprentice.json) |
 | The Wizard's Castle | 25127 | [25127-the-wizards-castle.json](./25127-the-wizards-castle.json) |
 | The Wizard's Lair | 31949 | [31949-the-wizards-lair.json](./31949-the-wizards-lair.json) |
+| The Wizard's Storeroom | 438649 | [438649-the-wizards-storeroom.json](./438649-the-wizards-storeroom.json) |
 | The Wizard's Tower | 113716 | [113716-the-wizards-tower.json](./113716-the-wizards-tower.json) |
 | The Wizards | 29578 | [29578-the-wizards.json](./29578-the-wizards.json) |
 | The Wizards of Trinity Bellwoods | 58265 | [58265-the-wizards-of-trinity-bellwoods.json](./58265-the-wizards-of-trinity-bellwoods.json) |
@@ -20445,6 +20448,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tibili et L'île de la Panthère | 261896 | [261896-tibili-et-lile-de-la-panthere.json](./261896-tibili-et-lile-de-la-panthere.json) |
 | Tibo's Tale | 71422 | [71422-tibos-tale.json](./71422-tibos-tale.json) |
 | Tibor: Tale Of A Kind Vampire | 274396 | [274396-tibor-tale-of-a-kind-vampire.json](./274396-tibor-tale-of-a-kind-vampire.json) |
+| Tiburón Game | 438669 | [438669-tiburon-game.json](./438669-tiburon-game.json) |
 | Tic | 100258 | [100258-tic.json](./100258-tic.json) |
 | Tic Tac | 362822 | [362822-tic-tac.json](./362822-tic-tac.json) |
 | Tic Tac Bow | 241226 | [241226-tic-tac-bow.json](./241226-tic-tac-bow.json) |
@@ -27169,6 +27173,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toy Paradise | 181976 | [181976-toy-paradise.json](./181976-toy-paradise.json) |
 | Toy Party: Match 3 Hexa Blast! | 99920 | [99920-toy-party-match-3-hexa-blast.json](./99920-toy-party-match-3-hexa-blast.json) |
 | Toy Pop | 38037 | [38037-toy-pop.json](./38037-toy-pop.json) |
+| Toy Quarter | 438641 | [438641-toy-quarter.json](./438641-toy-quarter.json) |
 | Toy Racer | 46369 | [46369-toy-racer.json](./46369-toy-racer.json) |
 | Toy Racer Turbo Wheels: Playground Zone | 261610 | [261610-toy-racer-turbo-wheels-playground-zone.json](./261610-toy-racer-turbo-wheels-playground-zone.json) |
 | Toy Raid | 68254 | [68254-toy-raid.json](./68254-toy-raid.json) |
