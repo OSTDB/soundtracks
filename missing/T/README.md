@@ -114,6 +114,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Table Tennis Championship | 25463 | [25463-table-tennis-championship.json](./25463-table-tennis-championship.json) |
 | Table Tennis Infinity | 85420 | [85420-table-tennis-infinity.json](./85420-table-tennis-infinity.json) |
 | Table Tennis League | 239416 | [239416-table-tennis-league.json](./239416-table-tennis-league.json) |
+| Table Tennis Manager 27 | 437930 | [437930-table-tennis-manager-27.json](./437930-table-tennis-manager-27.json) |
 | Table Tennis Pro | 155421 | [155421-table-tennis-pro.json](./155421-table-tennis-pro.json) |
 | Table Tennis Simulation | 72076 | [72076-table-tennis-simulation.json](./72076-table-tennis-simulation.json) |
 | Table Tennis Star | 58654 | [58654-table-tennis-star.json](./58654-table-tennis-star.json) |
@@ -5272,6 +5273,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The 9th Charnel | 217129 | [217129-the-9th-charnel.json](./217129-the-9th-charnel.json) |
 | The 9th Day | 32824 | [32824-the-9th-day.json](./32824-the-9th-day.json) |
 | The 9th Gate | 110712 | [110712-the-9th-gate.json](./110712-the-9th-gate.json) |
+| The 9th Haunted Corridor | 437649 | [437649-the-9th-haunted-corridor.json](./437649-the-9th-haunted-corridor.json) |
 | The 9th Station of M.t... | 302982 | [302982-the-9th-station-of-m-t.json](./302982-the-9th-station-of-m-t.json) |
 | The A-Team | 13343 | [13343-the-a-team.json](./13343-the-a-team.json) |
 | The A-Team | 198699 | [198699-the-a-team.json](./198699-the-a-team.json) |
@@ -9303,6 +9305,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The First Tree | 20909 | [20909-the-first-tree.json](./20909-the-first-tree.json) |
 | The First Tree: Console Edition | 111827 | [111827-the-first-tree-console-edition.json](./111827-the-first-tree-console-edition.json) |
 | The First Valentine | 332165 | [332165-the-first-valentine.json](./332165-the-first-valentine.json) |
+| The First Zombie | 437923 | [437923-the-first-zombie.json](./437923-the-first-zombie.json) |
 | The Fish | 213777 | [213777-the-fish.json](./213777-the-fish.json) |
 | The Fish and the Furious | 132826 | [132826-the-fish-and-the-furious.json](./132826-the-fish-and-the-furious.json) |
 | The Fish Catching Master | 107279 | [107279-the-fish-catching-master.json](./107279-the-fish-catching-master.json) |
@@ -16940,6 +16943,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Summoner | 156978 | [156978-the-summoner.json](./156978-the-summoner.json) |
 | The Summoning | 427744 | [427744-the-summoning.json](./427744-the-summoning.json) |
 | The Summoning | 50134 | [50134-the-summoning.json](./50134-the-summoning.json) |
+| The Sun and I Go Down | 437926 | [437926-the-sun-and-i-go-down.json](./437926-the-sun-and-i-go-down.json) |
 | The Sun and Moon | 17811 | [17811-the-sun-and-moon.json](./17811-the-sun-and-moon.json) |
 | The Sun at Night | 9049 | [9049-the-sun-at-night.json](./9049-the-sun-at-night.json) |
 | The Sun Atop a Column | 225240 | [225240-the-sun-atop-a-column.json](./225240-the-sun-atop-a-column.json) |
