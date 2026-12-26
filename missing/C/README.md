@@ -1925,7 +1925,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Capture the planet: Cute War | 115091 | [115091-capture-the-planet-cute-war.json](./115091-capture-the-planet-cute-war.json) |
 | Captured | 312193 | [312193-captured.json](./312193-captured.json) |
 | Captured | 413918 | [413918-captured.json](./413918-captured.json) |
-| Captured 2 | 340031 | [340031-captured-2.json](./340031-captured-2.json) |
 | Captured King | 80974 | [80974-captured-king.json](./80974-captured-king.json) |
 | Captured Nao: Final | 97835 | [97835-captured-nao-final.json](./97835-captured-nao-final.json) |
 | Captured Nao: Sexual Violation | 97842 | [97842-captured-nao-sexual-violation.json](./97842-captured-nao-sexual-violation.json) |
