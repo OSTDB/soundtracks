@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T06:06:20.332Z",
-  "total_soundtracks": 4805,
+  "generated_at": "2026-12-26T06:16:17.147Z",
+  "total_soundtracks": 4809,
   "games": [
     {
       "igdb_id": 292844,
@@ -8455,6 +8455,19 @@
           "album_name": "Cat & Capy (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7KWz5p5v2C1RsNrqnbZZSF",
           "apple_music_url": "https://music.apple.com/us/album/cat-capy-original-soundtrack/1803982643",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 341294,
+      "game_name": "Cat & Farm Pals",
+      "game_url": "https://ostdb.net/games/cat-and-farm-pals",
+      "albums": [
+        {
+          "album_name": "Cat & Farm Pals (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0m36wCf9nZo3az2yOrtzWu",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -26502,6 +26515,19 @@
       ]
     },
     {
+      "igdb_id": 340895,
+      "game_name": "Lanesplitterz",
+      "game_url": "https://ostdb.net/games/lanesplitterz",
+      "albums": [
+        {
+          "album_name": "LANESPLITTERZ (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0x2sO40kOi8twSU21PJS36",
+          "apple_music_url": "https://music.apple.com/us/album/lanesplitterz-original-game-soundtrack/1784974244",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 22362,
       "game_name": "Laser Disco Defenders",
       "game_url": "https://ostdb.net/games/laser-disco-defenders",
@@ -33443,6 +33469,19 @@
       ]
     },
     {
+      "igdb_id": 341492,
+      "game_name": "Obscura",
+      "game_url": "https://ostdb.net/games/obscura",
+      "albums": [
+        {
+          "album_name": "Obscura (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/55SfLin6hcQUSF4KxEj68U",
+          "apple_music_url": "https://music.apple.com/us/album/obscura-original-soundtrack-ep/1838794350",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 132165,
       "game_name": "Observer: System Redux",
       "game_url": "https://ostdb.net/games/observer-system-redux",
@@ -37032,6 +37071,19 @@
           "album_name": "Prominence Poker (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0AA2zmf4NyEVPzrnXdEUHP",
           "apple_music_url": "https://music.apple.com/us/album/prominence-poker-original-video-game-soundtrack/1704027180",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 341260,
+      "game_name": "Prophecrawl",
+      "game_url": "https://ostdb.net/games/prophecrawl",
+      "albums": [
+        {
+          "album_name": "Prophecrawl (The Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/16LwGW76CuZkMcivG52zPd",
+          "apple_music_url": "https://music.apple.com/us/album/prophecrawl-the-official-soundtrack/1772566036",
           "album_link_url": ""
         }
       ]
