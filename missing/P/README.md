@@ -9149,7 +9149,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pleiads | 40009 | [40009-pleiads.json](./40009-pleiads.json) |
 | Pleim | 202500 | [202500-pleim.json](./202500-pleim.json) |
 | Plekos | 255032 | [255032-plekos.json](./255032-plekos.json) |
-| Plentiful | 341567 | [341567-plentiful.json](./341567-plentiful.json) |
 | Plenty Karts | 258797 | [258797-plenty-karts.json](./258797-plenty-karts.json) |
 | Plenty of Fish in the Sea | 337492 | [337492-plenty-of-fish-in-the-sea.json](./337492-plenty-of-fish-in-the-sea.json) |
 | Plenty of Fishies | 84720 | [84720-plenty-of-fishies.json](./84720-plenty-of-fishies.json) |
