@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T00:56:13.387Z",
-  "total_soundtracks": 4690,
+  "generated_at": "2026-12-26T01:06:21.607Z",
+  "total_soundtracks": 4694,
   "games": [
     {
       "igdb_id": 292844,
@@ -3657,6 +3657,19 @@
           "album_name": "ASTRO BOT RESCUE MISSION Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7BYrDaMxZqrgC0iJx75gTA",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 350085,
+      "game_name": "Astro Protocol",
+      "game_url": "https://ostdb.net/games/astro-protocol",
+      "albums": [
+        {
+          "album_name": "Astro Protocol Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1nfRXrQGvoZ9km9UP6vCIV",
+          "apple_music_url": "https://music.apple.com/us/album/astro-protocol-original-soundtrack/1877560445",
           "album_link_url": ""
         }
       ]
@@ -7909,6 +7922,19 @@
           "album_name": "Cardaire: Eternal Aces (Original Videogame Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6jbVUqwX2IW3FyHH7uk7Tn",
           "apple_music_url": "https://music.apple.com/us/album/cardaire-eternal-aces-original-videogame-soundtrack/6810173897",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 350048,
+      "game_name": "Care of Gongon",
+      "game_url": "https://ostdb.net/games/care-of-gongon",
+      "albums": [
+        {
+          "album_name": "Care of Gongon (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7r3uLT69djsVSWWCeCAy2o",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -38852,6 +38878,19 @@
       ]
     },
     {
+      "igdb_id": 350446,
+      "game_name": "Road Trip to the End of the World",
+      "game_url": "https://ostdb.net/games/road-trip-to-the-end-of-the-world",
+      "albums": [
+        {
+          "album_name": "Road Trip to the End of the World (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/32FRnkt9wcbrBMXYsv9r3Z",
+          "apple_music_url": "https://music.apple.com/us/album/road-trip-to-the-end-of-the-world-original-soundtrack/1862079770",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 114892,
       "game_name": "Roah",
       "game_url": "https://ostdb.net/games/roah",
@@ -41858,6 +41897,19 @@
           "album_name": "Skull and Bones: Rise of the Kingpins (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6Ka5oZIVMtC7SU0e3EdZ1e",
           "apple_music_url": "https://music.apple.com/us/album/skull-and-bones-rise-of-the-kingpins/1803495279",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 350122,
+      "game_name": "Skull Horde",
+      "game_url": "https://ostdb.net/games/skull-horde",
+      "albums": [
+        {
+          "album_name": "Skull Horde (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1IiBjDY5ANcSGwAaiGPmgo",
+          "apple_music_url": "https://music.apple.com/us/album/skull-horde-original-game-soundtrack/1893571571",
           "album_link_url": ""
         }
       ]
