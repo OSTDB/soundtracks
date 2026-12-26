@@ -4133,7 +4133,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catfinity | 436281 | [436281-catfinity.json](./436281-catfinity.json) |
 | CatFish - gotta fish them all! | 101110 | [101110-catfish-gotta-fish-them-all.json](./101110-catfish-gotta-fish-them-all.json) |
 | Catfishing Cuties | 181854 | [181854-catfishing-cuties.json](./181854-catfishing-cuties.json) |
-| Catgirl | 344943 | [344943-catgirl.json](./344943-catgirl.json) |
 | Catgirl & Doggirl Cafe | 199057 | [199057-catgirl-and-doggirl-cafe.json](./199057-catgirl-and-doggirl-cafe.json) |
 | Catgirl Aim Trainer | 310213 | [310213-catgirl-aim-trainer.json](./310213-catgirl-aim-trainer.json) |
 | Catgirl Chainsaw Massacre | 280736 | [280736-catgirl-chainsaw-massacre.json](./280736-catgirl-chainsaw-massacre.json) |
@@ -5034,6 +5033,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cervidae | 182140 | [182140-cervidae.json](./182140-cervidae.json) |
 | Cervus Blade | 249408 | [249408-cervus-blade.json](./249408-cervus-blade.json) |
 | Cesar Millan's Dog Whisperer | 70646 | [70646-cesar-millans-dog-whisperer.json](./70646-cesar-millans-dog-whisperer.json) |
+| Cesium-137 | 437236 | [437236-cesium-137.json](./437236-cesium-137.json) |
 | Cessabit | 175458 | [175458-cessabit.json](./175458-cessabit.json) |
 | Cessate il Fuoco | 305462 | [305462-cessate-il-fuoco.json](./305462-cessate-il-fuoco.json) |
 | Cessate il Fuoco/Heathcliff | 305298 | [305298-cessate-il-fuoco-heathcliff.json](./305298-cessate-il-fuoco-heathcliff.json) |
@@ -5742,6 +5742,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Charms of Lavender Blue | 101995 | [101995-charms-of-lavender-blue.json](./101995-charms-of-lavender-blue.json) |
 | Charmy Bee in Sonic the Hedgehog | 129181 | [129181-charmy-bee-in-sonic-the-hedgehog.json](./129181-charmy-bee-in-sonic-the-hedgehog.json) |
 | Charon: Zhetan Chronicles | 253441 | [253441-charon-zhetan-chronicles.json](./253441-charon-zhetan-chronicles.json) |
+| Charon's Corner | 437246 | [437246-charons-corner.json](./437246-charons-corner.json) |
 | Charon's Crossing | 264692 | [264692-charons-crossing.json](./264692-charons-crossing.json) |
 | Charon's Return | 120566 | [120566-charons-return.json](./120566-charons-return.json) |
 | Charon's Sabbath | 280904 | [280904-charons-sabbath.json](./280904-charons-sabbath.json) |
@@ -8763,6 +8764,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CivCity: Rome | 3083 | [3083-civcity-rome.json](./3083-civcity-rome.json) |
 | CivClicker | 207384 | [207384-civclicker.json](./207384-civclicker.json) |
 | CivCraft - Legends of Ellaria | 47273 | [47273-civcraft-legends-of-ellaria.json](./47273-civcraft-legends-of-ellaria.json) |
+| CivDle | 437373 | [437373-civdle.json](./437373-civdle.json) |
 | CivHero | 176615 | [176615-civhero.json](./176615-civhero.json) |
 | Civiballs | 262048 | [262048-civiballs.json](./262048-civiballs.json) |
 | Civic Story | 257704 | [257704-civic-story.json](./257704-civic-story.json) |
