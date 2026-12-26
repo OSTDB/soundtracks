@@ -9179,7 +9179,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angry Birds Blast Island | 122718 | [122718-angry-birds-blast-island.json](./122718-angry-birds-blast-island.json) |
 | Angry Birds Blast! | 57064 | [57064-angry-birds-blast.json](./57064-angry-birds-blast.json) |
 | Angry Birds Block Quest | 321375 | [321375-angry-birds-block-quest.json](./321375-angry-birds-block-quest.json) |
-| Angry Birds Bounce | 347237 | [347237-angry-birds-bounce.json](./347237-angry-birds-bounce.json) |
 | Angry Birds Breaker | 280802 | [280802-angry-birds-breaker.json](./280802-angry-birds-breaker.json) |
 | Angry Birds Breakfast 1 | 204595 | [204595-angry-birds-breakfast-1.json](./204595-angry-birds-breakfast-1.json) |
 | Angry Birds Breakfast 2 | 204594 | [204594-angry-birds-breakfast-2.json](./204594-angry-birds-breakfast-2.json) |
@@ -12285,6 +12284,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ArchiHexago | 247806 | [247806-archihexago.json](./247806-archihexago.json) |
 | Archimedean Dynasty | 2197 | [2197-archimedean-dynasty.json](./2197-archimedean-dynasty.json) |
 | Archimedes | 31228 | [31228-archimedes.json](./31228-archimedes.json) |
+| Archimedes III: Done with the Wind | 437807 | [437807-archimedes-iii-done-with-the-wind.json](./437807-archimedes-iii-done-with-the-wind.json) |
 | Archipel Logic Infinite | 310261 | [310261-archipel-logic-infinite.json](./310261-archipel-logic-infinite.json) |
 | Archipelagates | 258224 | [258224-archipelagates.json](./258224-archipelagates.json) |
 | Archipelago | 187171 | [187171-archipelago.json](./187171-archipelago.json) |
@@ -12744,6 +12744,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aritas: The Demon Lord | 326294 | [326294-aritas-the-demon-lord.json](./326294-aritas-the-demon-lord.json) |
 | Arithal | 215463 | [215463-arithal.json](./215463-arithal.json) |
 | Arithmagic: Math Wizard Game | 197709 | [197709-arithmagic-math-wizard-game.json](./197709-arithmagic-math-wizard-game.json) |
+| Arithmancy | 437779 | [437779-arithmancy.json](./437779-arithmancy.json) |
 | Ariva | 71367 | [71367-ariva.json](./71367-ariva.json) |
 | Arizona Derby | 116376 | [116376-arizona-derby.json](./116376-arizona-derby.json) |
 | Arizona Derby 2 | 188873 | [188873-arizona-derby-2.json](./188873-arizona-derby-2.json) |
@@ -13790,6 +13791,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ascendshaft | 214060 | [214060-ascendshaft.json](./214060-ascendshaft.json) |
 | Ascendshaft and Endless Shaft | 144174 | [144174-ascendshaft-and-endless-shaft.json](./144174-ascendshaft-and-endless-shaft.json) |
 | Ascendum | 172290 | [172290-ascendum.json](./172290-ascendum.json) |
+| Ascenfell | 437809 | [437809-ascenfell.json](./437809-ascenfell.json) |
 | Ascension | 247838 | [247838-ascension.json](./247838-ascension.json) |
 | Ascension | 349051 | [349051-ascension.json](./349051-ascension.json) |
 | Ascension | 387441 | [387441-ascension.json](./387441-ascension.json) |
@@ -15051,6 +15053,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | AstroSlugs | 8393 | [8393-astroslugs.json](./8393-astroslugs.json) |
 | Astrosmash | 251858 | [251858-astrosmash.json](./251858-astrosmash.json) |
 | Astrosmash | 5657 | [5657-astrosmash.json](./5657-astrosmash.json) |
+| AstroSonata: Whom Mortals Call the Star | 437805 | [437805-astrosonata-whom-mortals-call-the-star.json](./437805-astrosonata-whom-mortals-call-the-star.json) |
 | Astrosphere | 279281 | [279281-astrosphere.json](./279281-astrosphere.json) |
 | Astrostack | 311363 | [311363-astrostack.json](./311363-astrostack.json) |
 | Astrostrike | 309571 | [309571-astrostrike.json](./309571-astrostrike.json) |
@@ -16002,7 +16005,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aureole: Wings of Hope | 254013 | [254013-aureole-wings-of-hope.json](./254013-aureole-wings-of-hope.json) |
 | Aureum: A Roman Treasure Hunt | 70147 | [70147-aureum-a-roman-treasure-hunt.json](./70147-aureum-a-roman-treasure-hunt.json) |
 | Auri's Tales | 113042 | [113042-auris-tales.json](./113042-auris-tales.json) |
-| Auridia | 346867 | [346867-auridia.json](./346867-auridia.json) |
 | Aurion: Legacy of the Kori-Odan | 14224 | [14224-aurion-legacy-of-the-kori-odan.json](./14224-aurion-legacy-of-the-kori-odan.json) |
 | Aurium 2 | 317062 | [317062-aurium-2.json](./317062-aurium-2.json) |
 | Auro the Bunny | 188848 | [188848-auro-the-bunny.json](./188848-auro-the-bunny.json) |
