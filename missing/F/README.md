@@ -6683,7 +6683,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flame Zapper Kotsujin | 144086 | [144086-flame-zapper-kotsujin.json](./144086-flame-zapper-kotsujin.json) |
 | Flamebound | 103786 | [103786-flamebound.json](./103786-flamebound.json) |
 | Flamebreak | 24622 | [24622-flamebreak.json](./24622-flamebreak.json) |
-| Flamecraft | 342916 | [342916-flamecraft.json](./342916-flamecraft.json) |
 | Flamed Sugar | 288425 | [288425-flamed-sugar.json](./288425-flamed-sugar.json) |
 | Flamel's Miracle | 90479 | [90479-flamels-miracle.json](./90479-flamels-miracle.json) |
 | Flameruby | 106542 | [106542-flameruby.json](./106542-flameruby.json) |
