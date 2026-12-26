@@ -2968,6 +2968,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Baseball | 80490 | [80490-new-baseball.json](./80490-new-baseball.json) |
 | New Battle of Shanghai Beach | 341370 | [341370-new-battle-of-shanghai-beach.json](./341370-new-battle-of-shanghai-beach.json) |
 | New Beetle Tracks and Gaps | 73608 | [73608-new-beetle-tracks-and-gaps.json](./73608-new-beetle-tracks-and-gaps.json) |
+| New Beginnings and Beyond! | 438686 | [438686-new-beginnings-and-beyond.json](./438686-new-beginnings-and-beyond.json) |
 | New Boggle Boggle | 159185 | [159185-new-boggle-boggle.json](./159185-new-boggle-boggle.json) |
 | New Bremen | 120499 | [120499-new-bremen.json](./120499-new-bremen.json) |
 | New Brooklyn Bridge Tycoon | 297964 | [297964-new-brooklyn-bridge-tycoon.json](./297964-new-brooklyn-bridge-tycoon.json) |
@@ -3155,6 +3156,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Super Mario Land | 132641 | [132641-new-super-mario-land.json](./132641-new-super-mario-land.json) |
 | New Super Mario World 1: The Twelve Magic Orbs | 130007 | [130007-new-super-mario-world-1-the-twelve-magic-orbs.json](./130007-new-super-mario-world-1-the-twelve-magic-orbs.json) |
 | New Super Mario World 1: The Twelve Magic Orbs - Powered-Up | 222515 | [222515-new-super-mario-world-1-the-twelve-magic-orbs-powered-up.json](./222515-new-super-mario-world-1-the-twelve-magic-orbs-powered-up.json) |
+| New Super Mario World 2 | 438710 | [438710-new-super-mario-world-2.json](./438710-new-super-mario-world-2.json) |
 | New Super Mario World 2: Around the World | 148007 | [148007-new-super-mario-world-2-around-the-world.json](./148007-new-super-mario-world-2-around-the-world.json) |
 | New Super Mario World: The Seven Crystals of Peace | 267935 | [267935-new-super-mario-world-the-seven-crystals-of-peace.json](./267935-new-super-mario-world-the-seven-crystals-of-peace.json) |
 | New Super Realistic Mario Bros. | 208506 | [208506-new-super-realistic-mario-bros.json](./208506-new-super-realistic-mario-bros.json) |
@@ -4533,6 +4535,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nilspace | 150102 | [150102-nilspace.json](./150102-nilspace.json) |
 | Nim | 100217 | [100217-nim.json](./100217-nim.json) |
 | Nim's Sin Removal Service | 216299 | [216299-nims-sin-removal-service.json](./216299-nims-sin-removal-service.json) |
+| Nimatron | 438644 | [438644-nimatron.json](./438644-nimatron.json) |
 | Nimban Legacy | 56713 | [56713-nimban-legacy.json](./56713-nimban-legacy.json) |
 | Nimbatus: Drone Creator | 132564 | [132564-nimbatus-drone-creator.json](./132564-nimbatus-drone-creator.json) |
 | Nimbatus: The Space Drone Constructor | 34919 | [34919-nimbatus-the-space-drone-constructor.json](./34919-nimbatus-the-space-drone-constructor.json) |
