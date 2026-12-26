@@ -3568,7 +3568,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heist Kitty: Cats Go a Stray | 231485 | [231485-heist-kitty-cats-go-a-stray.json](./231485-heist-kitty-cats-go-a-stray.json) |
 | Heist Master | 213652 | [213652-heist-master.json](./213652-heist-master.json) |
 | Heist Night | 59831 | [59831-heist-night.json](./59831-heist-night.json) |
-| Heist Royale | 344532 | [344532-heist-royale.json](./344532-heist-royale.json) |
 | Heist Simulator | 159135 | [159135-heist-simulator.json](./159135-heist-simulator.json) |
 | Heist: The Score | 61135 | [61135-heist-the-score.json](./61135-heist-the-score.json) |
 | Heist! | 78287 | [78287-heist.json](./78287-heist.json) |
