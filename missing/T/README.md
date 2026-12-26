@@ -318,7 +318,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tactical Fighter | 56947 | [56947-tactical-fighter.json](./56947-tactical-fighter.json) |
 | Tactical Galactical | 119201 | [119201-tactical-galactical.json](./119201-tactical-galactical.json) |
 | Tactical Genius | 35067 | [35067-tactical-genius.json](./35067-tactical-genius.json) |
-| Tactical Ghost | 348125 | [348125-tactical-ghost.json](./348125-tactical-ghost.json) |
 | Tactical Intervention | 5566 | [5566-tactical-intervention.json](./5566-tactical-intervention.json) |
 | Tactical Manager | 182375 | [182375-tactical-manager.json](./182375-tactical-manager.json) |
 | Tactical Manager | 86220 | [86220-tactical-manager.json](./86220-tactical-manager.json) |
@@ -2439,6 +2438,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Targets | 234656 | [234656-targets.json](./234656-targets.json) |
 | Targhan | 10849 | [10849-targhan.json](./10849-targhan.json) |
 | Taria & Como | 340849 | [340849-taria-and-como.json](./340849-taria-and-como.json) |
+| Tarifas | 438536 | [438536-tarifas.json](./438536-tarifas.json) |
 | Tarinaimono | 108142 | [108142-tarinaimono.json](./108142-tarinaimono.json) |
 | Tarisland | 254235 | [254235-tarisland.json](./254235-tarisland.json) |
 | Tarisland: Season 1 - Blight Dragon Elegy | 314403 | [314403-tarisland-season-1-blight-dragon-elegy.json](./314403-tarisland-season-1-blight-dragon-elegy.json) |
