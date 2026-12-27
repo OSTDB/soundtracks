@@ -7337,7 +7337,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wordabeasts | 76748 | [76748-wordabeasts.json](./76748-wordabeasts.json) |
 | Wordament: Snap Attack | 14592 | [14592-wordament-snap-attack.json](./14592-wordament-snap-attack.json) |
 | WordApt | 109504 | [109504-wordapt.json](./109504-wordapt.json) |
-| Wordatro! | 331665 | [331665-wordatro.json](./331665-wordatro.json) |
 | Wordban | 319358 | [319358-wordban.json](./319358-wordban.json) |
 | Wordbase | 86060 | [86060-wordbase.json](./86060-wordbase.json) |
 | WordBed | 211598 | [211598-wordbed.json](./211598-wordbed.json) |
