@@ -3617,7 +3617,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scuffle Buddies | 59861 | [59861-scuffle-buddies.json](./59861-scuffle-buddies.json) |
 | Scuffle Scoundrels | 55734 | [55734-scuffle-scoundrels.json](./55734-scuffle-scoundrels.json) |
 | Scufflers | 189860 | [189860-scufflers.json](./189860-scufflers.json) |
-| Scuffy Game | 328742 | [328742-scuffy-game.json](./328742-scuffy-game.json) |
 | Sculpt | 263763 | [263763-sculpt.json](./263763-sculpt.json) |
 | Sculpt People | 289187 | [289187-sculpt-people.json](./289187-sculpt-people.json) |
 | Sculpt People: Complete Edition | 292924 | [292924-sculpt-people-complete-edition.json](./292924-sculpt-people-complete-edition.json) |
