@@ -3732,7 +3732,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Solstice 2: Survivors - Insurgents | 201009 | [201009-red-solstice-2-survivors-insurgents.json](./201009-red-solstice-2-survivors-insurgents.json) |
 | Red Sparrow | 38998 | [38998-red-sparrow.json](./38998-red-sparrow.json) |
 | Red Spider 2: Exiled | 30354 | [30354-red-spider-2-exiled.json](./30354-red-spider-2-exiled.json) |
-| Red Spider Anecdote: The Longest Nite | 324318 | [324318-red-spider-anecdote-the-longest-nite.json](./324318-red-spider-anecdote-the-longest-nite.json) |
 | Red Spider Anecdote: Triangle | 100706 | [100706-red-spider-anecdote-triangle.json](./100706-red-spider-anecdote-triangle.json) |
 | Red Spider: Vengeance | 30981 | [30981-red-spider-vengeance.json](./30981-red-spider-vengeance.json) |
 | Red Spider3: A Heroine Never Dies | 100709 | [100709-red-spider3-a-heroine-never-dies.json](./100709-red-spider3-a-heroine-never-dies.json) |
@@ -9229,7 +9228,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rogue Legacy: Wanderer Edition | 140073 | [140073-rogue-legacy-wanderer-edition.json](./140073-rogue-legacy-wanderer-edition.json) |
 | Rogue Legend: Tame the Wild | 102048 | [102048-rogue-legend-tame-the-wild.json](./102048-rogue-legend-tame-the-wild.json) |
 | Rogue Light Deck Builder | 300049 | [300049-rogue-light-deck-builder.json](./300049-rogue-light-deck-builder.json) |
-| Rogue Loops | 323755 | [323755-rogue-loops.json](./323755-rogue-loops.json) |
 | Rogue Lords | 131573 | [131573-rogue-lords.json](./131573-rogue-lords.json) |
 | Rogue Lords: Blood Moon Edition | 173100 | [173100-rogue-lords-blood-moon-edition.json](./173100-rogue-lords-blood-moon-edition.json) |
 | Rogue Lords: Day One Edition | 199631 | [199631-rogue-lords-day-one-edition.json](./199631-rogue-lords-day-one-edition.json) |
