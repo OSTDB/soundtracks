@@ -25172,7 +25172,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stellaris: Apocalypse | 90095 | [90095-stellaris-apocalypse.json](./90095-stellaris-apocalypse.json) |
 | Stellaris: Aquatics Species Pack | 218168 | [218168-stellaris-aquatics-species-pack.json](./218168-stellaris-aquatics-species-pack.json) |
 | Stellaris: Astral Planes | 272910 | [272910-stellaris-astral-planes.json](./272910-stellaris-astral-planes.json) |
-| Stellaris: BioGenesis | 336706 | [336706-stellaris-biogenesis.json](./336706-stellaris-biogenesis.json) |
 | Stellaris: Console Deluxe Edition | 118706 | [118706-stellaris-console-deluxe-edition.json](./118706-stellaris-console-deluxe-edition.json) |
 | Stellaris: Console Edition | 111150 | [111150-stellaris-console-edition.json](./111150-stellaris-console-edition.json) |
 | Stellaris: Console Edition - Federations | 231763 | [231763-stellaris-console-edition-federations.json](./231763-stellaris-console-edition-federations.json) |
