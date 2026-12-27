@@ -5794,7 +5794,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Meatgrinder | 199268 | [199268-meatgrinder.json](./199268-meatgrinder.json) |
 | Meatgrinder | 285507 | [285507-meatgrinder.json](./285507-meatgrinder.json) |
 | Meatgun | 246804 | [246804-meatgun.json](./246804-meatgun.json) |
-| Meathook | 339001 | [339001-meathook.json](./339001-meathook.json) |
 | Meatloaf Rotation | 245674 | [245674-meatloaf-rotation.json](./245674-meatloaf-rotation.json) |
 | Meatly's Storage World | 233751 | [233751-meatlys-storage-world.json](./233751-meatlys-storage-world.json) |
 | Meatlymakes | 80389 | [80389-meatlymakes.json](./80389-meatlymakes.json) |
