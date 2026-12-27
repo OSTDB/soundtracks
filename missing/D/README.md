@@ -12040,7 +12040,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Downtown | 98761 | [98761-downtown.json](./98761-downtown.json) |
 | DownTown | 94406 | [94406-downtown.json](./94406-downtown.json) |
 | Downtown Casino: Texas Hold'em Poker | 95144 | [95144-downtown-casino-texas-holdem-poker.json](./95144-downtown-casino-texas-holdem-poker.json) |
-| Downtown Club | 330284 | [330284-downtown-club.json](./330284-downtown-club.json) |
 | Downtown Dealers | 244071 | [244071-downtown-dealers.json](./244071-downtown-dealers.json) |
 | Downtown Dodgeball Da yo: Zenin Shuugou!! | 60501 | [60501-downtown-dodgeball-da-yo-zenin-shuugou.json](./60501-downtown-dodgeball-da-yo-zenin-shuugou.json) |
 | Downtown Drift | 118363 | [118363-downtown-drift.json](./118363-downtown-drift.json) |
