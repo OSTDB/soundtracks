@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T02:26:28.945Z",
-  "total_soundtracks": 4903,
+  "generated_at": "2026-12-27T02:36:31.772Z",
+  "total_soundtracks": 4909,
   "games": [
     {
       "igdb_id": 292844,
@@ -7780,6 +7780,19 @@
           "album_name": "Caesar IV- Original Game Music Score",
           "spotify_url": "https://open.spotify.com/album/5v6ax5nCQViqJGPkGJYgNJ",
           "apple_music_url": "https://music.apple.com/us/album/caesar-iv-original-game-music-score/1444137876",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 333109,
+      "game_name": "Cafe Dreamland",
+      "game_url": "https://ostdb.net/games/cafe-dreamland",
+      "albums": [
+        {
+          "album_name": "Cafe DReAMLAND Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5TzdZiOsczHCGf0RAktZ0R",
+          "apple_music_url": "https://music.apple.com/us/album/cafe-dreamland-original-soundtrack/1809619510",
           "album_link_url": ""
         }
       ]
@@ -26237,6 +26250,19 @@
       ]
     },
     {
+      "igdb_id": 332634,
+      "game_name": "Kawairun",
+      "game_url": "https://ostdb.net/games/kawairun",
+      "albums": [
+        {
+          "album_name": "Kawairun Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5jhi59eNA0rcyr963Wkz1x",
+          "apple_music_url": "https://music.apple.com/us/album/kawairun-soundtrack/588780443",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 343586,
       "game_name": "Kaz",
       "game_url": "https://ostdb.net/games/kaz",
@@ -28185,6 +28211,19 @@
           "album_name": "Little Corners (Original Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/0mbGwhqW8pSKAtohBQJvCL",
           "apple_music_url": "https://music.apple.com/us/album/little-corners-original-soundtrack-ep/1849403766",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 332496,
+      "game_name": "Little Fairy Dress Up",
+      "game_url": "https://ostdb.net/games/little-fairy-dress-up",
+      "albums": [
+        {
+          "album_name": "Little Fairy Dress Up (Original Videogame Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4FBHqyRdtfFGzI5Q8SHa4F",
+          "apple_music_url": "https://music.apple.com/us/album/little-fairy-dress-up-original-videogame-soundtrack-ep/1783780311",
           "album_link_url": ""
         }
       ]
@@ -34494,6 +34533,19 @@
       ]
     },
     {
+      "igdb_id": 333100,
+      "game_name": "Omelet You Cook",
+      "game_url": "https://ostdb.net/games/omelet-you-cook",
+      "albums": [
+        {
+          "album_name": "Omelet You Cook (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2v63AtbxejsRtDg733vE2z",
+          "apple_music_url": "https://music.apple.com/us/album/omelet-you-cook-original-game-soundtrack/6821265677",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 87931,
       "game_name": "Omen Exitio: Plague",
       "game_url": "https://ostdb.net/games/omen-exitio-plague",
@@ -35577,6 +35629,19 @@
           "album_name": "PancitoMerge (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/54A4WYEfKekIl3chqfbNgj",
           "apple_music_url": "https://music.apple.com/us/album/pancitomerge-original-game-soundtrack/1878402221",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 332298,
+      "game_name": "Panic Delivery",
+      "game_url": "https://ostdb.net/games/panic-delivery",
+      "albums": [
+        {
+          "album_name": "Panic Delivery (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2iT5dhe6AvFZaOQJqUkjCG",
+          "apple_music_url": "https://music.apple.com/us/album/panic-delivery-original-soundtrack/6774577357",
           "album_link_url": ""
         }
       ]
@@ -49288,6 +49353,19 @@
           "album_name": "Telepath Tactics (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/21Kusbtm7JFd1Aa1zJrPB3",
           "apple_music_url": "https://music.apple.com/us/album/telepath-tactics-original-soundtrack/1440337961",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 332798,
+      "game_name": "Teleport Master",
+      "game_url": "https://ostdb.net/games/teleport-master",
+      "albums": [
+        {
+          "album_name": "Teleport Master (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6996O37ur7y7FRt5W2IDPD",
+          "apple_music_url": "https://music.apple.com/us/album/teleport-master-original-soundtrack/1808754829",
           "album_link_url": ""
         }
       ]
