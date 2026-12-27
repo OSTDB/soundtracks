@@ -5470,7 +5470,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | September Secrets | 82180 | [82180-september-secrets.json](./82180-september-secrets.json) |
 | Septentrion: Out of the Blue | 79661 | [79661-septentrion-out-of-the-blue.json](./79661-septentrion-out-of-the-blue.json) |
 | Septerra Core: Legacy of the Creator | 7844 | [7844-septerra-core-legacy-of-the-creator.json](./7844-septerra-core-legacy-of-the-creator.json) |
-| Septic | 324321 | [324321-septic.json](./324321-septic.json) |
 | Septic Savages | 30853 | [30853-septic-savages.json](./30853-septic-savages.json) |
 | Septiny | 186193 | [186193-septiny.json](./186193-septiny.json) |
 | Septipus: Tentacle Apocalypse | 65275 | [65275-septipus-tentacle-apocalypse.json](./65275-septipus-tentacle-apocalypse.json) |
