@@ -6408,7 +6408,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pindable Crystal Ball | 247283 | [247283-pindable-crystal-ball.json](./247283-pindable-crystal-ball.json) |
 | Pindeavor | 208602 | [208602-pindeavor.json](./208602-pindeavor.json) |
 | PinDrop | 310307 | [310307-pindrop.json](./310307-pindrop.json) |
-| Pine | 338225 | [338225-pine.json](./338225-pine.json) |
 | Pine | 56470 | [56470-pine.json](./56470-pine.json) |
 | Pine Applin | 73441 | [73441-pine-applin.json](./73441-pine-applin.json) |
 | Pine Creek | 140053 | [140053-pine-creek.json](./140053-pine-creek.json) |
