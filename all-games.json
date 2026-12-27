@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T01:56:07.500Z",
-  "total_soundtracks": 4886,
+  "generated_at": "2026-12-27T02:06:06.067Z",
+  "total_soundtracks": 4888,
   "games": [
     {
       "igdb_id": 292844,
@@ -9730,6 +9730,19 @@
       ]
     },
     {
+      "igdb_id": 333418,
+      "game_name": "Color Factory",
+      "game_url": "https://ostdb.net/games/color-factory",
+      "albums": [
+        {
+          "album_name": "Color Factory (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7BzaydR2lfeGf2wFpMcxaA",
+          "apple_music_url": "https://music.apple.com/us/album/color-factory-original-game-soundtrack/6791866303",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 407624,
       "game_name": "Color Tanks",
       "game_url": "https://ostdb.net/games/color-tanks",
@@ -17960,6 +17973,19 @@
           "album_name": "Fingered! (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7GZPiPsSDFwU9AXmpOhioI",
           "apple_music_url": "https://music.apple.com/us/album/fingered-original-soundtrack/1600356189",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 333552,
+      "game_name": "Fire: The First Dreamer",
+      "game_url": "https://ostdb.net/games/fire-the-first-dreamer",
+      "albums": [
+        {
+          "album_name": "Fire: The First Dreamer (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5naVTHpOLAqQ0VFTeWvO30",
+          "apple_music_url": "https://music.apple.com/us/album/fire-the-first-dreamer-original-soundtrack/6786413569",
           "album_link_url": ""
         }
       ]
