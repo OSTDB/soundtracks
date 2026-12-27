@@ -9001,7 +9001,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pocke-Kano: Fumio Ueno | 166554 | [166554-pocke-kano-fumio-ueno.json](./166554-pocke-kano-fumio-ueno.json) |
 | Pocke-Kano: Shizuka Houjouin | 166553 | [166553-pocke-kano-shizuka-houjouin.json](./166553-pocke-kano-shizuka-houjouin.json) |
 | Pocke-Kano: Yumi Aida | 166552 | [166552-pocke-kano-yumi-aida.json](./166552-pocke-kano-yumi-aida.json) |
-| PockeDate! | 323228 | [323228-pockedate.json](./323228-pockedate.json) |
 | Pocket & Zooom | 338310 | [338310-pocket-and-zooom.json](./338310-pocket-and-zooom.json) |
 | Pocket Academy | 65882 | [65882-pocket-academy.json](./65882-pocket-academy.json) |
 | Pocket Academy 3 | 213787 | [213787-pocket-academy-3.json](./213787-pocket-academy-3.json) |
