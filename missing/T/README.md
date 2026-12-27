@@ -6660,7 +6660,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Bunker | 171794 | [171794-the-bunker.json](./171794-the-bunker.json) |
 | The Bunker | 24017 | [24017-the-bunker.json](./24017-the-bunker.json) |
 | The Bunker | 290044 | [290044-the-bunker.json](./290044-the-bunker.json) |
-| The Bunker | 333252 | [333252-the-bunker.json](./333252-the-bunker.json) |
 | The Bunker 69 | 123531 | [123531-the-bunker-69.json](./123531-the-bunker-69.json) |
 | The Bunker Notes | 342308 | [342308-the-bunker-notes.json](./342308-the-bunker-notes.json) |
 | The Bunny Burrow | 362738 | [362738-the-bunny-burrow.json](./362738-the-bunny-burrow.json) |
