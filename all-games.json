@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T03:46:18.515Z",
-  "total_soundtracks": 4935,
+  "generated_at": "2026-12-27T03:56:13.410Z",
+  "total_soundtracks": 4940,
   "games": [
     {
       "igdb_id": 292844,
@@ -19183,6 +19183,19 @@
       ]
     },
     {
+      "igdb_id": 329257,
+      "game_name": "Freja And The Sequel",
+      "game_url": "https://ostdb.net/games/freja-and-the-sequel",
+      "albums": [
+        {
+          "album_name": "Freja and the Sequel (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2N8a3DyO9z6dUT9a1QlvZq",
+          "apple_music_url": "https://music.apple.com/us/album/freja-and-the-sequel-official-game-soundtrack/1473174128",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 252794,
       "game_name": "Fretless: The Wrath of Riffson",
       "game_url": "https://ostdb.net/games/fretless-the-wrath-of-riffson",
@@ -21300,6 +21313,19 @@
           "album_name": "Gravebound (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1w7ADxOUIK3wUixgiZYS4z",
           "apple_music_url": "https://music.apple.com/us/album/gravebound-original-game-soundtrack/1811616228",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 329212,
+      "game_name": "Graveyard Shift",
+      "game_url": "https://ostdb.net/games/graveyard-shift",
+      "albums": [
+        {
+          "album_name": "Graveyard Shift (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1exnQRqAdiFyl3t42OomF0",
+          "apple_music_url": "https://music.apple.com/us/album/graveyard-shift-original-video-game-soundtrack-ep/1795758336",
           "album_link_url": ""
         }
       ]
@@ -37340,6 +37366,19 @@
       ]
     },
     {
+      "igdb_id": 329262,
+      "game_name": "Plumbum",
+      "game_url": "https://ostdb.net/games/plumbum",
+      "albums": [
+        {
+          "album_name": "Plumbum (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4KFCVSUg6JQ5MXTFmEjOzt",
+          "apple_music_url": "https://music.apple.com/us/album/plumbum-original-game-soundtrack/1792865410",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 78780,
       "game_name": "Plunge",
       "game_url": "https://ostdb.net/games/plunge",
@@ -41486,6 +41525,19 @@
           "album_name": "Roots of Pacha (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5g8QWoUPmBs9SpH5DozhHs",
           "apple_music_url": "https://music.apple.com/us/album/roots-of-pacha-original-game-soundtrack/1701468854",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 329475,
+      "game_name": "Ropuka's Idle Island",
+      "game_url": "https://ostdb.net/games/ropukas-idle-island",
+      "albums": [
+        {
+          "album_name": "Ropuka's Idle Island (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3On78MX3xvXZWPsBiCrlKW",
+          "apple_music_url": "https://music.apple.com/us/album/ropukas-idle-island-original-soundtrack/1868488178",
           "album_link_url": ""
         }
       ]
@@ -59998,6 +60050,19 @@
           "album_name": "YesterMorrow (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2yT9RnsBWtQUvXtKMHJEbT",
           "apple_music_url": "https://music.apple.com/us/album/yestermorrow-original-game-soundtrack/1570219607",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 329407,
+      "game_name": "Yet Another Killing Game",
+      "game_url": "https://ostdb.net/games/yet-another-killing-game",
+      "albums": [
+        {
+          "album_name": "Yet Another Killing Game (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0WodjGUWz2XPWwmCziWTwu",
+          "apple_music_url": "https://music.apple.com/us/album/yet-another-killing-game-original-game-soundtrack/1822322424",
           "album_link_url": ""
         }
       ]
