@@ -3475,7 +3475,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Telephone Trouble | 177157 | [177157-telephone-trouble.json](./177157-telephone-trouble.json) |
 | Teleport | 284707 | [284707-teleport.json](./284707-teleport.json) |
 | Teleport Jumper | 312044 | [312044-teleport-jumper.json](./312044-teleport-jumper.json) |
-| Teleport Master | 332798 | [332798-teleport-master.json](./332798-teleport-master.json) |
 | Teleport Tower | 179756 | [179756-teleport-tower.json](./179756-teleport-tower.json) |
 | Teleport VR | 240646 | [240646-teleport-vr.json](./240646-teleport-vr.json) |
 | Teleportal | 323580 | [323580-teleportal.json](./323580-teleportal.json) |
