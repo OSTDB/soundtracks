@@ -8473,7 +8473,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Electric Company Word Fun | 41435 | [41435-the-electric-company-word-fun.json](./41435-the-electric-company-word-fun.json) |
 | The Electric Odyssey | 219554 | [219554-the-electric-odyssey.json](./219554-the-electric-odyssey.json) |
 | The Electric Shocktopus | 31481 | [31481-the-electric-shocktopus.json](./31481-the-electric-shocktopus.json) |
-| The Electric State: Kid Cosmo | 336003 | [336003-the-electric-state-kid-cosmo.json](./336003-the-electric-state-kid-cosmo.json) |
 | The Electric Yo-Yo | 40301 | [40301-the-electric-yo-yo.json](./40301-the-electric-yo-yo.json) |
 | The Electric Yoyo | 221402 | [221402-the-electric-yoyo.json](./221402-the-electric-yoyo.json) |
 | The Electrifying Incident: A Monster Mini-Expedition | 332922 | [332922-the-electrifying-incident-a-monster-mini-expedition.json](./332922-the-electrifying-incident-a-monster-mini-expedition.json) |
@@ -26311,7 +26310,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Towaga: Among Shadows | 124407 | [124407-towaga-among-shadows.json](./124407-towaga-among-shadows.json) |
 | Toward Dawn | 331596 | [331596-toward-dawn.json](./331596-toward-dawn.json) |
 | Toward Pianist | 288576 | [288576-toward-pianist.json](./288576-toward-pianist.json) |
-| Toward The Ice | 335505 | [335505-toward-the-ice.json](./335505-toward-the-ice.json) |
 | Toward the Moon | 288577 | [288577-toward-the-moon.json](./288577-toward-the-moon.json) |
 | Towards a perilous journey | 102333 | [102333-towards-a-perilous-journey.json](./102333-towards-a-perilous-journey.json) |
 | Towards Future | 320622 | [320622-towards-future.json](./320622-towards-future.json) |
