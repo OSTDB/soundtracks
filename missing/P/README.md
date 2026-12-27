@@ -8255,7 +8255,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Planta | 159546 | [159546-planta.json](./159546-planta.json) |
 | Plantabi: Little Garden | 288871 | [288871-plantabi-little-garden.json](./288871-plantabi-little-garden.json) |
 | Plantan | 110330 | [110330-plantan.json](./110330-plantan.json) |
-| Plantasia | 333098 | [333098-plantasia.json](./333098-plantasia.json) |
 | Plantasia | 53463 | [53463-plantasia.json](./53463-plantasia.json) |
 | PlanTechtor | 110711 | [110711-plantechtor.json](./110711-plantechtor.json) |
 | Planted | 183411 | [183411-planted.json](./183411-planted.json) |
@@ -10104,7 +10103,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Poketan | 70064 | [70064-poketan.json](./70064-poketan.json) |
 | PokéTouch | 61973 | [61973-poketouch.json](./61973-poketouch.json) |
 | Poketppangeul Sumgyeotda | 208742 | [208742-poketppangeul-sumgyeotda.json](./208742-poketppangeul-sumgyeotda.json) |
-| Pokettohiro | 333063 | [333063-pokettohiro.json](./333063-pokettohiro.json) |
 | Pokéwalker | 245421 | [245421-pokewalker.json](./245421-pokewalker.json) |
 | PokéWilds | 204629 | [204629-pokewilds.json](./204629-pokewilds.json) |
 | PokeXGames | 145038 | [145038-pokexgames.json](./145038-pokexgames.json) |
