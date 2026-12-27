@@ -10160,7 +10160,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ropin' Ranch | 279425 | [279425-ropin-ranch.json](./279425-ropin-ranch.json) |
 | Roppongi Hunters | 202746 | [202746-roppongi-hunters.json](./202746-roppongi-hunters.json) |
 | Ropu Barastu No X | 244680 | [244680-ropu-barastu-no-x.json](./244680-ropu-barastu-no-x.json) |
-| Ropuka's Idle Island | 329475 | [329475-ropukas-idle-island.json](./329475-ropukas-idle-island.json) |
 | Rorke's Drift | 72107 | [72107-rorkes-drift.json](./72107-rorkes-drift.json) |
 | Rorrim | 84852 | [84852-rorrim.json](./84852-rorrim.json) |
 | Rorry's Race | 335110 | [335110-rorrys-race.json](./335110-rorrys-race.json) |
