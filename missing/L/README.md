@@ -5370,7 +5370,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little Robot Stories | 149588 | [149588-little-robot-stories.json](./149588-little-robot-stories.json) |
 | Little Rock, MI | 203379 | [203379-little-rock-mi.json](./203379-little-rock-mi.json) |
 | Little Rocket Girl | 62250 | [62250-little-rocket-girl.json](./62250-little-rocket-girl.json) |
-| Little Rocket Lab | 325176 | [325176-little-rocket-lab.json](./325176-little-rocket-lab.json) |
 | Little Rocketman | 263420 | [263420-little-rocketman.json](./263420-little-rocketman.json) |
 | Little Rockets | 207975 | [207975-little-rockets.json](./207975-little-rockets.json) |
 | Little Romance | 66246 | [66246-little-romance.json](./66246-little-romance.json) |
