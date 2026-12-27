@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T03:36:05.249Z",
-  "total_soundtracks": 4929,
+  "generated_at": "2026-12-27T03:46:18.515Z",
+  "total_soundtracks": 4935,
   "games": [
     {
       "igdb_id": 292844,
@@ -28696,6 +28696,19 @@
       ]
     },
     {
+      "igdb_id": 329478,
+      "game_name": "Looking For Fael",
+      "game_url": "https://ostdb.net/games/looking-for-fael",
+      "albums": [
+        {
+          "album_name": "Looking for Fael (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4Tggld1GIOEHYGvGrahLLB",
+          "apple_music_url": "https://music.apple.com/us/album/looking-for-fael-original-soundtrack/6791088778",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 224733,
       "game_name": "Looking Up I See Only a Ceiling",
       "game_url": "https://ostdb.net/games/looking-up-i-see-only-a-ceiling",
@@ -31383,6 +31396,19 @@
           "album_name": "Minecraft: Chaos Cubed (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7qP2RO8Zm1u47l8pbgtU25",
           "apple_music_url": "https://music.apple.com/us/album/minecraft-chaos-cubed-original-game-soundtrack-ep/6766853548",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 329287,
+      "game_name": "Minecraft: Hello Kitty and Friends",
+      "game_url": "https://ostdb.net/games/minecraft-hello-kitty-and-friends",
+      "albums": [
+        {
+          "album_name": "Minecraft: Hello Kitty and Friends (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3P23zBXaNZRj1Y4dYKTY8B",
+          "apple_music_url": "https://music.apple.com/us/album/minecraft-hello-kitty-and-friends-original-soundtrack-ep/1790968311",
           "album_link_url": ""
         }
       ]
@@ -49021,6 +49047,19 @@
       ]
     },
     {
+      "igdb_id": 329316,
+      "game_name": "Tales of Eternia",
+      "game_url": "https://ostdb.net/games/tales-of-eternia",
+      "albums": [
+        {
+          "album_name": "Tales of Eternia (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3dY45M95oRRqUcODX3RIdc",
+          "apple_music_url": "https://music.apple.com/us/album/tales-of-eternia-original-soundtrack/1660015520",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1211,
       "game_name": "Tales of Graces",
       "game_url": "https://ostdb.net/games/tales-of-graces",
@@ -55894,6 +55933,19 @@
       ]
     },
     {
+      "igdb_id": 329481,
+      "game_name": "Undying Flower",
+      "game_url": "https://ostdb.net/games/undying-flower",
+      "albums": [
+        {
+          "album_name": "Undying Flower (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/44NFm8hK9G7i2xS4NSbVat",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 118284,
       "game_name": "Unfamiliar",
       "game_url": "https://ostdb.net/games/unfamiliar",
@@ -60076,6 +60128,32 @@
           "album_name": "You Will (Not) Remain (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0Jr42Fk07D3chUPbngQEQk",
           "apple_music_url": "https://music.apple.com/us/album/you-will-not-remain-original-game-soundtrack-ep/1607849839",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 329483,
+      "game_name": "You. Me. Heaven.",
+      "game_url": "https://ostdb.net/games/you-me-heaven",
+      "albums": [
+        {
+          "album_name": "You. Me. Heaven. (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1XUkEiJQzrGGj57cvTfF86",
+          "apple_music_url": "https://music.apple.com/us/album/you-me-heaven-official-game-soundtrack/1473188919",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 329480,
+      "game_name": "You. Me. Hell.",
+      "game_url": "https://ostdb.net/games/you-me-hell",
+      "albums": [
+        {
+          "album_name": "You. Me. Hell. (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5jbbUs36YK9F3sI7mAX7IM",
+          "apple_music_url": "https://music.apple.com/us/album/you-me-hell-official-game-soundtrack/1473180650",
           "album_link_url": ""
         }
       ]
