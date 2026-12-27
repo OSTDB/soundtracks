@@ -6,6 +6,7 @@
 |---|---|
 | [K-Pop Rising: Dream to Shine](https://ostdb.net/games/k-pop-rising-dream-to-shine) | **K-Pop Rising - Dream to Shine (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/2s9P7kfEsmtw3Y51qcGKPy) · [Apple Music](https://music.apple.com/us/album/k-pop-rising-dream-to-shine-original-game-soundtrack/6827170990) |
 | [Kabuto Park](https://ostdb.net/games/kabuto-park) | **Kabuto Park (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/36fjoyKwYcUAS4ctRRfOdC) · [Apple Music](https://music.apple.com/us/album/kabuto-park-original-soundtrack-ep/1816613511) |
+| [Kaizen: A Factory Story](https://ostdb.net/games/kaizen-a-factory-story) | **Kaizen: A Factory Story (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/2Dc9HumFkDSa5OTPErQcvN) · [Apple Music](https://music.apple.com/us/album/kaizen-a-factory-story-original-soundtrack/1831390289) |
 | [Kalanoro](https://ostdb.net/games/kalanoro) | **Kalanoro (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/4nhsvU4IkYEXvIdswjZXiB) |
 | [Kamiko](https://ostdb.net/games/kamiko) | **KAMIKO ORIGINAL SOUNDTRACK** · [Spotify](https://open.spotify.com/album/1LJdNct41ToL28ZTFQkDMl) |
 | [Kao the Kangaroo](https://ostdb.net/games/kao-the-kangaroo) | **Kao the Kangaroo Original Game Soundtrack** · [Spotify](https://open.spotify.com/album/2nT2n4q87Ktp8Kxu5MHwfB) · [Apple Music](https://music.apple.com/us/album/kao-the-kangaroo-original-game-soundtrack/1678770117) |
