@@ -485,7 +485,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sagaia | 318903 | [318903-sagaia.json](./318903-sagaia.json) |
 | Sagakure | 116430 | [116430-sagakure.json](./116430-sagakure.json) |
 | SaGaS | 272938 | [272938-sagas.json](./272938-sagas.json) |
-| Sagas of Lumin | 322461 | [322461-sagas-of-lumin.json](./322461-sagas-of-lumin.json) |
 | Sagashi ni Ikouyo | 85778 | [85778-sagashi-ni-ikouyo.json](./85778-sagashi-ni-ikouyo.json) |
 | Sagashimono ha, Natsu desuka. | 263237 | [263237-sagashimono-ha-natsu-desuka.json](./263237-sagashimono-ha-natsu-desuka.json) |
 | Sage 3D | 105259 | [105259-sage-3d.json](./105259-sage-3d.json) |
