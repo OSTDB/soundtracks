@@ -10325,7 +10325,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Doll of Resurrection | 109337 | [109337-doll-of-resurrection.json](./109337-doll-of-resurrection.json) |
 | Doll Recollect | 299737 | [299737-doll-recollect.json](./299737-doll-recollect.json) |
 | Doll Repair | 301201 | [301201-doll-repair.json](./301201-doll-repair.json) |
-| Doll Style: Underground Design and Dress | 328733 | [328733-doll-style-underground-design-and-dress.json](./328733-doll-style-underground-design-and-dress.json) |
 | Doll: Ouroboros | 80709 | [80709-doll-ouroboros.json](./80709-doll-ouroboros.json) |
 | Doll: Ouroboros 2 | 73384 | [73384-doll-ouroboros-2.json](./73384-doll-ouroboros-2.json) |
 | Doll's Ingram | 131585 | [131585-dolls-ingram.json](./131585-dolls-ingram.json) |
