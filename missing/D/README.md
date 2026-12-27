@@ -3688,7 +3688,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deadwar: Old Lies | 94730 | [94730-deadwar-old-lies.json](./94730-deadwar-old-lies.json) |
 | Deadwater Saloon | 190136 | [190136-deadwater-saloon.json](./190136-deadwater-saloon.json) |
 | DeadWeek | 436104 | [436104-deadweek.json](./436104-deadweek.json) |
-| DeadWire | 332252 | [332252-deadwire.json](./332252-deadwire.json) |
 | Deadwood Contingency | 437531 | [437531-deadwood-contingency.json](./437531-deadwood-contingency.json) |
 | Deadwood: The Forgotten Curse | 22738 | [22738-deadwood-the-forgotten-curse.json](./22738-deadwood-the-forgotten-curse.json) |
 | Deadword | 238301 | [238301-deadword.json](./238301-deadword.json) |
