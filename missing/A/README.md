@@ -13635,7 +13635,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Astro Pirates | 217156 | [217156-astro-pirates.json](./217156-astro-pirates.json) |
 | Astro Planes | 273355 | [273355-astro-planes.json](./273355-astro-planes.json) |
 | Astro Plumber | 13340 | [13340-astro-plumber.json](./13340-astro-plumber.json) |
-| Astro Prospector | 336980 | [336980-astro-prospector.json](./336980-astro-prospector.json) |
 | Astro Puppa | 126692 | [126692-astro-puppa.json](./126692-astro-puppa.json) |
 | Astro Rabby | 7759 | [7759-astro-rabby.json](./7759-astro-rabby.json) |
 | Astro Race | 172593 | [172593-astro-race.json](./172593-astro-race.json) |
