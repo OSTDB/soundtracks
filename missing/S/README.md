@@ -12583,7 +12583,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sled Storm | 8264 | [8264-sled-storm.json](./8264-sled-storm.json) |
 | Sled Surfers | 434923 | [434923-sled-surfers.json](./434923-sled-surfers.json) |
 | Sledders | 268811 | [268811-sledders.json](./268811-sledders.json) |
-| Sledding Game | 327758 | [327758-sledding-game.json](./327758-sledding-game.json) |
 | Sledge | 310868 | [310868-sledge.json](./310868-sledge.json) |
 | Sledge 3D | 44303 | [44303-sledge-3d.json](./44303-sledge-3d.json) |
 | Sledgehammer | 36369 | [36369-sledgehammer.json](./36369-sledgehammer.json) |
