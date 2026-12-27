@@ -9659,7 +9659,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gunner 3 | 259821 | [259821-gunner-3.json](./259821-gunner-3.json) |
 | Gunner 3 | 87808 | [87808-gunner-3.json](./87808-gunner-3.json) |
 | Gunner Deadly Expedition | 190907 | [190907-gunner-deadly-expedition.json](./190907-gunner-deadly-expedition.json) |
-| Gunner-chan! | 331898 | [331898-gunner-chan.json](./331898-gunner-chan.json) |
 | Gunner, Heat, PC! | 146417 | [146417-gunner-heat-pc.json](./146417-gunner-heat-pc.json) |
 | Gunners Heart | 54072 | [54072-gunners-heart.json](./54072-gunners-heart.json) |
 | Gunnery Cell | 256473 | [256473-gunnery-cell.json](./256473-gunnery-cell.json) |
