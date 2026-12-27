@@ -10060,7 +10060,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Color Dots! | 65572 | [65572-color-dots.json](./65572-color-dots.json) |
 | Color Drop (By iMancha) | 112421 | [112421-color-drop-by-imancha.json](./112421-color-drop-by-imancha.json) |
 | Color Escape: The Love Levels | 293867 | [293867-color-escape-the-love-levels.json](./293867-color-escape-the-love-levels.json) |
-| Color Factory | 333418 | [333418-color-factory.json](./333418-color-factory.json) |
 | Color Fear | 296656 | [296656-color-fear.json](./296656-color-fear.json) |
 | Color Flash | 190424 | [190424-color-flash.json](./190424-color-flash.json) |
 | Color Flood | 100509 | [100509-color-flood.json](./100509-color-flood.json) |
