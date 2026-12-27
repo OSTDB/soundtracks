@@ -4051,6 +4051,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Where the Seeds Fall | 416123 | [416123-where-the-seeds-fall.json](./416123-where-the-seeds-fall.json) |
 | Where the Snow Settles | 120536 | [120536-where-the-snow-settles.json](./120536-where-the-snow-settles.json) |
 | Where the Stars Brought Us | 201549 | [201549-where-the-stars-brought-us.json](./201549-where-the-stars-brought-us.json) |
+| Where the Tacow Roam | 438943 | [438943-where-the-tacow-roam.json](./438943-where-the-tacow-roam.json) |
 | Where the Two Flowers Meet | 267586 | [267586-where-the-two-flowers-meet.json](./267586-where-the-two-flowers-meet.json) |
 | Where the Walls Breathe | 332688 | [332688-where-the-walls-breathe.json](./332688-where-the-walls-breathe.json) |
 | Where the Water Tastes Like Wine | 15823 | [15823-where-the-water-tastes-like-wine.json](./15823-where-the-water-tastes-like-wine.json) |
@@ -8507,6 +8508,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Worth Waiting | 177364 | [177364-worth-waiting.json](./177364-worth-waiting.json) |
 | Worthsies | 434286 | [434286-worthsies.json](./434286-worthsies.json) |
 | Worthy Opponent | 70275 | [70275-worthy-opponent.json](./70275-worthy-opponent.json) |
+| Wortpfad | 438988 | [438988-wortpfad.json](./438988-wortpfad.json) |
 | WortWechsel | 58232 | [58232-wortwechsel.json](./58232-wortwechsel.json) |
 | Woten | 107584 | [107584-woten.json](./107584-woten.json) |
 | Woten DX: Traveller's Dream | 220723 | [220723-woten-dx-travellers-dream.json](./220723-woten-dx-travellers-dream.json) |
