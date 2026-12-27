@@ -2950,6 +2950,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Teared | 287186 | [287186-teared.json](./287186-teared.json) |
 | Tearfallen | 298635 | [298635-tearfallen.json](./298635-tearfallen.json) |
 | Tearing Spaces | 236651 | [236651-tearing-spaces.json](./236651-tearing-spaces.json) |
+| TearItUp | 438985 | [438985-tearitup.json](./438985-tearitup.json) |
 | Tears - 9, 10 | 83665 | [83665-tears-9-10.json](./83665-tears-9-10.json) |
 | Tears Fall Low | 245919 | [245919-tears-fall-low.json](./245919-tears-fall-low.json) |
 | Tears of a Dragon | 29798 | [29798-tears-of-a-dragon.json](./29798-tears-of-a-dragon.json) |
@@ -5906,6 +5907,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Babysitter | 231454 | [231454-the-babysitter.json](./231454-the-babysitter.json) |
 | The Bachelor: The Videogame | 6571 | [6571-the-bachelor-the-videogame.json](./6571-the-bachelor-the-videogame.json) |
 | The Backbone Series Bundle | 234979 | [234979-the-backbone-series-bundle.json](./234979-the-backbone-series-bundle.json) |
+| The Backlog | 438946 | [438946-the-backlog.json](./438946-the-backlog.json) |
 | The Backroom Project | 201474 | [201474-the-backroom-project.json](./201474-the-backroom-project.json) |
 | The Backroom: Lost and Found | 207763 | [207763-the-backroom-lost-and-found.json](./207763-the-backroom-lost-and-found.json) |
 | The Backrooms | 120761 | [120761-the-backrooms.json](./120761-the-backrooms.json) |
@@ -9012,6 +9014,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Female Teacher's Sex Training | 97789 | [97789-the-female-teachers-sex-training.json](./97789-the-female-teachers-sex-training.json) |
 | The Femboy Next Door Thinks I'm Cute | 286173 | [286173-the-femboy-next-door-thinks-im-cute.json](./286173-the-femboy-next-door-thinks-im-cute.json) |
 | The Femboy Trial | 435920 | [435920-the-femboy-trial.json](./435920-the-femboy-trial.json) |
+| The Fence of Heaven | 438930 | [438930-the-fence-of-heaven.json](./438930-the-fence-of-heaven.json) |
 | The Fennels Figure Math | 93189 | [93189-the-fennels-figure-math.json](./93189-the-fennels-figure-math.json) |
 | The Feral Child | 112304 | [112304-the-feral-child.json](./112304-the-feral-child.json) |
 | The Fermi Paradox | 154094 | [154094-the-fermi-paradox.json](./154094-the-fermi-paradox.json) |
@@ -14123,6 +14126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Outlast Trials: Project Diarchy | 354915 | [354915-the-outlast-trials-project-diarchy.json](./354915-the-outlast-trials-project-diarchy.json) |
 | The Outlast Trials: Project Relapse | 342069 | [342069-the-outlast-trials-project-relapse.json](./342069-the-outlast-trials-project-relapse.json) |
 | The Outlast Trials: Reagent Starter Pack | 289436 | [289436-the-outlast-trials-reagent-starter-pack.json](./289436-the-outlast-trials-reagent-starter-pack.json) |
+| The Outlast Trials: Sweet Release Pack | 438937 | [438937-the-outlast-trials-sweet-release-pack.json](./438937-the-outlast-trials-sweet-release-pack.json) |
 | The Outlaw and the Newcomer | 216998 | [216998-the-outlaw-and-the-newcomer.json](./216998-the-outlaw-and-the-newcomer.json) |
 | The Outlaw, the Drunk, & the Whore | 99284 | [99284-the-outlaw-the-drunk-and-the-whore.json](./99284-the-outlaw-the-drunk-and-the-whore.json) |
 | The Outlived | 108658 | [108658-the-outlived.json](./108658-the-outlived.json) |
@@ -24812,6 +24816,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Too Many Humans | 181014 | [181014-too-many-humans.json](./181014-too-many-humans.json) |
 | Too Many Jellies | 436221 | [436221-too-many-jellies.json](./436221-too-many-jellies.json) |
 | Too Many Kittens | 269839 | [269839-too-many-kittens.json](./269839-too-many-kittens.json) |
+| Too Many Lemons | 438972 | [438972-too-many-lemons.json](./438972-too-many-lemons.json) |
 | Too Many Me | 11011 | [11011-too-many-me.json](./11011-too-many-me.json) |
 | Too Many Nights | 315475 | [315475-too-many-nights.json](./315475-too-many-nights.json) |
 | Too Many Ninjas! | 342165 | [342165-too-many-ninjas.json](./342165-too-many-ninjas.json) |
@@ -24821,6 +24826,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Too Many Snakes | 233082 | [233082-too-many-snakes.json](./233082-too-many-snakes.json) |
 | Too Many Super Shotguns | 251633 | [251633-too-many-super-shotguns.json](./251633-too-many-super-shotguns.json) |
 | Too Many Zombies! | 148610 | [148610-too-many-zombies.json](./148610-too-many-zombies.json) |
+| Too Much Popcorn | 438962 | [438962-too-much-popcorn.json](./438962-too-much-popcorn.json) |
 | Too Much Water | 157879 | [157879-too-much-water.json](./157879-too-much-water.json) |
 | Too Shroom! | 265268 | [265268-too-shroom.json](./265268-too-shroom.json) |
 | Too Slime and Snake | 218410 | [218410-too-slime-and-snake.json](./218410-too-slime-and-snake.json) |
@@ -32999,6 +33005,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tycho's Wake | 434554 | [434554-tychos-wake.json](./434554-tychos-wake.json) |
 | Tyco R/C: Assault with a Battery | 44889 | [44889-tyco-r-c-assault-with-a-battery.json](./44889-tyco-r-c-assault-with-a-battery.json) |
 | Tyco Racin' Ratz | 73229 | [73229-tyco-racin-ratz.json](./73229-tyco-racin-ratz.json) |
+| Tycoon Exchange | 438935 | [438935-tycoon-exchange.json](./438935-tycoon-exchange.json) |
 | Tycoon Idle: Business Master | 233377 | [233377-tycoon-idle-business-master.json](./233377-tycoon-idle-business-master.json) |
 | Tycoon Legends | 245855 | [245855-tycoon-legends.json](./245855-tycoon-legends.json) |
 | Tycoon of the HighSeas | 181124 | [181124-tycoon-of-the-highseas.json](./181124-tycoon-of-the-highseas.json) |
