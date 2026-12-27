@@ -786,7 +786,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dancing Monster | 13836 | [13836-dancing-monster.json](./13836-dancing-monster.json) |
 | Dancing Onigiri | 210330 | [210330-dancing-onigiri.json](./210330-dancing-onigiri.json) |
 | Dancing Pandas | 236881 | [236881-dancing-pandas.json](./236881-dancing-pandas.json) |
-| Dancing Pandas: Ranger's Path | 331032 | [331032-dancing-pandas-rangers-path.json](./331032-dancing-pandas-rangers-path.json) |
 | Dancing Queen: Club Puzzle | 107059 | [107059-dancing-queen-club-puzzle.json](./107059-dancing-queen-club-puzzle.json) |
 | Dancing Road: Color Ball Run! | 120309 | [120309-dancing-road-color-ball-run.json](./120309-dancing-road-color-ball-run.json) |
 | Dancing Snake | 89138 | [89138-dancing-snake.json](./89138-dancing-snake.json) |
