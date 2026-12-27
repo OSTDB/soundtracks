@@ -5930,7 +5930,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Locomotion | 202410 | [202410-locomotion.json](./202410-locomotion.json) |
 | LocoMotion | 265225 | [265225-locomotion.json](./265225-locomotion.json) |
 | Locomotive | 78737 | [78737-locomotive.json](./78737-locomotive.json) |
-| Locomotive 115 | 322993 | [322993-locomotive-115.json](./322993-locomotive-115.json) |
 | Locomotive 2 | 66556 | [66556-locomotive-2.json](./66556-locomotive-2.json) |
 | Locomotive 4: Deluxe Edition | 54178 | [54178-locomotive-4-deluxe-edition.json](./54178-locomotive-4-deluxe-edition.json) |
 | LocoMotives | 116719 | [116719-locomotives.json](./116719-locomotives.json) |
