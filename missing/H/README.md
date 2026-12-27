@@ -4798,7 +4798,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hermes: The Fury of Megaera | 255245 | [255245-hermes-the-fury-of-megaera.json](./255245-hermes-the-fury-of-megaera.json) |
 | Hermes: Tricks of Thanatos | 166041 | [166041-hermes-tricks-of-thanatos.json](./166041-hermes-tricks-of-thanatos.json) |
 | Hermes: War of the Gods | 127089 | [127089-hermes-war-of-the-gods.json](./127089-hermes-war-of-the-gods.json) |
-| Hermes' Runner | 334193 | [334193-hermes-runner.json](./334193-hermes-runner.json) |
 | Hermetica | 293875 | [293875-hermetica.json](./293875-hermetica.json) |
 | Hermeticism | 229733 | [229733-hermeticism.json](./229733-hermeticism.json) |
 | Hermeticism | 322015 | [322015-hermeticism.json](./322015-hermeticism.json) |
