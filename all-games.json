@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T06:36:05.498Z",
-  "total_soundtracks": 5006,
+  "generated_at": "2026-12-27T06:46:08.955Z",
+  "total_soundtracks": 5010,
   "games": [
     {
       "igdb_id": 292844,
@@ -13881,6 +13881,19 @@
       ]
     },
     {
+      "igdb_id": 322478,
+      "game_name": "Dixit World",
+      "game_url": "https://ostdb.net/games/dixit-world",
+      "albums": [
+        {
+          "album_name": "Dixit World (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2d2Jn6bX8sPw9422KHJK74",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1254,
       "game_name": "DmC: Devil May Cry",
       "game_url": "https://ostdb.net/games/dmc-devil-may-cry",
@@ -17232,6 +17245,19 @@
       ]
     },
     {
+      "igdb_id": 322457,
+      "game_name": "Fallen Angel",
+      "game_url": "https://ostdb.net/games/fallen-angel",
+      "albums": [
+        {
+          "album_name": "Fallen Angel (Official Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/fallen-angel-official-soundtrack/1535865442",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 15,
       "game_name": "Fallout 3",
       "game_url": "https://ostdb.net/games/fallout-3",
@@ -18766,6 +18792,19 @@
           "album_name": "FLOCK OF THE SERAPHIM (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4EwhCQ5WkDTQ1XY6YWGwOJ",
           "apple_music_url": "https://music.apple.com/us/album/flock-of-the-seraphim-original-soundtrack/6800756677",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 322494,
+      "game_name": "Flocking Hell",
+      "game_url": "https://ostdb.net/games/flocking-hell",
+      "albums": [
+        {
+          "album_name": "Flocking Hell (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1ddlbwPqHLazoHKVpr6CSX",
+          "apple_music_url": "https://music.apple.com/us/album/flocking-hell-original-soundtrack/1809863027",
           "album_link_url": ""
         }
       ]
@@ -42525,6 +42564,19 @@
         {
           "album_name": "SaGa Emerald Beyond Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/0sBtGk7stIfjNJer81gTkZ",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 322461,
+      "game_name": "Sagas of Lumin",
+      "game_url": "https://ostdb.net/games/sagas-of-lumin",
+      "albums": [
+        {
+          "album_name": "Sagas of Lumin (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5zE08ijoFaEfEiclz84giD",
           "apple_music_url": "",
           "album_link_url": ""
         }
