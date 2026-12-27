@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T02:16:25.244Z",
-  "total_soundtracks": 4895,
+  "generated_at": "2026-12-27T02:26:28.945Z",
+  "total_soundtracks": 4903,
   "games": [
     {
       "igdb_id": 292844,
@@ -6824,6 +6824,19 @@
       ]
     },
     {
+      "igdb_id": 332948,
+      "game_name": "Blueprint Bob",
+      "game_url": "https://ostdb.net/games/blueprint-bob",
+      "albums": [
+        {
+          "album_name": "Blueprint Bob (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/64XX6VEX7xO9gfJbZFusP7",
+          "apple_music_url": "https://music.apple.com/us/album/blueprint-bob-original-game-soundtrack-ep/1833376107",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 11415,
       "game_name": "Blues and Bullets",
       "game_url": "https://ostdb.net/games/blues-and-bullets",
@@ -10686,6 +10699,19 @@
           "album_name": "Cronos: The New Dawn (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7zzcgH4Ls9ITc64EPpAGPE",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 332987,
+      "game_name": "Crop Crusaders",
+      "game_url": "https://ostdb.net/games/crop-crusaders",
+      "albums": [
+        {
+          "album_name": "Crop Crusaders Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6HUbZAJ4AB2jLOqNkv6nrj",
+          "apple_music_url": "https://music.apple.com/us/album/crop-crusaders-soundtrack/1869072599",
           "album_link_url": ""
         }
       ]
@@ -18030,6 +18056,19 @@
       ]
     },
     {
+      "igdb_id": 332967,
+      "game_name": "Fire Hero: Pixel Rescue",
+      "game_url": "https://ostdb.net/games/fire-hero-pixel-rescue",
+      "albums": [
+        {
+          "album_name": "Fire Hero : Pixel Rescue (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0DrYzyhb4xTqtLxo9a4siL",
+          "apple_music_url": "https://music.apple.com/us/album/fire-hero-pixel-rescue-original-soundtrack/1853323983",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 333552,
       "game_name": "Fire: The First Dreamer",
       "game_url": "https://ostdb.net/games/fire-the-first-dreamer",
@@ -21248,6 +21287,19 @@
           "album_name": "Green Hell (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1DAOXRhkCCdVKMoQW3WbaO",
           "apple_music_url": "https://music.apple.com/us/album/green-hell-official-soundtrack/1546079358",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 332933,
+      "game_name": "Green Thing from the Planet Jupiter",
+      "game_url": "https://ostdb.net/games/green-thing-from-the-planet-jupiter",
+      "albums": [
+        {
+          "album_name": "Green Thing From The Planet Jupiter (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5Wle7xalf9FezEQgyGDTz2",
+          "apple_music_url": "https://music.apple.com/us/album/green-thing-from-the-planet-jupiter-original-video/1815901219",
           "album_link_url": ""
         }
       ]
@@ -30354,6 +30406,19 @@
       ]
     },
     {
+      "igdb_id": 333316,
+      "game_name": "Menes: The Chainbreaker",
+      "game_url": "https://ostdb.net/games/menes-the-chainbreaker",
+      "albums": [
+        {
+          "album_name": "Menes: The Chainbreaker (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7aSmy7Q4C9nlvg9gzp4Qcg",
+          "apple_music_url": "https://music.apple.com/us/album/menes-the-chainbreaker-original-game-soundtrack/6823309406",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2684,
       "game_name": "Mercenaries 2: World in Flames",
       "game_url": "https://ostdb.net/games/mercenaries-2-world-in-flames",
@@ -36859,6 +36924,19 @@
       ]
     },
     {
+      "igdb_id": 333098,
+      "game_name": "Plantasia",
+      "game_url": "https://ostdb.net/games/plantasia",
+      "albums": [
+        {
+          "album_name": "Plantasia: Music from the Orbit of Coatl - IV",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/plantasia-music-from-the-orbit-of-coatl-iv/1796282661",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 398336,
       "game_name": "Planted!",
       "game_url": "https://ostdb.net/games/planted",
@@ -37088,6 +37166,19 @@
           "album_name": "Pokémon X : Ten Years Of Pokémon (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6JFJzQffuXf7wxKgXEjeRK",
           "apple_music_url": "https://music.apple.com/us/album/pok%C3%A9mon-x-ten-years-of-pok%C3%A9mon-original-soundtrack/1833899277",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 333063,
+      "game_name": "Pokettohiro",
+      "game_url": "https://ostdb.net/games/pokettohiro",
+      "albums": [
+        {
+          "album_name": "Pokettohiro (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1nUz0GCn6fkJFsN4fVH4N0",
+          "apple_music_url": "https://music.apple.com/us/album/pokettohiro-original-game-soundtrack/1844701554",
           "album_link_url": ""
         }
       ]
@@ -54299,6 +54390,19 @@
           "album_name": "Trace Vector OST",
           "spotify_url": "https://open.spotify.com/album/68negzBs0jY931dPlaH619",
           "apple_music_url": "https://music.apple.com/us/album/trace-vector-original-soundtrack/879838670",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 333074,
+      "game_name": "Trackastrophe!",
+      "game_url": "https://ostdb.net/games/trackastrophe",
+      "albums": [
+        {
+          "album_name": "Trackastrophe! (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4elnULBDxEttVvZNPImD1Q",
+          "apple_music_url": "https://music.apple.com/us/album/trackastrophe-original-soundtrack-ep/6770062274",
           "album_link_url": ""
         }
       ]
