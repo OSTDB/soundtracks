@@ -4167,6 +4167,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CellTD | 183879 | [183879-celltd.json](./183879-celltd.json) |
 | Cellular Harvest | 137118 | [137118-cellular-harvest.json](./137118-cellular-harvest.json) |
 | Cellular Harvest: Purple | 152276 | [152276-cellular-harvest-purple.json](./152276-cellular-harvest-purple.json) |
+| Cellweave | 438770 | [438770-cellweave.json](./438770-cellweave.json) |
 | Cellyon: Boss Confrontation | 105558 | [105558-cellyon-boss-confrontation.json](./105558-cellyon-boss-confrontation.json) |
 | Cellz | 75366 | [75366-cellz.json](./75366-cellz.json) |
 | Celsius | 121375 | [121375-celsius.json](./121375-celsius.json) |
@@ -9978,6 +9979,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Colt-55 | 128430 | [128430-colt-55.json](./128430-colt-55.json) |
 | Colt's Wild West Shootout | 206986 | [206986-colts-wild-west-shootout.json](./206986-colts-wild-west-shootout.json) |
 | Colum and His Friends | 118346 | [118346-colum-and-his-friends.json](./118346-colum-and-his-friends.json) |
+| Columbine: Before the Bloom | 438767 | [438767-columbine-before-the-bloom.json](./438767-columbine-before-the-bloom.json) |
 | Columbus Discovery | 78317 | [78317-columbus-discovery.json](./78317-columbus-discovery.json) |
 | Columbus: Ougon no Yoake | 48534 | [48534-columbus-ougon-no-yoake.json](./48534-columbus-ougon-no-yoake.json) |
 | Column Climbers | 95079 | [95079-column-climbers.json](./95079-column-climbers.json) |
@@ -13818,6 +13820,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crimson Alive: Extreme Encounter | 125489 | [125489-crimson-alive-extreme-encounter.json](./125489-crimson-alive-extreme-encounter.json) |
 | Crimson Alive: Genesis of the Heretic | 125490 | [125490-crimson-alive-genesis-of-the-heretic.json](./125490-crimson-alive-genesis-of-the-heretic.json) |
 | Crimson Alliance | 21147 | [21147-crimson-alliance.json](./21147-crimson-alliance.json) |
+| Crimson Business | 438775 | [438775-crimson-business.json](./438775-crimson-business.json) |
 | Crimson Canyon | 260913 | [260913-crimson-canyon.json](./260913-crimson-canyon.json) |
 | Crimson Capes | 305969 | [305969-crimson-capes.json](./305969-crimson-capes.json) |
 | Crimson Colosseum | 133112 | [133112-crimson-colosseum.json](./133112-crimson-colosseum.json) |
