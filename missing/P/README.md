@@ -8877,7 +8877,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plumbers Don't Wear Ties: Definitive Edition | 203765 | [203765-plumbers-dont-wear-ties-definitive-edition.json](./203765-plumbers-dont-wear-ties-definitive-edition.json) |
 | Plumbers Don't Wear Ties: Definitive Edition - Collector's Edition | 267640 | [267640-plumbers-dont-wear-ties-definitive-edition-collectors-edition.json](./267640-plumbers-dont-wear-ties-definitive-edition-collectors-edition.json) |
 | Plumbing Contest | 230836 | [230836-plumbing-contest.json](./230836-plumbing-contest.json) |
-| Plumbum | 329262 | [329262-plumbum.json](./329262-plumbum.json) |
 | Plumeboom First Chapter | 25374 | [25374-plumeboom-first-chapter.json](./25374-plumeboom-first-chapter.json) |
 | Plumley's Trot | 259785 | [259785-plumleys-trot.json](./259785-plumleys-trot.json) |
 | Plummet | 84238 | [84238-plummet.json](./84238-plummet.json) |
