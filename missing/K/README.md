@@ -963,6 +963,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kart Race Kimete wa Drift! | 286363 | [286363-kart-race-kimete-wa-drift.json](./286363-kart-race-kimete-wa-drift.json) |
 | Kart Racer | 50968 | [50968-kart-racer.json](./50968-kart-racer.json) |
 | Kart Racing 3D - Top Car Racer Chaser Action Rally | 101568 | [101568-kart-racing-3d-top-car-racer-chaser-action-rally.json](./101568-kart-racing-3d-top-car-racer-chaser-action-rally.json) |
+| Kart Racing Frenzy | 438781 | [438781-kart-racing-frenzy.json](./438781-kart-racing-frenzy.json) |
 | Kart Racing Supercharged! | 137924 | [137924-kart-racing-supercharged.json](./137924-kart-racing-supercharged.json) |
 | Kart Racing World | 435103 | [435103-kart-racing-world.json](./435103-kart-racing-world.json) |
 | Kart Stars | 234497 | [234497-kart-stars.json](./234497-kart-stars.json) |
