@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T04:25:58.221Z",
-  "total_soundtracks": 4951,
+  "generated_at": "2026-12-27T04:36:13.111Z",
+  "total_soundtracks": 4956,
   "games": [
     {
       "igdb_id": 292844,
@@ -17115,6 +17115,19 @@
       ]
     },
     {
+      "igdb_id": 327624,
+      "game_name": "Fantasy Online 2",
+      "game_url": "https://ostdb.net/games/fantasy-online-2",
+      "albums": [
+        {
+          "album_name": "Fantasy Online 2 (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0EDNdKgfYtIoPlzGXI4HN4",
+          "apple_music_url": "https://music.apple.com/us/album/fantasy-online-2-original-video-game-soundtrack/6792680815",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 361,
       "game_name": "Far Cry 2",
       "game_url": "https://ostdb.net/games/far-cry-2",
@@ -26568,6 +26581,19 @@
       ]
     },
     {
+      "igdb_id": 327549,
+      "game_name": "Ketz: Galactic Overlords",
+      "game_url": "https://ostdb.net/games/ketz-galactic-overlords",
+      "albums": [
+        {
+          "album_name": "KETZ: Galactic Overlords (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1KqEzZVruPjWRv32Eevxjf",
+          "apple_music_url": "https://music.apple.com/us/album/ketz-galactic-overlords-original-game-soundtrack/1786618763",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 395607,
       "game_name": "Keyboard Warrior",
       "game_url": "https://ostdb.net/games/keyboard-warrior",
@@ -32792,6 +32818,19 @@
           "album_name": "My Beautiful Faraway, Please Don't Be Cruel To Me (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/01KO3J2YEPzfFjlfhFfDrb",
           "apple_music_url": "https://music.apple.com/us/album/my-beautiful-faraway-please-dont-be-cruel-to-me-original/6817080792",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 327659,
+      "game_name": "My Bed, Your Grave",
+      "game_url": "https://ostdb.net/games/my-bed-your-grave",
+      "albums": [
+        {
+          "album_name": "My Bed Your Grave (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7zFhMEV2H0KOe1XXbKeg7k",
+          "apple_music_url": "https://music.apple.com/us/album/my-bed-your-grave-original-soundtrack/1795620437",
           "album_link_url": ""
         }
       ]
@@ -44348,6 +44387,19 @@
           "album_name": "Sister Other Paranoia Official SoundTrack",
           "spotify_url": "https://open.spotify.com/album/4GWHVODs2ec9NaHhTdlW57",
           "apple_music_url": "https://music.apple.com/us/album/sister-other-paranoia-official-soundtrack/6817057217",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 327245,
+      "game_name": "Sister Ray",
+      "game_url": "https://ostdb.net/games/sister-ray",
+      "albums": [
+        {
+          "album_name": "Sister Ray (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5si7jsn93xlTytOBKPTpXL",
+          "apple_music_url": "https://music.apple.com/us/album/sister-ray-original-game-soundtrack/6800215439",
           "album_link_url": ""
         }
       ]
@@ -58527,6 +58579,19 @@
           "album_name": "West of Loathing (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7rTT7dNrXDZ288Yapgs2iG",
           "apple_music_url": "https://music.apple.com/us/album/west-of-loathing-original-game-soundtrack/6813343334",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 327694,
+      "game_name": "What If...? An Immersive Story",
+      "game_url": "https://ostdb.net/games/what-if-an-immersive-story",
+      "albums": [
+        {
+          "album_name": "What If...? - An Immersive Story (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/54SlomuJZjSdzwHL9mXjM8",
+          "apple_music_url": "https://music.apple.com/us/album/what-if-an-immersive-story-original-soundtrack/1762122419",
           "album_link_url": ""
         }
       ]
