@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T03:06:03.889Z",
-  "total_soundtracks": 4914,
+  "generated_at": "2026-12-27T03:16:21.463Z",
+  "total_soundtracks": 4920,
   "games": [
     {
       "igdb_id": 292844,
@@ -4341,6 +4341,19 @@
       ]
     },
     {
+      "igdb_id": 331357,
+      "game_name": "Bachelairs",
+      "game_url": "https://ostdb.net/games/bachelairs",
+      "albums": [
+        {
+          "album_name": "Bachelairs (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1OCfgKrmMFW86osg5r04uY",
+          "apple_music_url": "https://music.apple.com/us/album/bachelairs-original-game-soundtrack/1803934464",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 367896,
       "game_name": "Back in Time",
       "game_url": "https://ostdb.net/games/back-in-time",
@@ -8129,6 +8142,19 @@
       ]
     },
     {
+      "igdb_id": 331102,
+      "game_name": "Calyx",
+      "game_url": "https://ostdb.net/games/calyx",
+      "albums": [
+        {
+          "album_name": "Calyx (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7jqSmmAKJYbcWvAE4Li7yE",
+          "apple_music_url": "https://music.apple.com/us/album/calyx-original-soundtrack/6848157827",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 401706,
       "game_name": "Candellum",
       "game_url": "https://ostdb.net/games/candellum",
@@ -11306,6 +11332,19 @@
           "album_name": "Dance Collider (VR OST)",
           "spotify_url": "https://open.spotify.com/album/45U8mNKMXx4kmkDymkfyU8",
           "apple_music_url": "https://music.apple.com/us/album/dance-collider-vr-ost/1644835638",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 331032,
+      "game_name": "Dancing Pandas: Ranger's Path",
+      "game_url": "https://ostdb.net/games/dancing-pandas-rangers-path",
+      "albums": [
+        {
+          "album_name": "Dancing Pandas Ranger's Path (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1vMwWAZlZWq1ves4LaHnnp",
+          "apple_music_url": "https://music.apple.com/us/album/dancing-pandas-rangers-path-original-game-soundtrack/1799620675",
           "album_link_url": ""
         }
       ]
@@ -18324,6 +18363,19 @@
           "album_name": "Flat Kingdom (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1kIN8x0Ye0bfRf4c8h3Qvz",
           "apple_music_url": "https://music.apple.com/us/album/flat-kingdom-official-soundtrack/1046113593",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 331184,
+      "game_name": "Flesh Made Fear",
+      "game_url": "https://ostdb.net/games/flesh-made-fear",
+      "albums": [
+        {
+          "album_name": "Flesh Made Fear (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7vIlLzMw4A58s7MEc1gDZC",
+          "apple_music_url": "https://music.apple.com/us/album/flesh-made-fear-original-video-game-soundtrack/1852527630",
           "album_link_url": ""
         }
       ]
@@ -39787,6 +39839,19 @@
       ]
     },
     {
+      "igdb_id": 331080,
+      "game_name": "Replicube",
+      "game_url": "https://ostdb.net/games/replicube",
+      "albums": [
+        {
+          "album_name": "Replicube Official Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5vRTiRSQ7vu1EKKqWcbK8P",
+          "apple_music_url": "https://music.apple.com/us/album/replicube-official-soundtrack/1809522980",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 10236,
       "game_name": "Republic: The Revolution",
       "game_url": "https://ostdb.net/games/republic-the-revolution",
@@ -43614,6 +43679,19 @@
           "album_name": "Sidyq (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6qM1scoAldB8l3otZiQWBI",
           "apple_music_url": "https://music.apple.com/us/album/sidyq-original-game-soundtrack/1849852143",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 331169,
+      "game_name": "Siegecaster",
+      "game_url": "https://ostdb.net/games/siegecaster",
+      "albums": [
+        {
+          "album_name": "Siegecaster (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5K1z1k9XosCBaskD1X31vw",
+          "apple_music_url": "https://music.apple.com/us/album/siegecaster-original-game-soundtrack/1814967928",
           "album_link_url": ""
         }
       ]
