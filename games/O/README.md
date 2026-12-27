@@ -30,6 +30,7 @@
 | [Okinawa Rush](https://ostdb.net/games/okinawa-rush) | **Okinawa Rush OST** · [Spotify](https://open.spotify.com/album/7ydMFHxU86zGfHP0WgCn8O) · [Apple Music](https://music.apple.com/us/album/okinawa-rush-ost/1592541859) |
 | [Old World](https://ostdb.net/games/old-world) | **Old World (Original Video Game Score)** · [Spotify](https://open.spotify.com/album/2WkLT1m38tT0ljgpXYYowj) · [Apple Music](https://music.apple.com/us/album/old-world-original-video-game-score/1590933490) |
 | [Oloid](https://ostdb.net/games/oloid) | **OLOID (Original Soundtrack of the OLOID)** · [Spotify](https://open.spotify.com/album/2GsBiSpALEbV1hM3qMtHT8) |
+| [Omelet You Cook](https://ostdb.net/games/omelet-you-cook) | **Omelet You Cook (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/2v63AtbxejsRtDg733vE2z) · [Apple Music](https://music.apple.com/us/album/omelet-you-cook-original-game-soundtrack/6821265677) |
 | [Omen Exitio: Plague](https://ostdb.net/games/omen-exitio-plague) | **Omen Exitio: Plague (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/72ASrNJwWcRYJ4f6AqDMum) |
 | [Omen of Sorrow](https://ostdb.net/games/omen-of-sorrow) | **Omen of Sorrow (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/0Izouze0ygGTM4gHjpCR18) · [Apple Music](https://music.apple.com/us/album/omen-of-sorrow-original-game-soundtrack/6813186981) |
 | [Omensight](https://ostdb.net/games/omensight) | **Omensight (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/3oypFhaTURYbZqqEy2rYX4) |
