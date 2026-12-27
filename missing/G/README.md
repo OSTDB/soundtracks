@@ -6031,7 +6031,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Golfinite | 219801 | [219801-golfinite.json](./219801-golfinite.json) |
 | Golfinity | 60075 | [60075-golfinity.json](./60075-golfinity.json) |
 | Golfkrillion.org | 435987 | [435987-golfkrillion-org.json](./435987-golfkrillion-org.json) |
-| Golfslinger | 330943 | [330943-golfslinger.json](./330943-golfslinger.json) |
 | Golfstacle! Minigolf | 260476 | [260476-golfstacle-minigolf.json](./260476-golfstacle-minigolf.json) |
 | Golftacular! | 351646 | [351646-golftacular.json](./351646-golftacular.json) |
 | GolfTopia | 126952 | [126952-golftopia.json](./126952-golftopia.json) |
