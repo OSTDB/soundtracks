@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T03:56:13.410Z",
-  "total_soundtracks": 4940,
+  "generated_at": "2026-12-27T04:06:09.033Z",
+  "total_soundtracks": 4944,
   "games": [
     {
       "igdb_id": 292844,
@@ -13816,6 +13816,19 @@
       ]
     },
     {
+      "igdb_id": 328733,
+      "game_name": "Doll Style: Underground Design and Dress",
+      "game_url": "https://ostdb.net/games/doll-style-underground-design-and-dress",
+      "albums": [
+        {
+          "album_name": "Doll Style: Underground Design and Dress (Original Videogame Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7BL9618ctP2iU2YPiVwYKi",
+          "apple_music_url": "https://music.apple.com/us/album/doll-style-underground-design-and-dress-original/1780041389",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 75304,
       "game_name": "Dolmen",
       "game_url": "https://ostdb.net/games/dolmen",
@@ -21040,6 +21053,19 @@
       ]
     },
     {
+      "igdb_id": 329000,
+      "game_name": "Gorilla Attack",
+      "game_url": "https://ostdb.net/games/gorilla-attack",
+      "albums": [
+        {
+          "album_name": "Gorilla Attack (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3SNhcJC1lUvLksy9MVVGDe",
+          "apple_music_url": "https://music.apple.com/us/album/gorilla-attack-original-soundtrack/6777980782",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 333676,
       "game_name": "Gorn 2",
       "game_url": "https://ostdb.net/games/gorn-2",
@@ -21274,6 +21300,19 @@
           "album_name": "Grand Theft Auto: San Andreas (Official Theme Song)",
           "spotify_url": "https://open.spotify.com/album/20kEyCFY0DQz9VwbhxkKgZ",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 328915,
+      "game_name": "Grandma, No!",
+      "game_url": "https://ostdb.net/games/grandma-no",
+      "albums": [
+        {
+          "album_name": "Grandma No! (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/31bZ0fu5Xwg2M03kQl1mGl",
+          "apple_music_url": "https://music.apple.com/us/album/grandma-no-original-game-soundtrack/1814264879",
           "album_link_url": ""
         }
       ]
@@ -42499,6 +42538,19 @@
           "album_name": "Scrubbin' Trubble (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/06dYNMu2seXUqSnDjas8Fg",
           "apple_music_url": "https://music.apple.com/us/album/scrubbin-trubble-original-game-soundtrack/1875391234",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 328742,
+      "game_name": "Scuffy Game",
+      "game_url": "https://ostdb.net/games/scuffy-game",
+      "albums": [
+        {
+          "album_name": "Scuffy Game (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6IqPg5ILAiM1vh6x1VDoam",
+          "apple_music_url": "https://music.apple.com/us/album/scuffy-game-original-game-soundtrack/1799494164",
           "album_link_url": ""
         }
       ]
