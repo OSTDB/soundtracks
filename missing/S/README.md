@@ -11617,6 +11617,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skibidi War: Toilets Attack | 263614 | [263614-skibidi-war-toilets-attack.json](./263614-skibidi-war-toilets-attack.json) |
 | Skibidi: Escape from Toilets | 270907 | [270907-skibidi-escape-from-toilets.json](./270907-skibidi-escape-from-toilets.json) |
 | Skibidi.io | 274277 | [274277-skibidi-io.json](./274277-skibidi-io.json) |
+| Skibiditernal | 438934 | [438934-skibiditernal.json](./438934-skibiditernal.json) |
 | SkibidiVerse | 266905 | [266905-skibidiverse.json](./266905-skibidiverse.json) |
 | Skibs | 113923 | [113923-skibs.json](./113923-skibs.json) |
 | Skibum | 58534 | [58534-skibum.json](./58534-skibum.json) |
@@ -14184,6 +14185,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snakenoid Deluxe | 84874 | [84874-snakenoid-deluxe.json](./84874-snakenoid-deluxe.json) |
 | Snakenpon | 164065 | [164065-snakenpon.json](./164065-snakenpon.json) |
 | Snakeout | 138725 | [138725-snakeout.json](./138725-snakeout.json) |
+| Snakepit [USA] | 438952 | [438952-snakepit-usa.json](./438952-snakepit-usa.json) |
 | Snakepit Larry | 192523 | [192523-snakepit-larry.json](./192523-snakepit-larry.json) |
 | SnakeQR | 146844 | [146844-snakeqr.json](./146844-snakeqr.json) |
 | Snaker 3000 | 337367 | [337367-snaker-3000.json](./337367-snaker-3000.json) |
@@ -14574,6 +14576,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snow | 166450 | [166450-snow.json](./166450-snow.json) |
 | Snow | 221025 | [221025-snow.json](./221025-snow.json) |
 | Snow | 6749 | [6749-snow.json](./6749-snow.json) |
+| Snow and Loathing | 438951 | [438951-snow-and-loathing.json](./438951-snow-and-loathing.json) |
 | Snow Angel | 264127 | [264127-snow-angel.json](./264127-snow-angel.json) |
 | Snow Apocalypse | 155686 | [155686-snow-apocalypse.json](./155686-snow-apocalypse.json) |
 | Snow Arena | 119497 | [119497-snow-arena.json](./119497-snow-arena.json) |
@@ -17422,6 +17425,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sorry Sir, I'm out of controls | 184581 | [184581-sorry-sir-im-out-of-controls.json](./184581-sorry-sir-im-out-of-controls.json) |
 | Sorry to Bother You | 177399 | [177399-sorry-to-bother-you.json](./177399-sorry-to-bother-you.json) |
 | Sorry, James | 65581 | [65581-sorry-james.json](./65581-sorry-james.json) |
+| Sorry, Slimes!: Demon Lord Deadline | 438945 | [438945-sorry-slimes-demon-lord-deadline.json](./438945-sorry-slimes-demon-lord-deadline.json) |
 | Sorry, We Have A Policy | 256765 | [256765-sorry-we-have-a-policy.json](./256765-sorry-we-have-a-policy.json) |
 | Sorry, We're Open | 200176 | [200176-sorry-were-open.json](./200176-sorry-were-open.json) |
 | Sorry, Wrong Door | 215931 | [215931-sorry-wrong-door.json](./215931-sorry-wrong-door.json) |
@@ -18543,6 +18547,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Gate Rush | 259565 | [259565-space-gate-rush.json](./259565-space-gate-rush.json) |
 | Space Gears | 241497 | [241497-space-gears.json](./241497-space-gears.json) |
 | Space Geekz: The Crunchy Flakes Conspiracy | 74258 | [74258-space-geekz-the-crunchy-flakes-conspiracy.json](./74258-space-geekz-the-crunchy-flakes-conspiracy.json) |
+| Space Geiger | 438980 | [438980-space-geiger.json](./438980-space-geiger.json) |
 | Space Genesis | 198328 | [198328-space-genesis.json](./198328-space-genesis.json) |
 | Space Ghost Pirate Zombie Slayer | 30603 | [30603-space-ghost-pirate-zombie-slayer.json](./30603-space-ghost-pirate-zombie-slayer.json) |
 | Space Giraffe | 15991 | [15991-space-giraffe.json](./15991-space-giraffe.json) |
@@ -26057,6 +26062,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Storyblocks + Cat Games + Soko Games | 335100 | [335100-storyblocks-cat-games-soko-games.json](./335100-storyblocks-cat-games-soko-games.json) |
 | Storyblocks: The King | 188110 | [188110-storyblocks-the-king.json](./188110-storyblocks-the-king.json) |
 | Storybook Brawl | 147511 | [147511-storybook-brawl.json](./147511-storybook-brawl.json) |
+| Storybook Idle Incremental | 438950 | [438950-storybook-idle-incremental.json](./438950-storybook-idle-incremental.json) |
 | Storybook of Tactics | 258612 | [258612-storybook-of-tactics.json](./258612-storybook-of-tactics.json) |
 | Storybook Weaver | 252083 | [252083-storybook-weaver.json](./252083-storybook-weaver.json) |
 | Storybook Weaver Deluxe | 93096 | [93096-storybook-weaver-deluxe.json](./93096-storybook-weaver-deluxe.json) |
