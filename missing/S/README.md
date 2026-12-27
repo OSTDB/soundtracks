@@ -9663,7 +9663,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Siege: World War II | 233404 | [233404-siege-world-war-ii.json](./233404-siege-world-war-ii.json) |
 | Siege! | 28494 | [28494-siege.json](./28494-siege.json) |
 | Siegebreaker | 276967 | [276967-siegebreaker.json](./276967-siegebreaker.json) |
-| Siegecaster | 331169 | [331169-siegecaster.json](./331169-siegecaster.json) |
 | Siegecraft | 175493 | [175493-siegecraft.json](./175493-siegecraft.json) |
 | Siegecraft Commander | 26810 | [26810-siegecraft-commander.json](./26810-siegecraft-commander.json) |
 | Siegecraft Defender | 175525 | [175525-siegecraft-defender.json](./175525-siegecraft-defender.json) |
