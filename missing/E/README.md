@@ -1601,7 +1601,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Electrical Safety VR Training | 226519 | [226519-electrical-safety-vr-training.json](./226519-electrical-safety-vr-training.json) |
 | Electrician | 41304 | [41304-electrician.json](./41304-electrician.json) |
 | Electrician Simulator | 118473 | [118473-electrician-simulator.json](./118473-electrician-simulator.json) |
-| Electrician Simulator VR | 326444 | [326444-electrician-simulator-vr.json](./326444-electrician-simulator-vr.json) |
 | Electrician Simulator: First Shock | 186506 | [186506-electrician-simulator-first-shock.json](./186506-electrician-simulator-first-shock.json) |
 | Electrician Simulator: Smart Devices | 245991 | [245991-electrician-simulator-smart-devices.json](./245991-electrician-simulator-smart-devices.json) |
 | Electricman 2: The Tournament of Voltagen | 195021 | [195021-electricman-2-the-tournament-of-voltagen.json](./195021-electricman-2-the-tournament-of-voltagen.json) |
