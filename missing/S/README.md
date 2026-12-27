@@ -7550,7 +7550,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shēnxiàn Mígōng | 157908 | [157908-shenxian-migong.json](./157908-shenxian-migong.json) |
 | Shēnyuān | 165700 | [165700-shenyuan.json](./165700-shenyuan.json) |
 | Sheol | 127871 | [127871-sheol.json](./127871-sheol.json) |
-| Sheol Inferno | 324943 | [324943-sheol-inferno.json](./324943-sheol-inferno.json) |
 | Shep Hard | 281439 | [281439-shep-hard.json](./281439-shep-hard.json) |
 | Shepard Fairey VR: Damaged | 110899 | [110899-shepard-fairey-vr-damaged.json](./110899-shepard-fairey-vr-damaged.json) |
 | Shepherd | 192319 | [192319-shepherd.json](./192319-shepherd.json) |
