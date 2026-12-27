@@ -1813,7 +1813,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Captures II | 170550 | [170550-captures-ii.json](./170550-captures-ii.json) |
 | Caput Mortum | 341136 | [341136-caput-mortum.json](./341136-caput-mortum.json) |
 | CapWired | 433215 | [433215-capwired.json](./433215-capwired.json) |
-| Capy Castaway | 325171 | [325171-capy-castaway.json](./325171-capy-castaway.json) |
 | Capy Hoky | 129426 | [129426-capy-hoky.json](./129426-capy-hoky.json) |
 | Capybara | 229820 | [229820-capybara.json](./229820-capybara.json) |
 | Capybara Carbonara | 132760 | [132760-capybara-carbonara.json](./132760-capybara-carbonara.json) |
