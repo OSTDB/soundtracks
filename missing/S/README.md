@@ -11113,7 +11113,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sister Princess | 58446 | [58446-sister-princess.json](./58446-sister-princess.json) |
 | Sister Princess 2 | 58437 | [58437-sister-princess-2.json](./58437-sister-princess-2.json) |
 | Sister Princess: Re Pure | 49815 | [49815-sister-princess-re-pure.json](./49815-sister-princess-re-pure.json) |
-| Sister Ray | 327245 | [327245-sister-ray.json](./327245-sister-ray.json) |
 | Sister Slave: Faithful Girl's Slave Training | 83230 | [83230-sister-slave-faithful-girls-slave-training.json](./83230-sister-slave-faithful-girls-slave-training.json) |
 | Sister Sonic | 232767 | [232767-sister-sonic.json](./232767-sister-sonic.json) |
 | Sister Splash | 205999 | [205999-sister-splash.json](./205999-sister-splash.json) |
