@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T00:36:36.458Z",
-  "total_soundtracks": 4850,
+  "generated_at": "2026-12-27T00:46:10.728Z",
+  "total_soundtracks": 4855,
   "games": [
     {
       "igdb_id": 292844,
@@ -8719,6 +8719,19 @@
       ]
     },
     {
+      "igdb_id": 337015,
+      "game_name": "Cereal Reaper",
+      "game_url": "https://ostdb.net/games/cereal-reaper",
+      "albums": [
+        {
+          "album_name": "Cereal Reaper (Official Demo Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2stmBQWvDKAxVZjbRKz9C7",
+          "apple_music_url": "https://music.apple.com/us/album/cereal-reaper-official-demo-soundtrack/1803189596",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 96651,
       "game_name": "Ceress and Orea",
       "game_url": "https://ostdb.net/games/ceress-and-orea",
@@ -13377,6 +13390,19 @@
           "album_name": "Disney Speedstorm (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/36IOis7iWcIQYL9OBXRpT8",
           "apple_music_url": "https://music.apple.com/us/album/disney-speedstorm-original-video-game-soundtrack/1756422693",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 337027,
+      "game_name": "Disney Villains Cursed Café",
+      "game_url": "https://ostdb.net/games/disney-villains-cursed-cafe",
+      "albums": [
+        {
+          "album_name": "Disney Villains Cursed Café (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6eOZcBAjoPfkNWI4yzwb2a",
+          "apple_music_url": "https://music.apple.com/us/album/disney-villains-cursed-caf%C3%A9-original-video-game-soundtrack/1802930888",
           "album_link_url": ""
         }
       ]
@@ -22189,6 +22215,19 @@
           "album_name": "Hardspace: Shipbreaker (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6RpXswMAN808e4apXHMlQ2",
           "apple_music_url": "https://music.apple.com/us/album/hardspace-shipbreaker-original-soundtrack/1745312591",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 337041,
+      "game_name": "Harmless Lies",
+      "game_url": "https://ostdb.net/games/harmless-lies",
+      "albums": [
+        {
+          "album_name": "Harmless Lies (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/432kIMHH2iaGMunFHx1L30",
+          "apple_music_url": "https://music.apple.com/us/album/harmless-lies-original-soundtrack/1762937767",
           "album_link_url": ""
         }
       ]
@@ -31848,6 +31887,19 @@
       ]
     },
     {
+      "igdb_id": 337088,
+      "game_name": "Mr. Elevator",
+      "game_url": "https://ostdb.net/games/mr-elevator",
+      "albums": [
+        {
+          "album_name": "Mr.Elevator (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6u9OKju72hcVVVKfz8IzJ5",
+          "apple_music_url": "https://music.apple.com/us/album/mr-elevator-original-soundtrack/1837764816",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 31780,
       "game_name": "Mu Cartographer",
       "game_url": "https://ostdb.net/games/mu-cartographer",
@@ -33607,6 +33659,19 @@
           "album_name": "Noreya: The Gold Project (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5JcDIY3iVTtfnGBicUvRl9",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 336868,
+      "game_name": "Norse: Oath of Blood",
+      "game_url": "https://ostdb.net/games/norse-oath-of-blood",
+      "albums": [
+        {
+          "album_name": "Norse: Oath of Blood (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5m543HNEQF4xsX34myGbSm",
+          "apple_music_url": "https://music.apple.com/us/album/norse-oath-of-blood-original-game-soundtrack/6768417424",
           "album_link_url": ""
         }
       ]
