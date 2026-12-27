@@ -930,7 +930,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hamsterball | 70100 | [70100-hamsterball.json](./70100-hamsterball.json) |
 | HamsterBall Soccer | 256116 | [256116-hamsterball-soccer.json](./256116-hamsterball-soccer.json) |
 | Hamsterdam | 107219 | [107219-hamsterdam.json](./107219-hamsterdam.json) |
-| Hamstermind | 335227 | [335227-hamstermind.json](./335227-hamstermind.json) |
 | HamsterVeRse | 153887 | [153887-hamsterverse.json](./153887-hamsterverse.json) |
 | Hamsterz Life | 9248 | [9248-hamsterz-life.json](./9248-hamsterz-life.json) |
 | Hamstrr: Run & Roam | 438249 | [438249-hamstrr-run-and-roam.json](./438249-hamstrr-run-and-roam.json) |
