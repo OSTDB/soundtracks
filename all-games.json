@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T06:06:11.695Z",
-  "total_soundtracks": 4996,
+  "generated_at": "2026-12-27T06:16:08.097Z",
+  "total_soundtracks": 4998,
   "games": [
     {
       "igdb_id": 292844,
@@ -1143,6 +1143,19 @@
           "album_name": "After Death (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3M9mOkEG5bbzjEobAlepHc",
           "apple_music_url": "https://music.apple.com/us/album/after-death-original-game-soundtrack/6822420393",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 323935,
+      "game_name": "After Inc.",
+      "game_url": "https://ostdb.net/games/after-inc",
+      "albums": [
+        {
+          "album_name": "After Inc. (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4xAG5O6ABmp68YfFtWO35U",
+          "apple_music_url": "https://music.apple.com/us/album/after-inc-original-soundtrack/6803352700",
           "album_link_url": ""
         }
       ]
@@ -7624,6 +7637,19 @@
           "album_name": "Bubble Bobble 4 Friends Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1e1QOxdOcSwyBptAge5xSw",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 323925,
+      "game_name": "BubbleBeast DigiDungeon",
+      "game_url": "https://ostdb.net/games/bubblebeast-digidungeon",
+      "albums": [
+        {
+          "album_name": "BubbleBeast DigiDungeon (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7sqVypcTZ4akww8NQGUo4n",
+          "apple_music_url": "https://music.apple.com/us/album/bubblebeast-digidungeon-original-game-soundtrack/1805449154",
           "album_link_url": ""
         }
       ]
