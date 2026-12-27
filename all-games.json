@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T01:26:32.060Z",
-  "total_soundtracks": 4874,
+  "generated_at": "2026-12-27T01:36:23.497Z",
+  "total_soundtracks": 4879,
   "games": [
     {
       "igdb_id": 292844,
@@ -25946,6 +25946,19 @@
       ]
     },
     {
+      "igdb_id": 335137,
+      "game_name": "Katamari Damacy Rolling Live",
+      "game_url": "https://ostdb.net/games/katamari-damacy-rolling-live",
+      "albums": [
+        {
+          "album_name": "Katamari Damacy Rolling Live (Original Soundtrack -Lalamari Damacy)",
+          "spotify_url": "https://open.spotify.com/album/2kxF3CZvI1HijI3zkpD5lT",
+          "apple_music_url": "https://music.apple.com/us/album/katamari-damacy-rolling-live-original-soundtrack-lalamari/1804487408",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 6459,
       "game_name": "Katamari Forever",
       "game_url": "https://ostdb.net/games/katamari-forever",
@@ -31557,6 +31570,19 @@
           "album_name": "Monster Train 2: Destiny of the Railforged (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7zNpKk0Q6z0v5QzPEkF5v5",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 334706,
+      "game_name": "Monsterpatch",
+      "game_url": "https://ostdb.net/games/monsterpatch",
+      "albums": [
+        {
+          "album_name": "Monsterpatch (Original Game Soundtrack), Vol. 1",
+          "spotify_url": "https://open.spotify.com/album/31mY2RFCXCLnqOLs3c0IPG",
+          "apple_music_url": "https://music.apple.com/us/album/monsterpatch-original-game-soundtrack-vol-1/6782231897",
           "album_link_url": ""
         }
       ]
@@ -39340,6 +39366,19 @@
           "album_name": "Renoir (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6z9SP64nzXqs1PdOuOIP4P",
           "apple_music_url": "https://music.apple.com/us/album/renoir-original-game-soundtrack/1435918636",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 334971,
+      "game_name": "Rentlord",
+      "game_url": "https://ostdb.net/games/rentlord",
+      "albums": [
+        {
+          "album_name": "Rentlord (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0YLWvcVDCJvczIk096ggnI",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -53401,6 +53440,19 @@
       ]
     },
     {
+      "igdb_id": 335131,
+      "game_name": "Titan Isles",
+      "game_url": "https://ostdb.net/games/titan-isles",
+      "albums": [
+        {
+          "album_name": "Titan Isles (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0wAE9dQgG3v6AM8ruU9dei",
+          "apple_music_url": "https://music.apple.com/us/album/titan-isles-original-video-game-soundtrack/1843351514",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2115,
       "game_name": "Titanfall",
       "game_url": "https://ostdb.net/games/titanfall",
@@ -56559,6 +56611,19 @@
           "album_name": "Wanderburg (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1PbBgpcZHsbaRE6y10Z0VE",
           "apple_music_url": "https://music.apple.com/us/album/wanderburg-original-game-soundtrack/6822366063",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 334605,
+      "game_name": "Wanderling",
+      "game_url": "https://ostdb.net/games/wanderling",
+      "albums": [
+        {
+          "album_name": "Wanderling (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1HJ4qoNjOWdkCA3aovo8xs",
+          "apple_music_url": "https://music.apple.com/us/album/wanderling-original-soundtrack/1858107917",
           "album_link_url": ""
         }
       ]
