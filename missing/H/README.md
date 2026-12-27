@@ -7329,7 +7329,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HK Project | 57890 | [57890-hk-project.json](./57890-hk-project.json) |
 | HL: Minimal Edition | 177973 | [177973-hl-minimal-edition.json](./177973-hl-minimal-edition.json) |
 | Hlina | 244996 | [244996-hlina.json](./244996-hlina.json) |
-| Hlína | 335501 | [335501-hlina.json](./335501-hlina.json) |
 | Hlípa | 131414 | [131414-hlipa.json](./131414-hlipa.json) |
 | Hljod | 235919 | [235919-hljod.json](./235919-hljod.json) |
 | Hmmsim 2: Train Simulator | 101134 | [101134-hmmsim-2-train-simulator.json](./101134-hmmsim-2-train-simulator.json) |
