@@ -7249,7 +7249,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ambermoon.net | 217853 | [217853-ambermoon-net.json](./217853-ambermoon-net.json) |
 | Ambers Boom | 44299 | [44299-ambers-boom.json](./44299-ambers-boom.json) |
 | Amberskull | 56208 | [56208-amberskull.json](./56208-amberskull.json) |
-| Amberspire | 325713 | [325713-amberspire.json](./325713-amberspire.json) |
 | Amberstar | 2424 | [2424-amberstar.json](./2424-amberstar.json) |
 | Ambervein VR: Sandbox Survival | 434404 | [434404-ambervein-vr-sandbox-survival.json](./434404-ambervein-vr-sandbox-survival.json) |
 | Ambidangerous | 119802 | [119802-ambidangerous.json](./119802-ambidangerous.json) |
