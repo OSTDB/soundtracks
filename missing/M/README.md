@@ -10228,7 +10228,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minecraft: Godzilla | 285051 | [285051-minecraft-godzilla.json](./285051-minecraft-godzilla.json) |
 | Minecraft: Greek Mythology Mash-up | 234232 | [234232-minecraft-greek-mythology-mash-up.json](./234232-minecraft-greek-mythology-mash-up.json) |
 | Minecraft: Halloween Mash-up | 234676 | [234676-minecraft-halloween-mash-up.json](./234676-minecraft-halloween-mash-up.json) |
-| Minecraft: Hello Kitty and Friends | 329287 | [329287-minecraft-hello-kitty-and-friends.json](./329287-minecraft-hello-kitty-and-friends.json) |
 | Minecraft: Hermitcraft Season 9 Map | 316750 | [316750-minecraft-hermitcraft-season-9-map.json](./316750-minecraft-hermitcraft-season-9-map.json) |
 | Minecraft: Horse Update | 221871 | [221871-minecraft-horse-update.json](./221871-minecraft-horse-update.json) |
 | Minecraft: How To Train Your Dragon | 254209 | [254209-minecraft-how-to-train-your-dragon.json](./254209-minecraft-how-to-train-your-dragon.json) |
