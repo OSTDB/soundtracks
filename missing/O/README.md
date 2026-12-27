@@ -2566,7 +2566,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oniria Crimes | 116677 | [116677-oniria-crimes.json](./116677-oniria-crimes.json) |
 | Oniria Crimes: Rounder Edition | 146142 | [146142-oniria-crimes-rounder-edition.json](./146142-oniria-crimes-rounder-edition.json) |
 | Oniria Dreamscapes | 435783 | [435783-oniria-dreamscapes.json](./435783-oniria-dreamscapes.json) |
-| Oniriam | 322984 | [322984-oniriam.json](./322984-oniriam.json) |
 | Onirica | 216347 | [216347-onirica.json](./216347-onirica.json) |
 | Onirike | 122620 | [122620-onirike.json](./122620-onirike.json) |
 | Onirike: Collector's Edition | 146124 | [146124-onirike-collectors-edition.json](./146124-onirike-collectors-edition.json) |
