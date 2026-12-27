@@ -5931,7 +5931,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Noman's Dungeon | 181177 | [181177-nomans-dungeon.json](./181177-nomans-dungeon.json) |
 | Nomark Baku Haitou: Shijou Saikyou no Jakushi Tatsu | 44401 | [44401-nomark-baku-haitou-shijou-saikyou-no-jakushi-tatsu.json](./44401-nomark-baku-haitou-shijou-saikyou-no-jakushi-tatsu.json) |
 | NOMBZ: Night of a Million Billion Zombies | 209408 | [209408-nombz-night-of-a-million-billion-zombies.json](./209408-nombz-night-of-a-million-billion-zombies.json) |
-| Nomia | 338730 | [338730-nomia.json](./338730-nomia.json) |
 | Nomifactory | 256587 | [256587-nomifactory.json](./256587-nomifactory.json) |
 | Nominader | 118244 | [118244-nominader.json](./118244-nominader.json) |
 | Nominal | 163312 | [163312-nominal.json](./163312-nominal.json) |
