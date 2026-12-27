@@ -14045,7 +14045,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moorhuhn Jump and Run: Traps and Treasures 3 | 320462 | [320462-moorhuhn-jump-and-run-traps-and-treasures-3.json](./320462-moorhuhn-jump-and-run-traps-and-treasures-3.json) |
 | Moorhuhn Kart | 153469 | [153469-moorhuhn-kart.json](./153469-moorhuhn-kart.json) |
 | Moorhuhn Kart | 47070 | [47070-moorhuhn-kart.json](./47070-moorhuhn-kart.json) |
-| Moorhuhn Kart 4 | 328411 | [328411-moorhuhn-kart-4.json](./328411-moorhuhn-kart-4.json) |
 | Moorhuhn Knights & Castles | 80003 | [80003-moorhuhn-knights-and-castles.json](./80003-moorhuhn-knights-and-castles.json) |
 | Moorhuhn la Compil' | 282477 | [282477-moorhuhn-la-compil.json](./282477-moorhuhn-la-compil.json) |
 | Moorhuhn ohne Ende | 282434 | [282434-moorhuhn-ohne-ende.json](./282434-moorhuhn-ohne-ende.json) |
