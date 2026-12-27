@@ -4170,7 +4170,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightmare Cafe X | 339180 | [339180-nightmare-cafe-x.json](./339180-nightmare-cafe-x.json) |
 | Nightmare Castle | 229428 | [229428-nightmare-castle.json](./229428-nightmare-castle.json) |
 | Nightmare Cave | 121964 | [121964-nightmare-cave.json](./121964-nightmare-cave.json) |
-| Nightmare Circus | 327111 | [327111-nightmare-circus.json](./327111-nightmare-circus.json) |
 | Nightmare Circus | 46177 | [46177-nightmare-circus.json](./46177-nightmare-circus.json) |
 | Nightmare Collection: Telephone Call | 293657 | [293657-nightmare-collection-telephone-call.json](./293657-nightmare-collection-telephone-call.json) |
 | Nightmare Cops | 51522 | [51522-nightmare-cops.json](./51522-nightmare-cops.json) |
