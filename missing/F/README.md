@@ -1843,7 +1843,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fantasy of Master | 241228 | [241228-fantasy-of-master.json](./241228-fantasy-of-master.json) |
 | Fantasy of War | 224735 | [224735-fantasy-of-war.json](./224735-fantasy-of-war.json) |
 | Fantasy Office | 226445 | [226445-fantasy-office.json](./226445-fantasy-office.json) |
-| Fantasy Online 2 | 327624 | [327624-fantasy-online-2.json](./327624-fantasy-online-2.json) |
 | Fantasy Online: Remake | 274777 | [274777-fantasy-online-remake.json](./274777-fantasy-online-remake.json) |
 | Fantasy Pinball | 230713 | [230713-fantasy-pinball.json](./230713-fantasy-pinball.json) |
 | Fantasy Puzzle Hamster Monogatari Mahou no Meikyuu | 287261 | [287261-fantasy-puzzle-hamster-monogatari-mahou-no-meikyuu.json](./287261-fantasy-puzzle-hamster-monogatari-mahou-no-meikyuu.json) |
