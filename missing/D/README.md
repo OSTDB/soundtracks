@@ -7259,6 +7259,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Difference | 313664 | [313664-difference.json](./313664-difference.json) |
 | Difference Games | 255057 | [255057-difference-games.json](./255057-difference-games.json) |
 | Differences | 233617 | [233617-differences.json](./233617-differences.json) |
+| Different Realm: Kuon no Kenja | 438866 | [438866-different-realm-kuon-no-kenja.json](./438866-different-realm-kuon-no-kenja.json) |
 | Different Stories VR | 169592 | [169592-different-stories-vr.json](./169592-different-stories-vr.json) |
 | Different Strokes | 213030 | [213030-different-strokes.json](./213030-different-strokes.json) |
 | Differently Fast | 74519 | [74519-differently-fast.json](./74519-differently-fast.json) |
@@ -7328,6 +7329,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dig the Ground | 164226 | [164226-dig-the-ground.json](./164226-dig-the-ground.json) |
 | Dig the World | 434706 | [434706-dig-the-world.json](./434706-dig-the-world.json) |
 | Dig This! | 186434 | [186434-dig-this.json](./186434-dig-this.json) |
+| Dig Through Earth | 438865 | [438865-dig-through-earth.json](./438865-dig-through-earth.json) |
 | Dig to the Stars | 113408 | [113408-dig-to-the-stars.json](./113408-dig-to-the-stars.json) |
 | Dig-N-Rig | 51309 | [51309-dig-n-rig.json](./51309-dig-n-rig.json) |
 | Dig-Rock: Documentary of Youthful Sounds | 225387 | [225387-dig-rock-documentary-of-youthful-sounds.json](./225387-dig-rock-documentary-of-youthful-sounds.json) |
