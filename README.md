@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 4,850" src="https://img.shields.io/badge/soundtracks-4%2C850-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 4,344" src="https://img.shields.io/badge/games-4%2C344-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 293,766" src="https://img.shields.io/badge/missing-293%2C766-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 283,666" src="https://img.shields.io/badge/missing-283%2C666-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-black-knight-chronicles-the-widow-without-time"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/c0/61/83c06182-9f44-934a-7aff-a5681c591698/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>The Black Knight Chronicles: The Widow without Time</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tiny-pixels-vol-2-stormy-knights"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/1e/c9/7a1ec9ce-9b3c-3393-d89f-3730b7b29b7e/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Tiny Pixels Vol. 2: Stormy Knights</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kinder-finders"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3c/95/f8/3c95f8db-94a6-cad5-7f05-74c1fabc6d76/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Kinder Finders</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/cubey-quarry"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/3f/20/d13f20b8-6894-ff52-49c5-2f9bc1bf7866/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Cubey Quarry</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/doors"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/af/bf/aa/afbfaa1e-f27d-dc11-ba61-3627ea5e89a2/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Doors</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dusty"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/4a/78/864a78b4-c83c-e804-c1f6-dc03ac795496/5063561855651_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Dusty</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/touhou-chouhatsuyou-burgeoning-tresses-of-longevity"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/bd/f0/2dbdf0a8-b603-5580-856d-588d9a090303/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Touhou Chouhatsuyou: Burgeoning Tresses of Longevity</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/paws-and-potions"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/95/56/f59556e5-eb0d-a385-516f-dc5373c9d1ce/5063807625161_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Paws &amp; Potions</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/just-the-boss-fights"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/22/61/172261f3-ac2d-207f-8a1f-087fc4741904/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Just the Boss Fights</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rig-riot"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/82/c0/9a/82c09a4c-98e2-48e9-3c6b-28816290cdc8/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Rig Riot</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/battlewrights"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/18/5b/8f185b8b-1380-4104-6d05-78ec66c937e1/057914616810.png/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Battlewrights</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/youniverse"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a4/03/2f/a4032fef-222c-380e-b2da-54b6fe878170/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Youniverse</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dinos-td"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/f2/a3/bff2a3bf-be1a-3025-cd55-d4916da4ffc3/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Dinos TD</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fightland"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/1c/cf/c41ccf77-c30c-2784-2870-d4197d66266c/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Fightland</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/black-mirror-thronglets"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5c/19/4d/5c194d22-49d2-6a5c-c040-17b2a2d324c2/810123166411.png/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Black Mirror: Thronglets</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/captured-2"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/46/21/eb/4621eb42-f2a5-b097-4e83-bfaedccffe01/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Captured 2</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/to-the-moon"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/63/fb/2d/63fb2d38-456f-84c5-9a50-0841c4663d21/194152627366.png/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>To the Moon</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/platina-lab"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/85/83/ec/8583ec49-f4c8-9611-38f5-92cbb1b83f5c/859719903351_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Platina: Lab</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/astroscaper"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/0a/d5/940ad51f-80f9-8ec2-a016-cefea0b410d7/885975946573_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>AstroScaper</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mortality-decomp-killers"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/ea/c5/74eac5d2-224a-3636-6055-dba82f18642b/5063740128255_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Mortality Decomp. Killers</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/seeds"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/60/8d/2e608d24-5aa7-8bd8-8eb3-b7e78cda7095/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Seeds</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bloodletter"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/9e/42/e99e42a0-1fa2-43d9-dba1-14a205c32884/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Bloodletter</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/pine"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/30/db/f930db5f-a642-26f7-4b16-23a93839a6be/3616402777593.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Pine</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kappa-quest"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/0f/35/570f35bd-87ea-572d-2dfe-09d75a1bcd5d/199999260202.png/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Kappa Quest</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (293,766 games).
+More in **[missing/](missing/README.md)** (283,666 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -111,4 +111,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,850 soundtracks &middot; last updated 2026-12-27T00:36:30.898Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 4,850 soundtracks &middot; last updated 2026-12-27T00:41:08.249Z</sub>
