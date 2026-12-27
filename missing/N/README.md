@@ -1983,7 +1983,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nelson and the Magic Cauldron: The Journey | 188494 | [188494-nelson-and-the-magic-cauldron-the-journey.json](./188494-nelson-and-the-magic-cauldron-the-journey.json) |
 | Nelson Piquet's Grand Prix Evolution | 73547 | [73547-nelson-piquets-grand-prix-evolution.json](./73547-nelson-piquets-grand-prix-evolution.json) |
 | Nelu's Adventure | 236903 | [236903-nelus-adventure.json](./236903-nelus-adventure.json) |
-| Nelumbra | 333178 | [333178-nelumbra.json](./333178-nelumbra.json) |
 | Nemac IV | 138259 | [138259-nemac-iv.json](./138259-nemac-iv.json) |
 | Nemesis | 18630 | [18630-nemesis.json](./18630-nemesis.json) |
 | Nemesis | 197671 | [197671-nemesis.json](./197671-nemesis.json) |
