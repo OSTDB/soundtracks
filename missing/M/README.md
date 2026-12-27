@@ -2643,7 +2643,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Manabaz | 255299 | [255299-manabaz.json](./255299-manabaz.json) |
 | Manabi Get! | 222205 | [222205-manabi-get.json](./222205-manabi-get.json) |
 | ManaBorne | 437721 | [437721-manaborne.json](./437721-manaborne.json) |
-| Manacaster | 334054 | [334054-manacaster.json](./334054-manacaster.json) |
 | Manacircle | 192501 | [192501-manacircle.json](./192501-manacircle.json) |
 | Manacle | 238453 | [238453-manacle.json](./238453-manacle.json) |
 | Manaclysm | 258388 | [258388-manaclysm.json](./258388-manaclysm.json) |
