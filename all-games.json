@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T01:16:13.837Z",
-  "total_soundtracks": 4868,
+  "generated_at": "2026-12-27T01:26:32.060Z",
+  "total_soundtracks": 4874,
   "games": [
     {
       "igdb_id": 292844,
@@ -22168,6 +22168,19 @@
       ]
     },
     {
+      "igdb_id": 335227,
+      "game_name": "Hamstermind",
+      "game_url": "https://ostdb.net/games/hamstermind",
+      "albums": [
+        {
+          "album_name": "Hamstermind (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4leawW7CVVpM4qK8nTq45z",
+          "apple_music_url": "https://music.apple.com/us/album/hamstermind-original-soundtrack/6814478278",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 9101,
       "game_name": "Hand of Fate",
       "game_url": "https://ostdb.net/games/hand-of-fate",
@@ -28228,6 +28241,19 @@
       ]
     },
     {
+      "igdb_id": 335015,
+      "game_name": "Lolife",
+      "game_url": "https://ostdb.net/games/lolife",
+      "albums": [
+        {
+          "album_name": "Lolife (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5nKbpoX6KADVzQuckcMhvP",
+          "apple_music_url": "https://music.apple.com/us/album/lolife-original-video-game-soundtrack/1800977811",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 8117,
       "game_name": "Lone Survivor",
       "game_url": "https://ostdb.net/games/lone-survivor",
@@ -32896,6 +32922,19 @@
           "album_name": "Nephilim (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7uNy4R464LnDjSyLVrzwsm",
           "apple_music_url": "https://music.apple.com/us/album/nephilim-original-soundtrack/1788893819",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 335376,
+      "game_name": "Nerve",
+      "game_url": "https://ostdb.net/games/nerve",
+      "albums": [
+        {
+          "album_name": "Nerve (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7KAaJ53uKVpvhAW6m6VeHa",
+          "apple_music_url": "https://music.apple.com/us/album/nerve-original-game-soundtrack/1556414132",
           "album_link_url": ""
         }
       ]
@@ -41166,6 +41205,19 @@
       ]
     },
     {
+      "igdb_id": 335293,
+      "game_name": "Ryder",
+      "game_url": "https://ostdb.net/games/ryder",
+      "albums": [
+        {
+          "album_name": "Ryder (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/521qX6Bdi62jUi5Vt70uDg",
+          "apple_music_url": "https://music.apple.com/us/album/ryder-official-game-soundtrack/1833829298",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 342566,
       "game_name": "S.p.l.i.t",
       "game_url": "https://ostdb.net/games/s-p-l-i-t",
@@ -42886,6 +42938,19 @@
           "album_name": "Ship of Fools (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3AlAfHHR6XjWCvgS8dsrJS",
           "apple_music_url": "https://music.apple.com/us/album/ship-of-fools-original-soundtrack/1655401057",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 335588,
+      "game_name": "Ship, Inc.",
+      "game_url": "https://ostdb.net/games/ship-inc",
+      "albums": [
+        {
+          "album_name": "Ship, Inc. (Official Soundtrack) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/ship-inc-official-soundtrack-ep/1823391011",
           "album_link_url": ""
         }
       ]
@@ -46314,6 +46379,19 @@
           "album_name": "State of Decay 2 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3DfZXfUWuPAIGljNmyNvR1",
           "apple_music_url": "https://music.apple.com/us/album/state-of-decay-2-original-game-soundtrack/1382471639",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 335056,
+      "game_name": "Static Paradox",
+      "game_url": "https://ostdb.net/games/static-paradox",
+      "albums": [
+        {
+          "album_name": "Static Paradox (The Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4eHuD176bIOsL1c78rikq7",
+          "apple_music_url": "https://music.apple.com/us/album/static-paradox-the-official-soundtrack/1778410118",
           "album_link_url": ""
         }
       ]
