@@ -1215,6 +1215,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unables | 212167 | [212167-unables.json](./212167-unables.json) |
 | Unaccessible | 327981 | [327981-unaccessible.json](./327981-unaccessible.json) |
 | Unaccomplished | 281229 | [281229-unaccomplished.json](./281229-unaccomplished.json) |
+| Unaccounted | 438771 | [438771-unaccounted.json](./438771-unaccounted.json) |
 | Unaided Mission | 272132 | [272132-unaided-mission.json](./272132-unaided-mission.json) |
 | Unaided: 1939 | 31811 | [31811-unaided-1939.json](./31811-unaided-1939.json) |
 | Unaki | 211627 | [211627-unaki.json](./211627-unaki.json) |
@@ -2831,6 +2832,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untitled Rougelike Arcade Game | 273612 | [273612-untitled-rougelike-arcade-game.json](./273612-untitled-rougelike-arcade-game.json) |
 | Untitled RPG from WolfEye Studios | 313175 | [313175-untitled-rpg-from-wolfeye-studios.json](./313175-untitled-rpg-from-wolfeye-studios.json) |
 | Untitled Runeterra MMO | 225568 | [225568-untitled-runeterra-mmo.json](./225568-untitled-runeterra-mmo.json) |
+| Untitled Seitokai ni mo Ana wa Aru! Console Game | 438870 | [438870-untitled-seitokai-ni-mo-ana-wa-aru-console-game.json](./438870-untitled-seitokai-ni-mo-ana-wa-aru-console-game.json) |
 | Untitled Space Game | 153441 | [153441-untitled-space-game.json](./153441-untitled-space-game.json) |
 | Untitled Star Fox Minihack 2 | 259342 | [259342-untitled-star-fox-minihack-2.json](./259342-untitled-star-fox-minihack-2.json) |
 | Untitled Survival Game | 193193 | [193193-untitled-survival-game.json](./193193-untitled-survival-game.json) |
