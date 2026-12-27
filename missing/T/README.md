@@ -3725,7 +3725,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Temtem: Showdown | 254718 | [254718-temtem-showdown.json](./254718-temtem-showdown.json) |
 | Temtem: Swarm | 287618 | [287618-temtem-swarm.json](./287618-temtem-swarm.json) |
 | Temujin | 8184 | [8184-temujin.json](./8184-temujin.json) |
-| Temukung: Cultivation in Drylands | 327091 | [327091-temukung-cultivation-in-drylands.json](./327091-temukung-cultivation-in-drylands.json) |
 | Ten | 202770 | [202770-ten.json](./202770-ten.json) |
 | Ten 1K Games | 319526 | [319526-ten-1k-games.json](./319526-ten-1k-games.json) |
 | Ten Bells | 312127 | [312127-ten-bells.json](./312127-ten-bells.json) |
