@@ -14253,7 +14253,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Creepy Nights at Freddy's | 241729 | [241729-creepy-nights-at-freddys.json](./241729-creepy-nights-at-freddys.json) |
 | Creepy Pizza Arcade | 165784 | [165784-creepy-pizza-arcade.json](./165784-creepy-pizza-arcade.json) |
 | Creepy Races | 44192 | [44192-creepy-races.json](./44192-creepy-races.json) |
-| Creepy Redneck Dinosaur Mansion 3 | 333174 | [333174-creepy-redneck-dinosaur-mansion-3.json](./333174-creepy-redneck-dinosaur-mansion-3.json) |
 | Creepy Road | 86255 | [86255-creepy-road.json](./86255-creepy-road.json) |
 | Creepy Scary | 433349 | [433349-creepy-scary.json](./433349-creepy-scary.json) |
 | Creepy Shift: Roadside Diner | 319869 | [319869-creepy-shift-roadside-diner.json](./319869-creepy-shift-roadside-diner.json) |
