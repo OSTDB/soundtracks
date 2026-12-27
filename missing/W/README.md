@@ -3603,7 +3603,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What If George Washington Was a Girl? | 212581 | [212581-what-if-george-washington-was-a-girl.json](./212581-what-if-george-washington-was-a-girl.json) |
 | What If Your Girl Was a Frog 2 | 292772 | [292772-what-if-your-girl-was-a-frog-2.json](./292772-what-if-your-girl-was-a-frog-2.json) |
 | What if Your Girl Was a Frog? | 202553 | [202553-what-if-your-girl-was-a-frog.json](./202553-what-if-your-girl-was-a-frog.json) |
-| What If...? An Immersive Story | 327694 | [327694-what-if-an-immersive-story.json](./327694-what-if-an-immersive-story.json) |
 | What in Hell is Bad? | 230624 | [230624-what-in-hell-is-bad.json](./230624-what-in-hell-is-bad.json) |
 | What in the World? | 106266 | [106266-what-in-the-world.json](./106266-what-in-the-world.json) |
 | What Is in the Black Box? | 326026 | [326026-what-is-in-the-black-box.json](./326026-what-is-in-the-black-box.json) |
