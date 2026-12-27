@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T04:36:13.111Z",
-  "total_soundtracks": 4956,
+  "generated_at": "2026-12-27T04:45:58.220Z",
+  "total_soundtracks": 4958,
   "games": [
     {
       "igdb_id": 292844,
@@ -34717,6 +34717,19 @@
       ]
     },
     {
+      "igdb_id": 327060,
+      "game_name": "Oddcore",
+      "game_url": "https://ostdb.net/games/oddcore",
+      "albums": [
+        {
+          "album_name": "ODDCORE (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5dDXhrkqFkf9R4T5MgYcjY",
+          "apple_music_url": "https://music.apple.com/us/album/oddcore-original-soundtrack/1867147208",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 9110,
       "game_name": "Odin Sphere",
       "game_url": "https://ostdb.net/games/odin-sphere",
@@ -42109,6 +42122,19 @@
         {
           "album_name": "SaGa Emerald Beyond Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/0sBtGk7stIfjNJer81gTkZ",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 327401,
+      "game_name": "Saintess of the Golden Bow",
+      "game_url": "https://ostdb.net/games/saintess-of-the-golden-bow",
+      "albums": [
+        {
+          "album_name": "SAINTESS OF THE GOLDEN BOW (The Promised Light) [Original Game Soundtrack]",
+          "spotify_url": "https://open.spotify.com/album/3Sp2xTmaO9O9UMfy0ZLw2F",
           "apple_music_url": "",
           "album_link_url": ""
         }
