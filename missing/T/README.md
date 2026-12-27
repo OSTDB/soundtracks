@@ -18347,7 +18347,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Wicked West | 296465 | [296465-the-wicked-west.json](./296465-the-wicked-west.json) |
 | The Wicked Witch of the West | 314766 | [314766-the-wicked-witch-of-the-west.json](./314766-the-wicked-witch-of-the-west.json) |
 | The Wickie | 157131 | [157131-the-wickie.json](./157131-the-wickie.json) |
-| The Wide Open Sky Is Running Out of Catfish | 325767 | [325767-the-wide-open-sky-is-running-out-of-catfish.json](./325767-the-wide-open-sky-is-running-out-of-catfish.json) |
 | The Widow's Boutique | 227634 | [227634-the-widows-boutique.json](./227634-the-widows-boutique.json) |
 | The Widow's Shadow | 271212 | [271212-the-widows-shadow.json](./271212-the-widows-shadow.json) |
 | The Wiggles: Wiggle Bay | 206228 | [206228-the-wiggles-wiggle-bay.json](./206228-the-wiggles-wiggle-bay.json) |
