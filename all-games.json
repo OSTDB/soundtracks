@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T05:16:06.336Z",
-  "total_soundtracks": 4968,
+  "generated_at": "2026-12-27T05:26:26.558Z",
+  "total_soundtracks": 4976,
   "games": [
     {
       "igdb_id": 292844,
@@ -99,6 +99,19 @@
           "album_name": "10:16 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6mAG8YZd9YHoPfvzlbQRC6",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 325500,
+      "game_name": "1000 Waves",
+      "game_url": "https://ostdb.net/games/1000-waves",
+      "albums": [
+        {
+          "album_name": "1000 Waves Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6GopTkoAj910eAr9vibMaZ",
+          "apple_music_url": "https://music.apple.com/us/album/1000-waves-soundtrack/6774171846",
           "album_link_url": ""
         }
       ]
@@ -11499,6 +11512,19 @@
       ]
     },
     {
+      "igdb_id": 325764,
+      "game_name": "Darby is Here Forever",
+      "game_url": "https://ostdb.net/games/darby-is-here-forever",
+      "albums": [
+        {
+          "album_name": "Darby Is Here Forever Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0gPHJyQlp4QhLeePKZIk3C",
+          "apple_music_url": "https://music.apple.com/us/album/darby-is-here-forever-soundtrack/6812521410",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 20090,
       "game_name": "Dariusburst: Chronicle Saviours",
       "game_url": "https://ostdb.net/games/dariusburst-chronicle-saviours",
@@ -16853,6 +16879,19 @@
           "album_name": "Expeditions: Conquistador (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0kpFsJ7ZXSfK2fEAd6DC8r",
           "apple_music_url": "https://music.apple.com/us/album/expeditions-conquistador-original-soundtrack/996969245",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 325552,
+      "game_name": "Extinction Day",
+      "game_url": "https://ostdb.net/games/extinction-day",
+      "albums": [
+        {
+          "album_name": "Extinction Day (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0XvsPRVRFepMoZR78LPjLI",
+          "apple_music_url": "https://music.apple.com/us/album/extinction-day-original-game-soundtrack-ep/1895944449",
           "album_link_url": ""
         }
       ]
@@ -35378,6 +35417,19 @@
       ]
     },
     {
+      "igdb_id": 325763,
+      "game_name": "Opus Cortex",
+      "game_url": "https://ostdb.net/games/opus-cortex",
+      "albums": [
+        {
+          "album_name": "Opus Cortex (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0vSfz5ng3p62oXmzL3fKqt",
+          "apple_music_url": "https://music.apple.com/us/album/opus-cortex-original-video-game-soundtrack/1799889510",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 74545,
       "game_name": "Opus Magnum",
       "game_url": "https://ostdb.net/games/opus-magnum",
@@ -43008,6 +43060,19 @@
       ]
     },
     {
+      "igdb_id": 325829,
+      "game_name": "Seedbo And That Time The Sun Exploded",
+      "game_url": "https://ostdb.net/games/seedbo-and-that-time-the-sun-exploded",
+      "albums": [
+        {
+          "album_name": "Seedbo and That Time the Sun Exploded (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3a4e7FCwI8sqXy7UMBxkTE",
+          "apple_music_url": "https://music.apple.com/us/album/seedbo-and-that-time-the-sun-exploded-original-soundtrack/1840073934",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 373062,
       "game_name": "Seedrun",
       "game_url": "https://ostdb.net/games/seedrun",
@@ -47419,6 +47484,19 @@
           "album_name": "Staxel, Vol. 1 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0avxrbydvTRtOfpPaw4iVh",
           "apple_music_url": "https://music.apple.com/us/album/staxel-vol-1-original-soundtrack/1334774937",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 325749,
+      "game_name": "Stay: Forever Home",
+      "game_url": "https://ostdb.net/games/stay-forever-home",
+      "albums": [
+        {
+          "album_name": "Stay: Forever Home Vol. 2 Cozy (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/stay-forever-home-vol-2-cozy-original-game-soundtrack/1867181780",
           "album_link_url": ""
         }
       ]
@@ -53656,6 +53734,19 @@
       ]
     },
     {
+      "igdb_id": 325767,
+      "game_name": "The Wide Open Sky Is Running Out of Catfish",
+      "game_url": "https://ostdb.net/games/the-wide-open-sky-is-running-out-of-catfish",
+      "albums": [
+        {
+          "album_name": "The Wide Open Sky Is Running out of Catfish (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/30X2DFA6dffn0QTUfoye9l",
+          "apple_music_url": "https://music.apple.com/us/album/the-wide-open-sky-is-running-out-of-catfish/1893120769",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 116522,
       "game_name": "The Wild at Heart",
       "game_url": "https://ostdb.net/games/the-wild-at-heart",
@@ -57261,6 +57352,19 @@
           "album_name": "Vertigo 2 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1zpBSaPfIRMviZlROYbwab",
           "apple_music_url": "https://music.apple.com/us/album/vertigo-2-original-game-soundtrack/1679928254",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 325823,
+      "game_name": "Vertigo 2: Into the Aether",
+      "game_url": "https://ostdb.net/games/vertigo-2-into-the-aether",
+      "albums": [
+        {
+          "album_name": "Vertigo 2: Into the Aether (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1ywtsZORyITnsOPZTDumiz",
+          "apple_music_url": "https://music.apple.com/us/album/vertigo-2-into-the-aether-original-game-soundtrack/1810269473",
           "album_link_url": ""
         }
       ]
