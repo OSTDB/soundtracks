@@ -5094,7 +5094,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wildhollow | 25496 | [25496-wildhollow.json](./25496-wildhollow.json) |
 | Wildillion | 435922 | [435922-wildillion.json](./435922-wildillion.json) |
 | WildIsland | 129038 | [129038-wildisland.json](./129038-wildisland.json) |
-| Wildkeepers Rising | 324076 | [324076-wildkeepers-rising.json](./324076-wildkeepers-rising.json) |
 | WildKids | 113560 | [113560-wildkids.json](./113560-wildkids.json) |
 | Wildkins | 263725 | [263725-wildkins.json](./263725-wildkins.json) |
 | Wildland | 120831 | [120831-wildland.json](./120831-wildland.json) |
