@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T05:46:22.726Z",
-  "total_soundtracks": 4988,
+  "generated_at": "2026-12-27T05:56:08.399Z",
+  "total_soundtracks": 4992,
   "games": [
     {
       "igdb_id": 292844,
@@ -34051,6 +34051,19 @@
       ]
     },
     {
+      "igdb_id": 324251,
+      "game_name": "Newton",
+      "game_url": "https://ostdb.net/games/newton",
+      "albums": [
+        {
+          "album_name": "Newton Soundtrack - Single",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/newton-soundtrack-single/1785026929",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 14748,
       "game_name": "Ni no Kuni II: Revenant Kingdom",
       "game_url": "https://ostdb.net/games/ni-no-kuni-ii-revenant-kingdom",
@@ -43762,6 +43775,19 @@
       ]
     },
     {
+      "igdb_id": 325043,
+      "game_name": "Shattered",
+      "game_url": "https://ostdb.net/games/shattered",
+      "albums": [
+        {
+          "album_name": "Shattered (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/shattered-original-soundtrack/1824878931",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 5152,
       "game_name": "Shaun White Snowboarding",
       "game_url": "https://ostdb.net/games/shaun-white-snowboarding",
@@ -45407,6 +45433,19 @@
           "album_name": "Soda Dungeon 2 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0oKYjGa7MdIr1Bpbe6ICXT",
           "apple_music_url": "https://music.apple.com/us/album/soda-dungeon-2-original-soundtrack/1560068841",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 324789,
+      "game_name": "Sofia in Exchange for Lies",
+      "game_url": "https://ostdb.net/games/sofia-in-exchange-for-lies",
+      "albums": [
+        {
+          "album_name": "Sofia in Exchange for Lies Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7q41UOxrFvfr9vocEW2fjw",
+          "apple_music_url": "https://music.apple.com/us/album/sofia-in-exchange-for-lies-original-soundtrack/1841290322",
           "album_link_url": ""
         }
       ]
@@ -47497,6 +47536,19 @@
           "album_name": "Starlight Inception (Original Soundtrack Recording)",
           "spotify_url": "https://open.spotify.com/album/2m0J09umKwspC4XjKPkLUw",
           "apple_music_url": "https://music.apple.com/us/album/starlight-inception-original-soundtrack-recording/6798253991",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 324573,
+      "game_name": "Starlight Re:Volver",
+      "game_url": "https://ostdb.net/games/starlight-re-volver",
+      "albums": [
+        {
+          "album_name": "Starlight Re:Volver Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4hY0hMnpPL0nbanAwiwYTQ",
+          "apple_music_url": "https://music.apple.com/us/album/starlight-re-volver-original-soundtrack/1877338075",
           "album_link_url": ""
         }
       ]
