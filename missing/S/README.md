@@ -2847,6 +2847,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | School Curse3 | 283343 | [283343-school-curse3.json](./283343-school-curse3.json) |
 | School Days | 135488 | [135488-school-days.json](./135488-school-days.json) |
 | School Days | 371896 | [371896-school-days.json](./371896-school-days.json) |
+| School Days | 438872 | [438872-school-days.json](./438872-school-days.json) |
 | School Days LxH | 178079 | [178079-school-days-lxh.json](./178079-school-days-lxh.json) |
 | School Dungeons | 102275 | [102275-school-dungeons.json](./102275-school-dungeons.json) |
 | School Evasion | 277194 | [277194-school-evasion.json](./277194-school-evasion.json) |
@@ -5461,6 +5462,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SeppuKuties | 276512 | [276512-seppukuties.json](./276512-seppukuties.json) |
 | Sept Jours, Sept Lieux, Sept Vies | 151284 | [151284-sept-jours-sept-lieux-sept-vies.json](./151284-sept-jours-sept-lieux-sept-vies.json) |
 | Septaroad Voyager | 226626 | [226626-septaroad-voyager.json](./226626-septaroad-voyager.json) |
+| SepTavra | 438867 | [438867-septavra.json](./438867-septavra.json) |
 | September 12th: A Toy World | 172075 | [172075-september-12th-a-toy-world.json](./172075-september-12th-a-toy-world.json) |
 | September 1999 | 110468 | [110468-september-1999.json](./110468-september-1999.json) |
 | September 28 Pizza | 188888 | [188888-september-28-pizza.json](./188888-september-28-pizza.json) |
@@ -7310,6 +7312,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shavalyn Pop | 233115 | [233115-shavalyn-pop.json](./233115-shavalyn-pop.json) |
 | Shave & Stuff | 227665 | [227665-shave-and-stuff.json](./227665-shave-and-stuff.json) |
 | Shave N Quit | 284412 | [284412-shave-n-quit.json](./284412-shave-n-quit.json) |
+| Shave the Giant | 438774 | [438774-shave-the-giant.json](./438774-shave-the-giant.json) |
 | Shaverma: Ravshan Edition | 112943 | [112943-shaverma-ravshan-edition.json](./112943-shaverma-ravshan-edition.json) |
 | Shawarma King | 330345 | [330345-shawarma-king.json](./330345-shawarma-king.json) |
 | Shawarma Legend | 318912 | [318912-shawarma-legend.json](./318912-shawarma-legend.json) |
@@ -15884,6 +15887,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solo Knight | 193927 | [193927-solo-knight.json](./193927-solo-knight.json) |
 | Solo Leveling: Arise | 188574 | [188574-solo-leveling-arise.json](./188574-solo-leveling-arise.json) |
 | Solo Noble | 175374 | [175374-solo-noble.json](./175374-solo-noble.json) |
+| Solo Oasis: Unlimited Places | 438790 | [438790-solo-oasis-unlimited-places.json](./438790-solo-oasis-unlimited-places.json) |
 | Solo Records | 177936 | [177936-solo-records.json](./177936-solo-records.json) |
 | Solo ReflectioN! | 193055 | [193055-solo-reflection.json](./193055-solo-reflection.json) |
 | Solo Royale | 172950 | [172950-solo-royale.json](./172950-solo-royale.json) |
@@ -20102,6 +20106,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Speedster's Collection | 283210 | [283210-speedsters-collection.json](./283210-speedsters-collection.json) |
 | SpeedStrip | 80398 | [80398-speedstrip.json](./80398-speedstrip.json) |
 | SpeedTrains | 96990 | [96990-speedtrains.json](./96990-speedtrains.json) |
+| SpeedTypers | 438780 | [438780-speedtypers.json](./438780-speedtypers.json) |
 | Speedway | 94328 | [94328-speedway.json](./94328-speedway.json) |
 | Speedway Blast | 23868 | [23868-speedway-blast.json](./23868-speedway-blast.json) |
 | Speedway Bundle Stock & Truck | 147672 | [147672-speedway-bundle-stock-and-truck.json](./147672-speedway-bundle-stock-and-truck.json) |
@@ -20272,6 +20277,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spellchain | 181672 | [181672-spellchain.json](./181672-spellchain.json) |
 | Spellchanted 2D Hidden Object Puzzle Adveture Tile-Matching | 321548 | [321548-spellchanted-2d-hidden-object-puzzle-adveture-tile-matching.json](./321548-spellchanted-2d-hidden-object-puzzle-adveture-tile-matching.json) |
 | Spellcheck | 298392 | [298392-spellcheck.json](./298392-spellcheck.json) |
+| SpellChess | 438864 | [438864-spellchess.json](./438864-spellchess.json) |
 | Spellcorked! | 151980 | [151980-spellcorked.json](./151980-spellcorked.json) |
 | Spellcraft | 209279 | [209279-spellcraft.json](./209279-spellcraft.json) |
 | Spellcraft: Aspects of Valor | 38438 | [38438-spellcraft-aspects-of-valor.json](./38438-spellcraft-aspects-of-valor.json) |
@@ -25259,6 +25265,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sterling Sharpe: End 2 End | 38434 | [38434-sterling-sharpe-end-2-end.json](./38434-sterling-sharpe-end-2-end.json) |
 | Sterling Shroud | 327635 | [327635-sterling-shroud.json](./327635-sterling-shroud.json) |
 | Stern | 159526 | [159526-stern.json](./159526-stern.json) |
+| Stern Connect | 438788 | [438788-stern-connect.json](./438788-stern-connect.json) |
 | Stern Pinball Arcade | 30288 | [30288-stern-pinball-arcade.json](./30288-stern-pinball-arcade.json) |
 | Stern Pinball Arcade: AC/DC | 161229 | [161229-stern-pinball-arcade-ac-dc.json](./161229-stern-pinball-arcade-ac-dc.json) |
 | Stern Pinball Arcade: AC/DC Premium | 317290 | [317290-stern-pinball-arcade-ac-dc-premium.json](./317290-stern-pinball-arcade-ac-dc-premium.json) |
@@ -27565,6 +27572,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Subrov | 152859 | [152859-subrov.json](./152859-subrov.json) |
 | Subs | 119600 | [119600-subs.json](./119600-subs.json) |
 | Subs | 280959 | [280959-subs.json](./280959-subs.json) |
+| Subscanner | 438754 | [438754-subscanner.json](./438754-subscanner.json) |
 | Subscribe & Punch! | 82241 | [82241-subscribe-and-punch.json](./82241-subscribe-and-punch.json) |
 | Subscribe To My Adventure | 125612 | [125612-subscribe-to-my-adventure.json](./125612-subscribe-to-my-adventure.json) |
 | Subsector Zero | 434179 | [434179-subsector-zero.json](./434179-subsector-zero.json) |
@@ -30319,6 +30327,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Mario Flash 2 | 183605 | [183605-super-mario-flash-2.json](./183605-super-mario-flash-2.json) |
 | Super Mario Flash 2: SMW Remake | 198502 | [198502-super-mario-flash-2-smw-remake.json](./198502-super-mario-flash-2-smw-remake.json) |
 | Super Mario Flash Version 2 | 435574 | [435574-super-mario-flash-version-2.json](./435574-super-mario-flash-version-2.json) |
+| Super Mario Flash: Halloween Version | 438759 | [438759-super-mario-flash-halloween-version.json](./438759-super-mario-flash-halloween-version.json) |
 | Super Mario Flashback | 134075 | [134075-super-mario-flashback.json](./134075-super-mario-flashback.json) |
 | Super Mario Forever | 312809 | [312809-super-mario-forever.json](./312809-super-mario-forever.json) |
 | Super Mario Freezeflame Nightmare | 314100 | [314100-super-mario-freezeflame-nightmare.json](./314100-super-mario-freezeflame-nightmare.json) |
@@ -30499,6 +30508,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Mario World Bros. | 268367 | [268367-super-mario-world-bros.json](./268367-super-mario-world-bros.json) |
 | Super Mario World Central Production 2 | 210409 | [210409-super-mario-world-central-production-2.json](./210409-super-mario-world-central-production-2.json) |
 | Super Mario World DX | 341956 | [341956-super-mario-world-dx.json](./341956-super-mario-world-dx.json) |
+| Super Mario World Flash | 438762 | [438762-super-mario-world-flash.json](./438762-super-mario-world-flash.json) |
+| Super Mario World Flash 2 | 438764 | [438764-super-mario-world-flash-2.json](./438764-super-mario-world-flash-2.json) |
 | Super Mario World Master Quest Reborn | 273533 | [273533-super-mario-world-master-quest-reborn.json](./273533-super-mario-world-master-quest-reborn.json) |
 | Super Mario World Odyssey | 247185 | [247185-super-mario-world-odyssey.json](./247185-super-mario-world-odyssey.json) |
 | Super Mario World Randomizer | 182184 | [182184-super-mario-world-randomizer.json](./182184-super-mario-world-randomizer.json) |
@@ -33818,6 +33829,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sword: Depths of the Void | 216193 | [216193-sword-depths-of-the-void.json](./216193-sword-depths-of-the-void.json) |
 | Sword's Soul Duel | 159636 | [159636-swords-soul-duel.json](./159636-swords-soul-duel.json) |
 | Sword&Magic | 226153 | [226153-sword-and-magic.json](./226153-sword-and-magic.json) |
+| Swordance | 438768 | [438768-swordance.json](./438768-swordance.json) |
 | Swordash | 259564 | [259564-swordash.json](./259564-swordash.json) |
 | SwordBall | 161529 | [161529-swordball.json](./161529-swordball.json) |
 | Swordbattle.io | 191343 | [191343-swordbattle-io.json](./191343-swordbattle-io.json) |
