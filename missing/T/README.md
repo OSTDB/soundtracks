@@ -5669,7 +5669,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Ancient Key | 179562 | [179562-the-ancient-key.json](./179562-the-ancient-key.json) |
 | The Ancient Labyrinth | 122595 | [122595-the-ancient-labyrinth.json](./122595-the-ancient-labyrinth.json) |
 | The Ancient Land of Ys | 2411 | [2411-the-ancient-land-of-ys.json](./2411-the-ancient-land-of-ys.json) |
-| The Ancient Magus' Bride: Midsummer Pilgrimage | 336511 | [336511-the-ancient-magus-bride-midsummer-pilgrimage.json](./336511-the-ancient-magus-bride-midsummer-pilgrimage.json) |
 | The Ancient Remains | 29276 | [29276-the-ancient-remains.json](./29276-the-ancient-remains.json) |
 | The Ancients | 191144 | [191144-the-ancients.json](./191144-the-ancients.json) |
 | The Ancients AR | 103884 | [103884-the-ancients-ar.json](./103884-the-ancients-ar.json) |
