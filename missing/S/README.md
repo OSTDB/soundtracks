@@ -680,7 +680,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Saint Warner's Angels | 239768 | [239768-saint-warners-angels.json](./239768-saint-warners-angels.json) |
 | Sainte-Vibrisse | 322191 | [322191-sainte-vibrisse.json](./322191-sainte-vibrisse.json) |
 | Saintess Alasdair is Dead | 255572 | [255572-saintess-alasdair-is-dead.json](./255572-saintess-alasdair-is-dead.json) |
-| Saintess of the Golden Bow | 327401 | [327401-saintess-of-the-golden-bow.json](./327401-saintess-of-the-golden-bow.json) |
 | Sainth | 126003 | [126003-sainth.json](./126003-sainth.json) |
 | Sainthood | 249223 | [249223-sainthood.json](./249223-sainthood.json) |
 | Sainthum | 149557 | [149557-sainthum.json](./149557-sainthum.json) |
