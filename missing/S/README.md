@@ -28967,7 +28967,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Blob Blaster | 287604 | [287604-super-blob-blaster.json](./287604-super-blob-blaster.json) |
 | Super Block | 172655 | [172655-super-block.json](./172655-super-block.json) |
 | Super Block | 71182 | [71182-super-block.json](./71182-super-block.json) |
-| Super Block Boy and Friends | 333165 | [333165-super-block-boy-and-friends.json](./333165-super-block-boy-and-friends.json) |
 | Super Block Crush | 236340 | [236340-super-block-crush.json](./236340-super-block-crush.json) |
 | Super Blockbreak 3D | 52081 | [52081-super-blockbreak-3d.json](./52081-super-blockbreak-3d.json) |
 | Super Blockbuster | 296335 | [296335-super-blockbuster.json](./296335-super-blockbuster.json) |
