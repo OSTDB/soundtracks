@@ -321,7 +321,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | KaiWorld | 174048 | [174048-kaiworld.json](./174048-kaiworld.json) |
 | Kaiyou Resutoran Uminekotei | 137445 | [137445-kaiyou-resutoran-uminekotei.json](./137445-kaiyou-resutoran-uminekotei.json) |
 | Kaizen Channel Mars TV | 109048 | [109048-kaizen-channel-mars-tv.json](./109048-kaizen-channel-mars-tv.json) |
-| Kaizen: A Factory Story | 333883 | [333883-kaizen-a-factory-story.json](./333883-kaizen-a-factory-story.json) |
 | Kaizo Block | 267455 | [267455-kaizo-block.json](./267455-kaizo-block.json) |
 | Kaizo Mario 64 | 227727 | [227727-kaizo-mario-64.json](./227727-kaizo-mario-64.json) |
 | Kaizo Mario Bros. 3 | 241094 | [241094-kaizo-mario-bros-3.json](./241094-kaizo-mario-bros-3.json) |
