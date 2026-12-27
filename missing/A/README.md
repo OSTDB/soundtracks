@@ -3713,7 +3713,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | After Hours: Lost and Found | 433624 | [433624-after-hours-lost-and-found.json](./433624-after-hours-lost-and-found.json) |
 | After I Met That Catgirl, My Questlist Got Too Long! | 117631 | [117631-after-i-met-that-catgirl-my-questlist-got-too-long.json](./117631-after-i-met-that-catgirl-my-questlist-got-too-long.json) |
 | After Icey | 436481 | [436481-after-icey.json](./436481-after-icey.json) |
-| After Inc. | 323935 | [323935-after-inc.json](./323935-after-inc.json) |
 | After L!fe: The Sacred Kaleidoscope | 233023 | [233023-after-l-fe-the-sacred-kaleidoscope.json](./233023-after-l-fe-the-sacred-kaleidoscope.json) |
 | After Life VR | 81897 | [81897-after-life-vr.json](./81897-after-life-vr.json) |
 | After Light Fades | 258803 | [258803-after-light-fades.json](./258803-after-light-fades.json) |
