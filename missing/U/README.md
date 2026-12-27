@@ -1418,6 +1418,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uncraft World | 36042 | [36042-uncraft-world.json](./36042-uncraft-world.json) |
 | Uncrashed: FPV Drone Simulator | 165627 | [165627-uncrashed-fpv-drone-simulator.json](./165627-uncrashed-fpv-drone-simulator.json) |
 | Uncrossed | 122539 | [122539-uncrossed.json](./122539-uncrossed.json) |
+| Uncrossy | 438975 | [438975-uncrossy.json](./438975-uncrossy.json) |
 | Uncrowded | 26825 | [26825-uncrowded.json](./26825-uncrowded.json) |
 | Uncrowned | 214329 | [214329-uncrowned.json](./214329-uncrowned.json) |
 | Uncrowned | 281909 | [281909-uncrowned.json](./281909-uncrowned.json) |
