@@ -23275,7 +23275,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Titan Glory | 147580 | [147580-titan-glory.json](./147580-titan-glory.json) |
 | Titan Hunter | 110621 | [110621-titan-hunter.json](./110621-titan-hunter.json) |
 | Titan Hunters | 225845 | [225845-titan-hunters.json](./225845-titan-hunters.json) |
-| Titan Isles | 335131 | [335131-titan-isles.json](./335131-titan-isles.json) |
 | Titan Nebula | 147560 | [147560-titan-nebula.json](./147560-titan-nebula.json) |
 | Titan Online | 67776 | [67776-titan-online.json](./67776-titan-online.json) |
 | Titan Outpost | 113507 | [113507-titan-outpost.json](./113507-titan-outpost.json) |
