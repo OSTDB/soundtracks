@@ -505,7 +505,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yet Another Hentai Puzzle: PTSD | 245846 | [245846-yet-another-hentai-puzzle-ptsd.json](./245846-yet-another-hentai-puzzle-ptsd.json) |
 | Yet Another Hero Legend | 118988 | [118988-yet-another-hero-legend.json](./118988-yet-another-hero-legend.json) |
 | Yet Another Hero Story | 120105 | [120105-yet-another-hero-story.json](./120105-yet-another-hero-story.json) |
-| Yet Another Killing Game | 329407 | [329407-yet-another-killing-game.json](./329407-yet-another-killing-game.json) |
 | Yet Another Krappy Shooter | 281533 | [281533-yet-another-krappy-shooter.json](./281533-yet-another-krappy-shooter.json) |
 | Yet Another Level | 120447 | [120447-yet-another-level.json](./120447-yet-another-level.json) |
 | Yet Another One | 338117 | [338117-yet-another-one.json](./338117-yet-another-one.json) |
