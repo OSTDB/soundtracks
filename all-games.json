@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T00:26:03.173Z",
-  "total_soundtracks": 4843,
+  "generated_at": "2026-12-27T00:36:36.458Z",
+  "total_soundtracks": 4850,
   "games": [
     {
       "igdb_id": 292844,
@@ -3785,6 +3785,19 @@
       ]
     },
     {
+      "igdb_id": 337774,
+      "game_name": "AstroScaper",
+      "game_url": "https://ostdb.net/games/astroscaper",
+      "albums": [
+        {
+          "album_name": "AstroScaper (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7ixSDTenYlEMOBmgoz7OzJ",
+          "apple_music_url": "https://music.apple.com/us/album/astroscaper-original-game-soundtrack/6803694423",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 260817,
       "game_name": "Atelier Resleriana: Forgotten Alchemy and the Polar Night Liberator",
       "game_url": "https://ostdb.net/games/atelier-resleriana-forgotten-alchemy-and-the-polar-night-liberator",
@@ -5224,6 +5237,19 @@
           "album_name": "Battlewake: Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/3AyltDOPazpAqI4fAg4Y06",
           "apple_music_url": "https://music.apple.com/us/album/battlewake-original-soundtrack/1484638971",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 337763,
+      "game_name": "Battlewrights",
+      "game_url": "https://ostdb.net/games/battlewrights",
+      "albums": [
+        {
+          "album_name": "Battlewrights Original Soundtrack (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4X5nla3902ZZXLrSTWivHm",
+          "apple_music_url": "https://music.apple.com/us/album/battlewrights-original-soundtrack-original-video-game/1871223747",
           "album_link_url": ""
         }
       ]
@@ -25660,6 +25686,19 @@
       ]
     },
     {
+      "igdb_id": 337366,
+      "game_name": "Just the Boss Fights",
+      "game_url": "https://ostdb.net/games/just-the-boss-fights",
+      "albums": [
+        {
+          "album_name": "Just The Boss Fights (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6Alel8MIMYcr5QdFzK4847",
+          "apple_music_url": "https://music.apple.com/us/album/just-the-boss-fights-original-soundtrack/1810102704",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 408838,
       "game_name": "K-Pop Rising: Dream to Shine",
       "game_url": "https://ostdb.net/games/k-pop-rising-dream-to-shine",
@@ -35413,6 +35452,19 @@
       ]
     },
     {
+      "igdb_id": 337301,
+      "game_name": "Paws & Potions",
+      "game_url": "https://ostdb.net/games/paws-and-potions",
+      "albums": [
+        {
+          "album_name": "Paws & Potions (Original Game Soundtrack) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/paws-potions-original-game-soundtrack-ep/1845492342",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2058,
       "game_name": "Payday 2",
       "game_url": "https://ostdb.net/games/payday-2",
@@ -39864,6 +39916,19 @@
           "album_name": "Rift of the NecroDancer (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2lyxSRwA3ybUU34pPDrecv",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 337384,
+      "game_name": "Rig Riot",
+      "game_url": "https://ostdb.net/games/rig-riot",
+      "albums": [
+        {
+          "album_name": "RIG Riot Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5fX0kSkDIn1ha28nbNAzZc",
+          "apple_music_url": "https://music.apple.com/us/album/rig-riot-original-soundtrack/6842795809",
           "album_link_url": ""
         }
       ]
@@ -53589,6 +53654,19 @@
       ]
     },
     {
+      "igdb_id": 337504,
+      "game_name": "Touhou Chouhatsuyou: Burgeoning Tresses of Longevity",
+      "game_url": "https://ostdb.net/games/touhou-chouhatsuyou-burgeoning-tresses-of-longevity",
+      "albums": [
+        {
+          "album_name": "Touhou Chouhatsuyou ~ Burgeoning Tresses of Longevity (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4llugAdXeRul1T1z7A0FrB",
+          "apple_music_url": "https://music.apple.com/us/album/touhou-chouhatsuyou-burgeoning-tresses-of-longevity/6771883357",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 347657,
       "game_name": "Towa and the Guardians of the Sacred Tree",
       "game_url": "https://ostdb.net/games/towa-and-the-guardians-of-the-sacred-tree",
@@ -58984,6 +59062,19 @@
           "album_name": "You're Nuts! (Videogame Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/57pFpMumDXG8K8BJFO0Qq2",
           "apple_music_url": "https://music.apple.com/us/album/youre-nuts-videogame-soundtrack/6848234150",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 337761,
+      "game_name": "Youniverse",
+      "game_url": "https://ostdb.net/games/youniverse",
+      "albums": [
+        {
+          "album_name": "YOUniverse (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3h8CcqRQLBJHYa9GogCZan",
+          "apple_music_url": "https://music.apple.com/us/album/youniverse-original-game-soundtrack-ep/1632943693",
           "album_link_url": ""
         }
       ]
