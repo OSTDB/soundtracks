@@ -10343,7 +10343,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dollhouse: Deluxe Edition | 120800 | [120800-dollhouse-deluxe-edition.json](./120800-dollhouse-deluxe-edition.json) |
 | DollHouse: Survive or Death | 263026 | [263026-dollhouse-survive-or-death.json](./263026-dollhouse-survive-or-death.json) |
 | DollKart | 105591 | [105591-dollkart.json](./105591-dollkart.json) |
-| Dollmaker | 325919 | [325919-dollmaker.json](./325919-dollmaker.json) |
 | Dollmaker | 343150 | [343150-dollmaker.json](./343150-dollmaker.json) |
 | Dollmare | 291875 | [291875-dollmare.json](./291875-dollmare.json) |
 | Dolls | 244497 | [244497-dolls.json](./244497-dolls.json) |
