@@ -9636,7 +9636,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blueprint | 102475 | [102475-blueprint.json](./102475-blueprint.json) |
 | Blueprint | 18804 | [18804-blueprint.json](./18804-blueprint.json) |
 | Blueprint 3D | 243470 | [243470-blueprint-3d.json](./243470-blueprint-3d.json) |
-| Blueprint Bob | 332948 | [332948-blueprint-bob.json](./332948-blueprint-bob.json) |
 | BluePrint Racer 4D | 68646 | [68646-blueprint-racer-4d.json](./68646-blueprint-racer-4d.json) |
 | Blueprint Tycoon | 28727 | [28727-blueprint-tycoon.json](./28727-blueprint-tycoon.json) |
 | Blueprint Word | 102980 | [102980-blueprint-word.json](./102980-blueprint-word.json) |
