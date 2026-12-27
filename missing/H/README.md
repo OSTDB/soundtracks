@@ -6196,7 +6196,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hidden Photo | 84520 | [84520-hidden-photo.json](./84520-hidden-photo.json) |
 | Hidden Pictures Puzzle Play | 106751 | [106751-hidden-pictures-puzzle-play.json](./106751-hidden-pictures-puzzle-play.json) |
 | Hidden Pictures Puzzles | 88544 | [88544-hidden-pictures-puzzles.json](./88544-hidden-pictures-puzzles.json) |
-| Hidden Pictures: Agent Q | 333834 | [333834-hidden-pictures-agent-q.json](./333834-hidden-pictures-agent-q.json) |
 | Hidden Pirates Top-Down 3D | 291415 | [291415-hidden-pirates-top-down-3d.json](./291415-hidden-pirates-top-down-3d.json) |
 | Hidden Pointsman | 107124 | [107124-hidden-pointsman.json](./107124-hidden-pointsman.json) |
 | Hidden Post-Apocalyptic 2 Top-Down 3D | 237811 | [237811-hidden-post-apocalyptic-2-top-down-3d.json](./237811-hidden-post-apocalyptic-2-top-down-3d.json) |
