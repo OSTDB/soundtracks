@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T05:56:08.399Z",
-  "total_soundtracks": 4992,
+  "generated_at": "2026-12-27T06:06:11.695Z",
+  "total_soundtracks": 4996,
   "games": [
     {
       "igdb_id": 292844,
@@ -39957,6 +39957,19 @@
       ]
     },
     {
+      "igdb_id": 324318,
+      "game_name": "Red Spider Anecdote: The Longest Nite",
+      "game_url": "https://ostdb.net/games/red-spider-anecdote-the-longest-nite",
+      "albums": [
+        {
+          "album_name": "Red Spider Anecdote: The Longest Nite (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2RdLdOBPUNuYCsuPGaQu1r",
+          "apple_music_url": "https://music.apple.com/us/album/red-spider-anecdote-the-longest-nite-original-soundtrack/1794242287",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2258,
       "game_name": "Red Steel",
       "game_url": "https://ostdb.net/games/red-steel",
@@ -41790,6 +41803,19 @@
       ]
     },
     {
+      "igdb_id": 323755,
+      "game_name": "Rogue Loops",
+      "game_url": "https://ostdb.net/games/rogue-loops",
+      "albums": [
+        {
+          "album_name": "Rogue Loops (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3ilqo5O66UZrG5Xsnqrxb2",
+          "apple_music_url": "https://music.apple.com/us/album/rogue-loops-original-game-soundtrack/1807113022",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 402511,
       "game_name": "Rogue Quest",
       "game_url": "https://ostdb.net/games/rogue-quest",
@@ -43341,6 +43367,19 @@
           "album_name": "Sepia Tears (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/15nl19EYN2PYG5tmkKZnEM",
           "apple_music_url": "https://music.apple.com/us/album/sepia-tears-original-game-soundtrack/1516723029",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 324321,
+      "game_name": "Septic",
+      "game_url": "https://ostdb.net/games/septic",
+      "albums": [
+        {
+          "album_name": "Septic (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0PhxK5g8f8Q2n8ZyApha5I",
+          "apple_music_url": "https://music.apple.com/us/album/septic-original-soundtrack/1894618801",
           "album_link_url": ""
         }
       ]
@@ -59365,6 +59404,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/wildgate-original-game-soundtrack/1834323015?uo=4",
           "album_link_url": "https://album.link/i/1834323015"
+        }
+      ]
+    },
+    {
+      "igdb_id": 324076,
+      "game_name": "Wildkeepers Rising",
+      "game_url": "https://ostdb.net/games/wildkeepers-rising",
+      "albums": [
+        {
+          "album_name": "Wildkeepers Rising Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/48CiegqalScln8iZLcNp1V",
+          "apple_music_url": "https://music.apple.com/us/album/wildkeepers-rising-original-soundtrack/6847594722",
+          "album_link_url": ""
         }
       ]
     },
