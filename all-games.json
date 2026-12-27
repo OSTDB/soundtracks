@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T00:56:10.320Z",
-  "total_soundtracks": 4859,
+  "generated_at": "2026-12-27T01:06:08.643Z",
+  "total_soundtracks": 4863,
   "games": [
     {
       "igdb_id": 292844,
@@ -23018,6 +23018,19 @@
           "album_name": "Hide or Die (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0Dtc13ZCzLvmdSv2evurnl",
           "apple_music_url": "https://music.apple.com/us/album/hide-or-die-original-game-soundtrack/1676909192",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 336155,
+      "game_name": "High Above",
+      "game_url": "https://ostdb.net/games/high-above",
+      "albums": [
+        {
+          "album_name": "High Above (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5jEE83oI9FHx2LVi0KPfPQ",
+          "apple_music_url": "https://music.apple.com/us/album/high-above-original-game-soundtrack/1890887945",
           "album_link_url": ""
         }
       ]
@@ -46403,6 +46416,19 @@
       ]
     },
     {
+      "igdb_id": 336706,
+      "game_name": "Stellaris: BioGenesis",
+      "game_url": "https://ostdb.net/games/stellaris-biogenesis",
+      "albums": [
+        {
+          "album_name": "Stellaris: Biogenesis (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2LMdPbhXLjlpp3Bfp99U73",
+          "apple_music_url": "https://music.apple.com/us/album/stellaris-biogenesis-original-game-soundtrack/1814199571",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 111331,
       "game_name": "Stellaris: MegaCorp",
       "game_url": "https://ostdb.net/games/stellaris-megacorp",
@@ -49220,6 +49246,19 @@
           "album_name": "The Ambassador: Fractured Timelines - Official Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4G77yc6Sg5sTndtLv46UGl",
           "apple_music_url": "https://music.apple.com/us/album/the-ambassador-fractured-timelines-official-soundtrack/1525795984",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 336511,
+      "game_name": "The Ancient Magus' Bride: Midsummer Pilgrimage",
+      "game_url": "https://ostdb.net/games/the-ancient-magus-bride-midsummer-pilgrimage",
+      "albums": [
+        {
+          "album_name": "The Ancient Magus' Bride - Midsummer Pilgrimage - Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4IBGjzWWnUyoQwP6M6jfoO",
+          "apple_music_url": "https://music.apple.com/us/album/the-ancient-magus-bride-midsummer-pilgrimage-original/1839412537",
           "album_link_url": ""
         }
       ]
@@ -55459,6 +55498,19 @@
           "album_name": "Valiant Hearts: Coming Home (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2pMVN9hWVXuhfqFqArPn6B",
           "apple_music_url": "https://music.apple.com/us/album/valiant-hearts-coming-home-original-game-soundtrack/1688251767",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 336470,
+      "game_name": "Valiant Saga",
+      "game_url": "https://ostdb.net/games/valiant-saga",
+      "albums": [
+        {
+          "album_name": "Valiant Saga – Original Soundtrack: Brave Soul",
+          "spotify_url": "https://open.spotify.com/album/19XdnTnn3ToVelHn4nTItO",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
