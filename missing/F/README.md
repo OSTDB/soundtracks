@@ -6755,6 +6755,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flood: The Prequel | 72362 | [72362-flood-the-prequel.json](./72362-flood-the-prequel.json) |
 | Floodcore | 321906 | [321906-floodcore.json](./321906-floodcore.json) |
 | Flooded | 204077 | [204077-flooded.json](./204077-flooded.json) |
+| Flooded City | 438758 | [438758-flooded-city.json](./438758-flooded-city.json) |
 | Flooder | 256682 | [256682-flooder.json](./256682-flooder.json) |
 | Floodland | 214497 | [214497-floodland.json](./214497-floodland.json) |
 | Floodrush | 251217 | [251217-floodrush.json](./251217-floodrush.json) |
@@ -10104,6 +10105,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | From Dust | 3160 | [3160-from-dust.json](./3160-from-dust.json) |
 | From Earth | 127928 | [127928-from-earth.json](./127928-from-earth.json) |
 | From Earth to Heaven | 165606 | [165606-from-earth-to-heaven.json](./165606-from-earth-to-heaven.json) |
+| From Einstein with Love: Complete Edition | 438787 | [438787-from-einstein-with-love-complete-edition.json](./438787-from-einstein-with-love-complete-edition.json) |
 | From Fear | 178281 | [178281-from-fear.json](./178281-from-fear.json) |
 | From Flames | 127977 | [127977-from-flames.json](./127977-from-flames.json) |
 | From Frontier | 169097 | [169097-from-frontier.json](./169097-from-frontier.json) |
