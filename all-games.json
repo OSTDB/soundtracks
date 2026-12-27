@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T02:55:58.148Z",
-  "total_soundtracks": 4911,
+  "generated_at": "2026-12-27T03:06:03.889Z",
+  "total_soundtracks": 4914,
   "games": [
     {
       "igdb_id": 292844,
@@ -27308,6 +27308,19 @@
       ]
     },
     {
+      "igdb_id": 331680,
+      "game_name": "Lava-Runners",
+      "game_url": "https://ostdb.net/games/lava-runners",
+      "albums": [
+        {
+          "album_name": "Lava-Runners (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4t5uKxGn3Y8oieuixXBbNO",
+          "apple_music_url": "https://music.apple.com/us/album/lava-runners-original-game-soundtrack-ep/1760645899",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 11797,
       "game_name": "LawBreakers",
       "game_url": "https://ostdb.net/games/lawbreakers",
@@ -29190,6 +29203,19 @@
           "album_name": "Madman's Dice (Official Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3hcgTU9ZD6WDS718L2SVLo",
           "apple_music_url": "https://music.apple.com/us/album/madmans-dice-official-game-soundtrack/1856860639",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 331704,
+      "game_name": "Madness Interactive Reloaded",
+      "game_url": "https://ostdb.net/games/madness-interactive-reloaded",
+      "albums": [
+        {
+          "album_name": "Madness Interactive Reloaded (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1DFsYXVi844nolSSkiXQKs",
+          "apple_music_url": "https://music.apple.com/us/album/madness-interactive-reloaded-official-soundtrack/1731902380",
           "album_link_url": ""
         }
       ]
@@ -58766,6 +58792,19 @@
           "album_name": "Word Puzzles by POWGI (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7oYeV82w45a74NgKUIQrto",
           "apple_music_url": "https://music.apple.com/us/album/word-puzzles-by-powgi-original-game-soundtrack/1691655878",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 331665,
+      "game_name": "Wordatro!",
+      "game_url": "https://ostdb.net/games/wordatro",
+      "albums": [
+        {
+          "album_name": "Wordatro! (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6ecBXHc0u1Tb7kym2klaWu",
+          "apple_music_url": "https://music.apple.com/us/album/wordatro-original-soundtrack/1837330432",
           "album_link_url": ""
         }
       ]
