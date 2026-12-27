@@ -27038,7 +27038,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Track Star | 284441 | [284441-track-star.json](./284441-track-star.json) |
 | Track: Breakthrough Gaming Arcade | 152410 | [152410-track-breakthrough-gaming-arcade.json](./152410-track-breakthrough-gaming-arcade.json) |
 | Track: Breakthrough Gaming Arcade - Challenge Mode Edition | 207049 | [207049-track-breakthrough-gaming-arcade-challenge-mode-edition.json](./207049-track-breakthrough-gaming-arcade-challenge-mode-edition.json) |
-| Trackastrophe! | 333074 | [333074-trackastrophe.json](./333074-trackastrophe.json) |
 | TrackBlitz | 437227 | [437227-trackblitz.json](./437227-trackblitz.json) |
 | Trackday Manager | 35821 | [35821-trackday-manager.json](./35821-trackday-manager.json) |
 | TrackDayR | 143045 | [143045-trackdayr.json](./143045-trackdayr.json) |
