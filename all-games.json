@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T01:46:03.660Z",
-  "total_soundtracks": 4882,
+  "generated_at": "2026-12-27T01:56:07.500Z",
+  "total_soundtracks": 4886,
   "games": [
     {
       "igdb_id": 292844,
@@ -12895,6 +12895,19 @@
       ]
     },
     {
+      "igdb_id": 333841,
+      "game_name": "Devolve Online",
+      "game_url": "https://ostdb.net/games/devolve-online",
+      "albums": [
+        {
+          "album_name": "Devolve Online (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6lDhWu37gAko2kTnEbblrU",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 35663,
       "game_name": "Devouring Stars",
       "game_url": "https://ostdb.net/games/devouring-stars",
@@ -23062,6 +23075,19 @@
       ]
     },
     {
+      "igdb_id": 333834,
+      "game_name": "Hidden Pictures: Agent Q",
+      "game_url": "https://ostdb.net/games/hidden-pictures-agent-q",
+      "albums": [
+        {
+          "album_name": "Hidden Pictures Agent Q (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6C6VrCXzUM75mpEJ7Bnhs1",
+          "apple_music_url": "https://music.apple.com/us/album/hidden-pictures-agent-q-original-soundtrack/1804035718",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 74910,
       "game_name": "Hide or Die",
       "game_url": "https://ostdb.net/games/hide-or-die",
@@ -25863,6 +25889,19 @@
           "album_name": "Kabuto Park (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/36fjoyKwYcUAS4ctRRfOdC",
           "apple_music_url": "https://music.apple.com/us/album/kabuto-park-original-soundtrack-ep/1816613511",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 333883,
+      "game_name": "Kaizen: A Factory Story",
+      "game_url": "https://ostdb.net/games/kaizen-a-factory-story",
+      "albums": [
+        {
+          "album_name": "Kaizen: A Factory Story (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2Dc9HumFkDSa5OTPErQcvN",
+          "apple_music_url": "https://music.apple.com/us/album/kaizen-a-factory-story-original-soundtrack/1831390289",
           "album_link_url": ""
         }
       ]
@@ -56455,6 +56494,19 @@
           "album_name": "Void Bastards (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0XEpyPWBgKkTKxP5rf5eI1",
           "apple_music_url": "https://music.apple.com/us/album/void-bastards-original-soundtrack/1465178717",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 333773,
+      "game_name": "Void Collector",
+      "game_url": "https://ostdb.net/games/void-collector",
+      "albums": [
+        {
+          "album_name": "Void Collector (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7g9H5vMtWYgH073h7nH9qa",
+          "apple_music_url": "https://music.apple.com/us/album/void-collector-original-video-game-soundtrack-ep/1814137799",
           "album_link_url": ""
         }
       ]
