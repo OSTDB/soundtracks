@@ -14015,7 +14015,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MoonWhite | 292576 | [292576-moonwhite.json](./292576-moonwhite.json) |
 | MoonWool | 249980 | [249980-moonwool.json](./249980-moonwool.json) |
 | Moonwright | 436476 | [436476-moonwright.json](./436476-moonwright.json) |
-| Moony: Black_Lotus | 326226 | [326226-moony-black-lotus.json](./326226-moony-black-lotus.json) |
 | Moonyolk | 213914 | [213914-moonyolk.json](./213914-moonyolk.json) |
 | Mooon | 124927 | [124927-mooon.json](./124927-mooon.json) |
 | Mooon | 184652 | [184652-mooon.json](./184652-mooon.json) |
