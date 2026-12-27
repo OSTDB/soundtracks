@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T06:16:08.097Z",
-  "total_soundtracks": 4998,
+  "generated_at": "2026-12-27T06:26:17.172Z",
+  "total_soundtracks": 5004,
   "games": [
     {
       "igdb_id": 292844,
@@ -7079,6 +7079,19 @@
           "album_name": "Bonkies Original Game Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1EfcLOVncHfEv8HagA8v9s",
           "apple_music_url": "https://music.apple.com/us/album/bonkies-original-game-soundtrack/1548205579",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 323368,
+      "game_name": "Bonnie Blob in Shapeville",
+      "game_url": "https://ostdb.net/games/bonnie-blob-in-shapeville",
+      "albums": [
+        {
+          "album_name": "Bonnie Blob in Shapeville Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4bCxMlyxxqYKIyBo6dAIjv",
+          "apple_music_url": "https://music.apple.com/us/album/bonnie-blob-in-shapeville-soundtrack/1780041736",
           "album_link_url": ""
         }
       ]
@@ -28956,6 +28969,19 @@
       ]
     },
     {
+      "igdb_id": 322993,
+      "game_name": "Locomotive 115",
+      "game_url": "https://ostdb.net/games/locomotive-115",
+      "albums": [
+        {
+          "album_name": "Locomotive 115 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4rauNKV2BQZj4ofJeNQTp7",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 325177,
       "game_name": "Locomoto",
       "game_url": "https://ostdb.net/games/locomoto",
@@ -35003,6 +35029,19 @@
       ]
     },
     {
+      "igdb_id": 323312,
+      "game_name": "Odd Remedy",
+      "game_url": "https://ostdb.net/games/odd-remedy",
+      "albums": [
+        {
+          "album_name": "Odd Remedy (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2XYOxRf92C32k94nECLiAg",
+          "apple_music_url": "https://music.apple.com/us/album/odd-remedy-original-game-soundtrack/1775431746",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 327060,
       "game_name": "Oddcore",
       "game_url": "https://ostdb.net/games/oddcore",
@@ -37873,6 +37912,19 @@
       ]
     },
     {
+      "igdb_id": 323228,
+      "game_name": "PockeDate!",
+      "game_url": "https://ostdb.net/games/pockedate",
+      "albums": [
+        {
+          "album_name": "PockeDate! Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5ZlEKCiqDOSxeYLEI7D6Ge",
+          "apple_music_url": "https://music.apple.com/us/album/pockedate-original-soundtrack/1780156276",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 18196,
       "game_name": "Pocket Card Jockey",
       "game_url": "https://ostdb.net/games/pocket-card-jockey",
@@ -39033,6 +39085,19 @@
           "album_name": "Quantum Curse Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/51sipP4mftQXQSCvJCciOw",
           "apple_music_url": "https://music.apple.com/us/album/quantum-curse-original-soundtrack/6777728681",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 323165,
+      "game_name": "Quantum Witch",
+      "game_url": "https://ostdb.net/games/quantum-witch",
+      "albums": [
+        {
+          "album_name": "Quantum Witch (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/23ZPBP7L8w2GCV3kfehdnw",
+          "apple_music_url": "https://music.apple.com/us/album/quantum-witch-original-video-game-soundtrack/1821499863",
           "album_link_url": ""
         }
       ]
@@ -51938,6 +52003,19 @@
           "album_name": "The Flower Collectors (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0zJ3OviwZctKlIYLD0klpe",
           "apple_music_url": "https://music.apple.com/us/album/the-flower-collectors-original-game-soundtrack/1515324755",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 323429,
+      "game_name": "The Forbidden Flask",
+      "game_url": "https://ostdb.net/games/the-forbidden-flask",
+      "albums": [
+        {
+          "album_name": "The Forbidden Flask (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0RzzTmt2Sq6svqydls8zMN",
+          "apple_music_url": "https://music.apple.com/us/album/the-forbidden-flask-original-game-soundtrack/1877356634",
           "album_link_url": ""
         }
       ]
