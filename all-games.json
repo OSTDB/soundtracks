@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T00:06:03.491Z",
-  "total_soundtracks": 4835,
+  "generated_at": "2026-12-27T00:16:13.038Z",
+  "total_soundtracks": 4840,
   "games": [
     {
       "igdb_id": 292844,
@@ -25725,6 +25725,19 @@
       ]
     },
     {
+      "igdb_id": 338296,
+      "game_name": "Kappa Quest",
+      "game_url": "https://ostdb.net/games/kappa-quest",
+      "albums": [
+        {
+          "album_name": "Kappa Quest Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5pmwcxA3RyTV9XUqvQSG2C",
+          "apple_music_url": "https://music.apple.com/us/album/kappa-quest-original-soundtrack/1813478906",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 172357,
       "game_name": "Karma: The Dark World",
       "game_url": "https://ostdb.net/games/karma-the-dark-world",
@@ -36027,6 +36040,19 @@
       ]
     },
     {
+      "igdb_id": 338225,
+      "game_name": "Pine",
+      "game_url": "https://ostdb.net/games/pine",
+      "albums": [
+        {
+          "album_name": "Pine (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3nurFbA507QXVOYczLQwmx",
+          "apple_music_url": "https://music.apple.com/us/album/pine-original-game-soundtrack/1746307273",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 204528,
       "game_name": "Pine Hearts",
       "game_url": "https://ostdb.net/games/pine-hearts",
@@ -38601,6 +38627,19 @@
           "spotify_url": "https://open.spotify.com/album/4oDKarFLFHmhtrOkrxM2CV",
           "apple_music_url": "https://music.apple.com/us/album/red-faction-guerrilla-original-soundtrack/1725361977",
           "album_link_url": "https://album.link/i/1725361977"
+        }
+      ]
+    },
+    {
+      "igdb_id": 338332,
+      "game_name": "Red Rogue Sea",
+      "game_url": "https://ostdb.net/games/red-rogue-sea",
+      "albums": [
+        {
+          "album_name": "Red Rogue Sea Soundtrack (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0z1vBq0KW8PtnhBvLQTd6x",
+          "apple_music_url": "https://music.apple.com/us/album/red-rogue-sea-soundtrack-original-game-soundtrack/1852526980",
+          "album_link_url": ""
         }
       ]
     },
@@ -53894,6 +53933,19 @@
       ]
     },
     {
+      "igdb_id": 338103,
+      "game_name": "Tri Survive",
+      "game_url": "https://ostdb.net/games/tri-survive",
+      "albums": [
+        {
+          "album_name": "Tri Survive (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4SVnbBMvvakLpz48wwJFKv",
+          "apple_music_url": "https://music.apple.com/us/album/tri-survive-original-game-soundtrack/1874567176",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 3191,
       "game_name": "Trials Fusion",
       "game_url": "https://ostdb.net/games/trials-fusion",
@@ -57596,6 +57648,19 @@
           "album_name": "Witchspire (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/58LBoaD26qPxgiqMtaoTZx",
           "apple_music_url": "https://music.apple.com/us/album/witchspire-original-soundtrack/6780594141",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 338315,
+      "game_name": "Witchy Business",
+      "game_url": "https://ostdb.net/games/witchy-business",
+      "albums": [
+        {
+          "album_name": "Witchy Business (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4WPqCxxHsZNZUilU94a4wv",
+          "apple_music_url": "https://music.apple.com/us/album/witchy-business-original-game-soundtrack/1844609064",
           "album_link_url": ""
         }
       ]
