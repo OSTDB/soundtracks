@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T04:06:09.033Z",
-  "total_soundtracks": 4944,
+  "generated_at": "2026-12-27T04:16:14.744Z",
+  "total_soundtracks": 4949,
   "games": [
     {
       "igdb_id": 292844,
@@ -13512,6 +13512,19 @@
       ]
     },
     {
+      "igdb_id": 327986,
+      "game_name": "Discopup",
+      "game_url": "https://ostdb.net/games/discopup",
+      "albums": [
+        {
+          "album_name": "DISCOPUP (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6WGMbEdCttUP1deyK2SAHZ",
+          "apple_music_url": "https://music.apple.com/us/album/discopup-original-soundtrack/1840736753",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 533,
       "game_name": "Dishonored",
       "game_url": "https://ostdb.net/games/dishonored",
@@ -14350,6 +14363,19 @@
           "album_name": "Dragon City (Original Score)",
           "spotify_url": "https://open.spotify.com/album/39gqqSdcci2ecRLZJ1DI73",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 328277,
+      "game_name": "Dragon Ruins II",
+      "game_url": "https://ostdb.net/games/dragon-ruins-ii",
+      "albums": [
+        {
+          "album_name": "Dragon Ruins II (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3tibp3LfJwgHNKzaFkuo1j",
+          "apple_music_url": "https://music.apple.com/us/album/dragon-ruins-ii-original-video-game-soundtrack/1791353424",
           "album_link_url": ""
         }
       ]
@@ -19681,6 +19707,19 @@
           "album_name": "Gamble With Your Friends (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6nZu7yIcDut8ArmGng2FNb",
           "apple_music_url": "https://music.apple.com/us/album/gamble-with-your-friends-original-video-game-soundtrack/6767696910",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 328063,
+      "game_name": "Gambol",
+      "game_url": "https://ostdb.net/games/gambol",
+      "albums": [
+        {
+          "album_name": "Gambol (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1Y0AC7H96HtKEUtb7UCxuV",
+          "apple_music_url": "https://music.apple.com/us/album/gambol-original-soundtrack/1463052073",
           "album_link_url": ""
         }
       ]
@@ -28826,6 +28865,19 @@
       ]
     },
     {
+      "igdb_id": 328183,
+      "game_name": "Lords of the Void",
+      "game_url": "https://ostdb.net/games/lords-of-the-void",
+      "albums": [
+        {
+          "album_name": "Lords of the Void (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0KQe6OMEZByWMj4313arBT",
+          "apple_music_url": "https://music.apple.com/us/album/lords-of-the-void-original-video-game-soundtrack/1784766212",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 384079,
       "game_name": "Lore of Luvarith: The Hollow Crown",
       "game_url": "https://ostdb.net/games/lore-of-luvarith-the-hollow-crown",
@@ -32272,6 +32324,19 @@
           "album_name": "Moorage (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1mlGs1YLR3Q1CW1LLTKxwr",
           "apple_music_url": "https://music.apple.com/us/album/moorage-original-game-soundtrack/6807300163",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 328411,
+      "game_name": "Moorhuhn Kart 4",
+      "game_url": "https://ostdb.net/games/moorhuhn-kart-4",
+      "albums": [
+        {
+          "album_name": "Moorhuhn Kart 4 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3OgVU9PgGRwITYDE8GGoK4",
+          "apple_music_url": "https://music.apple.com/us/album/moorhuhn-kart-4-original-game-soundtrack/1829733780",
           "album_link_url": ""
         }
       ]
