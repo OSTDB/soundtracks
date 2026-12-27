@@ -11511,7 +11511,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arex | 55886 | [55886-arex.json](./55886-arex.json) |
 | Arfgaldt | 298525 | [298525-arfgaldt.json](./298525-arfgaldt.json) |
 | Argamasa | 266133 | [266133-argamasa.json](./266133-argamasa.json) |
-| Argebe | 333513 | [333513-argebe.json](./333513-argebe.json) |
 | Argent Twilight | 212539 | [212539-argent-twilight.json](./212539-argent-twilight.json) |
 | Argentum Age | 77559 | [77559-argentum-age.json](./77559-argentum-age.json) |
 | Argentum Online | 176876 | [176876-argentum-online.json](./176876-argentum-online.json) |
