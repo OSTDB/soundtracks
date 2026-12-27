@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T04:45:58.220Z",
-  "total_soundtracks": 4958,
+  "generated_at": "2026-12-27T04:56:09.377Z",
+  "total_soundtracks": 4961,
   "games": [
     {
       "igdb_id": 292844,
@@ -31991,6 +31991,19 @@
       ]
     },
     {
+      "igdb_id": 326858,
+      "game_name": "Mombo Combo Legacy",
+      "game_url": "https://ostdb.net/games/mombo-combo-legacy",
+      "albums": [
+        {
+          "album_name": "Mombo Combo Legacy (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/789JRtgkIwEIeziDuACnZn",
+          "apple_music_url": "https://music.apple.com/us/album/mombo-combo-legacy-original-game-soundtrack/1814261377",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 17436,
       "game_name": "Momodora III",
       "game_url": "https://ostdb.net/games/momodora-iii",
@@ -33966,6 +33979,19 @@
           "album_name": "Nightmare Boy (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0tUE7bHJVlr7DztJUxulno",
           "apple_music_url": "https://music.apple.com/us/album/nightmare-boy-original-soundtrack/1466803666",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 327111,
+      "game_name": "Nightmare Circus",
+      "game_url": "https://ostdb.net/games/nightmare-circus",
+      "albums": [
+        {
+          "album_name": "Nightmare Circus (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3LdntqFnUZObzYUlakBqh7",
+          "apple_music_url": "https://music.apple.com/us/album/nightmare-circus-original-soundtrack-ep/1703338644",
           "album_link_url": ""
         }
       ]
@@ -49964,6 +49990,19 @@
           "album_name": "Tempopo (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/03cgBWhHTlAxKkwRtMTOqi",
           "apple_music_url": "https://music.apple.com/us/album/tempopo-original-game-soundtrack/1806924382",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 327091,
+      "game_name": "Temukung: Cultivation in Drylands",
+      "game_url": "https://ostdb.net/games/temukung-cultivation-in-drylands",
+      "albums": [
+        {
+          "album_name": "Temukung (Cultivation in Drylands) [Original Game Soundtrack]",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/temukung-cultivation-in-drylands-original-game-soundtrack/6772383895",
           "album_link_url": ""
         }
       ]
