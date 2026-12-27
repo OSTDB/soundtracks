@@ -10395,6 +10395,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The House in the Hollow | 127780 | [127780-the-house-in-the-hollow.json](./127780-the-house-in-the-hollow.json) |
 | The House in the Woods | 176505 | [176505-the-house-in-the-woods.json](./176505-the-house-in-the-woods.json) |
 | The House Jack Built | 14119 | [14119-the-house-jack-built.json](./14119-the-house-jack-built.json) |
+| The House Must Fly | 438769 | [438769-the-house-must-fly.json](./438769-the-house-must-fly.json) |
 | The House of Big people | 188677 | [188677-the-house-of-big-people.json](./188677-the-house-of-big-people.json) |
 | The House of Closed Doors | 191151 | [191151-the-house-of-closed-doors.json](./191151-the-house-of-closed-doors.json) |
 | The House of Da Vinci Bundle | 186543 | [186543-the-house-of-da-vinci-bundle.json](./186543-the-house-of-da-vinci-bundle.json) |
@@ -20297,6 +20298,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tide: 1932 | 338964 | [338964-tide-1932.json](./338964-tide-1932.json) |
 | Tidebound | 282041 | [282041-tidebound.json](./282041-tidebound.json) |
 | Tidebuilt | 438008 | [438008-tidebuilt.json](./438008-tidebuilt.json) |
+| Tidegroves | 438760 | [438760-tidegroves.json](./438760-tidegroves.json) |
+| Tidehaul: Pirate's Fortune | 438772 | [438772-tidehaul-pirates-fortune.json](./438772-tidehaul-pirates-fortune.json) |
 | Tidekeeper | 318345 | [318345-tidekeeper.json](./318345-tidekeeper.json) |
 | Tides Odyssey | 315777 | [315777-tides-odyssey.json](./315777-tides-odyssey.json) |
 | Tides of Annihilation | 331212 | [331212-tides-of-annihilation.json](./331212-tides-of-annihilation.json) |
@@ -26958,6 +26961,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toys Moto | 107664 | [107664-toys-moto.json](./107664-toys-moto.json) |
 | Toys of War | 33636 | [33636-toys-of-war.json](./33636-toys-of-war.json) |
 | Toys Pop | 101078 | [101078-toys-pop.json](./101078-toys-pop.json) |
+| Toys vs. Monsters | 438755 | [438755-toys-vs-monsters.json](./438755-toys-vs-monsters.json) |
 | Toys vs. Monsters | 85451 | [85451-toys-vs-monsters.json](./85451-toys-vs-monsters.json) |
 | Toys vs. Nightmares | 252060 | [252060-toys-vs-nightmares.json](./252060-toys-vs-nightmares.json) |
 | Toys: Crash Arena | 221396 | [221396-toys-crash-arena.json](./221396-toys-crash-arena.json) |
