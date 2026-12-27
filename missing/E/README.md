@@ -6759,7 +6759,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | eXtinction | 221978 | [221978-extinction.json](./221978-extinction.json) |
 | Extinction | 175648 | [175648-extinction.json](./175648-extinction.json) |
 | Extinction | 36651 | [36651-extinction.json](./36651-extinction.json) |
-| Extinction Day | 325552 | [325552-extinction-day.json](./325552-extinction-day.json) |
 | Extinction Eclipse | 201687 | [201687-extinction-eclipse.json](./201687-extinction-eclipse.json) |
 | Extinction Level Event | 133760 | [133760-extinction-level-event.json](./133760-extinction-level-event.json) |
 | Extinction Protocol | 121121 | [121121-extinction-protocol.json](./121121-extinction-protocol.json) |
