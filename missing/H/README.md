@@ -9584,7 +9584,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoverflow | 167420 | [167420-hoverflow.json](./167420-hoverflow.json) |
 | Hoverforce | 80643 | [80643-hoverforce.json](./80643-hoverforce.json) |
 | HoverGrease | 119329 | [119329-hovergrease.json](./119329-hovergrease.json) |
-| HoverGrease 2 | 330535 | [330535-hovergrease-2.json](./330535-hovergrease-2.json) |
 | Hoverise Rebellion | 204412 | [204412-hoverise-rebellion.json](./204412-hoverise-rebellion.json) |
 | Hoverkitty In The Hoververse: Chapter Three | 290638 | [290638-hoverkitty-in-the-hoververse-chapter-three.json](./290638-hoverkitty-in-the-hoververse-chapter-three.json) |
 | Hoverkitty in The Hoververse: Chapter Two | 255234 | [255234-hoverkitty-in-the-hoververse-chapter-two.json](./255234-hoverkitty-in-the-hoververse-chapter-two.json) |
