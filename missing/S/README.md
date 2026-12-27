@@ -4687,7 +4687,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Seedless Light | 237149 | [237149-seedless-light.json](./237149-seedless-light.json) |
 | Seedling | 62421 | [62421-seedling.json](./62421-seedling.json) |
 | Seedlings | 192625 | [192625-seedlings.json](./192625-seedlings.json) |
-| Seeds | 337669 | [337669-seeds.json](./337669-seeds.json) |
 | Seeds Life | 25756 | [25756-seeds-life.json](./25756-seeds-life.json) |
 | Seeds of Calamity | 194561 | [194561-seeds-of-calamity.json](./194561-seeds-of-calamity.json) |
 | Seeds of Chaos | 138017 | [138017-seeds-of-chaos.json](./138017-seeds-of-chaos.json) |
@@ -17715,6 +17714,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort It! | 268528 | [268528-sort-it.json](./268528-sort-it.json) |
 | Sort My Money | 437690 | [437690-sort-my-money.json](./437690-sort-my-money.json) |
 | Sort of Justice: Chapter 1 | 335991 | [335991-sort-of-justice-chapter-1.json](./335991-sort-of-justice-chapter-1.json) |
+| Sort the Cats | 436635 | [436635-sort-the-cats.json](./436635-sort-the-cats.json) |
 | Sort the Cube | 106392 | [106392-sort-the-cube.json](./106392-sort-the-cube.json) |
 | Sort the Dumplings | 434180 | [434180-sort-the-dumplings.json](./434180-sort-the-dumplings.json) |
 | Sort the Mons | 434755 | [434755-sort-the-mons.json](./434755-sort-the-mons.json) |
@@ -32066,6 +32066,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Tact | 60225 | [60225-super-tact.json](./60225-super-tact.json) |
 | Super TaeKwonDo Master | 69686 | [69686-super-taekwondo-master.json](./69686-super-taekwondo-master.json) |
 | Super Taiwanese Baseball League | 64044 | [64044-super-taiwanese-baseball-league.json](./64044-super-taiwanese-baseball-league.json) |
+| Super Talking Time Bros. 2.5: The Last Levels | 389252 | [389252-super-talking-time-bros-2-5-the-last-levels.json](./389252-super-talking-time-bros-2-5-the-last-levels.json) |
 | Super Tank | 279692 | [279692-super-tank.json](./279692-super-tank.json) |
 | Super Tank | 281822 | [281822-super-tank.json](./281822-super-tank.json) |
 | Super Tank | 6141 | [6141-super-tank.json](./6141-super-tank.json) |
