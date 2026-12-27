@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T02:06:06.067Z",
-  "total_soundtracks": 4888,
+  "generated_at": "2026-12-27T02:16:25.244Z",
+  "total_soundtracks": 4895,
   "games": [
     {
       "igdb_id": 292844,
@@ -2835,6 +2835,19 @@
           "album_name": "Arena Breakout: Infinite (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4oK7uAdU2W49XQI7U4oVfR",
           "apple_music_url": "https://music.apple.com/us/album/arena-breakout-infinite-original-soundtrack-ep/1889453862",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 333513,
+      "game_name": "Argebe",
+      "game_url": "https://ostdb.net/games/argebe",
+      "albums": [
+        {
+          "album_name": "Argebe (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/40XguD5ejs9R4vqEHfa7D7",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -10522,6 +10535,19 @@
       ]
     },
     {
+      "igdb_id": 333174,
+      "game_name": "Creepy Redneck Dinosaur Mansion 3",
+      "game_url": "https://ostdb.net/games/creepy-redneck-dinosaur-mansion-3",
+      "albums": [
+        {
+          "album_name": "Creepy Redneck Dinosaur Mansion 3 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1aSkAeMJgRm1IKUTl4Ijzf",
+          "apple_music_url": "https://music.apple.com/us/album/creepy-redneck-dinosaur-mansion-3-original-game-soundtrack/1810335282",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 154262,
       "game_name": "Creepy Tale 2",
       "game_url": "https://ostdb.net/games/creepy-tale-2",
@@ -13070,6 +13096,19 @@
       ]
     },
     {
+      "igdb_id": 333288,
+      "game_name": "Dice Legends",
+      "game_url": "https://ostdb.net/games/dice-legends",
+      "albums": [
+        {
+          "album_name": "Dice Legends (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1sO8WeMOl0FKmk7YQwkoGg",
+          "apple_music_url": "https://music.apple.com/us/album/dice-legends-original-game-soundtrack-ep/1847583046",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 357258,
       "game_name": "Dice of Kalma",
       "game_url": "https://ostdb.net/games/dice-of-kalma",
@@ -15198,6 +15237,19 @@
           "album_name": "Edge (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0LHXy4wkER2dvQLexp9sV6",
           "apple_music_url": "https://music.apple.com/us/album/edge-original-game-soundtrack/1033709441",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 333201,
+      "game_name": "Edge of Memories",
+      "game_url": "https://ostdb.net/games/edge-of-memories",
+      "albums": [
+        {
+          "album_name": "Edge of Memories (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2lft5ZMGn62wfwWr2bARYf",
+          "apple_music_url": "https://music.apple.com/us/album/edge-of-memories-original-game-soundtrack/6819724782",
           "album_link_url": ""
         }
       ]
@@ -32914,6 +32966,19 @@
       ]
     },
     {
+      "igdb_id": 333178,
+      "game_name": "Nelumbra",
+      "game_url": "https://ostdb.net/games/nelumbra",
+      "albums": [
+        {
+          "album_name": "Nelumbra (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1Pbpbu5I95GN6zsi9dBO0m",
+          "apple_music_url": "https://music.apple.com/us/album/nelumbra-original-game-soundtrack/1824230547",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 103319,
       "game_name": "Neo Cab",
       "game_url": "https://ostdb.net/games/neo-cab",
@@ -47664,6 +47729,19 @@
       ]
     },
     {
+      "igdb_id": 333165,
+      "game_name": "Super Block Boy and Friends",
+      "game_url": "https://ostdb.net/games/super-block-boy-and-friends",
+      "albums": [
+        {
+          "album_name": "Super Block Boy and Friends Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4W6nq2KifJ6KtvzyaSZfKc",
+          "apple_music_url": "https://music.apple.com/us/album/super-block-boy-and-friends-original-soundtrack/1801160935",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 31160,
       "game_name": "Super Blood Hockey",
       "game_url": "https://ostdb.net/games/super-blood-hockey",
@@ -49880,6 +49958,19 @@
           "album_name": "The Bottom of the Well Original Game Soundtrack",
           "spotify_url": "https://open.spotify.com/album/0od5m8SYhsj7JSRnpJRlFW",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 333252,
+      "game_name": "The Bunker",
+      "game_url": "https://ostdb.net/games/the-bunker",
+      "albums": [
+        {
+          "album_name": "The Bunker (Original Video Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-bunker-original-video-game-soundtrack/1157601764",
           "album_link_url": ""
         }
       ]
