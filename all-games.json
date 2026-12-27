@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T06:46:08.955Z",
-  "total_soundtracks": 5010,
+  "generated_at": "2026-12-27T06:56:09.231Z",
+  "total_soundtracks": 5015,
   "games": [
     {
       "igdb_id": 292844,
@@ -11198,6 +11198,19 @@
       ]
     },
     {
+      "igdb_id": 322168,
+      "game_name": "Culinarium",
+      "game_url": "https://ostdb.net/games/culinarium",
+      "albums": [
+        {
+          "album_name": "Culinarium (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5niupVHDk0TG7otMf9yKoK",
+          "apple_music_url": "https://music.apple.com/us/album/culinarium-original-soundtrack-ep/1833242566",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 165351,
       "game_name": "Cult of the Lamb",
       "game_url": "https://ostdb.net/games/cult-of-the-lamb",
@@ -18693,6 +18706,19 @@
       ]
     },
     {
+      "igdb_id": 322001,
+      "game_name": "Fling with a Tiefling",
+      "game_url": "https://ostdb.net/games/fling-with-a-tiefling",
+      "albums": [
+        {
+          "album_name": "Fling with a Tiefling (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4rQS0JSf2iQvMG4zon3pxw",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 295635,
       "game_name": "Flint: Treasure of Oblivion",
       "game_url": "https://ostdb.net/games/flint-treasure-of-oblivion",
@@ -23240,6 +23266,19 @@
       ]
     },
     {
+      "igdb_id": 322161,
+      "game_name": "Hearts of Iron IV: Götterdämmerung",
+      "game_url": "https://ostdb.net/games/hearts-of-iron-iv-gotterdammerung",
+      "albums": [
+        {
+          "album_name": "Hearts of Iron IV - Götterdämmerung (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5wLHI0qsphpge5snWAYgXy",
+          "apple_music_url": "https://music.apple.com/us/album/hearts-of-iron-iv-g%C3%B6tterd%C3%A4mmerung-original-game/1777474045",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 399142,
       "game_name": "Hearts of Iron IV: Peace for Our Time",
       "game_url": "https://ostdb.net/games/hearts-of-iron-iv-peace-for-our-time",
@@ -25667,6 +25706,19 @@
       ]
     },
     {
+      "igdb_id": 322155,
+      "game_name": "Interstate 35",
+      "game_url": "https://ostdb.net/games/interstate-35",
+      "albums": [
+        {
+          "album_name": "Interstate 35 (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/52vfGbAtxt2Gisp7DhjBIW",
+          "apple_music_url": "https://music.apple.com/us/album/interstate-35-original-game-soundtrack-ep/1778845496",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 74289,
       "game_name": "Interstellar Prime",
       "game_url": "https://ostdb.net/games/interstellar-prime",
@@ -26045,6 +26097,19 @@
           "album_name": "Isles & Tiles (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3UQ9MVfR5XXjNtnj2tMylR",
           "apple_music_url": "https://music.apple.com/us/album/isles-tiles-original-game-soundtrack/1838597501",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 322054,
+      "game_name": "Islets Defense",
+      "game_url": "https://ostdb.net/games/islets-defense",
+      "albums": [
+        {
+          "album_name": "Islets Defense (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1GdYgTQpOkYj3wj4d0Xdm9",
+          "apple_music_url": "https://music.apple.com/us/album/islets-defense-original-soundtrack/1828919353",
           "album_link_url": ""
         }
       ]
