@@ -13,6 +13,7 @@
 | [SaGa Frontier](https://ostdb.net/games/saga-frontier) | **SaGa Frontier Original SoundTrack** · [Spotify](https://open.spotify.com/album/7md7YyJpvjOFH1UgdTFFZ9) |
 | [SaGa: Emerald Beyond](https://ostdb.net/games/saga-emerald-beyond) | **SaGa Emerald Beyond Original Soundtrack** · [Spotify](https://open.spotify.com/album/0sBtGk7stIfjNJer81gTkZ) |
 | [Sable](https://ostdb.net/games/sable) | **Sable (Original Video Game Soundtrack)** · [Apple Music](https://music.apple.com/us/album/sable-original-video-game-soundtrack/1581665050?uo=4) · [Album](https://album.link/i/1581665050) |
+| [Saintess of the Golden Bow](https://ostdb.net/games/saintess-of-the-golden-bow) | **SAINTESS OF THE GOLDEN BOW (The Promised Light) [Original Game Soundtrack]** · [Spotify](https://open.spotify.com/album/3Sp2xTmaO9O9UMfy0ZLw2F) |
 | [Saints Row](https://ostdb.net/games/saints-row) | **Saints Row (Original Soundtrack)** · [Apple Music](https://music.apple.com/us/album/saints-row-original-soundtrack/1660725568?uo=4) · [Album](https://album.link/i/1660725568) |
 | [Saints Row](https://ostdb.net/games/saints-row) | **Saints Row (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/7gQAbTjPKIsmY0GOxlWSS0) · [Apple Music](https://music.apple.com/us/album/saints-row-original-soundtrack/1660725568) |
 | [Saints Row](https://ostdb.net/games/saints-row) | **Saints Row (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/7gQAbTjPKIsmY0GOxlWSS0) · [Apple Music](https://music.apple.com/us/album/saints-row-original-soundtrack/1660725568) |
