@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T04:56:09.377Z",
-  "total_soundtracks": 4961,
+  "generated_at": "2026-12-27T05:06:01.795Z",
+  "total_soundtracks": 4964,
   "games": [
     {
       "igdb_id": 292844,
@@ -15626,6 +15626,19 @@
           "album_name": "ElecHead Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4olI4fQVdIlPXmHK1gfysq",
           "apple_music_url": "https://music.apple.com/us/album/elechead-original-soundtrack/1596249280",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 326444,
+      "game_name": "Electrician Simulator VR",
+      "game_url": "https://ostdb.net/games/electrician-simulator-vr",
+      "albums": [
+        {
+          "album_name": "Electrician Simulator Vr (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1BAP6WHGtydzDBrVoKBgvR",
+          "apple_music_url": "https://music.apple.com/us/album/electrician-simulator-vr-original-soundtrack/6766926100",
           "album_link_url": ""
         }
       ]
@@ -45969,6 +45982,19 @@
       ]
     },
     {
+      "igdb_id": 326578,
+      "game_name": "Space Engineers 2",
+      "game_url": "https://ostdb.net/games/space-engineers-2",
+      "albums": [
+        {
+          "album_name": "Space Engineers 2 (original soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5umFxXTnAle9116YmhAWnK",
+          "apple_music_url": "https://music.apple.com/us/album/space-engineers-2-original-soundtrack/1800941812",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 103246,
       "game_name": "Space Haven",
       "game_url": "https://ostdb.net/games/space-haven",
@@ -59960,6 +59986,19 @@
           "album_name": "Wynncraft (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5JlwSNoKVhwTpAH87QMT4C",
           "apple_music_url": "https://music.apple.com/us/album/wynncraft-original-soundtrack/1493583052",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 326221,
+      "game_name": "Wyrmhall: Brush and Banter",
+      "game_url": "https://ostdb.net/games/wyrmhall-brush-and-banter",
+      "albums": [
+        {
+          "album_name": "Wyrmhall: Brush and Banter (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/53pwpP6FHKUYmRfIQFjnDE",
+          "apple_music_url": "https://music.apple.com/us/album/wyrmhall-brush-and-banter-original-game-soundtrack/1801214404",
           "album_link_url": ""
         }
       ]
