@@ -6112,7 +6112,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | EvoPet | 250563 | [250563-evopet.json](./250563-evopet.json) |
 | Evorales | 163020 | [163020-evorales.json](./163020-evorales.json) |
 | Evorevo | 236839 | [236839-evorevo.json](./236839-evorevo.json) |
-| Evoscape | 325301 | [325301-evoscape.json](./325301-evoscape.json) |
 | Evospace | 114069 | [114069-evospace.json](./114069-evospace.json) |
 | Evostrike | 288800 | [288800-evostrike.json](./288800-evostrike.json) |
 | Evotactics | 265370 | [265370-evotactics.json](./265370-evotactics.json) |
