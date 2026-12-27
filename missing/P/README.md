@@ -14307,7 +14307,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prop Cycle | 40395 | [40395-prop-cycle.json](./40395-prop-cycle.json) |
 | Prop Factory | 169025 | [169025-prop-factory.json](./169025-prop-factory.json) |
 | Prop Game | 256000 | [256000-prop-game.json](./256000-prop-game.json) |
-| Prop Haunt | 330537 | [330537-prop-haunt.json](./330537-prop-haunt.json) |
 | Prop Hunt | 142924 | [142924-prop-hunt.json](./142924-prop-hunt.json) |
 | Prop Hunt Portable | 39195 | [39195-prop-hunt-portable.json](./39195-prop-hunt-portable.json) |
 | Propaganda Inc. | 237225 | [237225-propaganda-inc.json](./237225-propaganda-inc.json) |
