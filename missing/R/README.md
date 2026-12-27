@@ -7064,7 +7064,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rio: Raised In Oblivion | 152407 | [152407-rio-raised-in-oblivion.json](./152407-rio-raised-in-oblivion.json) |
 | RioMio - My Animated City | 87436 | [87436-riomio-my-animated-city.json](./87436-riomio-my-animated-city.json) |
 | Rionag: Survey Fleet | 253862 | [253862-rionag-survey-fleet.json](./253862-rionag-survey-fleet.json) |
-| Rios de Lluvia | 335973 | [335973-rios-de-lluvia.json](./335973-rios-de-lluvia.json) |
 | Riot | 279702 | [279702-riot.json](./279702-riot.json) |
 | Riot | 74278 | [74278-riot.json](./74278-riot.json) |
 | Riot Act | 185998 | [185998-riot-act.json](./185998-riot-act.json) |
