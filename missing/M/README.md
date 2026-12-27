@@ -7292,7 +7292,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mending Wall | 185832 | [185832-mending-wall.json](./185832-mending-wall.json) |
 | Mendum Memoria | 180387 | [180387-mendum-memoria.json](./180387-mendum-memoria.json) |
 | Menelgame | 436087 | [436087-menelgame.json](./436087-menelgame.json) |
-| Menes: The Chainbreaker | 333316 | [333316-menes-the-chainbreaker.json](./333316-menes-the-chainbreaker.json) |
 | Mèng Běn Wúyōu | 109313 | [109313-meng-ben-wuyou.json](./109313-meng-ben-wuyou.json) |
 | Mèng Huí Sānguó | 154921 | [154921-meng-hui-sanguo.json](./154921-meng-hui-sanguo.json) |
 | Meng Jun Gan Si Dui | 319846 | [319846-meng-jun-gan-si-dui.json](./319846-meng-jun-gan-si-dui.json) |
