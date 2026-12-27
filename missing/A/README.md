@@ -7253,7 +7253,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amberstar | 2424 | [2424-amberstar.json](./2424-amberstar.json) |
 | Ambervein VR: Sandbox Survival | 434404 | [434404-ambervein-vr-sandbox-survival.json](./434404-ambervein-vr-sandbox-survival.json) |
 | Ambidangerous | 119802 | [119802-ambidangerous.json](./119802-ambidangerous.json) |
-| Ambidextro | 328138 | [328138-ambidextro.json](./328138-ambidextro.json) |
 | Ambidextrous Psychopath | 158834 | [158834-ambidextrous-psychopath.json](./158834-ambidextrous-psychopath.json) |
 | Ambien | 222596 | [222596-ambien.json](./222596-ambien.json) |
 | Ambien | 254122 | [254122-ambien.json](./254122-ambien.json) |
