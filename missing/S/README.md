@@ -8312,7 +8312,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ship Tycoon | 89757 | [89757-ship-tycoon.json](./89757-ship-tycoon.json) |
 | Ship War | 179339 | [179339-ship-war.json](./179339-ship-war.json) |
 | Ship Wreck | 268334 | [268334-ship-wreck.json](./268334-ship-wreck.json) |
-| Ship, Inc. | 335588 | [335588-ship-inc.json](./335588-ship-inc.json) |
 | Ship's Cat | 292392 | [292392-ships-cat.json](./292392-ships-cat.json) |
 | Shipbreakers | 107366 | [107366-shipbreakers.json](./107366-shipbreakers.json) |
 | ShipLord | 19326 | [19326-shiplord.json](./19326-shiplord.json) |
@@ -24525,7 +24524,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Static Hero | 27058 | [27058-static-hero.json](./27058-static-hero.json) |
 | Static Mag | 265812 | [265812-static-mag.json](./265812-static-mag.json) |
 | Static of Eve | 286736 | [286736-static-of-eve.json](./286736-static-of-eve.json) |
-| Static Paradox | 335056 | [335056-static-paradox.json](./335056-static-paradox.json) |
 | Static Shift Racing | 231894 | [231894-static-shift-racing.json](./231894-static-shift-racing.json) |
 | Static Shock | 101455 | [101455-static-shock.json](./101455-static-shock.json) |
 | Static Sky | 114676 | [114676-static-sky.json](./114676-static-sky.json) |
