@@ -30200,7 +30200,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trex Warrior: 22nd Century Gladiator | 71909 | [71909-trex-warrior-22nd-century-gladiator.json](./71909-trex-warrior-22nd-century-gladiator.json) |
 | Treyex2D | 133690 | [133690-treyex2d.json](./133690-treyex2d.json) |
 | Tri Bogatyrya i Shamakhanskaya Tsaritsa | 337432 | [337432-tri-bogatyrya-i-shamakhanskaya-tsaritsa.json](./337432-tri-bogatyrya-i-shamakhanskaya-tsaritsa.json) |
-| Tri Breaker: A Sacred Symbols Odyssey | 322644 | [322644-tri-breaker-a-sacred-symbols-odyssey.json](./322644-tri-breaker-a-sacred-symbols-odyssey.json) |
 | Tri City Monsters | 253816 | [253816-tri-city-monsters.json](./253816-tri-city-monsters.json) |
 | Tri Focuser: Outside the Traditional World | 246673 | [246673-tri-focuser-outside-the-traditional-world.json](./246673-tri-focuser-outside-the-traditional-world.json) |
 | Tri Wing | 88248 | [88248-tri-wing.json](./88248-tri-wing.json) |
