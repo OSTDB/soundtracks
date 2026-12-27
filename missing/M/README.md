@@ -5411,7 +5411,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maze of Flott | 266672 | [266672-maze-of-flott.json](./266672-maze-of-flott.json) |
 | Maze of Gaea | 75709 | [75709-maze-of-gaea.json](./75709-maze-of-gaea.json) |
 | Maze of Infection | 93719 | [93719-maze-of-infection.json](./93719-maze-of-infection.json) |
-| Maze of Mayhem | 329726 | [329726-maze-of-mayhem.json](./329726-maze-of-mayhem.json) |
 | Maze Of Misery | 274929 | [274929-maze-of-misery.json](./274929-maze-of-misery.json) |
 | Maze of Moros | 297510 | [297510-maze-of-moros.json](./297510-maze-of-moros.json) |
 | Maze of Pain | 83951 | [83951-maze-of-pain.json](./83951-maze-of-pain.json) |
@@ -14315,7 +14314,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Morsels | 314931 | [314931-morsels.json](./314931-morsels.json) |
 | Morshu RTX | 144069 | [144069-morshu-rtx.json](./144069-morshu-rtx.json) |
 | Morshu the Game: Adventure Road | 177638 | [177638-morshu-the-game-adventure-road.json](./177638-morshu-the-game-adventure-road.json) |
-| Morsomnia:0 | 329809 | [329809-morsomnia-0.json](./329809-morsomnia-0.json) |
 | Morstairs: Part I - Oath of Fealty | 225550 | [225550-morstairs-part-i-oath-of-fealty.json](./225550-morstairs-part-i-oath-of-fealty.json) |
 | Mort the Chicken | 45049 | [45049-mort-the-chicken.json](./45049-mort-the-chicken.json) |
 | Mort's Dream Jump | 248010 | [248010-morts-dream-jump.json](./248010-morts-dream-jump.json) |
