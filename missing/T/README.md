@@ -1334,7 +1334,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tales of Tuscany | 341407 | [341407-tales-of-tuscany.json](./341407-tales-of-tuscany.json) |
 | Tales of Tyria | 135808 | [135808-tales-of-tyria.json](./135808-tales-of-tyria.json) |
 | Tales of Vaalundr | 212939 | [212939-tales-of-vaalundr.json](./212939-tales-of-vaalundr.json) |
-| Tales of Valoris: Swallow's Defenders | 330265 | [330265-tales-of-valoris-swallows-defenders.json](./330265-tales-of-valoris-swallows-defenders.json) |
 | Tales of Vengeance | 362926 | [362926-tales-of-vengeance.json](./362926-tales-of-vengeance.json) |
 | Tales of Vesperia | 221059 | [221059-tales-of-vesperia.json](./221059-tales-of-vesperia.json) |
 | Tales of Vesperia: Definitive Edition | 103286 | [103286-tales-of-vesperia-definitive-edition.json](./103286-tales-of-vesperia-definitive-edition.json) |
