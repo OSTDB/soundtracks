@@ -13529,7 +13529,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MonsterMatch! | 185179 | [185179-monstermatch.json](./185179-monstermatch.json) |
 | Monstermoerder | 150716 | [150716-monstermoerder.json](./150716-monstermoerder.json) |
 | Monstermonger | 155717 | [155717-monstermonger.json](./155717-monstermonger.json) |
-| Monsterpatch | 334706 | [334706-monsterpatch.json](./334706-monsterpatch.json) |
 | Monsterplants vs Bowling : Arcade Edition | 76029 | [76029-monsterplants-vs-bowling-arcade-edition.json](./76029-monsterplants-vs-bowling-arcade-edition.json) |
 | Monsterpocalypse | 58108 | [58108-monsterpocalypse.json](./58108-monsterpocalypse.json) |
 | Monsterra | 235266 | [235266-monsterra.json](./235266-monsterra.json) |
