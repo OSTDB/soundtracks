@@ -3192,7 +3192,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Opus Castle | 181076 | [181076-opus-castle.json](./181076-opus-castle.json) |
 | Opus Castle: Chapter II | 196107 | [196107-opus-castle-chapter-ii.json](./196107-opus-castle-chapter-ii.json) |
 | Opus Collection: The Day We Found Earth + Rocket of Whispers | 111912 | [111912-opus-collection-the-day-we-found-earth-rocket-of-whispers.json](./111912-opus-collection-the-day-we-found-earth-rocket-of-whispers.json) |
-| Opus Cortex | 325763 | [325763-opus-cortex.json](./325763-opus-cortex.json) |
 | Opus Ludum | 169379 | [169379-opus-ludum.json](./169379-opus-ludum.json) |
 | Opus Mortem | 104922 | [104922-opus-mortem.json](./104922-opus-mortem.json) |
 | Opus: Collector's Edition | 186904 | [186904-opus-collectors-edition.json](./186904-opus-collectors-edition.json) |
