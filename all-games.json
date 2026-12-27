@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T03:26:19.576Z",
-  "total_soundtracks": 4926,
+  "generated_at": "2026-12-27T03:36:05.249Z",
+  "total_soundtracks": 4929,
   "games": [
     {
       "igdb_id": 292844,
@@ -2011,6 +2011,19 @@
           "album_name": "Alwa's Awakening Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1jmsSLXsZ5CplSwC8ks11g",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 329692,
+      "game_name": "Am I Nima",
+      "game_url": "https://ostdb.net/games/am-i-nima",
+      "albums": [
+        {
+          "album_name": "Am I Nima (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7eqktzwHswPv9Sk3D5zHuQ",
+          "apple_music_url": "https://music.apple.com/us/album/am-i-nima-original-soundtrack/6830855305",
           "album_link_url": ""
         }
       ]
@@ -30231,6 +30244,19 @@
       ]
     },
     {
+      "igdb_id": 329726,
+      "game_name": "Maze of Mayhem",
+      "game_url": "https://ostdb.net/games/maze-of-mayhem",
+      "albums": [
+        {
+          "album_name": "Maze of Mayhem (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1bljUD5uU6a6hhfjr9BMmr",
+          "apple_music_url": "https://music.apple.com/us/album/maze-of-mayhem-original-game-soundtrack-ep/1833502958",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 219,
       "game_name": "MDK",
       "game_url": "https://ostdb.net/games/mdk",
@@ -32233,6 +32259,19 @@
           "album_name": "Morituria (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6EVq05aYjKHjtF6LMjzz6s",
           "apple_music_url": "https://music.apple.com/us/album/morituria-original-video-game-soundtrack/6838982656",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 329809,
+      "game_name": "Morsomnia:0",
+      "game_url": "https://ostdb.net/games/morsomnia-0",
+      "albums": [
+        {
+          "album_name": "Morsomnia:0 Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/65YpaUncGP1GYURy4DhKyD",
+          "apple_music_url": "https://music.apple.com/us/album/morsomnia-0-original-soundtrack/1792804523",
           "album_link_url": ""
         }
       ]
