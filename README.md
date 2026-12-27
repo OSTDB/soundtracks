@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 5,006" src="https://img.shields.io/badge/soundtracks-5%2C006-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 4,500" src="https://img.shields.io/badge/games-4%2C500-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 283,666" src="https://img.shields.io/badge/missing-283%2C666-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 281,634" src="https://img.shields.io/badge/missing-281%2C634-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/touhou-chouhatsuyou-burgeoning-tresses-of-longevity"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2d/bd/f0/2dbdf0a8-b603-5580-856d-588d9a090303/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Touhou Chouhatsuyou: Burgeoning Tresses of Longevity</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/paws-and-potions"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/95/56/f59556e5-eb0d-a385-516f-dc5373c9d1ce/5063807625161_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Paws &amp; Potions</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/just-the-boss-fights"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/22/61/172261f3-ac2d-207f-8a1f-087fc4741904/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Just the Boss Fights</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rig-riot"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/82/c0/9a/82c09a4c-98e2-48e9-3c6b-28816290cdc8/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Rig Riot</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/battlewrights"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/18/5b/8f185b8b-1380-4104-6d05-78ec66c937e1/057914616810.png/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Battlewrights</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/youniverse"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/a4/03/2f/a4032fef-222c-380e-b2da-54b6fe878170/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Youniverse</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/oniriam"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/55/5a/fa555a7b-7912-cfd0-4276-31e2cb43ad4a/198999144390.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Oniriam</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tri-breaker-a-sacred-symbols-odyssey"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/df/b4/59dfb410-0edc-72bc-08d1-3ae85ca3a1ef/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Tri Breaker: A Sacred Symbols Odyssey</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/odd-remedy"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/e9/b8/83e9b8cf-2b66-d6f6-4814-5139a7c92dd9/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Odd Remedy</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/quantum-witch"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/82/d0/47/82d047ae-f220-1c4c-4714-f9fd176d82fb/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Quantum Witch</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/pockedate"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/59/fb/0d59fb18-9541-46fa-ed61-f6a034850fd1/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>PockeDate!</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bonnie-blob-in-shapeville"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/86/c2/7f86c25b-1215-3460-2cea-7c3e07957f94/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Bonnie Blob in Shapeville</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/astroscaper"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/94/0a/d5/940ad51f-80f9-8ec2-a016-cefea0b410d7/885975946573_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>AstroScaper</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mortality-decomp-killers"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/ea/c5/74eac5d2-224a-3636-6055-dba82f18642b/5063740128255_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Mortality Decomp. Killers</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/seeds"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2e/60/8d/2e608d24-5aa7-8bd8-8eb3-b7e78cda7095/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Seeds</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bloodletter"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e9/9e/42/e99e42a0-1fa2-43d9-dba1-14a205c32884/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Bloodletter</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/pine"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f9/30/db/f930db5f-a642-26f7-4b16-23a93839a6be/3616402777593.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Pine</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kappa-quest"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/57/0f/35/570f35bd-87ea-572d-2dfe-09d75a1bcd5d/199999260202.png/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Kappa Quest</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-forbidden-flask"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/5a/fe/335afe96-8c89-9f52-1f92-f1b096313370/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>The Forbidden Flask</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/after-inc"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/50/ad/fc/50adfc22-6e06-a8c0-557d-b68d220a42a2/859744512818_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>After Inc.</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bubblebeast-digidungeon"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/03/bb/f003bb6d-6f2d-c414-a62a-85257d49f961/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>BubbleBeast DigiDungeon</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/wildkeepers-rising"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d6/54/b3/d654b33b-7972-e633-20ff-2be705d31a48/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Wildkeepers Rising</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/rogue-loops"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/a4/34/81a43403-9ba3-a946-3f35-ba2ae13b09d2/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Rogue Loops</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/red-spider-anecdote-the-longest-nite"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/74/04/8c/74048cc8-eab3-12a1-3cfb-2bd6e8967e66/198999844580.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Red Spider Anecdote: The Longest Nite</b></sub></td>
 </tr>
 </table>
 
@@ -66,7 +66,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (283,666 games).
+More in **[missing/](missing/README.md)** (281,634 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -111,4 +111,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,006 soundtracks &middot; last updated 2026-12-27T06:36:00.217Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,006 soundtracks &middot; last updated 2026-12-27T06:41:15.704Z</sub>
