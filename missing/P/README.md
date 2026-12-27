@@ -9756,6 +9756,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Trading Card Game: Neo | 239604 | [239604-pokemon-trading-card-game-neo.json](./239604-pokemon-trading-card-game-neo.json) |
 | Pokémon Tretta | 131497 | [131497-pokemon-tretta.json](./131497-pokemon-tretta.json) |
 | Pokémon Trozei! | 8588 | [8588-pokemon-trozei.json](./8588-pokemon-trozei.json) |
+| Pokémon Turnabout | 438778 | [438778-pokemon-turnabout.json](./438778-pokemon-turnabout.json) |
 | Pokémon Ultra Moon | 36793 | [36793-pokemon-ultra-moon.json](./36793-pokemon-ultra-moon.json) |
 | Pokémon Ultra Sun & Pokémon Ultra Moon: Veteran Trainer's Dual Pack | 136275 | [136275-pokemon-ultra-sun-and-pokemon-ultra-moon-veteran-trainers-dual-pack.json](./136275-pokemon-ultra-sun-and-pokemon-ultra-moon-veteran-trainers-dual-pack.json) |
 | Pokémon Ultra Sun Ultra Moon Double Pack | 136892 | [136892-pokemon-ultra-sun-ultra-moon-double-pack.json](./136892-pokemon-ultra-sun-ultra-moon-double-pack.json) |
@@ -12760,6 +12761,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Privateer | 269222 | [269222-privateer.json](./269222-privateer.json) |
 | Privateer 2: The Darkening | 810 | [810-privateer-2-the-darkening.json](./810-privateer-2-the-darkening.json) |
 | Privateer Escape | 204790 | [204790-privateer-escape.json](./204790-privateer-escape.json) |
+| Privateer Online | 438862 | [438862-privateer-online.json](./438862-privateer-online.json) |
 | Privateers | 58288 | [58288-privateers.json](./58288-privateers.json) |
 | Privates | 77035 | [77035-privates.json](./77035-privates.json) |
 | Prixel | 111205 | [111205-prixel.json](./111205-prixel.json) |
