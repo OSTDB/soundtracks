@@ -6294,7 +6294,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Witchwake | 433873 | [433873-witchwake.json](./433873-witchwake.json) |
 | WitchWay | 56831 | [56831-witchway.json](./56831-witchway.json) |
 | Witchwood Academy | 179765 | [179765-witchwood-academy.json](./179765-witchwood-academy.json) |
-| Witchy Business | 338315 | [338315-witchy-business.json](./338315-witchy-business.json) |
 | Witchy Life Story | 152184 | [152184-witchy-life-story.json](./152184-witchy-life-story.json) |
 | Witchy Woes | 280239 | [280239-witchy-woes.json](./280239-witchy-woes.json) |
 | With All My Heart | 253038 | [253038-with-all-my-heart.json](./253038-with-all-my-heart.json) |
