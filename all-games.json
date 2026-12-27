@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T01:06:08.643Z",
-  "total_soundtracks": 4863,
+  "generated_at": "2026-12-27T01:16:13.837Z",
+  "total_soundtracks": 4868,
   "games": [
     {
       "igdb_id": 292844,
@@ -13031,6 +13031,19 @@
       ]
     },
     {
+      "igdb_id": 335662,
+      "game_name": "Dice A Million",
+      "game_url": "https://ostdb.net/games/dice-a-million",
+      "albums": [
+        {
+          "album_name": "Dice A Million (Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6Cyk8M2osGhknqSUrn4s5w",
+          "apple_music_url": "https://music.apple.com/us/album/dice-a-million-soundtrack/1884202594",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 357258,
       "game_name": "Dice of Kalma",
       "game_url": "https://ostdb.net/games/dice-of-kalma",
@@ -23277,6 +23290,19 @@
           "album_name": "Hiveswap Act 1 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3tnaRJZ5sKquPocw0y8ycO",
           "apple_music_url": "https://music.apple.com/us/album/hiveswap-act-1-original-soundtrack/6786403747",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 335501,
+      "game_name": "Hlína",
+      "game_url": "https://ostdb.net/games/hlina",
+      "albums": [
+        {
+          "album_name": "Hlina (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7CivSjRtYjWAcQ2lwPhbXz",
+          "apple_music_url": "https://music.apple.com/us/album/hlina-original-soundtrack/1841374347",
           "album_link_url": ""
         }
       ]
@@ -40165,6 +40191,19 @@
       ]
     },
     {
+      "igdb_id": 335973,
+      "game_name": "Rios de Lluvia",
+      "game_url": "https://ostdb.net/games/rios-de-lluvia",
+      "albums": [
+        {
+          "album_name": "Rios De Lluvia (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5V87tD4FQvk57FNZLuZHDA",
+          "apple_music_url": "https://music.apple.com/us/album/rios-de-lluvia-original-soundtrack-ep/1588650123",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 6732,
       "game_name": "Rise & Shine",
       "game_url": "https://ostdb.net/games/rise-and-shine",
@@ -50173,6 +50212,19 @@
       ]
     },
     {
+      "igdb_id": 336003,
+      "game_name": "The Electric State: Kid Cosmo",
+      "game_url": "https://ostdb.net/games/the-electric-state-kid-cosmo",
+      "albums": [
+        {
+          "album_name": "The Electric State: Kid Cosmo (Soundtrack from the Netflix Game)",
+          "spotify_url": "https://open.spotify.com/album/0WGcWF93xWt6gvyQoqhKVf",
+          "apple_music_url": "https://music.apple.com/us/album/the-electric-state-kid-cosmo-soundtrack-from-the/1799048049",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 342161,
       "game_name": "The Ember Guardian",
       "game_url": "https://ostdb.net/games/the-ember-guardian",
@@ -53819,6 +53871,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/towa-and-the-guardians-of-the/1843022579?uo=4",
           "album_link_url": "https://album.link/i/1843022579"
+        }
+      ]
+    },
+    {
+      "igdb_id": 335505,
+      "game_name": "Toward The Ice",
+      "game_url": "https://ostdb.net/games/toward-the-ice",
+      "albums": [
+        {
+          "album_name": "Toward The Ice (Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/60ymNcyOnC7CaroAKmSGcv",
+          "apple_music_url": "https://music.apple.com/us/album/toward-the-ice-game-soundtrack/1896210802",
+          "album_link_url": ""
         }
       ]
     },
