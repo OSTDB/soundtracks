@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-26T07:26:01.205Z",
-  "total_soundtracks": 4832,
+  "generated_at": "2026-12-27T00:06:03.491Z",
+  "total_soundtracks": 4835,
   "games": [
     {
       "igdb_id": 292844,
@@ -10225,6 +10225,19 @@
           "album_name": "Cozy Game Restoration (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3iqUbPOgHdJ5GIJ9A8ikxJ",
           "apple_music_url": "https://music.apple.com/us/album/cozy-game-restoration-original-video-game-soundtrack/6829356743",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 338547,
+      "game_name": "Cozy Holes",
+      "game_url": "https://ostdb.net/games/cozy-holes",
+      "albums": [
+        {
+          "album_name": "Cozy Holes (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/68HaK4ZV8H1gECtEALgFCS",
+          "apple_music_url": "https://music.apple.com/us/album/cozy-holes-original-game-soundtrack/1869392385",
           "album_link_url": ""
         }
       ]
@@ -29633,6 +29646,19 @@
       ]
     },
     {
+      "igdb_id": 339001,
+      "game_name": "Meathook",
+      "game_url": "https://ostdb.net/games/meathook",
+      "albums": [
+        {
+          "album_name": "MEATHOOK (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1ATo16BE0a23Oq4i24xFQZ",
+          "apple_music_url": "https://music.apple.com/us/album/meathook-original-game-soundtrack/6827204924",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 405028,
       "game_name": "Meccha Chameleon",
       "game_url": "https://ostdb.net/games/meccha-chameleon",
@@ -33452,6 +33478,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/noita-vol-2-original-game-soundtrack/1521670900?uo=4",
           "album_link_url": "https://album.link/i/1521670900"
+        }
+      ]
+    },
+    {
+      "igdb_id": 338730,
+      "game_name": "Nomia",
+      "game_url": "https://ostdb.net/games/nomia",
+      "albums": [
+        {
+          "album_name": "NOMIA (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2j363xPIF0rYaeBDqDY0X8",
+          "apple_music_url": "https://music.apple.com/us/album/nomia-original-game-soundtrack/6771867046",
+          "album_link_url": ""
         }
       ]
     },
