@@ -3744,7 +3744,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Robin | 171823 | [171823-red-robin.json](./171823-red-robin.json) |
 | Red Rocket Defencism | 317759 | [317759-red-rocket-defencism.json](./317759-red-rocket-defencism.json) |
 | Red Rogue | 65082 | [65082-red-rogue.json](./65082-red-rogue.json) |
-| Red Rogue Sea | 338332 | [338332-red-rogue-sea.json](./338332-red-rogue-sea.json) |
 | Red Ronin | 133967 | [133967-red-ronin.json](./133967-red-ronin.json) |
 | Red Room | 178998 | [178998-red-room.json](./178998-red-room.json) |
 | Red Room | 367605 | [367605-red-room.json](./367605-red-room.json) |
