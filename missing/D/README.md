@@ -8446,7 +8446,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dirt Trackin 2 | 147781 | [147781-dirt-trackin-2.json](./147781-dirt-trackin-2.json) |
 | Dirt Trackin Sprint Cars | 88095 | [88095-dirt-trackin-sprint-cars.json](./88095-dirt-trackin-sprint-cars.json) |
 | Dirt Trax FX | 42622 | [42622-dirt-trax-fx.json](./42622-dirt-trax-fx.json) |
-| Dirtbag Mahjong | 324907 | [324907-dirtbag-mahjong.json](./324907-dirtbag-mahjong.json) |
 | Dirtillion | 437488 | [437488-dirtillion.json](./437488-dirtillion.json) |
 | DirtRace | 104761 | [104761-dirtrace.json](./104761-dirtrace.json) |
 | DirtSim | 438253 | [438253-dirtsim.json](./438253-dirtsim.json) |
