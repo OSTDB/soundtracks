@@ -1573,7 +1573,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vertigo | 42850 | [42850-vertigo.json](./42850-vertigo.json) |
 | Vertigo | 68123 | [68123-vertigo.json](./68123-vertigo.json) |
 | Vertigo | 80739 | [80739-vertigo.json](./80739-vertigo.json) |
-| Vertigo 2: Into the Aether | 325823 | [325823-vertigo-2-into-the-aether.json](./325823-vertigo-2-into-the-aether.json) |
 | Vertigo FPS | 103707 | [103707-vertigo-fps.json](./103707-vertigo-fps.json) |
 | Vertigo Racing | 57402 | [57402-vertigo-racing.json](./57402-vertigo-racing.json) |
 | Vertigo: Binaural Beats | 233063 | [233063-vertigo-binaural-beats.json](./233063-vertigo-binaural-beats.json) |
