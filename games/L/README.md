@@ -108,6 +108,7 @@
 | [Live A Live](https://ostdb.net/games/live-a-live) | **LIVE A LIVE Original Soundtrack Re-Release** · [Spotify](https://open.spotify.com/album/6PMCmi6QQjdedrkFrPDrAT) |
 | [Loco Motive](https://ostdb.net/games/loco-motive) | **Loco Motive (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/4M8IRaOWcSkTDudGl3V1Di) · [Apple Music](https://music.apple.com/us/album/loco-motive-original-game-soundtrack/1778246458) |
 | [LocoRoco](https://ostdb.net/games/locoroco) | **LocoRoco Original Soundtrack** · [Spotify](https://open.spotify.com/album/2viinzlDkAeC3KprABzu4M) |
+| [Locomotive 115](https://ostdb.net/games/locomotive-115) | **Locomotive 115 (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/4rauNKV2BQZj4ofJeNQTp7) |
 | [Locomoto](https://ostdb.net/games/locomoto) | **Locomoto (Original Video Game Soundtrack)** · [Apple Music](https://music.apple.com/us/album/locomoto-original-video-game-soundtrack/1834522104) |
 | [Loddlenaut](https://ostdb.net/games/loddlenaut) | **Loddlenaut (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/3HP55FmPitKADIpg52TO4x) · [Apple Music](https://music.apple.com/us/album/loddlenaut-original-game-soundtrack/1727645376) |
 | [Logos](https://ostdb.net/games/logos) | **LOGOS (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/1eAy0YVFnL9hMQCXtP2yFU) · [Apple Music](https://music.apple.com/us/album/logos-original-soundtrack-ep/1433724962) |
