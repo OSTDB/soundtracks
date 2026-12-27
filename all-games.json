@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T00:16:13.038Z",
-  "total_soundtracks": 4840,
+  "generated_at": "2026-12-27T00:26:03.173Z",
+  "total_soundtracks": 4843,
   "games": [
     {
       "igdb_id": 292844,
@@ -6567,6 +6567,19 @@
           "album_name": "The Bloodhound (Bloodhound Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2314AjmubuVHZHOyRuK00m",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 337717,
+      "game_name": "Bloodletter",
+      "game_url": "https://ostdb.net/games/bloodletter",
+      "albums": [
+        {
+          "album_name": "BLOODLETTER (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/01Uu8IXernmEnHBRXHP1KA",
+          "apple_music_url": "https://music.apple.com/us/album/bloodletter-original-game-soundtrack/6801935932",
           "album_link_url": ""
         }
       ]
@@ -31692,6 +31705,19 @@
       ]
     },
     {
+      "igdb_id": 337999,
+      "game_name": "Mortality Decomp. Killers",
+      "game_url": "https://ostdb.net/games/mortality-decomp-killers",
+      "albums": [
+        {
+          "album_name": "MORTALITY DECOMP. KILLERS (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/45hP4kzcKn4tUDGA8gqsrI",
+          "apple_music_url": "https://music.apple.com/us/album/mortality-decomp-killers-original-game-soundtrack/1811678589",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 369823,
       "game_name": "Mortality Decomp. Killers: Shadow of Abaddon",
       "game_url": "https://ostdb.net/games/mortality-decomp-killers-shadow-of-abaddon",
@@ -41781,6 +41807,19 @@
           "album_name": "Seedrun (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3N51O1ppW7uIUhBGdBfsjO",
           "apple_music_url": "https://music.apple.com/us/album/seedrun-original-game-soundtrack/6773303548",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 337669,
+      "game_name": "Seeds",
+      "game_url": "https://ostdb.net/games/seeds",
+      "albums": [
+        {
+          "album_name": "Seeds (Original Game Soundtrack) - Single",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/seeds-original-game-soundtrack-single/1808866083",
           "album_link_url": ""
         }
       ]
