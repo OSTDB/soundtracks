@@ -2383,6 +2383,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Watercolors | 61232 | [61232-watercolors.json](./61232-watercolors.json) |
 | Waterfall | 251196 | [251196-waterfall.json](./251196-waterfall.json) |
 | Waterfall Canyon | 223683 | [223683-waterfall-canyon.json](./223683-waterfall-canyon.json) |
+| Waterfall Dreams | 438857 | [438857-waterfall-dreams.json](./438857-waterfall-dreams.json) |
 | Waterfall Prisoner | 244932 | [244932-waterfall-prisoner.json](./244932-waterfall-prisoner.json) |
 | Waterfowl | 435061 | [435061-waterfowl.json](./435061-waterfowl.json) |
 | Watergate Xtreme | 52090 | [52090-watergate-xtreme.json](./52090-watergate-xtreme.json) |
@@ -3570,6 +3571,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What da Yak | 214758 | [214758-what-da-yak.json](./214758-what-da-yak.json) |
 | What Did I Do to Deserve This, My Lord!? 2 | 22968 | [22968-what-did-i-do-to-deserve-this-my-lord-2.json](./22968-what-did-i-do-to-deserve-this-my-lord-2.json) |
 | What Did I Do to Deserve This, My Lord? | 21577 | [21577-what-did-i-do-to-deserve-this-my-lord.json](./21577-what-did-i-do-to-deserve-this-my-lord.json) |
+| What Did I Do? | 438869 | [438869-what-did-i-do.json](./438869-what-did-i-do.json) |
 | What Did Veronica Dream Of? | 185375 | [185375-what-did-veronica-dream-of.json](./185375-what-did-veronica-dream-of.json) |
 | What do I want? | 178498 | [178498-what-do-i-want.json](./178498-what-do-i-want.json) |
 | What do You Call a Group of Skeletons? | 352546 | [352546-what-do-you-call-a-group-of-skeletons.json](./352546-what-do-you-call-a-group-of-skeletons.json) |
@@ -5309,6 +5311,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WinAgrams | 83440 | [83440-winagrams.json](./83440-winagrams.json) |
 | WinBack 2: Project Poseidon | 6234 | [6234-winback-2-project-poseidon.json](./6234-winback-2-project-poseidon.json) |
 | WinBack: Covert Operations | 47680 | [47680-winback-covert-operations.json](./47680-winback-covert-operations.json) |
+| Winbo | 438756 | [438756-winbo.json](./438756-winbo.json) |
 | WinBrick 2000 | 183130 | [183130-winbrick-2000.json](./183130-winbrick-2000.json) |
 | Wincars Racer | 33292 | [33292-wincars-racer.json](./33292-wincars-racer.json) |
 | Winch it Out | 300387 | [300387-winch-it-out.json](./300387-winch-it-out.json) |
@@ -8807,6 +8810,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wubble Bubbles | 94975 | [94975-wubble-bubbles.json](./94975-wubble-bubbles.json) |
 | Wubbzy's Amazing Adventure | 154780 | [154780-wubbzys-amazing-adventure.json](./154780-wubbzys-amazing-adventure.json) |
 | Wubbzy's Bilingual Treehouse Laptop | 299665 | [299665-wubbzys-bilingual-treehouse-laptop.json](./299665-wubbzys-bilingual-treehouse-laptop.json) |
+| Wubbzy's Underwater Adventure | 438765 | [438765-wubbzys-underwater-adventure.json](./438765-wubbzys-underwater-adventure.json) |
 | Wudao | 284604 | [284604-wudao.json](./284604-wudao.json) |
 | Wufo | 228074 | [228074-wufo.json](./228074-wufo.json) |
 | Wuhan Clan | 191080 | [191080-wuhan-clan.json](./191080-wuhan-clan.json) |
