@@ -7237,7 +7237,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shatterbound | 291053 | [291053-shatterbound.json](./291053-shatterbound.json) |
 | Shattered | 182729 | [182729-shattered.json](./182729-shattered.json) |
 | Shattered | 246045 | [246045-shattered.json](./246045-shattered.json) |
-| Shattered | 325043 | [325043-shattered.json](./325043-shattered.json) |
 | Shattered | 65791 | [65791-shattered.json](./65791-shattered.json) |
 | Shattered Between | 206422 | [206422-shattered-between.json](./206422-shattered-between.json) |
 | Shattered Dimension | 356879 | [356879-shattered-dimension.json](./356879-shattered-dimension.json) |
@@ -15201,7 +15200,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SOF/Raiders | 78594 | [78594-sof-raiders.json](./78594-sof-raiders.json) |
 | Sofi Origins | 277607 | [277607-sofi-origins.json](./277607-sofi-origins.json) |
 | Sofia | 218734 | [218734-sofia.json](./218734-sofia.json) |
-| Sofia in Exchange for Lies | 324789 | [324789-sofia-in-exchange-for-lies.json](./324789-sofia-in-exchange-for-lies.json) |
 | Sofia the First | 213469 | [213469-sofia-the-first.json](./213469-sofia-the-first.json) |
 | Sofia the First Royal Learning Tablet | 213378 | [213378-sofia-the-first-royal-learning-tablet.json](./213378-sofia-the-first-royal-learning-tablet.json) |
 | Sofia the First: Sofia's New Friends | 137177 | [137177-sofia-the-first-sofias-new-friends.json](./137177-sofia-the-first-sofias-new-friends.json) |
@@ -23876,7 +23874,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starlight Legacy | 277465 | [277465-starlight-legacy.json](./277465-starlight-legacy.json) |
 | Starlight Mario | 225551 | [225551-starlight-mario.json](./225551-starlight-mario.json) |
 | Starlight Mario: Underworld | 222972 | [222972-starlight-mario-underworld.json](./222972-starlight-mario-underworld.json) |
-| Starlight Re:Volver | 324573 | [324573-starlight-re-volver.json](./324573-starlight-re-volver.json) |
 | Starlight Riddles | 292993 | [292993-starlight-riddles.json](./292993-starlight-riddles.json) |
 | Starlight River | 279415 | [279415-starlight-river.json](./279415-starlight-river.json) |
 | Starlight Shores | 134796 | [134796-starlight-shores.json](./134796-starlight-shores.json) |
