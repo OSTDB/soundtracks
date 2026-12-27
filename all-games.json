@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T04:16:14.744Z",
-  "total_soundtracks": 4949,
+  "generated_at": "2026-12-27T04:25:58.221Z",
+  "total_soundtracks": 4951,
   "games": [
     {
       "igdb_id": 292844,
@@ -2063,6 +2063,19 @@
           "album_name": "Amanda the Adventurer 3 (Official Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2VGqY58Sp54hCuQrTuCIhu",
           "apple_music_url": "https://music.apple.com/us/album/amanda-the-adventurer-3-official-game-soundtrack/1848331339",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 328138,
+      "game_name": "Ambidextro",
+      "game_url": "https://ostdb.net/games/ambidextro",
+      "albums": [
+        {
+          "album_name": "Ambidextro (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5aXUnaRoZmAysQXlyI7U3L",
+          "apple_music_url": "https://music.apple.com/us/album/ambidextro-original-soundtrack/1804659842",
           "album_link_url": ""
         }
       ]
@@ -44731,6 +44744,19 @@
           "album_name": "Slay the Spire (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5AdlJGBQAioI4n8ZQCTG33",
           "apple_music_url": "https://music.apple.com/us/album/slay-the-spire-original-soundtrack/1445500244",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 327758,
+      "game_name": "Sledding Game",
+      "game_url": "https://ostdb.net/games/sledding-game",
+      "albums": [
+        {
+          "album_name": "Sledding Game Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3Rq0iMpNN6Vq7nwkLSJC9w",
+          "apple_music_url": "https://music.apple.com/us/album/sledding-game-original-soundtrack/1894127135",
           "album_link_url": ""
         }
       ]
