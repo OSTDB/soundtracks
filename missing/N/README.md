@@ -3244,7 +3244,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Newt | 228901 | [228901-newt.json](./228901-newt.json) |
 | Newt's Voyage | 115971 | [115971-newts-voyage.json](./115971-newts-voyage.json) |
 | Newton | 113932 | [113932-newton.json](./113932-newton.json) |
-| Newton | 324251 | [324251-newton.json](./324251-newton.json) |
 | Newton and the Apple Tree | 102449 | [102449-newton-and-the-apple-tree.json](./102449-newton-and-the-apple-tree.json) |
 | Newton Glitch | 436686 | [436686-newton-glitch.json](./436686-newton-glitch.json) |
 | Newton Going Home | 187388 | [187388-newton-going-home.json](./187388-newton-going-home.json) |
