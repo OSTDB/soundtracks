@@ -10211,7 +10211,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aquabyss | 287831 | [287831-aquabyss.json](./287831-aquabyss.json) |
 | Aquacity | 148956 | [148956-aquacity.json](./148956-aquacity.json) |
 | Aquadine | 143584 | [143584-aquadine.json](./143584-aquadine.json) |
-| AquaDream | 330146 | [330146-aquadream.json](./330146-aquadream.json) |
 | Aquaduto | 230637 | [230637-aquaduto.json](./230637-aquaduto.json) |
 | AquaFantasia | 297786 | [297786-aquafantasia.json](./297786-aquafantasia.json) |
 | AquaHero | 237665 | [237665-aquahero.json](./237665-aquahero.json) |
