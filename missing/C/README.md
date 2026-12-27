@@ -13485,7 +13485,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cozy Grove: New Neighbears | 197968 | [197968-cozy-grove-new-neighbears.json](./197968-cozy-grove-new-neighbears.json) |
 | Cozy Hamlets | 290441 | [290441-cozy-hamlets.json](./290441-cozy-hamlets.json) |
 | Cozy Hike | 267118 | [267118-cozy-hike.json](./267118-cozy-hike.json) |
-| Cozy Holes | 338547 | [338547-cozy-holes.json](./338547-cozy-holes.json) |
 | Cozy Island Idle | 272775 | [272775-cozy-island-idle.json](./272775-cozy-island-idle.json) |
 | Cozy Islands | 208194 | [208194-cozy-islands.json](./208194-cozy-islands.json) |
 | Cozy Jigsaw Puzzle | 272636 | [272636-cozy-jigsaw-puzzle.json](./272636-cozy-jigsaw-puzzle.json) |
