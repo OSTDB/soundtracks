@@ -271,7 +271,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cafe Crush | 119723 | [119723-cafe-crush.json](./119723-cafe-crush.json) |
 | Cafe Cuillere | 141888 | [141888-cafe-cuillere.json](./141888-cafe-cuillere.json) |
 | Cafe Deux Femmes | 139210 | [139210-cafe-deux-femmes.json](./139210-cafe-deux-femmes.json) |
-| Cafe Dreamland | 333109 | [333109-cafe-dreamland.json](./333109-cafe-dreamland.json) |
 | Cafe Ehaburu: White Version | 108175 | [108175-cafe-ehaburu-white-version.json](./108175-cafe-ehaburu-white-version.json) |
 | Café Enchanté | 120501 | [120501-cafe-enchante.json](./120501-cafe-enchante.json) |
 | Café Enchanté: Limited Edition | 254787 | [254787-cafe-enchante-limited-edition.json](./254787-cafe-enchante-limited-edition.json) |
