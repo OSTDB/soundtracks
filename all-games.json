@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T05:36:10.622Z",
-  "total_soundtracks": 4981,
+  "generated_at": "2026-12-27T05:46:22.726Z",
+  "total_soundtracks": 4988,
   "games": [
     {
       "igdb_id": 292844,
@@ -8953,6 +8953,19 @@
       ]
     },
     {
+      "igdb_id": 324936,
+      "game_name": "Chained Echoes: Ashes of Elrant",
+      "game_url": "https://ostdb.net/games/chained-echoes-ashes-of-elrant",
+      "albums": [
+        {
+          "album_name": "Chained Echoes: Ashes of Elrant (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4gwN9m5HXo9izsx2cuWWcx",
+          "apple_music_url": "https://music.apple.com/us/album/chained-echoes-ashes-of-elrant-original-game-soundtrack/1807210694",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 22851,
       "game_name": "Champions of Anteria",
       "game_url": "https://ostdb.net/games/champions-of-anteria",
@@ -13533,6 +13546,19 @@
           "album_name": "The Dark Pictures Anthology: Directive 8020 (Original Soundtrack)",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/the-dark-pictures-anthology-directive-8020-original/6771017114?uo=4",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 324907,
+      "game_name": "Dirtbag Mahjong",
+      "game_url": "https://ostdb.net/games/dirtbag-mahjong",
+      "albums": [
+        {
+          "album_name": "dirtbag MAHJONG Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4YDtiXycxg4HJ4mUajmhTi",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -20689,6 +20715,19 @@
       ]
     },
     {
+      "igdb_id": 325219,
+      "game_name": "Go Slimey Go!",
+      "game_url": "https://ostdb.net/games/go-slimey-go",
+      "albums": [
+        {
+          "album_name": "Go Slimey Go! (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1fFR4q7Exx5wMxLkSBtYIe",
+          "apple_music_url": "https://music.apple.com/us/album/go-slimey-go-original-game-soundtrack/1858848733",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 23667,
       "game_name": "Go Vacation",
       "game_url": "https://ostdb.net/games/go-vacation",
@@ -26115,6 +26154,19 @@
       ]
     },
     {
+      "igdb_id": 324864,
+      "game_name": "Jelly Troops",
+      "game_url": "https://ostdb.net/games/jelly-troops",
+      "albums": [
+        {
+          "album_name": "Jelly Troops Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3T78qEjfg7Bcaae1fgWnzB",
+          "apple_music_url": "https://music.apple.com/us/album/jelly-troops-original-soundtrack/6779678389",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 113836,
       "game_name": "Jet Lancer",
       "game_url": "https://ostdb.net/games/jet-lancer",
@@ -28878,6 +28930,19 @@
       ]
     },
     {
+      "igdb_id": 325177,
+      "game_name": "Locomoto",
+      "game_url": "https://ostdb.net/games/locomoto",
+      "albums": [
+        {
+          "album_name": "Locomoto (Original Video Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/locomoto-original-video-game-soundtrack/1834522104",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1459,
       "game_name": "LocoRoco",
       "game_url": "https://ostdb.net/games/locoroco",
@@ -29249,6 +29314,19 @@
           "album_name": "LOUD: My Road To Fame (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7nT8DC7cdCpWcozBXugh0n",
           "apple_music_url": "https://music.apple.com/us/album/loud-my-road-to-fame-original-game-soundtrack/1681825631",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 324884,
+      "game_name": "Love Angel Syndrome",
+      "game_url": "https://ostdb.net/games/love-angel-syndrome",
+      "albums": [
+        {
+          "album_name": "Love Angel Syndrome Official Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5Hp8QATaiXAuVT8Fe9DhKI",
+          "apple_music_url": "https://music.apple.com/us/album/love-angel-syndrome-official-soundtrack/1785777314",
           "album_link_url": ""
         }
       ]
@@ -43796,6 +43874,19 @@
           "album_name": "Shenzhen I/O (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0DMp1uBe438udmOTSYN6Fx",
           "apple_music_url": "https://music.apple.com/us/album/shenzhen-i-o-original-soundtrack/1477875834",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 324943,
+      "game_name": "Sheol Inferno",
+      "game_url": "https://ostdb.net/games/sheol-inferno",
+      "albums": [
+        {
+          "album_name": "Sheol Inferno (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/23lpQSNao25aXSkyEs4Vvf",
+          "apple_music_url": "https://music.apple.com/us/album/sheol-inferno-original-soundtrack-ep/1852298053",
           "album_link_url": ""
         }
       ]
