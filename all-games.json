@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T05:06:01.795Z",
-  "total_soundtracks": 4964,
+  "generated_at": "2026-12-27T05:16:06.336Z",
+  "total_soundtracks": 4968,
   "games": [
     {
       "igdb_id": 292844,
@@ -2063,6 +2063,19 @@
           "album_name": "Amanda the Adventurer 3 (Official Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2VGqY58Sp54hCuQrTuCIhu",
           "apple_music_url": "https://music.apple.com/us/album/amanda-the-adventurer-3-official-game-soundtrack/1848331339",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 325713,
+      "game_name": "Amberspire",
+      "game_url": "https://ostdb.net/games/amberspire",
+      "albums": [
+        {
+          "album_name": "Amberspire (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1ptbYPVeXQ8KTcpDd6xiXD",
+          "apple_music_url": "https://music.apple.com/us/album/amberspire-original-game-soundtrack/6810516949",
           "album_link_url": ""
         }
       ]
@@ -5768,6 +5781,19 @@
           "album_name": "Bendy and the Ink Machine (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/79RrM0HdEe2NIh2OjlQciN",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 325968,
+      "game_name": "Bendy: Lone Wolf",
+      "game_url": "https://ostdb.net/games/bendy-lone-wolf",
+      "albums": [
+        {
+          "album_name": "Bendy: Lone Wolf (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3AbBtXJg9fNDXU0wal5xFG",
+          "apple_music_url": "https://music.apple.com/us/album/bendy-lone-wolf-official-soundtrack/1878451700",
           "album_link_url": ""
         }
       ]
@@ -13850,6 +13876,19 @@
           "album_name": "Doll Style: Underground Design and Dress (Original Videogame Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/7BL9618ctP2iU2YPiVwYKi",
           "apple_music_url": "https://music.apple.com/us/album/doll-style-underground-design-and-dress-original/1780041389",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 325919,
+      "game_name": "Dollmaker",
+      "game_url": "https://ostdb.net/games/dollmaker",
+      "albums": [
+        {
+          "album_name": "Dollmaker (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3IUOfoK1dhj19VeZv5BV0u",
+          "apple_music_url": "https://music.apple.com/us/album/dollmaker-original-game-soundtrack-ep/1785912505",
           "album_link_url": ""
         }
       ]
@@ -32376,6 +32415,19 @@
           "album_name": "Moonstone Island (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1uuoYpM7p3IPOws3M8EWEt",
           "apple_music_url": "https://music.apple.com/us/album/moonstone-island-original-soundtrack/1713444708",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 326226,
+      "game_name": "Moony: Black_Lotus",
+      "game_url": "https://ostdb.net/games/moony-black-lotus",
+      "albums": [
+        {
+          "album_name": "Moony: Black_Lotus (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/14TLH0dYVkL8bipp34UO2z",
+          "apple_music_url": "https://music.apple.com/us/album/moony-black-lotus-original-game-soundtrack/1799937070",
           "album_link_url": ""
         }
       ]
