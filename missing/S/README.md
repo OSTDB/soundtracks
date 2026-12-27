@@ -18463,7 +18463,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Encounters | 39975 | [39975-space-encounters.json](./39975-space-encounters.json) |
 | Space Endeavor | 173266 | [173266-space-endeavor.json](./173266-space-endeavor.json) |
 | Space Engineers | 3239 | [3239-space-engineers.json](./3239-space-engineers.json) |
-| Space Engineers 2 | 326578 | [326578-space-engineers-2.json](./326578-space-engineers-2.json) |
 | Space Engineers: Anniversary Pack | 274610 | [274610-space-engineers-anniversary-pack.json](./274610-space-engineers-anniversary-pack.json) |
 | Space Engineers: Automatons | 247778 | [247778-space-engineers-automatons.json](./247778-space-engineers-automatons.json) |
 | Space Engineers: Decorative Pack #3 | 264508 | [264508-space-engineers-decorative-pack-3.json](./264508-space-engineers-decorative-pack-3.json) |
