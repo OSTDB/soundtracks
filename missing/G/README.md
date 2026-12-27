@@ -1050,7 +1050,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gambling Apocalypse Kaiji | 61395 | [61395-gambling-apocalypse-kaiji.json](./61395-gambling-apocalypse-kaiji.json) |
 | Gambling Lord | 64042 | [64042-gambling-lord.json](./64042-gambling-lord.json) |
 | Gambling Paradise: The Escape Call VR | 237017 | [237017-gambling-paradise-the-escape-call-vr.json](./237017-gambling-paradise-the-escape-call-vr.json) |
-| Gambol | 328063 | [328063-gambol.json](./328063-gambol.json) |
 | Gambol | 68217 | [68217-gambol.json](./68217-gambol.json) |
 | Gambonanza | 335721 | [335721-gambonanza.json](./335721-gambonanza.json) |
 | Game & Lynx: Critter Championship | 297595 | [297595-game-and-lynx-critter-championship.json](./297595-game-and-lynx-critter-championship.json) |
