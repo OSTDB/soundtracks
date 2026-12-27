@@ -1543,7 +1543,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lava Rolling Kid | 75053 | [75053-lava-rolling-kid.json](./75053-lava-rolling-kid.json) |
 | Lava Runner | 184899 | [184899-lava-runner.json](./184899-lava-runner.json) |
 | Lava Rush | 60472 | [60472-lava-rush.json](./60472-lava-rush.json) |
-| Lava-Runners | 331680 | [331680-lava-runners.json](./331680-lava-runners.json) |
 | LavaCat | 77413 | [77413-lavacat.json](./77413-lavacat.json) |
 | LavaCat Fly | 77415 | [77415-lavacat-fly.json](./77415-lavacat-fly.json) |
 | LavaCat Jump | 77414 | [77414-lavacat-jump.json](./77414-lavacat-jump.json) |
