@@ -5132,7 +5132,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Little elf | 110607 | [110607-little-elf.json](./110607-little-elf.json) |
 | Little Elf Tanks | 244563 | [244563-little-elf-tanks.json](./244563-little-elf-tanks.json) |
 | Little Eternal Chronicle | 236485 | [236485-little-eternal-chronicle.json](./236485-little-eternal-chronicle.json) |
-| Little Fairy Dress Up | 332496 | [332496-little-fairy-dress-up.json](./332496-little-fairy-dress-up.json) |
 | Little Favors | 180348 | [180348-little-favors.json](./180348-little-favors.json) |
 | Little fight | 84477 | [84477-little-fight.json](./84477-little-fight.json) |
 | Little Fighter | 72853 | [72853-little-fighter.json](./72853-little-fighter.json) |
