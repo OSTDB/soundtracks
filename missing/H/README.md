@@ -6400,7 +6400,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | High & Low: Aim! 26 Consecutive Wins! | 151941 | [151941-high-and-low-aim-26-consecutive-wins.json](./151941-high-and-low-aim-26-consecutive-wins.json) |
 | High & Low: The Game - Another World | 204738 | [204738-high-and-low-the-game-another-world.json](./204738-high-and-low-the-game-another-world.json) |
 | High $take$ by Dick Francis | 79887 | [79887-high-take-by-dick-francis.json](./79887-high-take-by-dick-francis.json) |
-| High Above | 336155 | [336155-high-above.json](./336155-high-above.json) |
 | High and Dry | 236116 | [236116-high-and-dry.json](./236116-high-and-dry.json) |
 | High Burger | 256257 | [256257-high-burger.json](./256257-high-burger.json) |
 | High Cars | 271269 | [271269-high-cars.json](./271269-high-cars.json) |
