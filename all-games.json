@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T06:56:09.231Z",
-  "total_soundtracks": 5015,
+  "generated_at": "2026-12-27T07:06:05.722Z",
+  "total_soundtracks": 5018,
   "games": [
     {
       "igdb_id": 292844,
@@ -9933,6 +9933,19 @@
           "album_name": "COLINA: Legacy (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/19Wmt6Bz8h2rnKmIYeyTdI",
           "apple_music_url": "https://music.apple.com/us/album/colina-legacy-original-game-soundtrack/6813190280",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 321682,
+      "game_name": "Coliseum",
+      "game_url": "https://ostdb.net/games/coliseum",
+      "albums": [
+        {
+          "album_name": "Coliseum (Original Soundtrack Recording)",
+          "spotify_url": "https://open.spotify.com/album/24l9jppYJRRPvlekD7WGjZ",
+          "apple_music_url": "https://music.apple.com/us/album/coliseum-original-soundtrack-recording/1560885188",
           "album_link_url": ""
         }
       ]
@@ -47033,6 +47046,19 @@
       ]
     },
     {
+      "igdb_id": 321680,
+      "game_name": "Split Brain",
+      "game_url": "https://ostdb.net/games/split-brain",
+      "albums": [
+        {
+          "album_name": "Split Brain Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4xXNGmWfIP4iCTyyXprbOf",
+          "apple_music_url": "https://music.apple.com/us/album/split-brain-original-soundtrack/1784109604",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 325594,
       "game_name": "Split Fiction",
       "game_url": "https://ostdb.net/games/split-fiction",
@@ -50871,6 +50897,19 @@
           "album_name": "That Dragon, Cancer (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5wWQ2P1bbo6cEh66OUgXPa",
           "apple_music_url": "https://music.apple.com/us/album/that-dragon-cancer-original-soundtrack/1096440117",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 321660,
+      "game_name": "That Which Surrounds",
+      "game_url": "https://ostdb.net/games/that-which-surrounds",
+      "albums": [
+        {
+          "album_name": "That Which Surrounds (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4mNleWQrygDSc9x4PaCJuv",
+          "apple_music_url": "https://music.apple.com/us/album/that-which-surrounds-original-soundtrack/1806768826",
           "album_link_url": ""
         }
       ]
