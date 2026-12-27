@@ -3045,7 +3045,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hearts of Iron IV: Content Creator Pack - Soviet Union 2D Art | 316394 | [316394-hearts-of-iron-iv-content-creator-pack-soviet-union-2d-art.json](./316394-hearts-of-iron-iv-content-creator-pack-soviet-union-2d-art.json) |
 | Hearts of Iron IV: Death or Dishonor | 53180 | [53180-hearts-of-iron-iv-death-or-dishonor.json](./53180-hearts-of-iron-iv-death-or-dishonor.json) |
 | Hearts of Iron IV: Field Marshal Edition | 53181 | [53181-hearts-of-iron-iv-field-marshal-edition.json](./53181-hearts-of-iron-iv-field-marshal-edition.json) |
-| Hearts of Iron IV: Götterdämmerung | 322161 | [322161-hearts-of-iron-iv-gotterdammerung.json](./322161-hearts-of-iron-iv-gotterdammerung.json) |
 | Hearts of Iron IV: Hero Edition | 47308 | [47308-hearts-of-iron-iv-hero-edition.json](./47308-hearts-of-iron-iv-hero-edition.json) |
 | Hearts of Iron IV: La Résistance | 151254 | [151254-hearts-of-iron-iv-la-resistance.json](./151254-hearts-of-iron-iv-la-resistance.json) |
 | Hearts of Iron IV: Man the Guns | 115063 | [115063-hearts-of-iron-iv-man-the-guns.json](./115063-hearts-of-iron-iv-man-the-guns.json) |
