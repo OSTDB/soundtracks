@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T05:26:26.558Z",
-  "total_soundtracks": 4976,
+  "generated_at": "2026-12-27T05:36:10.622Z",
+  "total_soundtracks": 4981,
   "games": [
     {
       "igdb_id": 292844,
@@ -8358,6 +8358,19 @@
           "album_name": "CAPTURED 2 (Original Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/7tKystxK6ENuuUYDSL58H7",
           "apple_music_url": "https://music.apple.com/us/album/captured-2-original-soundtrack-ep/6766656617",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 325171,
+      "game_name": "Capy Castaway",
+      "game_url": "https://ostdb.net/games/capy-castaway",
+      "albums": [
+        {
+          "album_name": "Capy Castaway (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6ul0wkF1aYf9X3ytliUJda",
+          "apple_music_url": "https://music.apple.com/us/album/capy-castaway-original-soundtrack/6792005510",
           "album_link_url": ""
         }
       ]
@@ -16749,6 +16762,19 @@
           "album_name": "Evoland 2 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4oYc3Uq0TJPBV5ENCOwiE8",
           "apple_music_url": "https://music.apple.com/us/album/evoland-2-original-game-soundtrack/1821719434",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 325301,
+      "game_name": "Evoscape",
+      "game_url": "https://ostdb.net/games/evoscape",
+      "albums": [
+        {
+          "album_name": "Evoscape (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2lQyorkQ2UQiLjwQVStZyt",
+          "apple_music_url": "https://music.apple.com/us/album/evoscape-original-game-soundtrack/1854986132",
           "album_link_url": ""
         }
       ]
@@ -28717,6 +28743,19 @@
           "album_name": "The Little Red Lie (Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1fS25tuSTrLK4cwDQFJI8n",
           "apple_music_url": "https://music.apple.com/us/album/the-little-red-lie-game-soundtrack/1567222855",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 325176,
+      "game_name": "Little Rocket Lab",
+      "game_url": "https://ostdb.net/games/little-rocket-lab",
+      "albums": [
+        {
+          "album_name": "Little Rocket Lab (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5XoQ99QdLICjuCDvNvUV1R",
+          "apple_music_url": "https://music.apple.com/us/album/little-rocket-lab-original-video-game-soundtrack/6836206805",
           "album_link_url": ""
         }
       ]
@@ -47820,6 +47859,19 @@
       ]
     },
     {
+      "igdb_id": 325324,
+      "game_name": "Stolen Realm Survivors",
+      "game_url": "https://ostdb.net/games/stolen-realm-survivors",
+      "albums": [
+        {
+          "album_name": "Stolen Realm Survivors (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/52ZUrzjyYc3fpZYi8Ysnzt",
+          "apple_music_url": "https://music.apple.com/us/album/stolen-realm-survivors-original-video-game-soundtrack/6768012828",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 56485,
       "game_name": "Stone Story RPG",
       "game_url": "https://ostdb.net/games/stone-story-rpg",
@@ -56040,6 +56092,19 @@
           "spotify_url": "https://open.spotify.com/album/6aZJusKpK3tdiUJYaTqbv0",
           "apple_music_url": "https://music.apple.com/us/album/ultimate-chicken-horse-original-soundtrack/1175097476",
           "album_link_url": "https://album.link/i/1175097476"
+        }
+      ]
+    },
+    {
+      "igdb_id": 325276,
+      "game_name": "Ultimate Sheep Raccoon",
+      "game_url": "https://ostdb.net/games/ultimate-sheep-raccoon",
+      "albums": [
+        {
+          "album_name": "Ultimate Sheep Raccoon (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5OANJHGRDQ9dTEFuTxOekD",
+          "apple_music_url": "https://music.apple.com/us/album/ultimate-sheep-raccoon-official-game-soundtrack/6769957229",
+          "album_link_url": ""
         }
       ]
     },
