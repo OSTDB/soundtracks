@@ -1207,6 +1207,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vein | 208250 | [208250-vein.json](./208250-vein.json) |
 | Vein Hotel | 102180 | [102180-vein-hotel.json](./102180-vein-hotel.json) |
 | Vein-X | 355021 | [355021-vein-x.json](./355021-vein-x.json) |
+| Veinfall | 438982 | [438982-veinfall.json](./438982-veinfall.json) |
 | Veinless Property | 144362 | [144362-veinless-property.json](./144362-veinless-property.json) |
 | Veins | 213467 | [213467-veins.json](./213467-veins.json) |
 | Veins | 229485 | [229485-veins.json](./229485-veins.json) |
@@ -1281,6 +1282,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Velocity.io | 256350 | [256350-velocity-io.json](./256350-velocity-io.json) |
 | VelocityLoop, Zero to Lightspeed | 280365 | [280365-velocityloop-zero-to-lightspeed.json](./280365-velocityloop-zero-to-lightspeed.json) |
 | Velone | 198247 | [198247-velone.json](./198247-velone.json) |
+| Velora Cascade | 438925 | [438925-velora-cascade.json](./438925-velora-cascade.json) |
 | Veloren | 121445 | [121445-veloren.json](./121445-veloren.json) |
 | Veloria: The Knot of Candles | 331277 | [331277-veloria-the-knot-of-candles.json](./331277-veloria-the-knot-of-candles.json) |
 | Veloz | 238927 | [238927-veloz.json](./238927-veloz.json) |
