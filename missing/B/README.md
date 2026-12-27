@@ -3747,7 +3747,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BattleWave | 24511 | [24511-battlewave.json](./24511-battlewave.json) |
 | BattleWheels | 46922 | [46922-battlewheels.json](./46922-battlewheels.json) |
 | BattleWords | 121043 | [121043-battlewords.json](./121043-battlewords.json) |
-| Battlewrights | 337763 | [337763-battlewrights.json](./337763-battlewrights.json) |
 | BattleX | 105569 | [105569-battlex.json](./105569-battlex.json) |
 | BattleZ | 236235 | [236235-battlez.json](./236235-battlez.json) |
 | Battlezone | 12916 | [12916-battlezone.json](./12916-battlezone.json) |
