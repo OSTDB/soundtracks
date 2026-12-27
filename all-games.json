@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T01:36:23.497Z",
-  "total_soundtracks": 4879,
+  "generated_at": "2026-12-27T01:46:03.660Z",
+  "total_soundtracks": 4882,
   "games": [
     {
       "igdb_id": 292844,
@@ -19244,6 +19244,19 @@
       ]
     },
     {
+      "igdb_id": 333975,
+      "game_name": "Funi Raccoon Game",
+      "game_url": "https://ostdb.net/games/funi-raccoon-game",
+      "albums": [
+        {
+          "album_name": "Funi Raccoon Game Official Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7tbZLob8gJkV3iVAVqcuiT",
+          "apple_music_url": "https://music.apple.com/us/album/funi-raccoon-game-official-soundtrack/1886844442",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 369894,
       "game_name": "Funkyheart",
       "game_url": "https://ostdb.net/games/funkyheart",
@@ -22922,6 +22935,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/herdling-single/1830995667?uo=4",
           "album_link_url": "https://album.link/i/1830995667"
+        }
+      ]
+    },
+    {
+      "igdb_id": 334193,
+      "game_name": "Hermes' Runner",
+      "game_url": "https://ostdb.net/games/hermes-runner",
+      "albums": [
+        {
+          "album_name": "Hermes' Runner (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0GKeFtIatPrdWFYPCOJhCZ",
+          "apple_music_url": "https://music.apple.com/us/album/hermes-runner-original-game-soundtrack/1810149777",
+          "album_link_url": ""
         }
       ]
     },
@@ -29125,6 +29151,19 @@
           "album_name": "Make Sail (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1FPfd0JZEucgDrp4qpZMnW",
           "apple_music_url": "https://music.apple.com/us/album/make-sail-original-soundtrack/1364733976",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 334054,
+      "game_name": "Manacaster",
+      "game_url": "https://ostdb.net/games/manacaster",
+      "albums": [
+        {
+          "album_name": "Manacaster (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1zueHcVFpqEqm4IsWtcCYk",
+          "apple_music_url": "https://music.apple.com/us/album/manacaster-original-game-soundtrack/1751749617",
           "album_link_url": ""
         }
       ]
