@@ -5292,7 +5292,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fish Eater | 221344 | [221344-fish-eater.json](./221344-fish-eater.json) |
 | Fish Evolution | 220170 | [220170-fish-evolution.json](./220170-fish-evolution.json) |
 | Fish Face | 62540 | [62540-fish-face.json](./62540-fish-face.json) |
-| Fish Fear Me | 315188 | [315188-fish-fear-me.json](./315188-fish-fear-me.json) |
 | Fish Feast | 157853 | [157853-fish-feast.json](./157853-fish-feast.json) |
 | Fish Fighter | 277422 | [277422-fish-fighter.json](./277422-fish-fighter.json) |
 | Fish Fillets | 27521 | [27521-fish-fillets.json](./27521-fish-fillets.json) |
