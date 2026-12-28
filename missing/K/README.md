@@ -2900,7 +2900,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom of Blades | 82339 | [82339-kingdom-of-blades.json](./82339-kingdom-of-blades.json) |
 | Kingdom of Britannia | 68148 | [68148-kingdom-of-britannia.json](./68148-kingdom-of-britannia.json) |
 | Kingdom of Cards | 278608 | [278608-kingdom-of-cards.json](./278608-kingdom-of-cards.json) |
-| Kingdom of Cards | 317788 | [317788-kingdom-of-cards.json](./317788-kingdom-of-cards.json) |
 | Kingdom of Corrupts | 149380 | [149380-kingdom-of-corrupts.json](./149380-kingdom-of-corrupts.json) |
 | Kingdom of Dinza | 190179 | [190179-kingdom-of-dinza.json](./190179-kingdom-of-dinza.json) |
 | Kingdom of Doom | 279276 | [279276-kingdom-of-doom.json](./279276-kingdom-of-doom.json) |
