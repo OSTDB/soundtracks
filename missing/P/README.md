@@ -12033,7 +12033,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Primordial Nation | 297856 | [297856-primordial-nation.json](./297856-primordial-nation.json) |
 | Primordial Pain | 223099 | [223099-primordial-pain.json](./223099-primordial-pain.json) |
 | Primordial Soup | 308608 | [308608-primordial-soup.json](./308608-primordial-soup.json) |
-| Primordialis | 317541 | [317541-primordialis.json](./317541-primordialis.json) |
 | Primordials Legends: Hollow Hero | 216951 | [216951-primordials-legends-hollow-hero.json](./216951-primordials-legends-hollow-hero.json) |
 | Primordials: Battle of Gods | 137978 | [137978-primordials-battle-of-gods.json](./137978-primordials-battle-of-gods.json) |
 | Primrose | 229792 | [229792-primrose.json](./229792-primrose.json) |
