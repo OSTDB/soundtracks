@@ -6323,7 +6323,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ribbit King | 4087 | [4087-ribbit-king.json](./4087-ribbit-king.json) |
 | Ribbit Rabbit | 198166 | [198166-ribbit-rabbit.json](./198166-ribbit-rabbit.json) |
 | Ribbit Robber | 437835 | [437835-ribbit-robber.json](./437835-ribbit-robber.json) |
-| Ribbit Rogue | 320841 | [320841-ribbit-rogue.json](./320841-ribbit-rogue.json) |
 | Ribbiting Saga | 119366 | [119366-ribbiting-saga.json](./119366-ribbiting-saga.json) |
 | Ribbits | 341867 | [341867-ribbits.json](./341867-ribbits.json) |
 | Ribbon | 121779 | [121779-ribbon.json](./121779-ribbon.json) |
