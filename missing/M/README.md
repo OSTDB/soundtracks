@@ -7053,7 +7053,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Meow'n'Dash | 172008 | [172008-meowndash.json](./172008-meowndash.json) |
 | MeowDiver | 433914 | [433914-meowdiver.json](./433914-meowdiver.json) |
 | Meower's Quest: Jasper's Tale | 104025 | [104025-meowers-quest-jaspers-tale.json](./104025-meowers-quest-jaspers-tale.json) |
-| MeowFall | 310074 | [310074-meowfall.json](./310074-meowfall.json) |
 | MeowGun: Hell Denizen | 244190 | [244190-meowgun-hell-denizen.json](./244190-meowgun-hell-denizen.json) |
 | Meowhalla | 129291 | [129291-meowhalla.json](./129291-meowhalla.json) |
 | Meowing Point | 260358 | [260358-meowing-point.json](./260358-meowing-point.json) |
