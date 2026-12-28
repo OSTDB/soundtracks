@@ -828,7 +828,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fallen Down | 271093 | [271093-fallen-down.json](./271093-fallen-down.json) |
 | Fallen Dungeons | 116082 | [116082-fallen-dungeons.json](./116082-fallen-dungeons.json) |
 | Fallen Earth | 15150 | [15150-fallen-earth.json](./15150-fallen-earth.json) |
-| Fallen Echo | 311501 | [311501-fallen-echo.json](./311501-fallen-echo.json) |
 | Fallen Emiya | 106544 | [106544-fallen-emiya.json](./106544-fallen-emiya.json) |
 | Fallen Empires | 115093 | [115093-fallen-empires.json](./115093-fallen-empires.json) |
 | Fallen Enchantress | 10297 | [10297-fallen-enchantress.json](./10297-fallen-enchantress.json) |
