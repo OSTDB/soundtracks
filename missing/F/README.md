@@ -7155,7 +7155,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FNAF: Final Purgatory | 184290 | [184290-fnaf-final-purgatory.json](./184290-fnaf-final-purgatory.json) |
 | FNF Big Chungus Mod Piano Tiles | 200775 | [200775-fnf-big-chungus-mod-piano-tiles.json](./200775-fnf-big-chungus-mod-piano-tiles.json) |
 | FNF vs. Yung Lixo: Full WeeK | 223657 | [223657-fnf-vs-yung-lixo-full-week.json](./223657-fnf-vs-yung-lixo-full-week.json) |
-| FNF Weekly | 314498 | [314498-fnf-weekly.json](./314498-fnf-weekly.json) |
 | Foad | 238809 | [238809-foad.json](./238809-foad.json) |
 | Foam | 138267 | [138267-foam.json](./138267-foam.json) |
 | Foam Dart Frenzy | 129297 | [129297-foam-dart-frenzy.json](./129297-foam-dart-frenzy.json) |
