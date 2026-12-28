@@ -4903,6 +4903,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chess Dungeons: Shubousha | 215508 | [215508-chess-dungeons-shubousha.json](./215508-chess-dungeons-shubousha.json) |
 | Chess Evolved Online | 58624 | [58624-chess-evolved-online.json](./58624-chess-evolved-online.json) |
 | Chess Fighters | 124327 | [124327-chess-fighters.json](./124327-chess-fighters.json) |
+| Chess for Hogs | 439121 | [439121-chess-for-hogs.json](./439121-chess-for-hogs.json) |
 | Chess for Kids: Play & Learn | 90183 | [90183-chess-for-kids-play-and-learn.json](./90183-chess-for-kids-play-and-learn.json) |
 | Chess for Mac | 131488 | [131488-chess-for-mac.json](./131488-chess-for-mac.json) |
 | Chess Gambit | 165124 | [165124-chess-gambit.json](./165124-chess-gambit.json) |
@@ -6150,6 +6151,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chronicles of TalDun: The Longing | 239787 | [239787-chronicles-of-taldun-the-longing.json](./239787-chronicles-of-taldun-the-longing.json) |
 | Chronicles of Teddy: Harmony of Exidus | 19391 | [19391-chronicles-of-teddy-harmony-of-exidus.json](./19391-chronicles-of-teddy-harmony-of-exidus.json) |
 | Chronicles of the Mattock | 181676 | [181676-chronicles-of-the-mattock.json](./181676-chronicles-of-the-mattock.json) |
+| Chronicles of the Rift: The False Atlas | 439117 | [439117-chronicles-of-the-rift-the-false-atlas.json](./439117-chronicles-of-the-rift-the-false-atlas.json) |
 | Chronicles of the Sword | 15477 | [15477-chronicles-of-the-sword.json](./15477-chronicles-of-the-sword.json) |
 | Chronicles of the Wolf | 258184 | [258184-chronicles-of-the-wolf.json](./258184-chronicles-of-the-wolf.json) |
 | Chronicles of Time: Timeline Zero | 239723 | [239723-chronicles-of-time-timeline-zero.json](./239723-chronicles-of-time-timeline-zero.json) |
@@ -6232,6 +6234,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chronos Fantasy | 214287 | [214287-chronos-fantasy.json](./214287-chronos-fantasy.json) |
 | Chronos Gate | 56313 | [56313-chronos-gate.json](./56313-chronos-gate.json) |
 | Chronos Materia | 63261 | [63261-chronos-materia.json](./63261-chronos-materia.json) |
+| Chronos Private Academy | 439138 | [439138-chronos-private-academy.json](./439138-chronos-private-academy.json) |
 | Chronos Twins | 85540 | [85540-chronos-twins.json](./85540-chronos-twins.json) |
 | Chronos Twins DX | 23362 | [23362-chronos-twins-dx.json](./23362-chronos-twins-dx.json) |
 | Chronos: A Tapestry of Time | 69554 | [69554-chronos-a-tapestry-of-time.json](./69554-chronos-a-tapestry-of-time.json) |
@@ -14380,6 +14383,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Curse of the Ghost Ship | 64624 | [64624-curse-of-the-ghost-ship.json](./64624-curse-of-the-ghost-ship.json) |
 | Curse of the Great Forest | 40704 | [40704-curse-of-the-great-forest.json](./40704-curse-of-the-great-forest.json) |
 | Curse of the Lich King | 178005 | [178005-curse-of-the-lich-king.json](./178005-curse-of-the-lich-king.json) |
+| Curse of the Night | 439122 | [439122-curse-of-the-night.json](./439122-curse-of-the-night.json) |
 | Curse of the Old Gods | 76268 | [76268-curse-of-the-old-gods.json](./76268-curse-of-the-old-gods.json) |
 | Curse of the Pharaoh: Napoleon's Secret | 208843 | [208843-curse-of-the-pharaoh-napoleons-secret.json](./208843-curse-of-the-pharaoh-napoleons-secret.json) |
 | Curse of the Pharaoh: Tears of Sekhmet | 158940 | [158940-curse-of-the-pharaoh-tears-of-sekhmet.json](./158940-curse-of-the-pharaoh-tears-of-sekhmet.json) |
