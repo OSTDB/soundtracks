@@ -921,7 +921,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Edna & Harvey: The Puzzle | 53992 | [53992-edna-and-harvey-the-puzzle.json](./53992-edna-and-harvey-the-puzzle.json) |
 | Edna: Out of Sight, Out of Control | 210676 | [210676-edna-out-of-sight-out-of-control.json](./210676-edna-out-of-sight-out-of-control.json) |
 | Ednaldo Pereira: Mescladasso | 143501 | [143501-ednaldo-pereira-mescladasso.json](./143501-ednaldo-pereira-mescladasso.json) |
-| Ednaldo Pereira: Mescladasso DX | 311409 | [311409-ednaldo-pereira-mescladasso-dx.json](./311409-ednaldo-pereira-mescladasso-dx.json) |
 | Ednaldo Pereira: Mobile | 256123 | [256123-ednaldo-pereira-mobile.json](./256123-ednaldo-pereira-mobile.json) |
 | Edo Bunka Rekishi Kentei | 123308 | [123308-edo-bunka-rekishi-kentei.json](./123308-edo-bunka-rekishi-kentei.json) |
 | Edo Mono | 250476 | [250476-edo-mono.json](./250476-edo-mono.json) |
@@ -4707,7 +4706,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ethanol in dungeon | 118253 | [118253-ethanol-in-dungeon.json](./118253-ethanol-in-dungeon.json) |
 | Etheldia Pepper | 150424 | [150424-etheldia-pepper.json](./150424-etheldia-pepper.json) |
 | Ether | 290068 | [290068-ether.json](./290068-ether.json) |
-| Ether | 311502 | [311502-ether.json](./311502-ether.json) |
 | Ether | 79659 | [79659-ether.json](./79659-ether.json) |
 | Ether @ Net | 260910 | [260910-ether-net.json](./260910-ether-net.json) |
 | Ether Awakening | 44229 | [44229-ether-awakening.json](./44229-ether-awakening.json) |
