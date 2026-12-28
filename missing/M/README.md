@@ -10882,7 +10882,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Missing | 213634 | [213634-missing.json](./213634-missing.json) |
 | Missing | 260677 | [260677-missing.json](./260677-missing.json) |
 | Missing | 321584 | [321584-missing.json](./321584-missing.json) |
-| Missing Banban | 315973 | [315973-missing-banban.json](./315973-missing-banban.json) |
 | Missing Blue | 125405 | [125405-missing-blue.json](./125405-missing-blue.json) |
 | Missing Bullet | 159413 | [159413-missing-bullet.json](./159413-missing-bullet.json) |
 | Missing Cat | 208377 | [208377-missing-cat.json](./208377-missing-cat.json) |
