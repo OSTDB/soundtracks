@@ -4138,7 +4138,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Terminator | 417738 | [417738-terminator.json](./417738-terminator.json) |
 | Terminator 2: Judgment Day | 12793 | [12793-terminator-2-judgment-day.json](./12793-terminator-2-judgment-day.json) |
 | Terminator 2: Judgment Day | 218325 | [218325-terminator-2-judgment-day.json](./218325-terminator-2-judgment-day.json) |
-| Terminator 2: Judgment Day | 307082 | [307082-terminator-2-judgment-day.json](./307082-terminator-2-judgment-day.json) |
 | Terminator 2: Judgment Day | 45346 | [45346-terminator-2-judgment-day.json](./45346-terminator-2-judgment-day.json) |
 | Terminator 2: Judgment Day - Chess Wars | 14557 | [14557-terminator-2-judgment-day-chess-wars.json](./14557-terminator-2-judgment-day-chess-wars.json) |
 | Terminator 2D: No Fate | 327500 | [327500-terminator-2d-no-fate.json](./327500-terminator-2d-no-fate.json) |
