@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T01:16:12.892Z",
-  "total_soundtracks": 5051,
+  "generated_at": "2026-12-28T01:26:37.833Z",
+  "total_soundtracks": 5058,
   "games": [
     {
       "igdb_id": 292844,
@@ -4401,6 +4401,19 @@
           "album_name": "Aztech Forgotten Gods (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2AuW3pYRszfhbEtWcKO8Cm",
           "apple_music_url": "https://music.apple.com/us/album/aztech-forgotten-gods-original-game-soundtrack/1614464551",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 318352,
+      "game_name": "Azura's Crystals",
+      "game_url": "https://ostdb.net/games/azuras-crystals",
+      "albums": [
+        {
+          "album_name": "Azura's Crystals (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3JwVYmRKaaF9XAjNchp3MR",
+          "apple_music_url": "https://music.apple.com/us/album/azuras-crystals-original-game-soundtrack/1779381320",
           "album_link_url": ""
         }
       ]
@@ -9317,6 +9330,19 @@
       ]
     },
     {
+      "igdb_id": 318923,
+      "game_name": "Chipwits",
+      "game_url": "https://ostdb.net/games/chipwits",
+      "albums": [
+        {
+          "album_name": "ChipWits (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/431m6uvgB7frttMBLCHR9n",
+          "apple_music_url": "https://music.apple.com/us/album/chipwits-original-game-soundtrack/1824374670",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 403821,
       "game_name": "Chivalware",
       "game_url": "https://ostdb.net/games/chivalware",
@@ -11356,6 +11382,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/cuphead-the-delicious-last-course-original-soundtrack/1632758089?uo=4",
           "album_link_url": "https://album.link/i/1632758089"
+        }
+      ]
+    },
+    {
+      "igdb_id": 318392,
+      "game_name": "Curiosity",
+      "game_url": "https://ostdb.net/games/curiosity",
+      "albums": [
+        {
+          "album_name": "Curiosity (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1I675vLTxRhLZziMsYe46R",
+          "apple_music_url": "https://music.apple.com/us/album/curiosity-official-game-soundtrack/1836390717",
+          "album_link_url": ""
         }
       ]
     },
@@ -15201,6 +15240,19 @@
           "album_name": "Dune: Awakening (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7ywGD6818xlYT3tawU95Hi",
           "apple_music_url": "https://music.apple.com/us/album/dune-awakening-original-video-game-soundtrack/1815806719",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 318505,
+      "game_name": "DuneCrawl",
+      "game_url": "https://ostdb.net/games/dunecrawl",
+      "albums": [
+        {
+          "album_name": "Dunecrawl (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4SIDJHZGWKiq1VmiBchH6x",
+          "apple_music_url": "https://music.apple.com/us/album/dunecrawl-original-game-soundtrack/1895090988",
           "album_link_url": ""
         }
       ]
@@ -27062,6 +27114,19 @@
       ]
     },
     {
+      "igdb_id": 318625,
+      "game_name": "Kernel Hearts",
+      "game_url": "https://ostdb.net/games/kernel-hearts",
+      "albums": [
+        {
+          "album_name": "Kernel Hearts (original game soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4tz0QYL6bhQDeBB0rsL2O8",
+          "apple_music_url": "https://music.apple.com/us/album/kernel-hearts-original-game-soundtrack/6813858637",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 327549,
       "game_name": "Ketz: Galactic Overlords",
       "game_url": "https://ostdb.net/games/ketz-galactic-overlords",
@@ -34837,6 +34902,19 @@
           "album_name": "No Case Should Remain Unsolved (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1HG3880k5Qiforw4SPy9Gc",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 318355,
+      "game_name": "No Happy Days",
+      "game_url": "https://ostdb.net/games/no-happy-days",
+      "albums": [
+        {
+          "album_name": "NO HAPPY DAYS SOUNDTRACK",
+          "spotify_url": "https://open.spotify.com/album/2xQq80BhZ0h6REefKTUktr",
+          "apple_music_url": "https://music.apple.com/us/album/no-happy-days-soundtrack/1774198422",
           "album_link_url": ""
         }
       ]
@@ -59788,6 +59866,19 @@
           "album_name": "What If...? - An Immersive Story (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/54SlomuJZjSdzwHL9mXjM8",
           "apple_music_url": "https://music.apple.com/us/album/what-if-an-immersive-story-original-soundtrack/1762122419",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 318969,
+      "game_name": "What Remains",
+      "game_url": "https://ostdb.net/games/what-remains",
+      "albums": [
+        {
+          "album_name": "What Remains (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5BAF6Vy3dhtDcQRGZ8khis",
+          "apple_music_url": "https://music.apple.com/us/album/what-remains-original-game-soundtrack/1698089466",
           "album_link_url": ""
         }
       ]
