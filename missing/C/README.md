@@ -5713,7 +5713,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chipstorm: Circuit Autobattler | 438618 | [438618-chipstorm-circuit-autobattler.json](./438618-chipstorm-circuit-autobattler.json) |
 | Chiptune DJ | 106409 | [106409-chiptune-dj.json](./106409-chiptune-dj.json) |
 | Chiptune Runner | 52741 | [52741-chiptune-runner.json](./52741-chiptune-runner.json) |
-| Chipwits | 318923 | [318923-chipwits.json](./318923-chipwits.json) |
 | ChipWits | 292223 | [292223-chipwits.json](./292223-chipwits.json) |
 | Chiral | 146176 | [146176-chiral.json](./146176-chiral.json) |
 | Chirk | 257557 | [257557-chirk.json](./257557-chirk.json) |
@@ -14728,7 +14727,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Curiosaurios Club: Un Viaje Espacial | 147375 | [147375-curiosaurios-club-un-viaje-espacial.json](./147375-curiosaurios-club-un-viaje-espacial.json) |
 | Curiosity | 108949 | [108949-curiosity.json](./108949-curiosity.json) |
 | Curiosity | 171329 | [171329-curiosity.json](./171329-curiosity.json) |
-| Curiosity | 318392 | [318392-curiosity.json](./318392-curiosity.json) |
 | Curiosity | 433102 | [433102-curiosity.json](./433102-curiosity.json) |
 | Curiosity Queller | 184392 | [184392-curiosity-queller.json](./184392-curiosity-queller.json) |
 | Curiosity: What's Inside the Cube? | 23164 | [23164-curiosity-whats-inside-the-cube.json](./23164-curiosity-whats-inside-the-cube.json) |
