@@ -7678,7 +7678,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Road to Salvation | 245742 | [245742-road-to-salvation.json](./245742-road-to-salvation.json) |
 | Road to Scrubville: A Bijuu Mike Fangame | 230254 | [230254-road-to-scrubville-a-bijuu-mike-fangame.json](./230254-road-to-scrubville-a-bijuu-mike-fangame.json) |
 | Road to Top G | 261699 | [261699-road-to-top-g.json](./261699-road-to-top-g.json) |
-| Road to Valhalla | 312077 | [312077-road-to-valhalla.json](./312077-road-to-valhalla.json) |
 | Road To Valhalla: Carola | 290537 | [290537-road-to-valhalla-carola.json](./290537-road-to-valhalla-carola.json) |
 | Road to Valor: Empires | 208074 | [208074-road-to-valor-empires.json](./208074-road-to-valor-empires.json) |
 | Road to Valor: WW2 | 169274 | [169274-road-to-valor-ww2.json](./169274-road-to-valor-ww2.json) |
