@@ -7361,7 +7361,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rittai Ninja Katsugeki Tenchu: Shinobi Hyakusen | 64911 | [64911-rittai-ninja-katsugeki-tenchu-shinobi-hyakusen.json](./64911-rittai-ninja-katsugeki-tenchu-shinobi-hyakusen.json) |
 | Rittai-ban: Yuugeki-oh | 333952 | [333952-rittai-ban-yuugeki-oh.json](./333952-rittai-ban-yuugeki-oh.json) |
 | Ritter | 106320 | [106320-ritter.json](./106320-ritter.json) |
-| Ritter & Rotwein | 310869 | [310869-ritter-and-rotwein.json](./310869-ritter-and-rotwein.json) |
 | Ritter Rost: Die eiserne Burg | 220950 | [220950-ritter-rost-die-eiserne-burg.json](./220950-ritter-rost-die-eiserne-burg.json) |
 | Ritual | 123401 | [123401-ritual.json](./123401-ritual.json) |
 | Ritual | 244979 | [244979-ritual.json](./244979-ritual.json) |
