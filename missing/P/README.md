@@ -10658,7 +10658,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Popscene (Backstage Pass) | 91988 | [91988-popscene-backstage-pass.json](./91988-popscene-backstage-pass.json) |
 | Popsicle Stack | 223983 | [223983-popsicle-stack.json](./223983-popsicle-stack.json) |
 | PopSlinger | 186701 | [186701-popslinger.json](./186701-popslinger.json) |
-| PopSlinger vol. 2: Loveless | 319397 | [319397-popslinger-vol-2-loveless.json](./319397-popslinger-vol-2-loveless.json) |
 | Popstar | 254191 | [254191-popstar.json](./254191-popstar.json) |
 | Popstar Maker | 73671 | [73671-popstar-maker.json](./73671-popstar-maker.json) |
 | Popstars | 268384 | [268384-popstars.json](./268384-popstars.json) |
