@@ -21745,7 +21745,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Squid Game | 428386 | [428386-squid-game.json](./428386-squid-game.json) |
 | Squid Game: Game Boy Demake | 351907 | [351907-squid-game-game-boy-demake.json](./351907-squid-game-game-boy-demake.json) |
 | Squid Game: The Game | 184603 | [184603-squid-game-the-game.json](./184603-squid-game-the-game.json) |
-| Squid Game: Unleashed | 314273 | [314273-squid-game-unleashed.json](./314273-squid-game-unleashed.json) |
 | Squid Girl World Ep.0 | 257564 | [257564-squid-girl-world-ep-0.json](./257564-squid-girl-world-ep-0.json) |
 | Squid Grid | 247992 | [247992-squid-grid.json](./247992-squid-grid.json) |
 | Squid Gurl and the Salty Sea Man | 97345 | [97345-squid-gurl-and-the-salty-sea-man.json](./97345-squid-gurl-and-the-salty-sea-man.json) |
@@ -29574,7 +29573,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Mario All-Stars: Limited Edition | 84920 | [84920-super-mario-all-stars-limited-edition.json](./84920-super-mario-all-stars-limited-edition.json) |
 | Super Mario and the Cliffs of Spring | 314118 | [314118-super-mario-and-the-cliffs-of-spring.json](./314118-super-mario-and-the-cliffs-of-spring.json) |
 | Super Mario and the Cosmic Catalyst | 336107 | [336107-super-mario-and-the-cosmic-catalyst.json](./336107-super-mario-and-the-cosmic-catalyst.json) |
-| Super Mario and the Crystal Crescents | 314106 | [314106-super-mario-and-the-crystal-crescents.json](./314106-super-mario-and-the-crystal-crescents.json) |
 | Super Mario and the Cursed Castles | 135216 | [135216-super-mario-and-the-cursed-castles.json](./135216-super-mario-and-the-cursed-castles.json) |
 | Super Mario and the Grand Star | 250092 | [250092-super-mario-and-the-grand-star.json](./250092-super-mario-and-the-grand-star.json) |
 | Super Mario and the Marvel Adventure | 135178 | [135178-super-mario-and-the-marvel-adventure.json](./135178-super-mario-and-the-marvel-adventure.json) |
