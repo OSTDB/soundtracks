@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T06:46:13.506Z",
-  "total_soundtracks": 5169,
+  "generated_at": "2026-12-28T06:55:58.058Z",
+  "total_soundtracks": 5171,
   "games": [
     {
       "igdb_id": 292844,
@@ -31596,6 +31596,19 @@
       ]
     },
     {
+      "igdb_id": 306384,
+      "game_name": "Mazeing",
+      "game_url": "https://ostdb.net/games/mazeing",
+      "albums": [
+        {
+          "album_name": "MAZEING (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7zIOewqcvca9CjAUH1Ccug",
+          "apple_music_url": "https://music.apple.com/us/album/mazeing-original-game-soundtrack/1755273633",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 219,
       "game_name": "MDK",
       "game_url": "https://ostdb.net/games/mdk",
@@ -58275,6 +58288,19 @@
           "album_name": "UG (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4Yv1QhA6THxxn1UF2ntBFR",
           "apple_music_url": "https://music.apple.com/us/album/ug-original-soundtrack/1894723386",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 306326,
+      "game_name": "Ukrainian Fight Drone Simulator",
+      "game_url": "https://ostdb.net/games/ukrainian-fight-drone-simulator",
+      "albums": [
+        {
+          "album_name": "Ukrainian Fight Drone Simulator (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/30gq1kf5H8RiJZAZ7BUgcS",
+          "apple_music_url": "https://music.apple.com/us/album/ukrainian-fight-drone-simulator-original-game-soundtrack/1757973874",
           "album_link_url": ""
         }
       ]
