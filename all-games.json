@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T04:06:11.319Z",
-  "total_soundtracks": 5114,
+  "generated_at": "2026-12-28T04:16:10.093Z",
+  "total_soundtracks": 5118,
   "games": [
     {
       "igdb_id": 292844,
@@ -22648,6 +22648,19 @@
       ]
     },
     {
+      "igdb_id": 312358,
+      "game_name": "Guns of Fury",
+      "game_url": "https://ostdb.net/games/guns-of-fury",
+      "albums": [
+        {
+          "album_name": "Guns of Fury (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4iWtn8dJC508TfVe7RuIHk",
+          "apple_music_url": "https://music.apple.com/us/album/guns-of-fury-original-game-soundtrack/1830345854",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 3076,
       "game_name": "Guns of Icarus Online",
       "game_url": "https://ostdb.net/games/guns-of-icarus-online",
@@ -39688,6 +39701,19 @@
       ]
     },
     {
+      "igdb_id": 311880,
+      "game_name": "Psychotic Nightmare",
+      "game_url": "https://ostdb.net/games/psychotic-nightmare",
+      "albums": [
+        {
+          "album_name": "Psychotic Nightmare Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5vXw5e75Chxm5BCD7qHmcN",
+          "apple_music_url": "https://music.apple.com/us/album/psychotic-nightmare-soundtrack/1763367535",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 27789,
       "game_name": "PUBG: Battlegrounds",
       "game_url": "https://ostdb.net/games/pubg-battlegrounds",
@@ -42604,6 +42630,19 @@
           "album_name": "Road 96: Mile 0 (Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1YndPTUlutROz4i7IU5gQb",
           "apple_music_url": "https://music.apple.com/us/album/road-96-mile-0-video-game-soundtrack/1674874162",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 312077,
+      "game_name": "Road to Valhalla",
+      "game_url": "https://ostdb.net/games/road-to-valhalla",
+      "albums": [
+        {
+          "album_name": "Road To Valhalla (Original Game Soundtrack [Teaser])",
+          "spotify_url": "https://open.spotify.com/album/6oGHaGZUIihqJ7iWHz2CDJ",
+          "apple_music_url": "https://music.apple.com/us/album/road-to-valhalla-original-game-soundtrack-teaser/1772204049",
           "album_link_url": ""
         }
       ]
@@ -50888,6 +50927,19 @@
           "album_name": "Taiji (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/23PNDejRxtKAizWgjcbAPG",
           "apple_music_url": "https://music.apple.com/us/album/taiji-original-game-soundtrack/1706991468",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 311881,
+      "game_name": "Tails Noir: Rebel Rush",
+      "game_url": "https://ostdb.net/games/tails-noir-rebel-rush",
+      "albums": [
+        {
+          "album_name": "Tails Noir: Rebel Rush Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0w394gOCJym632rgj7ICsU",
+          "apple_music_url": "https://music.apple.com/us/album/tails-noir-rebel-rush-original-soundtrack/1768770700",
           "album_link_url": ""
         }
       ]
