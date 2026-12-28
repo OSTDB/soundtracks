@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T01:06:18.065Z",
-  "total_soundtracks": 5048,
+  "generated_at": "2026-12-28T01:16:12.892Z",
+  "total_soundtracks": 5051,
   "games": [
     {
       "igdb_id": 292844,
@@ -29865,6 +29865,19 @@
       ]
     },
     {
+      "igdb_id": 319211,
+      "game_name": "Luna's Twilight",
+      "game_url": "https://ostdb.net/games/lunas-twilight",
+      "albums": [
+        {
+          "album_name": "Luna's Twilight (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7IlvWSI4EhiaBZnsustj2x",
+          "apple_music_url": "https://music.apple.com/us/album/lunas-twilight-original-soundtrack/1843270769",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 192291,
       "game_name": "Lunacid",
       "game_url": "https://ostdb.net/games/lunacid",
@@ -35141,6 +35154,19 @@
           "album_name": "Nubby's Number Factory (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5xt2bhzBVRBu9FkzoLhFVp",
           "apple_music_url": "https://music.apple.com/us/album/nubbys-number-factory-original-game-soundtrack/6789963828",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 318813,
+      "game_name": "Nubs! Arena",
+      "game_url": "https://ostdb.net/games/nubs-arena",
+      "albums": [
+        {
+          "album_name": "Nubs! Arena (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/29TzkuGkLOSGBnEXRUPZ9s",
+          "apple_music_url": "https://music.apple.com/us/album/nubs-arena-original-game-soundtrack/1862925727",
           "album_link_url": ""
         }
       ]
@@ -54548,6 +54574,19 @@
           "album_name": "The Urbz: Sims in the City (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4tjcTRQbo3ZO1Jpv8S4yDx",
           "apple_music_url": "https://music.apple.com/us/album/the-urbz-sims-in-the-city-original-soundtrack/1497180925",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 318799,
+      "game_name": "The Veiled Ones",
+      "game_url": "https://ostdb.net/games/the-veiled-ones",
+      "albums": [
+        {
+          "album_name": "The Veiled Ones (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1hRphyOPjbsqEUoUhVXFqo",
+          "apple_music_url": "https://music.apple.com/us/album/the-veiled-ones-original-game-soundtrack/1746052092",
           "album_link_url": ""
         }
       ]
