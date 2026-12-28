@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T06:36:00.845Z",
-  "total_soundtracks": 5164,
+  "generated_at": "2026-12-28T06:46:13.506Z",
+  "total_soundtracks": 5169,
   "games": [
     {
       "igdb_id": 292844,
@@ -9027,6 +9027,19 @@
           "album_name": "Cat-Astrophy (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4CFJysNyzgg1d2kfYohtEK",
           "apple_music_url": "https://music.apple.com/us/album/cat-astrophy-original-soundtrack/6828540087",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 307238,
+      "game_name": "Cataclysm: Even Angels Sin",
+      "game_url": "https://ostdb.net/games/cataclysm-even-angels-sin",
+      "albums": [
+        {
+          "album_name": "Cataclysm: Even Angels Sin (Overture) [Original Game Soundtrack]",
+          "spotify_url": "https://open.spotify.com/album/5SYVpRyRBAhQVM2RkgIclS",
+          "apple_music_url": "https://music.apple.com/us/album/cataclysm-even-angels-sin-overture-original-game-soundtrack/1797715186",
           "album_link_url": ""
         }
       ]
@@ -52244,6 +52257,19 @@
       ]
     },
     {
+      "igdb_id": 307082,
+      "game_name": "Terminator 2: Judgment Day",
+      "game_url": "https://ostdb.net/games/terminator-2-judgment-day",
+      "albums": [
+        {
+          "album_name": "Terminator 2: Judgment Day (Original Soundtrack Recording) [Remastered 2017]",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/terminator-2-judgment-day-original-soundtrack-recording/1440895535",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 4204,
       "game_name": "Terminator Salvation",
       "game_url": "https://ostdb.net/games/terminator-salvation",
@@ -58825,6 +58851,19 @@
       ]
     },
     {
+      "igdb_id": 307143,
+      "game_name": "Unplagued",
+      "game_url": "https://ostdb.net/games/unplagued",
+      "albums": [
+        {
+          "album_name": "Unplagued (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1HO2un5Ehf8YOT26kEWpkR",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 115201,
       "game_name": "Unrailed!",
       "game_url": "https://ostdb.net/games/unrailed",
@@ -59406,6 +59445,19 @@
           "album_name": "Varius Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7BSIoGKFj3DGtpYSexdmMA",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 307173,
+      "game_name": "Vaygren: Lustful Temptation",
+      "game_url": "https://ostdb.net/games/vaygren-lustful-temptation",
+      "albums": [
+        {
+          "album_name": "Vaygren: Lustful Temptation (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6Bu2tdBumnI8K9MGe4XKV7",
+          "apple_music_url": "https://music.apple.com/us/album/vaygren-lustful-temptation-original-video-game-soundtrack/1754437938",
           "album_link_url": ""
         }
       ]
@@ -60296,6 +60348,19 @@
         {
           "album_name": "Warframe: Iceblade of Narin (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3EDT8FYKPWibDaCcmWPOYo",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 306772,
+      "game_name": "Warframe: Jade Shadows",
+      "game_url": "https://ostdb.net/games/warframe-jade-shadows",
+      "albums": [
+        {
+          "album_name": "Warframe: Jade Shadows (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1rWDPYV6N2fFn1yNvkgdJj",
           "apple_music_url": "",
           "album_link_url": ""
         }
