@@ -4365,7 +4365,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Before Dark | 149858 | [149858-before-dark.json](./149858-before-dark.json) |
 | Before Dawn | 229101 | [229101-before-dawn.json](./229101-before-dawn.json) |
 | Before Dawn | 436662 | [436662-before-dawn.json](./436662-before-dawn.json) |
-| Before Exit: Supermarket | 309836 | [309836-before-exit-supermarket.json](./309836-before-exit-supermarket.json) |
 | Before Fate | 205248 | [205248-before-fate.json](./205248-before-fate.json) |
 | Before I Forget | 122372 | [122372-before-i-forget.json](./122372-before-i-forget.json) |
 | Before I Wake | 183663 | [183663-before-i-wake.json](./183663-before-i-wake.json) |
