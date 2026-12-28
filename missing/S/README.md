@@ -15162,7 +15162,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solar Struggle | 17984 | [17984-solar-struggle.json](./17984-solar-struggle.json) |
 | Solar Struggle | 258134 | [258134-solar-struggle.json](./258134-solar-struggle.json) |
 | Solar Survivors | 238766 | [238766-solar-survivors.json](./238766-solar-survivors.json) |
-| Solar Sweets | 311244 | [311244-solar-sweets.json](./311244-solar-sweets.json) |
 | Solar System | 75388 | [75388-solar-system.json](./75388-solar-system.json) |
 | Solar System Colonist | 161261 | [161261-solar-system-colonist.json](./161261-solar-system-colonist.json) |
 | Solar System Conflict | 35768 | [35768-solar-system-conflict.json](./35768-solar-system-conflict.json) |
@@ -15618,7 +15617,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Somber | 238663 | [238663-somber.json](./238663-somber.json) |
 | Somber Echoes | 293058 | [293058-somber-echoes.json](./293058-somber-echoes.json) |
 | Somber: Card Game | 185431 | [185431-somber-card-game.json](./185431-somber-card-game.json) |
-| Sombra | 311212 | [311212-sombra.json](./311212-sombra.json) |
 | Sombras | 261304 | [261304-sombras.json](./261304-sombras.json) |
 | Sombras de Guerra: La Guerra Civil Española | 143225 | [143225-sombras-de-guerra-la-guerra-civil-espanola.json](./143225-sombras-de-guerra-la-guerra-civil-espanola.json) |
 | Sombreros | 245094 | [245094-sombreros.json](./245094-sombreros.json) |
