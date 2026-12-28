@@ -31038,7 +31038,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Try 2 Sleep | 323434 | [323434-try-2-sleep.json](./323434-try-2-sleep.json) |
 | Try Again | 219526 | [219526-try-again.json](./219526-try-again.json) |
 | Try again! | 127595 | [127595-try-again.json](./127595-try-again.json) |
-| Try Dying | 319713 | [319713-try-dying.json](./319713-try-dying.json) |
 | Try Harder | 191613 | [191613-try-harder.json](./191613-try-harder.json) |
 | Try Me | 204260 | [204260-try-me.json](./204260-try-me.json) |
 | Try not to die | 126919 | [126919-try-not-to-die.json](./126919-try-not-to-die.json) |
