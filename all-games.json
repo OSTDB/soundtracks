@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T04:36:08.685Z",
-  "total_soundtracks": 5124,
+  "generated_at": "2026-12-28T04:46:23.100Z",
+  "total_soundtracks": 5128,
   "games": [
     {
       "igdb_id": 292844,
@@ -40731,6 +40731,19 @@
       ]
     },
     {
+      "igdb_id": 311130,
+      "game_name": "RC: Car Maniacs",
+      "game_url": "https://ostdb.net/games/rc-car-maniacs",
+      "albums": [
+        {
+          "album_name": "RC: CAR MANIACS (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6fYVdabC9AvH1cKnbHzVfT",
+          "apple_music_url": "https://music.apple.com/us/album/rc-car-maniacs-original-game-soundtrack/6779160842",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 390314,
       "game_name": "Re-Taped",
       "game_url": "https://ostdb.net/games/re-taped",
@@ -46790,6 +46803,19 @@
       ]
     },
     {
+      "igdb_id": 311244,
+      "game_name": "Solar Sweets",
+      "game_url": "https://ostdb.net/games/solar-sweets",
+      "albums": [
+        {
+          "album_name": "Solar Sweets (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/07ixMM6GVk4AkLQoGBIxmz",
+          "apple_music_url": "https://music.apple.com/us/album/solar-sweets-original-game-soundtrack/1873516263",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 194950,
       "game_name": "Solarpunk",
       "game_url": "https://ostdb.net/games/solarpunk",
@@ -46889,6 +46915,19 @@
           "album_name": "SOMA (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/19nBFW5TDocB8rQTBHO9Qc",
           "apple_music_url": "https://music.apple.com/us/album/soma-original-video-game-soundtrack/1504455699",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 311212,
+      "game_name": "Sombra",
+      "game_url": "https://ostdb.net/games/sombra",
+      "albums": [
+        {
+          "album_name": "SOMBRA (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0vSwfd1JPmIIG6ZdLxiZfd",
+          "apple_music_url": "https://music.apple.com/us/album/sombra-original-game-soundtrack-ep/1876525939",
           "album_link_url": ""
         }
       ]
@@ -61236,6 +61275,19 @@
           "album_name": "Wobbledogs Official Soundtrack",
           "spotify_url": "https://open.spotify.com/album/0OJfXS08KekdYL8q4cmc75",
           "apple_music_url": "https://music.apple.com/us/album/wobbledogs-official-soundtrack/1697426035",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 311197,
+      "game_name": "Wobbly Heights",
+      "game_url": "https://ostdb.net/games/wobbly-heights",
+      "albums": [
+        {
+          "album_name": "Wobbly Heights (The Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0WSxXIzW9GLO2KzR33Gakk",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
