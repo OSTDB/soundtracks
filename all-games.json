@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T05:46:02.752Z",
-  "total_soundtracks": 5154,
+  "generated_at": "2026-12-28T05:56:01.517Z",
+  "total_soundtracks": 5156,
   "games": [
     {
       "igdb_id": 292844,
@@ -8371,6 +8371,19 @@
           "album_name": "Call of Duty®: Modern Warfare III (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ckWCNAs9yTEdoEq6LVYZX",
           "apple_music_url": "https://music.apple.com/us/album/call-of-duty-modern-warfare-iii-original-soundtrack/1714908531",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 308961,
+      "game_name": "Call of Duty: Modern Warfare III - Season 5",
+      "game_url": "https://ostdb.net/games/call-of-duty-modern-warfare-iii-season-5",
+      "albums": [
+        {
+          "album_name": "Call of Duty®: Modern Warfare III Season 5 (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/48AORcfdvGKKtCcAg2Gjpt",
+          "apple_music_url": "https://music.apple.com/us/album/call-of-duty-modern-warfare-iii-season-5-original/1756555397",
           "album_link_url": ""
         }
       ]
@@ -56503,6 +56516,19 @@
           "album_name": "Tiny Pixel Planets (Original Game Soundtrack), Vol.3",
           "spotify_url": "https://open.spotify.com/album/3Yt4GkvtgKMO9A8WtxDCub",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 308625,
+      "game_name": "Tiny Pixels Vol. 1: Ninpo Blast",
+      "game_url": "https://ostdb.net/games/tiny-pixels-vol-1-ninpo-blast",
+      "albums": [
+        {
+          "album_name": "Tiny Pixels Vol. 1: Ninpo Blast Original Game Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7J8cWFwvE3yBTEnv291XNi",
+          "apple_music_url": "https://music.apple.com/us/album/tiny-pixels-vol-1-ninpo-blast-original-game-soundtrack/1778894064",
           "album_link_url": ""
         }
       ]
