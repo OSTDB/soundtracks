@@ -8080,7 +8080,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Luna's Lab (Earth to Luna!) | 109546 | [109546-lunas-lab-earth-to-luna.json](./109546-lunas-lab-earth-to-luna.json) |
 | Luna's Light | 272614 | [272614-lunas-light.json](./272614-lunas-light.json) |
 | Luna's Tale | 267833 | [267833-lunas-tale.json](./267833-lunas-tale.json) |
-| Luna's Twilight | 319211 | [319211-lunas-twilight.json](./319211-lunas-twilight.json) |
 | Lunacid: Tears of the Moon | 335567 | [335567-lunacid-tears-of-the-moon.json](./335567-lunacid-tears-of-the-moon.json) |
 | Lunacy | 262993 | [262993-lunacy.json](./262993-lunacy.json) |
 | Lunacy | 437173 | [437173-lunacy.json](./437173-lunacy.json) |
