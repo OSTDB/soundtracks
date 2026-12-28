@@ -32029,7 +32029,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Twilight Fangs | 298990 | [298990-twilight-fangs.json](./298990-twilight-fangs.json) |
 | Twilight Flyer | 307711 | [307711-twilight-flyer.json](./307711-twilight-flyer.json) |
 | Twilight Forest | 213879 | [213879-twilight-forest.json](./213879-twilight-forest.json) |
-| Twilight Horizon | 314073 | [314073-twilight-horizon.json](./314073-twilight-horizon.json) |
 | Twilight Host Club | 298888 | [298888-twilight-host-club.json](./298888-twilight-host-club.json) |
 | Twilight Hunters | 299622 | [299622-twilight-hunters.json](./299622-twilight-hunters.json) |
 | Twilight Insanity | 65485 | [65485-twilight-insanity.json](./65485-twilight-insanity.json) |
