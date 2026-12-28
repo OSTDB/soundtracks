@@ -11406,6 +11406,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Game | 267253 | [267253-the-last-game.json](./267253-the-last-game.json) |
 | The Last Game | 362294 | [362294-the-last-game.json](./362294-the-last-game.json) |
 | The Last Gas Station | 354933 | [354933-the-last-gas-station.json](./354933-the-last-gas-station.json) |
+| The Last Gas Station: Collector's Edition | 433095 | [433095-the-last-gas-station-collectors-edition.json](./433095-the-last-gas-station-collectors-edition.json) |
 | The Last General | 265279 | [265279-the-last-general.json](./265279-the-last-general.json) |
 | The Last Gift | 337328 | [337328-the-last-gift.json](./337328-the-last-gift.json) |
 | The Last Girl ~ Janna's diary of survive | 103658 | [103658-the-last-girl-jannas-diary-of-survive.json](./103658-the-last-girl-jannas-diary-of-survive.json) |
@@ -24178,7 +24179,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tomb Raider: The Dagger Of Xian | 140092 | [140092-tomb-raider-the-dagger-of-xian.json](./140092-tomb-raider-the-dagger-of-xian.json) |
 | Tomb Raider: The Kurtis Trent Chronicles - Chapter 1 | 315366 | [315366-tomb-raider-the-kurtis-trent-chronicles-chapter-1.json](./315366-tomb-raider-the-kurtis-trent-chronicles-chapter-1.json) |
 | Tomb Raider: The Last Revelation | 1158 | [1158-tomb-raider-the-last-revelation.json](./1158-tomb-raider-the-last-revelation.json) |
-| Tomb Raider: The Last Revelation | 319749 | [319749-tomb-raider-the-last-revelation.json](./319749-tomb-raider-the-last-revelation.json) |
 | Tomb Raider: The Last Revelation - The Times | 68115 | [68115-tomb-raider-the-last-revelation-the-times.json](./68115-tomb-raider-the-last-revelation-the-times.json) |
 | Tomb Raider: The Lost Artifact | 27555 | [27555-tomb-raider-the-lost-artifact.json](./27555-tomb-raider-the-lost-artifact.json) |
 | Tomb Raider: The Osiris Codex | 165176 | [165176-tomb-raider-the-osiris-codex.json](./165176-tomb-raider-the-osiris-codex.json) |
