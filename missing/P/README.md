@@ -8460,6 +8460,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plebs | 261766 | [261766-plebs.json](./261766-plebs.json) |
 | Plebs & Pillagers | 266590 | [266590-plebs-and-pillagers.json](./266590-plebs-and-pillagers.json) |
 | Plecos Keep | 155911 | [155911-plecos-keep.json](./155911-plecos-keep.json) |
+| Pledged to a Princess | 439131 | [439131-pledged-to-a-princess.json](./439131-pledged-to-a-princess.json) |
 | Pleiades | 24467 | [24467-pleiades.json](./24467-pleiades.json) |
 | Pleiades: A Subversion Saga Game | 150754 | [150754-pleiades-a-subversion-saga-game.json](./150754-pleiades-a-subversion-saga-game.json) |
 | Pleiads | 40009 | [40009-pleiads.json](./40009-pleiads.json) |
@@ -15695,6 +15696,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puzzletronics | 165592 | [165592-puzzletronics.json](./165592-puzzletronics.json) |
 | Puzzletronics Analog Eletronics | 163536 | [163536-puzzletronics-analog-eletronics.json](./163536-puzzletronics-analog-eletronics.json) |
 | Puzzletronics Digital Infinite | 157039 | [157039-puzzletronics-digital-infinite.json](./157039-puzzletronics-digital-infinite.json) |
+| PuzzleVitamin | 439109 | [439109-puzzlevitamin.json](./439109-puzzlevitamin.json) |
 | Puzzlewood Quests Premium | 194899 | [194899-puzzlewood-quests-premium.json](./194899-puzzlewood-quests-premium.json) |
 | Puzzlezon | 181013 | [181013-puzzlezon.json](./181013-puzzlezon.json) |
 | Puzzli | 64814 | [64814-puzzli.json](./64814-puzzli.json) |
