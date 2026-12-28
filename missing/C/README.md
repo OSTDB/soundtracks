@@ -3194,7 +3194,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cat World | 201988 | [201988-cat-world.json](./201988-cat-world.json) |
 | Cat-aclysm | 251948 | [251948-cat-aclysm.json](./251948-cat-aclysm.json) |
 | Cat-astrophe | 437191 | [437191-cat-astrophe.json](./437191-cat-astrophe.json) |
-| Cat-Astrophy | 318082 | [318082-cat-astrophy.json](./318082-cat-astrophy.json) |
 | Cat-o-Combo!! | 117431 | [117431-cat-o-combo.json](./117431-cat-o-combo.json) |
 | Cat'n'Robot: Idle Defense | 174912 | [174912-catnrobot-idle-defense.json](./174912-catnrobot-idle-defense.json) |
 | Cat's Bar | 88146 | [88146-cats-bar.json](./88146-cats-bar.json) |
