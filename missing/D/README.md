@@ -4121,7 +4121,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deep Space Airships | 176322 | [176322-deep-space-airships.json](./176322-deep-space-airships.json) |
 | Deep Space Banana | 130217 | [130217-deep-space-banana.json](./130217-deep-space-banana.json) |
 | Deep Space Battle Simulator | 119616 | [119616-deep-space-battle-simulator.json](./119616-deep-space-battle-simulator.json) |
-| Deep Space Dapper Squad | 306199 | [306199-deep-space-dapper-squad.json](./306199-deep-space-dapper-squad.json) |
 | Deep Space Expedition 47 | 190895 | [190895-deep-space-expedition-47.json](./190895-deep-space-expedition-47.json) |
 | Deep Space Gardening | 157817 | [157817-deep-space-gardening.json](./157817-deep-space-gardening.json) |
 | Deep Space Invaders | 101146 | [101146-deep-space-invaders.json](./101146-deep-space-invaders.json) |
@@ -7189,6 +7188,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dinner with an Owl | 139057 | [139057-dinner-with-an-owl.json](./139057-dinner-with-an-owl.json) |
 | Dino | 100355 | [100355-dino.json](./100355-dino.json) |
 | Dino and Aliens | 93434 | [93434-dino-and-aliens.json](./93434-dino-and-aliens.json) |
+| Dino Archeologist | 438390 | [438390-dino-archeologist.json](./438390-dino-archeologist.json) |
 | Dino Battle Royale | 176559 | [176559-dino-battle-royale.json](./176559-dino-battle-royale.json) |
 | Dino Battle: Jungle Adventure | 235166 | [235166-dino-battle-jungle-adventure.json](./235166-dino-battle-jungle-adventure.json) |
 | Dino Bibo | 221899 | [221899-dino-bibo.json](./221899-dino-bibo.json) |
@@ -9848,6 +9848,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Donut Break 2 | 187764 | [187764-donut-break-2.json](./187764-donut-break-2.json) |
 | Donut Break 2: Head to Head | 214516 | [214516-donut-break-2-head-to-head.json](./214516-donut-break-2-head-to-head.json) |
 | Donut Break: Head to Head | 214566 | [214566-donut-break-head-to-head.json](./214566-donut-break-head-to-head.json) |
+| Donut Cascade | 438383 | [438383-donut-cascade.json](./438383-donut-cascade.json) |
 | Donut Crabs | 206715 | [206715-donut-crabs.json](./206715-donut-crabs.json) |
 | Donut Distraction | 36638 | [36638-donut-distraction.json](./36638-donut-distraction.json) |
 | Donut Dodo Do! | 252062 | [252062-donut-dodo-do.json](./252062-donut-dodo-do.json) |
@@ -10367,6 +10368,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DoReMi-ya no Original Sound Witch: Power Sound Witch | 151899 | [151899-doremi-ya-no-original-sound-witch-power-sound-witch.json](./151899-doremi-ya-no-original-sound-witch-power-sound-witch.json) |
 | Doremikko | 41315 | [41315-doremikko.json](./41315-doremikko.json) |
 | Dorfromantik | 134799 | [134799-dorfromantik.json](./134799-dorfromantik.json) |
+| Dorfromantik + Medieval Biomes | 438345 | [438345-dorfromantik-medieval-biomes.json](./438345-dorfromantik-medieval-biomes.json) |
+| Dorfromantik Complete Set | 438344 | [438344-dorfromantik-complete-set.json](./438344-dorfromantik-complete-set.json) |
 | Dorfs: Hammers for Hire | 203936 | [203936-dorfs-hammers-for-hire.json](./203936-dorfs-hammers-for-hire.json) |
 | Dorian Morris Adventure | 110750 | [110750-dorian-morris-adventure.json](./110750-dorian-morris-adventure.json) |
 | Doriath | 15855 | [15855-doriath.json](./15855-doriath.json) |
@@ -12084,6 +12087,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drawz | 113265 | [113265-drawz.json](./113265-drawz.json) |
 | Drazen Petrovic Basket | 69676 | [69676-drazen-petrovic-basket.json](./69676-drazen-petrovic-basket.json) |
 | DRazor | 156084 | [156084-drazor.json](./156084-drazor.json) |
+| Drazzle | 438361 | [438361-drazzle.json](./438361-drazzle.json) |
 | Dread | 130910 | [130910-dread.json](./130910-dread.json) |
 | Dread Dawn | 250233 | [250233-dread-dawn.json](./250233-dread-dawn.json) |
 | Dread Delusion | 159735 | [159735-dread-delusion.json](./159735-dread-delusion.json) |
