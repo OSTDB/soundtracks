@@ -6416,7 +6416,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WobbleZoo | 435850 | [435850-wobblezoo.json](./435850-wobblezoo.json) |
 | Wobbly Bobbly | 69882 | [69882-wobbly-bobbly.json](./69882-wobbly-bobbly.json) |
 | Wobbly Construction! | 327448 | [327448-wobbly-construction.json](./327448-wobbly-construction.json) |
-| Wobbly Heights | 311197 | [311197-wobbly-heights.json](./311197-wobbly-heights.json) |
 | Wobbly Jungle | 33656 | [33656-wobbly-jungle.json](./33656-wobbly-jungle.json) |
 | Wobbly Life | 133344 | [133344-wobbly-life.json](./133344-wobbly-life.json) |
 | WobblyStack for Arcore | 95762 | [95762-wobblystack-for-arcore.json](./95762-wobblystack-for-arcore.json) |
