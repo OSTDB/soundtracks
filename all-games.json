@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T03:16:19.505Z",
-  "total_soundtracks": 5102,
+  "generated_at": "2026-12-28T03:25:55.065Z",
+  "total_soundtracks": 5103,
   "games": [
     {
       "igdb_id": 292844,
@@ -43981,6 +43981,19 @@
           "album_name": "Screwball Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4i0D0j3xyRvFE55cLgEDR5",
           "apple_music_url": "https://music.apple.com/us/album/screwball-original-soundtrack/1836364167",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 313811,
+      "game_name": "Scriptorium: Master of Manuscripts",
+      "game_url": "https://ostdb.net/games/scriptorium-master-of-manuscripts",
+      "albums": [
+        {
+          "album_name": "Scriptorium: Master Of Manuscripts (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3PeIzqmOirC7bjtqedfRRQ",
+          "apple_music_url": "https://music.apple.com/us/album/scriptorium-master-of-manuscripts-original-soundtrack-ep/1892338559",
           "album_link_url": ""
         }
       ]
