@@ -425,7 +425,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | October Night Games | 138514 | [138514-october-night-games.json](./138514-october-night-games.json) |
 | October Nightmares | 272341 | [272341-october-nightmares.json](./272341-october-nightmares.json) |
 | October Ordeal | 318511 | [318511-october-ordeal.json](./318511-october-ordeal.json) |
-| October Panic | 319283 | [319283-october-panic.json](./319283-october-panic.json) |
 | Octocopter: Double or Squids | 96173 | [96173-octocopter-double-or-squids.json](./96173-octocopter-double-or-squids.json) |
 | Octocopter: Super Sub Squid Escape | 85317 | [85317-octocopter-super-sub-squid-escape.json](./85317-octocopter-super-sub-squid-escape.json) |
 | Octodad | 8110 | [8110-octodad.json](./8110-octodad.json) |
