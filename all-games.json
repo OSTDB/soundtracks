@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T06:06:03.766Z",
-  "total_soundtracks": 5157,
+  "generated_at": "2026-12-28T06:15:53.021Z",
+  "total_soundtracks": 5158,
   "games": [
     {
       "igdb_id": 292844,
@@ -37094,6 +37094,19 @@
           "album_name": "Outriders (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0UQJWW8he5n68KPhE9NTEC",
           "apple_music_url": "https://music.apple.com/us/album/outriders-original-video-game-soundtrack/1621616336",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 307917,
+      "game_name": "OutRun",
+      "game_url": "https://ostdb.net/games/outrun",
+      "albums": [
+        {
+          "album_name": "OutRun (Official Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1jrnt4wivQsiQEbF9jgjUW",
+          "apple_music_url": "https://music.apple.com/us/album/outrun-official-game-soundtrack-ep/1620381211",
           "album_link_url": ""
         }
       ]
