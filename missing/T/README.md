@@ -25349,7 +25349,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Touch Melo | 312904 | [312904-touch-melo.json](./312904-touch-melo.json) |
 | Touch My Spinner | 61618 | [61618-touch-my-spinner.json](./61618-touch-my-spinner.json) |
 | Touch of Darkness | 16996 | [16996-touch-of-darkness.json](./16996-touch-of-darkness.json) |
-| Touch of Madness | 307880 | [307880-touch-of-madness.json](./307880-touch-of-madness.json) |
 | Touch Online | 78861 | [78861-touch-online.json](./78861-touch-online.json) |
 | Touch Pets: Dogs | 67947 | [67947-touch-pets-dogs.json](./67947-touch-pets-dogs.json) |
 | Touch Physics 2 | 207981 | [207981-touch-physics-2.json](./207981-touch-physics-2.json) |
