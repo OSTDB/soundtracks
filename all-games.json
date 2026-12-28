@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T05:26:19.976Z",
-  "total_soundtracks": 5148,
+  "generated_at": "2026-12-28T05:36:04.445Z",
+  "total_soundtracks": 5151,
   "games": [
     {
       "igdb_id": 292844,
@@ -16640,6 +16640,19 @@
           "album_name": "Engare Original Game Soundtrack",
           "spotify_url": "https://open.spotify.com/album/23NUeKjhlf25fIx9lAHOGN",
           "apple_music_url": "https://music.apple.com/us/album/engare-original-game-soundtrack/1810865430",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 309460,
+      "game_name": "Engraven",
+      "game_url": "https://ostdb.net/games/engraven",
+      "albums": [
+        {
+          "album_name": "Engraven (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/512Ln4xzmFBPk5XaY7wDSY",
+          "apple_music_url": "https://music.apple.com/us/album/engraven-original-game-soundtrack/1757147364",
           "album_link_url": ""
         }
       ]
@@ -38952,6 +38965,19 @@
       ]
     },
     {
+      "igdb_id": 309499,
+      "game_name": "Plungeez",
+      "game_url": "https://ostdb.net/games/plungeez",
+      "albums": [
+        {
+          "album_name": "Plungeez (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5Eaqmt1vX9p7v9z2A91Tkh",
+          "apple_music_url": "https://music.apple.com/us/album/plungeez-original-soundtrack/6805571928",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 391336,
       "game_name": "Plush Parade",
       "game_url": "https://ostdb.net/games/plush-parade",
@@ -43397,6 +43423,19 @@
           "album_name": "Rounds (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2BgeyU7HV1iOjKKeMvYChh",
           "apple_music_url": "https://music.apple.com/us/album/rounds-original-video-game-soundtrack/1559305745",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 309547,
+      "game_name": "Royal Quest Online",
+      "game_url": "https://ostdb.net/games/royal-quest-online",
+      "albums": [
+        {
+          "album_name": "Royal Quest Online (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0WWzwelTiLCugqdB4PQejz",
+          "apple_music_url": "https://music.apple.com/us/album/royal-quest-online-original-game-soundtrack/1836730244",
           "album_link_url": ""
         }
       ]
