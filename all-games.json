@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T04:26:00.231Z",
-  "total_soundtracks": 5120,
+  "generated_at": "2026-12-28T04:36:08.685Z",
+  "total_soundtracks": 5124,
   "games": [
     {
       "igdb_id": 292844,
@@ -15970,6 +15970,19 @@
       ]
     },
     {
+      "igdb_id": 311409,
+      "game_name": "Ednaldo Pereira: Mescladasso DX",
+      "game_url": "https://ostdb.net/games/ednaldo-pereira-mescladasso-dx",
+      "albums": [
+        {
+          "album_name": "Ednaldo Pereira: Mescladasso DX - Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3wm1zJpns9ZPWod2eWLzmA",
+          "apple_music_url": "https://music.apple.com/us/album/ednaldo-pereira-mescladasso-dx-original-soundtrack/1746200464",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 388431,
       "game_name": "eFootball Kick-Off!",
       "game_url": "https://ostdb.net/games/efootball-kick-off",
@@ -16976,6 +16989,19 @@
       ]
     },
     {
+      "igdb_id": 311502,
+      "game_name": "Ether",
+      "game_url": "https://ostdb.net/games/ether",
+      "albums": [
+        {
+          "album_name": "Ether (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/ether-original-game-soundtrack/1772006409",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 126735,
       "game_name": "Ether Loop",
       "game_url": "https://ostdb.net/games/ether-loop",
@@ -17617,6 +17643,19 @@
           "album_name": "Fallen Angel (Official Soundtrack)",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/fallen-angel-official-soundtrack/1535865442",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 311501,
+      "game_name": "Fallen Echo",
+      "game_url": "https://ostdb.net/games/fallen-echo",
+      "albums": [
+        {
+          "album_name": "Fallen Echo (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/6i18gze1koguDBQadHd6W9",
+          "apple_music_url": "https://music.apple.com/us/album/fallen-echo-original-game-soundtrack-ep/1829528774",
           "album_link_url": ""
         }
       ]
@@ -29588,6 +29627,19 @@
           "album_name": "LIVE A LIVE Original Soundtrack Re-Release",
           "spotify_url": "https://open.spotify.com/album/6PMCmi6QQjdedrkFrPDrAT",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 311475,
+      "game_name": "Lober Lobe",
+      "game_url": "https://ostdb.net/games/lober-lobe",
+      "albums": [
+        {
+          "album_name": "Lober Lobe Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2KiPbvS7ddeieeWauctDzz",
+          "apple_music_url": "https://music.apple.com/us/album/lober-lobe-original-soundtrack/6774227478",
           "album_link_url": ""
         }
       ]
