@@ -1159,7 +1159,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Samly's Merge | 339149 | [339149-samlys-merge.json](./339149-samlys-merge.json) |
 | Sammi's Quest vol.1: The Wandering Ogres | 104628 | [104628-sammis-quest-vol-1-the-wandering-ogres.json](./104628-sammis-quest-vol-1-the-wandering-ogres.json) |
 | Sammon Salat | 294208 | [294208-sammon-salat.json](./294208-sammon-salat.json) |
-| Sammy Jukes: Twin Lakes | 313767 | [313767-sammy-jukes-twin-lakes.json](./313767-sammy-jukes-twin-lakes.json) |
 | Sammy Lightfoot | 23885 | [23885-sammy-lightfoot.json](./23885-sammy-lightfoot.json) |
 | Sammy Sosa High Heat Baseball 2001 | 855 | [855-sammy-sosa-high-heat-baseball-2001.json](./855-sammy-sosa-high-heat-baseball-2001.json) |
 | Sammy Sosa High Heat Baseball 2001: Championship Edition | 206669 | [206669-sammy-sosa-high-heat-baseball-2001-championship-edition.json](./206669-sammy-sosa-high-heat-baseball-2001-championship-edition.json) |
@@ -13540,7 +13539,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SMOD Troopers | 312617 | [312617-smod-troopers.json](./312617-smod-troopers.json) |
 | SMOD: Outbreak | 312616 | [312616-smod-outbreak.json](./312616-smod-outbreak.json) |
 | Smog | 435631 | [435631-smog.json](./435631-smog.json) |
-| Smog City | 313958 | [313958-smog-city.json](./313958-smog-city.json) |
 | Smogland | 44095 | [44095-smogland.json](./44095-smogland.json) |
 | Smogpunk | 108677 | [108677-smogpunk.json](./108677-smogpunk.json) |
 | Smok: Legend of the Laid-Back Heroes | 216298 | [216298-smok-legend-of-the-laid-back-heroes.json](./216298-smok-legend-of-the-laid-back-heroes.json) |
