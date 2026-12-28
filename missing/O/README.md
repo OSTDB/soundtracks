@@ -2686,7 +2686,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Oops!!! Puzzles!!! | 116262 | [116262-oops-puzzles.json](./116262-oops-puzzles.json) |
 | Oopstacles | 174648 | [174648-oopstacles.json](./174648-oopstacles.json) |
 | Oopsy | 438137 | [438137-oopsy.json](./438137-oopsy.json) |
-| Oopz-Oofs | 310026 | [310026-oopz-oofs.json](./310026-oopz-oofs.json) |
 | Oort Online | 9551 | [9551-oort-online.json](./9551-oort-online.json) |
 | Ooshige! Momohana Hanten | 227376 | [227376-ooshige-momohana-hanten.json](./227376-ooshige-momohana-hanten.json) |
 | OOTP Baseball Go 23 | 211280 | [211280-ootp-baseball-go-23.json](./211280-ootp-baseball-go-23.json) |
