@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T05:36:04.445Z",
-  "total_soundtracks": 5151,
+  "generated_at": "2026-12-28T05:46:02.752Z",
+  "total_soundtracks": 5154,
   "games": [
     {
       "igdb_id": 292844,
@@ -53685,6 +53685,19 @@
       ]
     },
     {
+      "igdb_id": 308875,
+      "game_name": "The Fox's Way Home",
+      "game_url": "https://ostdb.net/games/the-foxs-way-home",
+      "albums": [
+        {
+          "album_name": "The Fox's Way Home (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5AedUPNQyrf8mOrLxcuwWt",
+          "apple_music_url": "https://music.apple.com/us/album/the-foxs-way-home-original-soundtrack-ep/1787346632",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 141523,
       "game_name": "The Game of Life 2",
       "game_url": "https://ostdb.net/games/the-game-of-life-2",
@@ -59359,6 +59372,19 @@
       ]
     },
     {
+      "igdb_id": 309302,
+      "game_name": "Vengeance Hunters",
+      "game_url": "https://ostdb.net/games/vengeance-hunters",
+      "albums": [
+        {
+          "album_name": "Vengeance Hunters (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5NFBzI0Ba7ySZB6ECkvT9v",
+          "apple_music_url": "https://music.apple.com/us/album/vengeance-hunters-original-game-soundtrack/1774574421",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 213741,
       "game_name": "Vengeful Guardian: Moonrider",
       "game_url": "https://ostdb.net/games/vengeful-guardian-moonrider",
@@ -61185,6 +61211,19 @@
           "album_name": "Whisker Squadron: Survivor (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3iX2Fbuu3uOXAXjhVWu1XR",
           "apple_music_url": "https://music.apple.com/us/album/whisker-squadron-survivor-original-game-soundtrack/6813364011",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 309324,
+      "game_name": "Whiskerwood",
+      "game_url": "https://ostdb.net/games/whiskerwood",
+      "albums": [
+        {
+          "album_name": "Whiskerwood (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0ZXHRU8JKazWBBw7nHM4Jd",
+          "apple_music_url": "https://music.apple.com/us/album/whiskerwood-original-game-soundtrack/1851736670",
           "album_link_url": ""
         }
       ]
