@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T00:56:11.803Z",
-  "total_soundtracks": 5042,
+  "generated_at": "2026-12-28T01:06:18.065Z",
+  "total_soundtracks": 5048,
   "games": [
     {
       "igdb_id": 292844,
@@ -9403,6 +9403,19 @@
           "album_name": "Chorus (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/28UEPM7X6cgVA6zag8u1bK",
           "apple_music_url": "https://music.apple.com/us/album/chorus-original-soundtrack/1606898747",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 319356,
+      "game_name": "Chroma Zero",
+      "game_url": "https://ostdb.net/games/chroma-zero",
+      "albums": [
+        {
+          "album_name": "Chroma Zero (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6GvZAyXgaanCHOGgLBLJ9M",
+          "apple_music_url": "https://music.apple.com/us/album/chroma-zero-original-soundtrack/1791646793",
           "album_link_url": ""
         }
       ]
@@ -35302,6 +35315,19 @@
       ]
     },
     {
+      "igdb_id": 319283,
+      "game_name": "October Panic",
+      "game_url": "https://ostdb.net/games/october-panic",
+      "albums": [
+        {
+          "album_name": "October Panic (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/63bgPfTgVP9jjSKRReF1Tx",
+          "apple_music_url": "https://music.apple.com/us/album/october-panic-original-game-soundtrack-ep/1773542576",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 4788,
       "game_name": "Octodad: Dadliest Catch",
       "game_url": "https://ostdb.net/games/octodad-dadliest-catch",
@@ -38565,6 +38591,19 @@
       ]
     },
     {
+      "igdb_id": 319397,
+      "game_name": "PopSlinger vol. 2: Loveless",
+      "game_url": "https://ostdb.net/games/popslinger-vol-2-loveless",
+      "albums": [
+        {
+          "album_name": "PopSlinger Vol. 2: Loveless (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0DOJIkwgKh0laqlZBKPzFV",
+          "apple_music_url": "https://music.apple.com/us/album/popslinger-vol-2-loveless-original-videogame-soundtrack/1772071685",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 121764,
       "game_name": "Port Royale 4",
       "game_url": "https://ostdb.net/games/port-royale-4",
@@ -39606,6 +39645,19 @@
           "spotify_url": "https://open.spotify.com/album/4Vpij8BFebiVgfCrwUM1lP",
           "apple_music_url": "https://music.apple.com/us/album/raft-original-soundtrack/1718285264",
           "album_link_url": "https://album.link/i/1718285264"
+        }
+      ]
+    },
+    {
+      "igdb_id": 318990,
+      "game_name": "Ragdoll Rumble",
+      "game_url": "https://ostdb.net/games/ragdoll-rumble",
+      "albums": [
+        {
+          "album_name": "Ragdoll Rumble Original Soundtrack -Volume 1-",
+          "spotify_url": "https://open.spotify.com/album/4DVAjVxO8rpHvJzmgsOwf2",
+          "apple_music_url": "https://music.apple.com/us/album/ragdoll-rumble-original-soundtrack-volume-1/1776543991",
+          "album_link_url": ""
         }
       ]
     },
@@ -48087,6 +48139,19 @@
       ]
     },
     {
+      "igdb_id": 319573,
+      "game_name": "Starless Abyss",
+      "game_url": "https://ostdb.net/games/starless-abyss",
+      "albums": [
+        {
+          "album_name": "Starless Abyss (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4vZfHNWKhfKdvGk6g7Sqdi",
+          "apple_music_url": "https://music.apple.com/us/album/starless-abyss-original-videogame-soundtrack/1831215719",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 16662,
       "game_name": "Starlight Inception",
       "game_url": "https://ostdb.net/games/starlight-inception",
@@ -50082,6 +50147,19 @@
           "album_name": "Synthetic Quorum (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2JE4nD7zU6cYWVrSRX5FYh",
           "apple_music_url": "https://music.apple.com/us/album/synthetic-quorum-original-game-soundtrack/6832175404",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 319296,
+      "game_name": "Synthwave Escape",
+      "game_url": "https://ostdb.net/games/synthwave-escape",
+      "albums": [
+        {
+          "album_name": "Synthwave Escape (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4c6yodRWmq0IJijzpK9pbp",
+          "apple_music_url": "https://music.apple.com/us/album/synthwave-escape-original-game-soundtrack/1521894146",
           "album_link_url": ""
         }
       ]
