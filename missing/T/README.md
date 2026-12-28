@@ -15005,7 +15005,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Romantic Blue | 232551 | [232551-the-romantic-blue.json](./232551-the-romantic-blue.json) |
 | The Rondo of Oblivion | 299007 | [299007-the-rondo-of-oblivion.json](./299007-the-rondo-of-oblivion.json) |
 | The Roof | 23418 | [23418-the-roof.json](./23418-the-roof.json) |
-| The Rookery | 312744 | [312744-the-rookery.json](./312744-the-rookery.json) |
 | The Room | 11625 | [11625-the-room.json](./11625-the-room.json) |
 | The Room | 220561 | [220561-the-room.json](./220561-the-room.json) |
 | The Room | 8468 | [8468-the-room.json](./8468-the-room.json) |
