@@ -2994,7 +2994,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Techno Boy | 86529 | [86529-techno-boy.json](./86529-techno-boy.json) |
 | Techno Cop | 132021 | [132021-techno-cop.json](./132021-techno-cop.json) |
 | Techno Cop | 22746 | [22746-techno-cop.json](./22746-techno-cop.json) |
-| Techno Drive | 319867 | [319867-techno-drive.json](./319867-techno-drive.json) |
 | Techno Kitten Adventure | 66236 | [66236-techno-kitten-adventure.json](./66236-techno-kitten-adventure.json) |
 | Techno Motor | 133574 | [133574-techno-motor.json](./133574-techno-motor.json) |
 | Techno Tanks | 146223 | [146223-techno-tanks.json](./146223-techno-tanks.json) |
