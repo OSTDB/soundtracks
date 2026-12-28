@@ -9868,7 +9868,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Minecraft: Summer of Arcade Skin Pack | 254395 | [254395-minecraft-summer-of-arcade-skin-pack.json](./254395-minecraft-summer-of-arcade-skin-pack.json) |
 | Minecraft: Super Mario Mash-up | 234773 | [234773-minecraft-super-mario-mash-up.json](./234773-minecraft-super-mario-mash-up.json) |
 | Minecraft: Teenage Mutant Ninja Turtles | 259850 | [259850-minecraft-teenage-mutant-ninja-turtles.json](./259850-minecraft-teenage-mutant-ninja-turtles.json) |
-| Minecraft: Tetris | 311740 | [311740-minecraft-tetris.json](./311740-minecraft-tetris.json) |
 | Minecraft: The Incredibles | 253711 | [253711-minecraft-the-incredibles.json](./253711-minecraft-the-incredibles.json) |
 | Minecraft: The Nightmare Before Christmas Mash-up | 235332 | [235332-minecraft-the-nightmare-before-christmas-mash-up.json](./235332-minecraft-the-nightmare-before-christmas-mash-up.json) |
 | Minecraft: The Simpsons Skin Pack | 254825 | [254825-minecraft-the-simpsons-skin-pack.json](./254825-minecraft-the-simpsons-skin-pack.json) |
