@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T04:46:23.100Z",
-  "total_soundtracks": 5128,
+  "generated_at": "2026-12-28T04:56:19.952Z",
+  "total_soundtracks": 5132,
   "games": [
     {
       "igdb_id": 292844,
@@ -21690,6 +21690,19 @@
       ]
     },
     {
+      "igdb_id": 310836,
+      "game_name": "Golden Warden",
+      "game_url": "https://ostdb.net/games/golden-warden",
+      "albums": [
+        {
+          "album_name": "Golden Warden Original Soundtrack",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/golden-warden-original-soundtrack/1812778235",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1638,
       "game_name": "GoldenEye 007",
       "game_url": "https://ostdb.net/games/goldeneye-007",
@@ -31662,6 +31675,19 @@
           "album_name": "Mediterranea Inferno (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4IhIaskQEzXliAsB6Np0rX",
           "apple_music_url": "https://music.apple.com/us/album/mediterranea-inferno-original-soundtrack/1721536687",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 310924,
+      "game_name": "Meet the Rookie",
+      "game_url": "https://ostdb.net/games/meet-the-rookie",
+      "albums": [
+        {
+          "album_name": "Meet the Rookie (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/48xtWwnCUPWhuWFf0EvVOG",
+          "apple_music_url": "https://music.apple.com/us/album/meet-the-rookie-official-game-soundtrack/1832018672",
           "album_link_url": ""
         }
       ]
@@ -42609,6 +42635,19 @@
       ]
     },
     {
+      "igdb_id": 310869,
+      "game_name": "Ritter & Rotwein",
+      "game_url": "https://ostdb.net/games/ritter-and-rotwein",
+      "albums": [
+        {
+          "album_name": "Ritter & Rotwein (Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5KGKObQmn8USdO9RHVNO7K",
+          "apple_music_url": "https://music.apple.com/us/album/ritter-rotwein-soundtrack-ep/6800416015",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 281390,
       "game_name": "Ritual of Raven",
       "game_url": "https://ostdb.net/games/ritual-of-raven",
@@ -53407,6 +53446,19 @@
           "album_name": "The Game of Life 2 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/38BW5cJfUBwIMx1601rrzs",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 310829,
+      "game_name": "The Glitch Witch",
+      "game_url": "https://ostdb.net/games/the-glitch-witch",
+      "albums": [
+        {
+          "album_name": "The Glitch Witch (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/00VOdEzdRQk16CEHkMlZSx",
+          "apple_music_url": "https://music.apple.com/us/album/the-glitch-witch-original-game-soundtrack/1794014964",
           "album_link_url": ""
         }
       ]
