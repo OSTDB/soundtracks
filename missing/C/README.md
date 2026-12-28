@@ -6343,7 +6343,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chronicles of Vampires: Origins | 85034 | [85034-chronicles-of-vampires-origins.json](./85034-chronicles-of-vampires-origins.json) |
 | Chronicles of Vipers | 253321 | [253321-chronicles-of-vipers.json](./253321-chronicles-of-vipers.json) |
 | Chronicles of Witches & Warlocks | 52738 | [52738-chronicles-of-witches-and-warlocks.json](./52738-chronicles-of-witches-and-warlocks.json) |
-| Chronicles of Zimoria | 309747 | [309747-chronicles-of-zimoria.json](./309747-chronicles-of-zimoria.json) |
 | Chronicon Apocalyptica | 114302 | [114302-chronicon-apocalyptica.json](./114302-chronicon-apocalyptica.json) |
 | Chronicon Complete | 242676 | [242676-chronicon-complete.json](./242676-chronicon-complete.json) |
 | Chronicon: Ancient Beasts | 193139 | [193139-chronicon-ancient-beasts.json](./193139-chronicon-ancient-beasts.json) |
