@@ -9463,7 +9463,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SiegeKrillion | 436800 | [436800-siegekrillion.json](./436800-siegekrillion.json) |
 | Siegelord | 23633 | [23633-siegelord.json](./23633-siegelord.json) |
 | SiegeVR | 90784 | [90784-siegevr.json](./90784-siegevr.json) |
-| Siegius | 319986 | [319986-siegius.json](./319986-siegius.json) |
 | Siemb Chronicles: Arkos The Traitor | 259384 | [259384-siemb-chronicles-arkos-the-traitor.json](./259384-siemb-chronicles-arkos-the-traitor.json) |
 | Sienna | 51221 | [51221-sienna.json](./51221-sienna.json) |
 | Sierra 7 | 196428 | [196428-sierra-7.json](./196428-sierra-7.json) |
