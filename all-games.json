@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T00:16:07.913Z",
-  "total_soundtracks": 5027,
+  "generated_at": "2026-12-28T00:26:02.025Z",
+  "total_soundtracks": 5030,
   "games": [
     {
       "igdb_id": 292844,
@@ -4001,6 +4001,19 @@
           "album_name": "Atlantic Fleet (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3IlMv09IpzdUIuvJWr7fOg",
           "apple_music_url": "https://music.apple.com/us/album/atlantic-fleet-original-score/1507515685",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 320345,
+      "game_name": "Atlantis Odyssey",
+      "game_url": "https://ostdb.net/games/atlantis-odyssey",
+      "albums": [
+        {
+          "album_name": "Atlantis Odyssey (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3bkOZF817Y6QiiKbAqhP0s",
+          "apple_music_url": "https://music.apple.com/us/album/atlantis-odyssey-original-soundtrack/1874337714",
           "album_link_url": ""
         }
       ]
@@ -18493,6 +18506,19 @@
           "album_name": "Fingered! (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7GZPiPsSDFwU9AXmpOhioI",
           "apple_music_url": "https://music.apple.com/us/album/fingered-original-soundtrack/1600356189",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 320298,
+      "game_name": "Fingun Forever!",
+      "game_url": "https://ostdb.net/games/fingun-forever",
+      "albums": [
+        {
+          "album_name": "Fingun Forever! (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0Pw96biFegJsWmNjMIffRl",
+          "apple_music_url": "https://music.apple.com/us/album/fingun-forever-original-game-soundtrack/1752968680",
           "album_link_url": ""
         }
       ]
@@ -61272,6 +61298,19 @@
           "album_name": "Yooka Replaylee (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4UU4hFrS51YLGo9xQFbYEr",
           "apple_music_url": "https://music.apple.com/us/album/yooka-replaylee-original-game-soundtrack/6813163572",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 320410,
+      "game_name": "You Can't Save Her",
+      "game_url": "https://ostdb.net/games/you-cant-save-her",
+      "albums": [
+        {
+          "album_name": "You Can't Save Her (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/you-cant-save-her-original-game-soundtrack/1782868851",
           "album_link_url": ""
         }
       ]
