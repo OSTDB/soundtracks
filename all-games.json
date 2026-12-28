@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T06:26:11.893Z",
-  "total_soundtracks": 5162,
+  "generated_at": "2026-12-28T06:36:00.845Z",
+  "total_soundtracks": 5164,
   "games": [
     {
       "igdb_id": 292844,
@@ -1039,6 +1039,19 @@
           "album_name": "Adventure Lib (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6G083b892vOoCFgpqr0x5j",
           "apple_music_url": "https://music.apple.com/us/album/adventure-lib-original-soundtrack-ep/1030677743",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 307439,
+      "game_name": "Adventures In Clairune",
+      "game_url": "https://ostdb.net/games/adventures-in-clairune",
+      "albums": [
+        {
+          "album_name": "Adventures In Clairune (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4IDcsNCIFUyRfSWRQuIvlG",
+          "apple_music_url": "https://music.apple.com/us/album/adventures-in-clairune-original-game-soundtrack-ep/1783300221",
           "album_link_url": ""
         }
       ]
@@ -47563,6 +47576,19 @@
           "album_name": "Sonic Superstars Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6FRooPXIKWual1wUZMhIAM",
           "apple_music_url": "https://music.apple.com/us/album/sonic-superstars-original-soundtrack/1752470146",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 307555,
+      "game_name": "Sonic the Hedgehog 4: Episode I",
+      "game_url": "https://ostdb.net/games/sonic-the-hedgehog-4-episode-i",
+      "albums": [
+        {
+          "album_name": "Sonic the Hedgehog 4 Episode I Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1TZwQmfSz3w291YQTNOlYr",
+          "apple_music_url": "https://music.apple.com/us/album/sonic-the-hedgehog-4-episode-i-original-soundtrack/537918700",
           "album_link_url": ""
         }
       ]
