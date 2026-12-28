@@ -5032,7 +5032,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alderford | 436149 | [436149-alderford.json](./436149-alderford.json) |
 | Alderic | 438692 | [438692-alderic.json](./438692-alderic.json) |
 | Aldo Again | 50087 | [50087-aldo-again.json](./50087-aldo-again.json) |
-| Aldo: Memory of the Kingdom | 318114 | [318114-aldo-memory-of-the-kingdom.json](./318114-aldo-memory-of-the-kingdom.json) |
 | Aldo's Adventure | 14475 | [14475-aldos-adventure.json](./14475-aldos-adventure.json) |
 | Aldo's Assault | 138627 | [138627-aldos-assault.json](./138627-aldos-assault.json) |
 | Aldred Knight | 122736 | [122736-aldred-knight.json](./122736-aldred-knight.json) |
