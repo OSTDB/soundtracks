@@ -2344,7 +2344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ad Movere | 96945 | [96945-ad-movere.json](./96945-ad-movere.json) |
 | Ad Nauseam | 304201 | [304201-ad-nauseam.json](./304201-ad-nauseam.json) |
 | Ad Nauseam 2 | 138262 | [138262-ad-nauseam-2.json](./138262-ad-nauseam-2.json) |
-| Ad Shoot | 310244 | [310244-ad-shoot.json](./310244-ad-shoot.json) |
 | Ad Verbum | 93104 | [93104-ad-verbum.json](./93104-ad-verbum.json) |
 | Ad Victoriam | 258106 | [258106-ad-victoriam.json](./258106-ad-victoriam.json) |
 | Ad Wars | 96242 | [96242-ad-wars.json](./96242-ad-wars.json) |
