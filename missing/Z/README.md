@@ -1436,7 +1436,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zombeez: A Killer Queen Remix | 166441 | [166441-zombeez-a-killer-queen-remix.json](./166441-zombeez-a-killer-queen-remix.json) |
 | ZomBehead! | 264217 | [264217-zombehead.json](./264217-zombehead.json) |
 | Zombei Match Defense | 107335 | [107335-zombei-match-defense.json](./107335-zombei-match-defense.json) |
-| Zombetes | 312498 | [312498-zombetes.json](./312498-zombetes.json) |
 | ZombFarm | 315936 | [315936-zombfarm.json](./315936-zombfarm.json) |
 | Zombi | 11491 | [11491-zombi.json](./11491-zombi.json) |
 | Zombi | 2279 | [2279-zombi.json](./2279-zombi.json) |
