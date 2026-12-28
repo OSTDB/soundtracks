@@ -2676,6 +2676,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scavenger's Deep | 201132 | [201132-scavengers-deep.json](./201132-scavengers-deep.json) |
 | Scavengers of the Mutant World | 70185 | [70185-scavengers-of-the-mutant-world.json](./70185-scavengers-of-the-mutant-world.json) |
 | Scavland | 339674 | [339674-scavland.json](./339674-scavland.json) |
+| Scavs | 439097 | [439097-scavs.json](./439097-scavs.json) |
 | SCDA V1 Recomp | 433428 | [433428-scda-v1-recomp.json](./433428-scda-v1-recomp.json) |
 | Scéal | 31951 | [31951-sceal.json](./31951-sceal.json) |
 | Scelestum | 175922 | [175922-scelestum.json](./175922-scelestum.json) |
@@ -10654,6 +10655,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Singularity | 226920 | [226920-singularity.json](./226920-singularity.json) |
 | Singularity | 302486 | [302486-singularity.json](./302486-singularity.json) |
 | Singularity | 401639 | [401639-singularity.json](./401639-singularity.json) |
+| Singularity | 439130 | [439130-singularity.json](./439130-singularity.json) |
 | Singularity | 77285 | [77285-singularity.json](./77285-singularity.json) |
 | Singularity - Modern Lights Out | 128567 | [128567-singularity-modern-lights-out.json](./128567-singularity-modern-lights-out.json) |
 | Singularity Dungeon | 189906 | [189906-singularity-dungeon.json](./189906-singularity-dungeon.json) |
@@ -13575,6 +13577,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Smoop Can't Sleep! | 175847 | [175847-smoop-cant-sleep.json](./175847-smoop-cant-sleep.json) |
 | Smoosh LAB | 102429 | [102429-smoosh-lab.json](./102429-smoosh-lab.json) |
 | Smoosh! | 117990 | [117990-smoosh.json](./117990-smoosh.json) |
+| Smooshly | 439124 | [439124-smooshly.json](./439124-smooshly.json) |
 | Smooth Criminal | 91913 | [91913-smooth-criminal.json](./91913-smooth-criminal.json) |
 | Smooth Criminals | 51526 | [51526-smooth-criminals.json](./51526-smooth-criminals.json) |
 | Smooth Elevator | 184737 | [184737-smooth-elevator.json](./184737-smooth-elevator.json) |
@@ -17083,6 +17086,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort the Socks | 87624 | [87624-sort-the-socks.json](./87624-sort-the-socks.json) |
 | Sort the Teddies | 434847 | [434847-sort-the-teddies.json](./434847-sort-the-teddies.json) |
 | Sort Their Teeth | 433404 | [433404-sort-their-teeth.json](./433404-sort-their-teeth.json) |
+| Sort Them Flags | 439087 | [439087-sort-them-flags.json](./439087-sort-them-flags.json) |
 | Sort Them Frogs | 435711 | [435711-sort-them-frogs.json](./435711-sort-them-frogs.json) |
 | Sort Them Pebbles | 437450 | [437450-sort-them-pebbles.json](./437450-sort-them-pebbles.json) |
 | Sort Them Sheep | 438167 | [438167-sort-them-sheep.json](./438167-sort-them-sheep.json) |
@@ -25951,6 +25955,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stream Smash | 160052 | [160052-stream-smash.json](./160052-stream-smash.json) |
 | Stream Spinners | 141311 | [141311-stream-spinners.json](./141311-stream-spinners.json) |
 | Stream Star: Sensations | 334531 | [334531-stream-star-sensations.json](./334531-stream-star-sensations.json) |
+| Stream Tactics | 439088 | [439088-stream-tactics.json](./439088-stream-tactics.json) |
 | Stream Town | 143703 | [143703-stream-town.json](./143703-stream-town.json) |
 | Stream Toys by Zokya | 142785 | [142785-stream-toys-by-zokya.json](./142785-stream-toys-by-zokya.json) |
 | Stream Train | 318367 | [318367-stream-train.json](./318367-stream-train.json) |
@@ -28159,6 +28164,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sunshine Acres | 25002 | [25002-sunshine-acres.json](./25002-sunshine-acres.json) |
 | Sunshine Complex | 272123 | [272123-sunshine-complex.json](./272123-sunshine-complex.json) |
 | Sunshine Days | 201351 | [201351-sunshine-days.json](./201351-sunshine-days.json) |
+| Sunshine Days: Town Builder | 439102 | [439102-sunshine-days-town-builder.json](./439102-sunshine-days-town-builder.json) |
 | Sunshine Farm | 333005 | [333005-sunshine-farm.json](./333005-sunshine-farm.json) |
 | Sunshine Heavy Industries | 146834 | [146834-sunshine-heavy-industries.json](./146834-sunshine-heavy-industries.json) |
 | Sunshine Island | 237647 | [237647-sunshine-island.json](./237647-sunshine-island.json) |
@@ -28234,6 +28240,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Adventurer | 61021 | [61021-super-adventurer.json](./61021-super-adventurer.json) |
 | Super Agent | 272486 | [272486-super-agent.json](./272486-super-agent.json) |
 | Super Agent: Drunk Kent | 114928 | [114928-super-agent-drunk-kent.json](./114928-super-agent-drunk-kent.json) |
+| Super Agent: Hardwood & Gridiron | 439090 | [439090-super-agent-hardwood-and-gridiron.json](./439090-super-agent-hardwood-and-gridiron.json) |
 | Super Air Combat | 63700 | [63700-super-air-combat.json](./63700-super-air-combat.json) |
 | Super Air Diver 2 | 42364 | [42364-super-air-diver-2.json](./42364-super-air-diver-2.json) |
 | Super Air Zonk | 37609 | [37609-super-air-zonk.json](./37609-super-air-zonk.json) |
@@ -30393,6 +30400,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Puzzle Platformer Deluxe | 20997 | [20997-super-puzzle-platformer-deluxe.json](./20997-super-puzzle-platformer-deluxe.json) |
 | Super Puzzled Cat | 296403 | [296403-super-puzzled-cat.json](./296403-super-puzzled-cat.json) |
 | Super Puzzles Dream: Xmas | 147436 | [147436-super-puzzles-dream-xmas.json](./147436-super-puzzles-dream-xmas.json) |
+| Super PVZ 64 | 439096 | [439096-super-pvz-64.json](./439096-super-pvz-64.json) |
 | Super Qix | 39408 | [39408-super-qix.json](./39408-super-qix.json) |
 | Super Qube Hopper | 128857 | [128857-super-qube-hopper.json](./128857-super-qube-hopper.json) |
 | Super Quest | 233260 | [233260-super-quest.json](./233260-super-quest.json) |
