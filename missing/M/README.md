@@ -11613,7 +11613,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Model Railway Easily 2 | 189957 | [189957-model-railway-easily-2.json](./189957-model-railway-easily-2.json) |
 | Model Railway Easily Christmas | 127718 | [127718-model-railway-easily-christmas.json](./127718-model-railway-easily-christmas.json) |
 | Model Railway Millionaire | 267712 | [267712-model-railway-millionaire.json](./267712-model-railway-millionaire.json) |
-| Model Style: Dress Up! | 314878 | [314878-model-style-dress-up.json](./314878-model-style-dress-up.json) |
 | ModelMaker | 258946 | [258946-modelmaker.json](./258946-modelmaker.json) |
 | Modem Wars | 71057 | [71057-modem-wars.json](./71057-modem-wars.json) |
 | Modercai Bowling | 321235 | [321235-modercai-bowling.json](./321235-modercai-bowling.json) |
