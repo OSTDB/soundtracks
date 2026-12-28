@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T02:36:03.179Z",
-  "total_soundtracks": 5084,
+  "generated_at": "2026-12-28T02:46:03.621Z",
+  "total_soundtracks": 5087,
   "games": [
     {
       "igdb_id": 292844,
@@ -18836,6 +18836,19 @@
       ]
     },
     {
+      "igdb_id": 315188,
+      "game_name": "Fish Fear Me",
+      "game_url": "https://ostdb.net/games/fish-fear-me",
+      "albums": [
+        {
+          "album_name": "Fish Fear Me (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1X4yQIpcsvXtCWOIgXiKYn",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 86863,
       "game_name": "Fish Out of Water!",
       "game_url": "https://ostdb.net/games/fish-out-of-water",
@@ -32823,6 +32836,19 @@
       ]
     },
     {
+      "igdb_id": 314878,
+      "game_name": "Model Style: Dress Up!",
+      "game_url": "https://ostdb.net/games/model-style-dress-up",
+      "albums": [
+        {
+          "album_name": "Model Style: Dress Up! (Original Videogame Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/6Pl6TQkJA3OK32ypXrhrEC",
+          "apple_music_url": "https://music.apple.com/us/album/model-style-dress-up-original-videogame-soundtrack-ep/1756516620",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 22882,
       "game_name": "ModNation Racers: Road Trip",
       "game_url": "https://ostdb.net/games/modnation-racers-road-trip",
@@ -43268,6 +43294,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/sable-original-video-game-soundtrack/1581665050?uo=4",
           "album_link_url": "https://album.link/i/1581665050"
+        }
+      ]
+    },
+    {
+      "igdb_id": 314808,
+      "game_name": "Sacrifice Villains",
+      "game_url": "https://ostdb.net/games/sacrifice-villains",
+      "albums": [
+        {
+          "album_name": "Sacrifice Villains original soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4dRzOPrf2pBwYCpyMgRPYc",
+          "apple_music_url": "https://music.apple.com/us/album/sacrifice-villains-original-soundtrack/1732169311",
+          "album_link_url": ""
         }
       ]
     },
