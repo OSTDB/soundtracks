@@ -972,7 +972,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vaxomon | 199672 | [199672-vaxomon.json](./199672-vaxomon.json) |
 | Vay | 5460 | [5460-vay.json](./5460-vay.json) |
 | Vayan | 216494 | [216494-vayan.json](./216494-vayan.json) |
-| Vaygren: Lustful Temptation | 307173 | [307173-vaygren-lustful-temptation.json](./307173-vaygren-lustful-temptation.json) |
 | Vazial Saga XX | 166633 | [166633-vazial-saga-xx.json](./166633-vazial-saga-xx.json) |
 | VB Mario Kart | 165164 | [165164-vb-mario-kart.json](./165164-vb-mario-kart.json) |
 | VB Mario Land | 175949 | [175949-vb-mario-land.json](./175949-vb-mario-land.json) |
