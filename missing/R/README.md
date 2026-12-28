@@ -11289,7 +11289,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rune: Gold | 300409 | [300409-rune-gold.json](./300409-rune-gold.json) |
 | Rune: Halls of Valhalla | 70737 | [70737-rune-halls-of-valhalla.json](./70737-rune-halls-of-valhalla.json) |
 | Rune: Viking Warlord | 43582 | [43582-rune-viking-warlord.json](./43582-rune-viking-warlord.json) |
-| Runeborn | 317052 | [317052-runeborn.json](./317052-runeborn.json) |
 | Runefall 2: Collector's Edition | 221696 | [221696-runefall-2-collectors-edition.json](./221696-runefall-2-collectors-edition.json) |
 | Runeflame: Legacy of the Druids | 340558 | [340558-runeflame-legacy-of-the-druids.json](./340558-runeflame-legacy-of-the-druids.json) |
 | Runeforge | 190290 | [190290-runeforge.json](./190290-runeforge.json) |
