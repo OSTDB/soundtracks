@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T02:15:59.883Z",
-  "total_soundtracks": 5079,
+  "generated_at": "2026-12-28T02:26:00.532Z",
+  "total_soundtracks": 5081,
   "games": [
     {
       "igdb_id": 292844,
@@ -20336,6 +20336,19 @@
       ]
     },
     {
+      "igdb_id": 316183,
+      "game_name": "Garbage Girl Louise",
+      "game_url": "https://ostdb.net/games/garbage-girl-louise",
+      "albums": [
+        {
+          "album_name": "Garbage Girl Louise (Original Game Demo Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7dtB6RQfABQxnOoH5vERQJ",
+          "apple_music_url": "https://music.apple.com/us/album/garbage-girl-louise-original-game-demo-soundtrack/1655969520",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 198625,
       "game_name": "Garden In!",
       "game_url": "https://ostdb.net/games/garden-in",
@@ -32647,6 +32660,19 @@
           "album_name": "Miscreated (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4oO3R38ev7jptodFaX6zby",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 316732,
+      "game_name": "Miss Rosen's Wowtastic! Marching Band",
+      "game_url": "https://ostdb.net/games/miss-rosens-wowtastic-marching-band",
+      "albums": [
+        {
+          "album_name": "Miss Rosen's Wowtastic! Marching Band (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5xkBDylsycCiCzJ2qprePs",
+          "apple_music_url": "https://music.apple.com/us/album/miss-rosens-wowtastic-marching-band-original-game-soundtrack/1775042552",
           "album_link_url": ""
         }
       ]
