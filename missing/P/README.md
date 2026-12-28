@@ -5885,6 +5885,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pinball FX: Williams Pinball Collection 1 | 239021 | [239021-pinball-fx-williams-pinball-collection-1.json](./239021-pinball-fx-williams-pinball-collection-1.json) |
 | Pinball FX: Williams Pinball Collection 2 | 239020 | [239020-pinball-fx-williams-pinball-collection-2.json](./239020-pinball-fx-williams-pinball-collection-2.json) |
 | Pinball FX: Williams Pinball Volume 1 | 247694 | [247694-pinball-fx-williams-pinball-volume-1.json](./247694-pinball-fx-williams-pinball-volume-1.json) |
+| Pinball FX: Williams Pinball Volume 11 | 439032 | [439032-pinball-fx-williams-pinball-volume-11.json](./439032-pinball-fx-williams-pinball-volume-11.json) |
 | Pinball FX: Williams Pinball Volume 2 | 247679 | [247679-pinball-fx-williams-pinball-volume-2.json](./247679-pinball-fx-williams-pinball-volume-2.json) |
 | Pinball FX: Williams Pinball Volume 3 | 247683 | [247683-pinball-fx-williams-pinball-volume-3.json](./247683-pinball-fx-williams-pinball-volume-3.json) |
 | Pinball FX: Williams Pinball Volume 4 | 247678 | [247678-pinball-fx-williams-pinball-volume-4.json](./247678-pinball-fx-williams-pinball-volume-4.json) |
