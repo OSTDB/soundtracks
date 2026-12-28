@@ -3029,7 +3029,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reaper's Goodbye | 297559 | [297559-reapers-goodbye.json](./297559-reapers-goodbye.json) |
 | Reaper's Interin Program | 292639 | [292639-reapers-interin-program.json](./292639-reapers-interin-program.json) |
 | Reaper's Isle | 255968 | [255968-reapers-isle.json](./255968-reapers-isle.json) |
-| Reaper's Odyssey | 319809 | [319809-reapers-odyssey.json](./319809-reapers-odyssey.json) |
 | Reaper's Rite | 297561 | [297561-reapers-rite.json](./297561-reapers-rite.json) |
 | Reapers | 267448 | [267448-reapers.json](./267448-reapers.json) |
 | Reapers Inc. | 258573 | [258573-reapers-inc.json](./258573-reapers-inc.json) |
@@ -8592,7 +8591,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rocket Raid | 13751 | [13751-rocket-raid.json](./13751-rocket-raid.json) |
 | Rocket Ranger | 5486 | [5486-rocket-ranger.json](./5486-rocket-ranger.json) |
 | Rocket Ranger: Emulated Amiga Edition | 154944 | [154944-rocket-ranger-emulated-amiga-edition.json](./154944-rocket-ranger-emulated-amiga-edition.json) |
-| Rocket Rats | 319519 | [319519-rocket-rats.json](./319519-rocket-rats.json) |
 | Rocket Riot | 20479 | [20479-rocket-riot.json](./20479-rocket-riot.json) |
 | Rocket Riot 3D | 106261 | [106261-rocket-riot-3d.json](./106261-rocket-riot-3d.json) |
 | Rocket Riot: Collector's Edition | 53521 | [53521-rocket-riot-collectors-edition.json](./53521-rocket-riot-collectors-edition.json) |
