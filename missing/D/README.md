@@ -4612,6 +4612,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Delinquent Girlfriend Is Made Into a Masochist Femswine by Disgusting Bad Friend | 98544 | [98544-delinquent-girlfriend-is-made-into-a-masochist-femswine-by-disgusting-bad-friend.json](./98544-delinquent-girlfriend-is-made-into-a-masochist-femswine-by-disgusting-bad-friend.json) |
 | Deliria | 187427 | [187427-deliria.json](./187427-deliria.json) |
 | Deliria | 202748 | [202748-deliria.json](./202748-deliria.json) |
+| Deliriad | 439016 | [439016-deliriad.json](./439016-deliriad.json) |
 | Deliriant | 28731 | [28731-deliriant.json](./28731-deliriant.json) |
 | Deliricard | 188359 | [188359-deliricard.json](./188359-deliricard.json) |
 | Delirious | 183546 | [183546-delirious.json](./183546-delirious.json) |
