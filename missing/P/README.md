@@ -9143,7 +9143,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokémon Battle Woods | 229043 | [229043-pokemon-battle-woods.json](./229043-pokemon-battle-woods.json) |
 | Pokémon Battrio | 77182 | [77182-pokemon-battrio.json](./77182-pokemon-battrio.json) |
 | Pokémon Beekeeper | 147005 | [147005-pokemon-beekeeper.json](./147005-pokemon-beekeeper.json) |
-| Pokémon Berilo | 314720 | [314720-pokemon-berilo.json](./314720-pokemon-berilo.json) |
 | Pokémon Bizarre | 243995 | [243995-pokemon-bizarre.json](./243995-pokemon-bizarre.json) |
 | Pokémon Black & White 3: Genesis | 241775 | [241775-pokemon-black-and-white-3-genesis.json](./241775-pokemon-black-and-white-3-genesis.json) |
 | Pokémon Black 2 /White 2 Deluxe | 335436 | [335436-pokemon-black-2-white-2-deluxe.json](./335436-pokemon-black-2-white-2-deluxe.json) |
