@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T05:16:12.878Z",
-  "total_soundtracks": 5141,
+  "generated_at": "2026-12-28T05:26:19.976Z",
+  "total_soundtracks": 5148,
   "games": [
     {
       "igdb_id": 292844,
@@ -5786,6 +5786,19 @@
       ]
     },
     {
+      "igdb_id": 309836,
+      "game_name": "Before Exit: Supermarket",
+      "game_url": "https://ostdb.net/games/before-exit-supermarket",
+      "albums": [
+        {
+          "album_name": "Before Exit: Supermarket (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7FWED4z4biB71CeKRUtHDU",
+          "apple_music_url": "https://music.apple.com/us/album/before-exit-supermarket-original-soundtrack-ep/6766924023",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 120878,
       "game_name": "Before We Leave",
       "game_url": "https://ostdb.net/games/before-we-leave",
@@ -9585,6 +9598,19 @@
           "album_name": "ChromaGun (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5G7XYo5X5zotuPxiP6MDlZ",
           "apple_music_url": "https://music.apple.com/us/album/chromagun-original-game-soundtrack-ep/1516261506",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 309747,
+      "game_name": "Chronicles of Zimoria",
+      "game_url": "https://ostdb.net/games/chronicles-of-zimoria",
+      "albums": [
+        {
+          "album_name": "Chronicles of Zimoria (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1BfNZUhY5i2wset6WvlSA8",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -34851,6 +34877,19 @@
       ]
     },
     {
+      "igdb_id": 309947,
+      "game_name": "Net.Crawl",
+      "game_url": "https://ostdb.net/games/net-crawl",
+      "albums": [
+        {
+          "album_name": "NET.Crawl (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4nFyJ9gFl6Y2GPjT4BRpev",
+          "apple_music_url": "https://music.apple.com/us/album/net-crawl-original-game-soundtrack/1866867481",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 126492,
       "game_name": "NetHack: Legacy",
       "game_url": "https://ostdb.net/games/nethack-legacy",
@@ -35822,6 +35861,19 @@
       ]
     },
     {
+      "igdb_id": 310206,
+      "game_name": "Nullstar: Solus",
+      "game_url": "https://ostdb.net/games/nullstar-solus",
+      "albums": [
+        {
+          "album_name": "Nullstar: Solus (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0CK7YxgUYsVRyPyjDKkV98",
+          "apple_music_url": "https://music.apple.com/us/album/nullstar-solus-original-video-game-soundtrack/1866930400",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 388364,
       "game_name": "Number Dungeon",
       "game_url": "https://ostdb.net/games/number-dungeon",
@@ -36530,6 +36582,19 @@
           "album_name": "Ooble Gardens (Original Game Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/3xnLvDgsbUrjSgTTaQtX8R",
           "apple_music_url": "https://music.apple.com/us/album/ooble-gardens-original-game-soundtrack-ep/1865480385",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 309965,
+      "game_name": "Ooga Booga: Troubles in Time",
+      "game_url": "https://ostdb.net/games/ooga-booga-troubles-in-time",
+      "albums": [
+        {
+          "album_name": "Ooga Booga: Troubles In Time (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1yQ01ERZ9GZYt9eiCtSdI1",
+          "apple_music_url": "https://music.apple.com/us/album/ooga-booga-troubles-in-time-original-game-soundtrack/1759068146",
           "album_link_url": ""
         }
       ]
@@ -45978,6 +46043,19 @@
       ]
     },
     {
+      "igdb_id": 309928,
+      "game_name": "Sim Solver",
+      "game_url": "https://ostdb.net/games/sim-solver",
+      "albums": [
+        {
+          "album_name": "Sim Solver (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6fcNxgr7gShFkatvNUY8So",
+          "apple_music_url": "https://music.apple.com/us/album/sim-solver-original-soundtrack/1769865563",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 5155,
       "game_name": "SimAnimals",
       "game_url": "https://ostdb.net/games/simanimals",
@@ -51966,6 +52044,19 @@
           "album_name": "Tempopo (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/03cgBWhHTlAxKkwRtMTOqi",
           "apple_music_url": "https://music.apple.com/us/album/tempopo-original-game-soundtrack/1806924382",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 309865,
+      "game_name": "Temporal Titans",
+      "game_url": "https://ostdb.net/games/temporal-titans",
+      "albums": [
+        {
+          "album_name": "Temporal Titans (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4k7uj17UsEk1ay3JTtIeyV",
+          "apple_music_url": "https://music.apple.com/us/album/temporal-titans-original-soundtrack/1896456270",
           "album_link_url": ""
         }
       ]
