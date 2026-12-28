@@ -10755,6 +10755,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rug Cleaning Simulator | 298219 | [298219-rug-cleaning-simulator.json](./298219-rug-cleaning-simulator.json) |
 | Rug Rats | 292037 | [292037-rug-rats.json](./292037-rug-rats.json) |
 | Rug Restorer | 435688 | [435688-rug-restorer.json](./435688-rug-restorer.json) |
+| Rug Wash | 439125 | [439125-rug-wash.json](./439125-rug-wash.json) |
 | Rugby | 77083 | [77083-rugby.json](./77083-rugby.json) |
 | Rugby | 94199 | [94199-rugby.json](./94199-rugby.json) |
 | Rugby 15 | 10788 | [10788-rugby-15.json](./10788-rugby-15.json) |
