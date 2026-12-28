@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T05:56:01.517Z",
-  "total_soundtracks": 5156,
+  "generated_at": "2026-12-28T06:06:03.766Z",
+  "total_soundtracks": 5157,
   "games": [
     {
       "igdb_id": 292844,
@@ -57185,6 +57185,19 @@
           "album_name": "Touch my Katamari (Original Soundtrack) -Katamori Damacy & Kamatari Damacy & Katamari Aventure Damacy",
           "spotify_url": "https://open.spotify.com/album/5FfSztqzUPXwa3X6YytUDA",
           "apple_music_url": "https://music.apple.com/us/album/touch-my-katamari-original-soundtrack-katamori-damacy/1801893994",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 307880,
+      "game_name": "Touch of Madness",
+      "game_url": "https://ostdb.net/games/touch-of-madness",
+      "albums": [
+        {
+          "album_name": "Touch of Madness: Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3glx7kFr9UgWSKxO4pqFUX",
+          "apple_music_url": "https://music.apple.com/us/album/touch-of-madness-original-soundtrack/6805737134",
           "album_link_url": ""
         }
       ]
