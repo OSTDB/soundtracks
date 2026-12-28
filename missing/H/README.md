@@ -348,6 +348,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Halcyon | 134357 | [134357-halcyon.json](./134357-halcyon.json) |
 | Halcyon | 201627 | [201627-halcyon.json](./201627-halcyon.json) |
 | Halcyon | 228644 | [228644-halcyon.json](./228644-halcyon.json) |
+| Halcyon | 439038 | [439038-halcyon.json](./439038-halcyon.json) |
 | Halcyon 6: Starbase Commander | 18858 | [18858-halcyon-6-starbase-commander.json](./18858-halcyon-6-starbase-commander.json) |
 | Halcyon 6: Starbase Commander Lightspeed Edition | 90955 | [90955-halcyon-6-starbase-commander-lightspeed-edition.json](./90955-halcyon-6-starbase-commander-lightspeed-edition.json) |
 | Halcyon 6: The Precursor Legacy | 124896 | [124896-halcyon-6-the-precursor-legacy.json](./124896-halcyon-6-the-precursor-legacy.json) |
@@ -1171,6 +1172,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haou Taikei: Ryuu Knight | 42299 | [42299-haou-taikei-ryuu-knight.json](./42299-haou-taikei-ryuu-knight.json) |
 | Hàoyuè Kōnghuá | 112991 | [112991-haoyue-konghua.json](./112991-haoyue-konghua.json) |
 | Hapax | 61687 | [61687-hapax.json](./61687-hapax.json) |
+| Hapaxes | 438995 | [438995-hapaxes.json](./438995-hapaxes.json) |
 | Haphazard Angel | 251872 | [251872-haphazard-angel.json](./251872-haphazard-angel.json) |
 | Hapland | 230604 | [230604-hapland.json](./230604-hapland.json) |
 | Hapland Trilogy | 164044 | [164044-hapland-trilogy.json](./164044-hapland-trilogy.json) |
@@ -2527,6 +2529,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Headcrab Invasion | 102008 | [102008-headcrab-invasion.json](./102008-headcrab-invasion.json) |
 | HeadHorse Legacy | 249908 | [249908-headhorse-legacy.json](./249908-headhorse-legacy.json) |
 | Headhunter | 4350 | [4350-headhunter.json](./4350-headhunter.json) |
+| Headhunter: Redemption PC Port | 439005 | [439005-headhunter-redemption-pc-port.json](./439005-headhunter-redemption-pc-port.json) |
 | Heading Home | 278954 | [278954-heading-home.json](./278954-heading-home.json) |
 | Headland | 100440 | [100440-headland.json](./100440-headland.json) |
 | Headlander | 15857 | [15857-headlander.json](./15857-headlander.json) |
@@ -4445,6 +4448,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hero Lilith | 189919 | [189919-hero-lilith.json](./189919-hero-lilith.json) |
 | Hero Lodge | 186815 | [186815-hero-lodge.json](./186815-hero-lodge.json) |
 | Hero Mages | 197632 | [197632-hero-mages.json](./197632-hero-mages.json) |
+| Hero Making Tycoon | 438989 | [438989-hero-making-tycoon.json](./438989-hero-making-tycoon.json) |
 | Hero Manager | 275399 | [275399-hero-manager.json](./275399-hero-manager.json) |
 | Hero Mania | 211714 | [211714-hero-mania.json](./211714-hero-mania.json) |
 | Hero Masters | 104812 | [104812-hero-masters.json](./104812-hero-masters.json) |
@@ -4619,6 +4623,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heroes Battle Awakening | 383884 | [383884-heroes-battle-awakening.json](./383884-heroes-battle-awakening.json) |
 | Heroes Call | 22209 | [22209-heroes-call.json](./22209-heroes-call.json) |
 | Heroes Charge | 19210 | [19210-heroes-charge.json](./19210-heroes-charge.json) |
+| Heroes Chronicle: Age of Chaos | 439012 | [439012-heroes-chronicle-age-of-chaos.json](./439012-heroes-chronicle-age-of-chaos.json) |
 | Heroes Chronicles: All Chapters | 124971 | [124971-heroes-chronicles-all-chapters.json](./124971-heroes-chronicles-all-chapters.json) |
 | Heroes Chronicles: Clash of the Dragons | 8435 | [8435-heroes-chronicles-clash-of-the-dragons.json](./8435-heroes-chronicles-clash-of-the-dragons.json) |
 | Heroes Chronicles: Conquest of the Underworld | 7867 | [7867-heroes-chronicles-conquest-of-the-underworld.json](./7867-heroes-chronicles-conquest-of-the-underworld.json) |
@@ -8388,6 +8393,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hot Wheels | 230413 | [230413-hot-wheels.json](./230413-hot-wheels.json) |
 | Hot Wheels | 94908 | [94908-hot-wheels.json](./94908-hot-wheels.json) |
 | Hot Wheels Infinite Rush | 404710 | [404710-hot-wheels-infinite-rush.json](./404710-hot-wheels-infinite-rush.json) |
+| Hot Wheels Infinite Rush: Ferrari Expansion Pack | 439029 | [439029-hot-wheels-infinite-rush-ferrari-expansion-pack.json](./439029-hot-wheels-infinite-rush-ferrari-expansion-pack.json) |
+| Hot Wheels Infinite Rush: Go Big or Go Home Pack | 439044 | [439044-hot-wheels-infinite-rush-go-big-or-go-home-pack.json](./439044-hot-wheels-infinite-rush-go-big-or-go-home-pack.json) |
 | Hot Wheels Micro Racers | 163632 | [163632-hot-wheels-micro-racers.json](./163632-hot-wheels-micro-racers.json) |
 | Hot Wheels Monster Trucks: Stunt Mayhem | 313494 | [313494-hot-wheels-monster-trucks-stunt-mayhem.json](./313494-hot-wheels-monster-trucks-stunt-mayhem.json) |
 | Hot Wheels Monster Trucks: Stunt Mayhem - Deluxe Edition | 317910 | [317910-hot-wheels-monster-trucks-stunt-mayhem-deluxe-edition.json](./317910-hot-wheels-monster-trucks-stunt-mayhem-deluxe-edition.json) |
