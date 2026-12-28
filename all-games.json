@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T06:55:58.058Z",
-  "total_soundtracks": 5171,
+  "generated_at": "2026-12-28T07:26:21.220Z",
+  "total_soundtracks": 5178,
   "games": [
     {
       "igdb_id": 292844,
@@ -8837,6 +8837,19 @@
       ]
     },
     {
+      "igdb_id": 306245,
+      "game_name": "Cassiculus",
+      "game_url": "https://ostdb.net/games/cassiculus",
+      "albums": [
+        {
+          "album_name": "Cassiculus (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0aJRq3hX42WbYubuoxJkU9",
+          "apple_music_url": "https://music.apple.com/us/album/cassiculus-original-video-game-soundtrack/1755239831",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 3153,
       "game_name": "Castle Crashers",
       "game_url": "https://ostdb.net/games/castle-crashers",
@@ -12961,6 +12974,19 @@
           "album_name": "Deep Rock Galactic: Rogue Core (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7lrkyI2ucbtxYTdf1v8PZd",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 306199,
+      "game_name": "Deep Space Dapper Squad",
+      "game_url": "https://ostdb.net/games/deep-space-dapper-squad",
+      "albums": [
+        {
+          "album_name": "Deep Space Dapper Squad (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3J9DECR58K6jIuBB9Ly5Rr",
+          "apple_music_url": "https://music.apple.com/us/album/deep-space-dapper-squad-original-game-soundtrack/1753055226",
           "album_link_url": ""
         }
       ]
@@ -37766,6 +37792,19 @@
       ]
     },
     {
+      "igdb_id": 305940,
+      "game_name": "Parse-O-Rhythm",
+      "game_url": "https://ostdb.net/games/parse-o-rhythm",
+      "albums": [
+        {
+          "album_name": "Parse-O-Rhythm (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7w5tEwHpK82t4sFfQBhhZ1",
+          "apple_music_url": "https://music.apple.com/us/album/parse-o-rhythm-original-game-soundtrack-ep/1728506843",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 5578,
       "game_name": "Particulars",
       "game_url": "https://ostdb.net/games/particulars",
@@ -37961,6 +38000,19 @@
           "album_name": "Pearl's Peril (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4rvRlqrj0lWJQsqMoRtdSe",
           "apple_music_url": "https://music.apple.com/us/album/pearls-peril-original-game-soundtrack/1648772081",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 306247,
+      "game_name": "Pedro Temple",
+      "game_url": "https://ostdb.net/games/pedro-temple",
+      "albums": [
+        {
+          "album_name": "Pedro Temple (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7ppvScEZbkhBM4L66ttZDS",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -40060,6 +40112,19 @@
           "album_name": "Psychonauts 2 (Original Soundtrack), Vol. 3",
           "spotify_url": "https://open.spotify.com/album/6ZtimESqKrMunc60ME5DlX",
           "apple_music_url": "https://music.apple.com/us/album/psychonauts-2-original-soundtrack-vol-3/1642576456",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 306265,
+      "game_name": "Psychopath Massacre",
+      "game_url": "https://ostdb.net/games/psychopath-massacre",
+      "albums": [
+        {
+          "album_name": "Psychopath Massacre (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1AfEOKbVX5teTKMi1noWn6",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -51764,6 +51829,19 @@
       ]
     },
     {
+      "igdb_id": 305903,
+      "game_name": "Tarzan VR",
+      "game_url": "https://ostdb.net/games/tarzan-vr",
+      "albums": [
+        {
+          "album_name": "Tarzan VR (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2mglEtOfFd7l8EzmE1Lp8g",
+          "apple_music_url": "https://music.apple.com/us/album/tarzan-vr-official-soundtrack/1612105269",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 121481,
       "game_name": "Tasomachi: Behind the Twilight",
       "game_url": "https://ostdb.net/games/tasomachi-behind-the-twilight",
@@ -58846,6 +58924,19 @@
           "album_name": "Unknown 9: Awakening (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/15TWz4YSHmhrGI7F8kAVlB",
           "apple_music_url": "https://music.apple.com/us/album/unknown-9-awakening-original-game-soundtrack/1772944079",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 306271,
+      "game_name": "Unlighted",
+      "game_url": "https://ostdb.net/games/unlighted",
+      "albums": [
+        {
+          "album_name": "Unlighted (Official Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2Ke1FSp1KWR8q8WFX9wmQR",
+          "apple_music_url": "https://music.apple.com/us/album/unlighted-official-soundtrack-ep/1818696841",
           "album_link_url": ""
         }
       ]
