@@ -1068,7 +1068,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hanger | 238858 | [238858-hanger.json](./238858-hanger.json) |
 | Hanger University: School of Explosive Arts | 437312 | [437312-hanger-university-school-of-explosive-arts.json](./437312-hanger-university-school-of-explosive-arts.json) |
 | Hanger World | 32504 | [32504-hanger-world.json](./32504-hanger-world.json) |
-| Hangin' Off! | 409331 | [409331-hangin-off.json](./409331-hangin-off.json) |
 | Hanging Gardens | 273523 | [273523-hanging-gardens.json](./273523-hanging-gardens.json) |
 | Hanging With Friends | 65346 | [65346-hanging-with-friends.json](./65346-hanging-with-friends.json) |
 | Hangman | 106204 | [106204-hangman.json](./106204-hangman.json) |
@@ -3337,6 +3336,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hell Let Loose: Deluxe Edition | 273004 | [273004-hell-let-loose-deluxe-edition.json](./273004-hell-let-loose-deluxe-edition.json) |
 | Hell Let Loose: Devotion to Duty | 252863 | [252863-hell-let-loose-devotion-to-duty.json](./252863-hell-let-loose-devotion-to-duty.json) |
 | Hell Let Loose: Lethal Tide | 168794 | [168794-hell-let-loose-lethal-tide.json](./168794-hell-let-loose-lethal-tide.json) |
+| Hell Let Loose: Operation Spring Awakening Units | 438346 | [438346-hell-let-loose-operation-spring-awakening-units.json](./438346-hell-let-loose-operation-spring-awakening-units.json) |
 | Hell Let Loose: Red Skies | 279979 | [279979-hell-let-loose-red-skies.json](./279979-hell-let-loose-red-skies.json) |
 | Hell Let Loose: Red Steel | 248427 | [248427-hell-let-loose-red-steel.json](./248427-hell-let-loose-red-steel.json) |
 | Hell Let Loose: Soviet Bundle | 274433 | [274433-hell-let-loose-soviet-bundle.json](./274433-hell-let-loose-soviet-bundle.json) |
@@ -9174,6 +9174,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hugo: På Nye Eventyr - Del 2 | 64506 | [64506-hugo-pa-nye-eventyr-del-2.json](./64506-hugo-pa-nye-eventyr-del-2.json) |
 | Hugo: Penguin Battle | 210540 | [210540-hugo-penguin-battle.json](./210540-hugo-penguin-battle.json) |
 | Hugo: Retro Mania | 64498 | [64498-hugo-retro-mania.json](./64498-hugo-retro-mania.json) |
+| Hugo: Runamukka | 438359 | [438359-hugo-runamukka.json](./438359-hugo-runamukka.json) |
 | Hugo: Scylla's Revenge | 230588 | [230588-hugo-scyllas-revenge.json](./230588-hugo-scyllas-revenge.json) |
 | Hugo: Smakkaball | 210614 | [210614-hugo-smakkaball.json](./210614-hugo-smakkaball.json) |
 | Hugo: The Evil Mirror | 6438 | [6438-hugo-the-evil-mirror.json](./6438-hugo-the-evil-mirror.json) |
