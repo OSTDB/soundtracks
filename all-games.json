@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T00:36:52.410Z",
-  "total_soundtracks": 5034,
+  "generated_at": "2026-12-28T00:46:16.487Z",
+  "total_soundtracks": 5039,
   "games": [
     {
       "igdb_id": 292844,
@@ -8499,6 +8499,19 @@
       ]
     },
     {
+      "igdb_id": 319691,
+      "game_name": "Cardaire",
+      "game_url": "https://ostdb.net/games/cardaire",
+      "albums": [
+        {
+          "album_name": "Cardaire (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2kS8KZxdhsY7zyjxyIKHaJ",
+          "apple_music_url": "https://music.apple.com/us/album/cardaire-original-videogame-soundtrack/1782823455",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 378441,
       "game_name": "Cardaire: Eternal Aces",
       "game_url": "https://ostdb.net/games/cardaire-eternal-aces",
@@ -13455,6 +13468,19 @@
           "album_name": "Dice or DIe (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2vnl5RdbvRsvFB3vqeqFGN",
           "apple_music_url": "https://music.apple.com/us/album/dice-or-die-original-game-soundtrack/1636518057",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 319726,
+      "game_name": "Dicealot",
+      "game_url": "https://ostdb.net/games/dicealot",
+      "albums": [
+        {
+          "album_name": "Dicealot (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3g8HHirxXfZEnYTHnTYZ4j",
+          "apple_music_url": "https://music.apple.com/us/album/dicealot-original-video-game-soundtrack/1845628500",
           "album_link_url": ""
         }
       ]
@@ -30907,6 +30933,19 @@
       ]
     },
     {
+      "igdb_id": 320058,
+      "game_name": "May's Journey",
+      "game_url": "https://ostdb.net/games/mays-journey",
+      "albums": [
+        {
+          "album_name": "May's Journey (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/48LKy1MHSevjo4UMP9xn2U",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 143858,
       "game_name": "Mayhem Brawler",
       "game_url": "https://ostdb.net/games/mayhem-brawler",
@@ -44841,6 +44880,19 @@
       ]
     },
     {
+      "igdb_id": 319986,
+      "game_name": "Siegius",
+      "game_url": "https://ostdb.net/games/siegius",
+      "albums": [
+        {
+          "album_name": "Siegius (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1SbnhSPZ8MXuEPXkO76O5S",
+          "apple_music_url": "https://music.apple.com/us/album/siegius-original-game-soundtrack/6824360473",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 103244,
       "game_name": "Signalis",
       "game_url": "https://ostdb.net/games/signalis",
@@ -56494,6 +56546,19 @@
           "album_name": "Try Again (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7eQ4XaTiLYpRRnOtOu8Usm",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 319713,
+      "game_name": "Try Dying",
+      "game_url": "https://ostdb.net/games/try-dying",
+      "albums": [
+        {
+          "album_name": "Try Dying (Official Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0iYQXHrH2GA2TtQvrZE0pE",
+          "apple_music_url": "https://music.apple.com/us/album/try-dying-official-video-game-soundtrack/1780590561",
           "album_link_url": ""
         }
       ]
