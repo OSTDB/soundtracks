@@ -2275,7 +2275,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ParryRobot | 277371 | [277371-parryrobot.json](./277371-parryrobot.json) |
 | Parse | 56683 | [56683-parse.json](./56683-parse.json) |
 | Parse Ally | 114442 | [114442-parse-ally.json](./114442-parse-ally.json) |
-| Parse-O-Rhythm | 305940 | [305940-parse-o-rhythm.json](./305940-parse-o-rhythm.json) |
 | Parsec | 18563 | [18563-parsec.json](./18563-parsec.json) |
 | Parsec | 341593 | [341593-parsec.json](./341593-parsec.json) |
 | Parsec 47 | 71655 | [71655-parsec-47.json](./71655-parsec-47.json) |
@@ -3319,6 +3318,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pearl Harbour: Shadows Over Oahu | 24490 | [24490-pearl-harbour-shadows-over-oahu.json](./24490-pearl-harbour-shadows-over-oahu.json) |
 | Pearl Jam Live: Rock Band | 68299 | [68299-pearl-jam-live-rock-band.json](./68299-pearl-jam-live-rock-band.json) |
 | Pearl Rising | 314054 | [314054-pearl-rising.json](./314054-pearl-rising.json) |
+| Pearl Tide | 438387 | [438387-pearl-tide.json](./438387-pearl-tide.json) |
 | Pearl6 | 94464 | [94464-pearl6.json](./94464-pearl6.json) |
 | Pearlessential | 337732 | [337732-pearlessential.json](./337732-pearlessential.json) |
 | Pearlglow Cafe: Sweet Crumb Kisses | 255571 | [255571-pearlglow-cafe-sweet-crumb-kisses.json](./255571-pearlglow-cafe-sweet-crumb-kisses.json) |
@@ -3379,7 +3379,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pedro Kicks Back | 108932 | [108932-pedro-kicks-back.json](./108932-pedro-kicks-back.json) |
 | Pedro Land DX | 203576 | [203576-pedro-land-dx.json](./203576-pedro-land-dx.json) |
 | Pedro of Brazil | 265471 | [265471-pedro-of-brazil.json](./265471-pedro-of-brazil.json) |
-| Pedro Temple | 306247 | [306247-pedro-temple.json](./306247-pedro-temple.json) |
 | Pedro's Adventures in Spanish | 159161 | [159161-pedros-adventures-in-spanish.json](./159161-pedros-adventures-in-spanish.json) |
 | Pee & Gity | 56048 | [56048-pee-and-gity.json](./56048-pee-and-gity.json) |
 | Pee & Gity Special | 56040 | [56040-pee-and-gity-special.json](./56040-pee-and-gity-special.json) |
@@ -6684,6 +6683,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PitterPot | 110811 | [110811-pitterpot.json](./110811-pitterpot.json) |
 | Pittsfield | 98322 | [98322-pittsfield.json](./98322-pittsfield.json) |
 | Pity Party | 183229 | [183229-pity-party.json](./183229-pity-party.json) |
+| Pity Party: Why Am I Like This?! | 438360 | [438360-pity-party-why-am-i-like-this.json](./438360-pity-party-why-am-i-like-this.json) |
 | Pity Pit | 132769 | [132769-pity-pit.json](./132769-pity-pit.json) |
 | Pity Please! | 189243 | [189243-pity-please.json](./189243-pity-please.json) |
 | Piui Seoyak | 220285 | [220285-piui-seoyak.json](./220285-piui-seoyak.json) |
@@ -14211,7 +14211,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Psychon | 266645 | [266645-psychon.json](./266645-psychon.json) |
 | Psychonauts 2: Motherlobe Edition | 207394 | [207394-psychonauts-2-motherlobe-edition.json](./207394-psychonauts-2-motherlobe-edition.json) |
 | Psychonauts in the Rhombus of Ruin | 15572 | [15572-psychonauts-in-the-rhombus-of-ruin.json](./15572-psychonauts-in-the-rhombus-of-ruin.json) |
-| Psychopath Massacre | 306265 | [306265-psychopath-massacre.json](./306265-psychopath-massacre.json) |
 | Psychopathy Assessment | 341438 | [341438-psychopathy-assessment.json](./341438-psychopathy-assessment.json) |
 | PsychoPhobia | 196025 | [196025-psychophobia.json](./196025-psychophobia.json) |
 | Psychophonies: What Ghosts Say | 238438 | [238438-psychophonies-what-ghosts-say.json](./238438-psychophonies-what-ghosts-say.json) |
