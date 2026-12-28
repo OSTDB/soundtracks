@@ -5940,7 +5940,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Meet the Robinsons | 248515 | [248515-meet-the-robinsons.json](./248515-meet-the-robinsons.json) |
 | Meet the Robinsons | 248516 | [248516-meet-the-robinsons.json](./248516-meet-the-robinsons.json) |
 | Meet the Robinsons | 3884 | [3884-meet-the-robinsons.json](./3884-meet-the-robinsons.json) |
-| Meet the Rookie | 310924 | [310924-meet-the-rookie.json](./310924-meet-the-rookie.json) |
 | Meet the Sight Words3 | 102645 | [102645-meet-the-sight-words3.json](./102645-meet-the-sight-words3.json) |
 | Meet the Vowels | 102773 | [102773-meet-the-vowels.json](./102773-meet-the-vowels.json) |
 | Meet the Vowels Flashcards | 102642 | [102642-meet-the-vowels-flashcards.json](./102642-meet-the-vowels-flashcards.json) |
