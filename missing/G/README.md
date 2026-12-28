@@ -130,7 +130,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | G-Surfers | 43624 | [43624-g-surfers.json](./43624-g-surfers.json) |
 | G-Switch 3 | 101770 | [101770-g-switch-3.json](./101770-g-switch-3.json) |
 | G-Switch 3+ | 186352 | [186352-g-switch-3.json](./186352-g-switch-3.json) |
-| G-Switch 4: Creator | 321440 | [321440-g-switch-4-creator.json](./321440-g-switch-4-creator.json) |
 | G-Type | 241496 | [241496-g-type.json](./241496-g-type.json) |
 | G-ump | 260398 | [260398-g-ump.json](./260398-g-ump.json) |
 | G-Vector | 54953 | [54953-g-vector.json](./54953-g-vector.json) |
