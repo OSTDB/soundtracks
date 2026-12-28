@@ -1835,6 +1835,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tank on Tank Digital: Bundle West - East Front | 53720 | [53720-tank-on-tank-digital-bundle-west-east-front.json](./53720-tank-on-tank-digital-bundle-west-east-front.json) |
 | Tank Online: War Shooting Simulator | 240094 | [240094-tank-online-war-shooting-simulator.json](./240094-tank-online-war-shooting-simulator.json) |
 | Tank Onslaught | 147811 | [147811-tank-onslaught.json](./147811-tank-onslaught.json) |
+| Tank Party | 439118 | [439118-tank-party.json](./439118-tank-party.json) |
 | Tank Quest | 144504 | [144504-tank-quest.json](./144504-tank-quest.json) |
 | Tank Racer | 11779 | [11779-tank-racer.json](./11779-tank-racer.json) |
 | Tank raid | 113227 | [113227-tank-raid.json](./113227-tank-raid.json) |
@@ -2417,6 +2418,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tartarus | 29147 | [29147-tartarus.json](./29147-tartarus.json) |
 | Tartarus Engine | 357513 | [357513-tartarus-engine.json](./357513-tartarus-engine.json) |
 | Tartarus Longo Itinere | 238656 | [238656-tartarus-longo-itinere.json](./238656-tartarus-longo-itinere.json) |
+| Tartarus Survivors | 439094 | [439094-tartarus-survivors.json](./439094-tartarus-survivors.json) |
 | Tarthenia | 171788 | [171788-tarthenia.json](./171788-tarthenia.json) |
 | Tarturian | 25325 | [25325-tarturian.json](./25325-tarturian.json) |
 | Taruko Deluxe | 109948 | [109948-taruko-deluxe.json](./109948-taruko-deluxe.json) |
@@ -7800,6 +7802,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Demons Down Under | 314893 | [314893-the-demons-down-under.json](./314893-the-demons-down-under.json) |
 | The Demons of Truth | 262792 | [262792-the-demons-of-truth.json](./262792-the-demons-of-truth.json) |
 | The Demons Told Me to Make This Game | 342666 | [342666-the-demons-told-me-to-make-this-game.json](./342666-the-demons-told-me-to-make-this-game.json) |
+| The Den | 439098 | [439098-the-den.json](./439098-the-den.json) |
 | The Den of Worms | 159851 | [159851-the-den-of-worms.json](./159851-the-den-of-worms.json) |
 | The Denpa Men: They Came By Wave | 9662 | [9662-the-denpa-men-they-came-by-wave.json](./9662-the-denpa-men-they-came-by-wave.json) |
 | The Departure | 81981 | [81981-the-departure.json](./81981-the-departure.json) |
@@ -11368,6 +11371,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Duskreaper | 236927 | [236927-the-last-duskreaper.json](./236927-the-last-duskreaper.json) |
 | The Last Dynasty | 78824 | [78824-the-last-dynasty.json](./78824-the-last-dynasty.json) |
 | The Last Earth Man | 166951 | [166951-the-last-earth-man.json](./166951-the-last-earth-man.json) |
+| The Last Egg | 439111 | [439111-the-last-egg.json](./439111-the-last-egg.json) |
 | The Last Eichhof | 69640 | [69640-the-last-eichhof.json](./69640-the-last-eichhof.json) |
 | The Last Element: Looking For Tomorrow | 156818 | [156818-the-last-element-looking-for-tomorrow.json](./156818-the-last-element-looking-for-tomorrow.json) |
 | The Last Engineer on Earth | 434013 | [434013-the-last-engineer-on-earth.json](./434013-the-last-engineer-on-earth.json) |
@@ -12906,6 +12910,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Market of Light | 170545 | [170545-the-market-of-light.json](./170545-the-market-of-light.json) |
 | The Market Place | 62024 | [62024-the-market-place.json](./62024-the-market-place.json) |
 | The market trader | 55724 | [55724-the-market-trader.json](./55724-the-market-trader.json) |
+| The Marks | 439127 | [439127-the-marks.json](./439127-the-marks.json) |
 | The Marriage | 72007 | [72007-the-marriage.json](./72007-the-marriage.json) |
 | The Mars Agenda | 113508 | [113508-the-mars-agenda.json](./113508-the-mars-agenda.json) |
 | The Mars Files | 207965 | [207965-the-mars-files.json](./207965-the-mars-files.json) |
@@ -14862,6 +14867,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Revenge of Sophia Red | 165084 | [165084-the-revenge-of-sophia-red.json](./165084-the-revenge-of-sophia-red.json) |
 | The Revenge of the Smurfs | 8079 | [8079-the-revenge-of-the-smurfs.json](./8079-the-revenge-of-the-smurfs.json) |
 | The Revenge of Tungsten | 260329 | [260329-the-revenge-of-tungsten.json](./260329-the-revenge-of-tungsten.json) |
+| The Reverend: A Happyhills Homicide Story | 439105 | [439105-the-reverend-a-happyhills-homicide-story.json](./439105-the-reverend-a-happyhills-homicide-story.json) |
 | The Revival | 211987 | [211987-the-revival.json](./211987-the-revival.json) |
 | The Revived Throne | 249249 | [249249-the-revived-throne.json](./249249-the-revived-throne.json) |
 | The Revolt Fire Rising | 246762 | [246762-the-revolt-fire-rising.json](./246762-the-revolt-fire-rising.json) |
@@ -18109,6 +18115,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Wired Narrative Bundle | 250173 | [250173-the-wired-narrative-bundle.json](./250173-the-wired-narrative-bundle.json) |
 | The Wisbey Mystery | 29880 | [29880-the-wisbey-mystery.json](./29880-the-wisbey-mystery.json) |
 | The Wisdom and/or Madness of Crowds | 102068 | [102068-the-wisdom-and-or-madness-of-crowds.json](./102068-the-wisdom-and-or-madness-of-crowds.json) |
+| The Wise-Woman's Dog | 439099 | [439099-the-wise-womans-dog.json](./439099-the-wise-womans-dog.json) |
 | The Wish | 181937 | [181937-the-wish.json](./181937-the-wish.json) |
 | The Wishing Flower | 225761 | [225761-the-wishing-flower.json](./225761-the-wishing-flower.json) |
 | The Wishing Stone | 148901 | [148901-the-wishing-stone.json](./148901-the-wishing-stone.json) |
@@ -22021,6 +22028,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Time Bokan Series: Bokan Go Go Go | 67008 | [67008-time-bokan-series-bokan-go-go-go.json](./67008-time-bokan-series-bokan-go-go-go.json) |
 | Time Bokan Series: Bokan to Ippatsu! Doronbo | 43764 | [43764-time-bokan-series-bokan-to-ippatsu-doronbo.json](./43764-time-bokan-series-bokan-to-ippatsu-doronbo.json) |
 | Time Bomb Race | 259689 | [259689-time-bomb-race.json](./259689-time-bomb-race.json) |
+| Time Bourreau | 439120 | [439120-time-bourreau.json](./439120-time-bourreau.json) |
 | Time Break | 117244 | [117244-time-break.json](./117244-time-break.json) |
 | Time Break 2121 | 121464 | [121464-time-break-2121.json](./121464-time-break-2121.json) |
 | Time Break Chronicles | 138400 | [138400-time-break-chronicles.json](./138400-time-break-chronicles.json) |
@@ -26345,6 +26353,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Town of Sin | 175994 | [175994-town-of-sin.json](./175994-town-of-sin.json) |
 | Town of Sins | 267791 | [267791-town-of-sins.json](./267791-town-of-sins.json) |
 | Town of the Dead Life | 150277 | [150277-town-of-the-dead-life.json](./150277-town-of-the-dead-life.json) |
+| Town of the Undead | 439106 | [439106-town-of-the-undead.json](./439106-town-of-the-undead.json) |
 | Town of Tides | 198540 | [198540-town-of-tides.json](./198540-town-of-tides.json) |
 | Town of Us | 200780 | [200780-town-of-us.json](./200780-town-of-us.json) |
 | Town of Zoz | 335295 | [335295-town-of-zoz.json](./335295-town-of-zoz.json) |
