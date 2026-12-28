@@ -25091,7 +25091,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Total Soccer 2000 | 73353 | [73353-total-soccer-2000.json](./73353-total-soccer-2000.json) |
 | Total Soccer Manager | 49343 | [49343-total-soccer-manager.json](./49343-total-soccer-manager.json) |
 | Total Sports | 94637 | [94637-total-sports.json](./94637-total-sports.json) |
-| Total Supremacy | 316046 | [316046-total-supremacy.json](./316046-total-supremacy.json) |
 | Total Tank Generals | 215725 | [215725-total-tank-generals.json](./215725-total-tank-generals.json) |
 | Total Tank Simulator | 75252 | [75252-total-tank-simulator.json](./75252-total-tank-simulator.json) |
 | Total Tank Simulator: Italy | 170736 | [170736-total-tank-simulator-italy.json](./170736-total-tank-simulator-italy.json) |
