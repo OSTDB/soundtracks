@@ -3638,7 +3638,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Temporal Sprint | 190439 | [190439-temporal-sprint.json](./190439-temporal-sprint.json) |
 | Temporal Storm X: Hyperspace Dream | 55798 | [55798-temporal-storm-x-hyperspace-dream.json](./55798-temporal-storm-x-hyperspace-dream.json) |
 | Temporal Tantrum | 269447 | [269447-temporal-tantrum.json](./269447-temporal-tantrum.json) |
-| Temporal Titans | 309865 | [309865-temporal-titans.json](./309865-temporal-titans.json) |
 | Temporal War | 257793 | [257793-temporal-war.json](./257793-temporal-war.json) |
 | Temporality | 109793 | [109793-temporality.json](./109793-temporality.json) |
 | Temporalysis | 360330 | [360330-temporalysis.json](./360330-temporalysis.json) |
