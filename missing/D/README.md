@@ -714,7 +714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dances with Butterflies VR | 117088 | [117088-dances-with-butterflies-vr.json](./117088-dances-with-butterflies-vr.json) |
 | DanceStar: Party Hits | 44595 | [44595-dancestar-party-hits.json](./44595-dancestar-party-hits.json) |
 | DanceWall Remix | 17484 | [17484-dancewall-remix.json](./17484-dancewall-remix.json) |
-| Danchi Days | 321579 | [321579-danchi-days.json](./321579-danchi-days.json) |
 | Danchi de Hanafuda | 64347 | [64347-danchi-de-hanafuda.json](./64347-danchi-de-hanafuda.json) |
 | Danchizuma no Yuuwaku | 58773 | [58773-danchizuma-no-yuuwaku.json](./58773-danchizuma-no-yuuwaku.json) |
 | Dancin' Divas | 203961 | [203961-dancin-divas.json](./203961-dancin-divas.json) |
