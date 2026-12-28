@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T06:15:53.021Z",
-  "total_soundtracks": 5158,
+  "generated_at": "2026-12-28T06:26:11.893Z",
+  "total_soundtracks": 5162,
   "games": [
     {
       "igdb_id": 292844,
@@ -15356,6 +15356,19 @@
       ]
     },
     {
+      "igdb_id": 307662,
+      "game_name": "Drums of War",
+      "game_url": "https://ostdb.net/games/drums-of-war",
+      "albums": [
+        {
+          "album_name": "Drums of War (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1L6emOSwbqELYtBTOvNdFI",
+          "apple_music_url": "https://music.apple.com/us/album/drums-of-war-original-game-soundtrack/1481709524",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 279374,
       "game_name": "Duck Detective: The Secret Salami",
       "game_url": "https://ostdb.net/games/duck-detective-the-secret-salami",
@@ -25953,6 +25966,19 @@
           "album_name": "In Sound Mind - Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1xkfat7ew4UZejTX9F7LDr",
           "apple_music_url": "https://music.apple.com/us/album/in-sound-mind-original-soundtrack/1587752007",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 307743,
+      "game_name": "In The Dark 2",
+      "game_url": "https://ostdb.net/games/in-the-dark-2",
+      "albums": [
+        {
+          "album_name": "In the Dark 2 Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3sYHbNhDFkAl2QQ7rFaIQw",
+          "apple_music_url": "https://music.apple.com/us/album/in-the-dark-2-soundtrack/1762378259",
           "album_link_url": ""
         }
       ]
@@ -51751,6 +51777,19 @@
       ]
     },
     {
+      "igdb_id": 307673,
+      "game_name": "Teardown: Folkrace",
+      "game_url": "https://ostdb.net/games/teardown-folkrace",
+      "albums": [
+        {
+          "album_name": "Teardown, Folkrace (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2RQxndNfWXxOKupAsxNWRb",
+          "apple_music_url": "https://music.apple.com/us/album/teardown-folkrace-original-game-soundtrack/1751695042",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 420797,
       "game_name": "Teardown: Rally",
       "game_url": "https://ostdb.net/games/teardown-rally",
@@ -56750,6 +56789,19 @@
           "album_name": "Toadled Eating Frenzy (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4HvUkxgWNWGQROUfHvnk0Q",
           "apple_music_url": "https://music.apple.com/us/album/toadled-eating-frenzy-original-soundtrack/6830814683",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 307739,
+      "game_name": "Toast Ghost",
+      "game_url": "https://ostdb.net/games/toast-ghost",
+      "albums": [
+        {
+          "album_name": "Toast Ghost (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/53ljT1v0yqvYEnm8oA9Vjk",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
