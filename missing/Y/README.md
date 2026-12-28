@@ -995,7 +995,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You can't do it alone | 177299 | [177299-you-cant-do-it-alone.json](./177299-you-cant-do-it-alone.json) |
 | You Can't Finish | 167398 | [167398-you-cant-finish.json](./167398-you-cant-finish.json) |
 | You Can't Fuck on an Empty Stomach | 118145 | [118145-you-cant-fuck-on-an-empty-stomach.json](./118145-you-cant-fuck-on-an-empty-stomach.json) |
-| You Can't Save Her | 320410 | [320410-you-cant-save-her.json](./320410-you-cant-save-her.json) |
 | You Can't Scare Me | 316908 | [316908-you-cant-scare-me.json](./316908-you-cant-scare-me.json) |
 | You Can't See Ghosts! | 318089 | [318089-you-cant-see-ghosts.json](./318089-you-cant-see-ghosts.json) |
 | You Can't Win This Game | 361263 | [361263-you-cant-win-this-game.json](./361263-you-cant-win-this-game.json) |
