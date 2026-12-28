@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T05:06:08.245Z",
-  "total_soundtracks": 5136,
+  "generated_at": "2026-12-28T05:16:12.878Z",
+  "total_soundtracks": 5141,
   "games": [
     {
       "igdb_id": 292844,
@@ -24025,6 +24025,19 @@
       ]
     },
     {
+      "igdb_id": 310169,
+      "game_name": "Hell Miners",
+      "game_url": "https://ostdb.net/games/hell-miners",
+      "albums": [
+        {
+          "album_name": "Hell Miners (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0gRMORa0A6pPEW8g5ytI4x",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 118313,
       "game_name": "Hell Pie",
       "game_url": "https://ostdb.net/games/hell-pie",
@@ -31875,6 +31888,19 @@
       ]
     },
     {
+      "igdb_id": 310074,
+      "game_name": "MeowFall",
+      "game_url": "https://ostdb.net/games/meowfall",
+      "albums": [
+        {
+          "album_name": "MeowFall (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2ebZecz7B0mmGTTHS9mVFA",
+          "apple_music_url": "https://music.apple.com/us/album/meowfall-official-game-soundtrack/1819116279",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2684,
       "game_name": "Mercenaries 2: World in Flames",
       "game_url": "https://ostdb.net/games/mercenaries-2-world-in-flames",
@@ -36517,6 +36543,19 @@
           "album_name": "Öoo Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6V3tVe8ypUIf0qh1f2JIv3",
           "apple_music_url": "https://music.apple.com/us/album/%C3%B6oo-original-soundtrack/1835220692",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 310026,
+      "game_name": "Oopz-Oofs",
+      "game_url": "https://ostdb.net/games/oopz-oofs",
+      "albums": [
+        {
+          "album_name": "Oopz-Oofs (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3HKPHur2u9YVWKXb4BpUGv",
+          "apple_music_url": "https://music.apple.com/us/album/oopz-oofs-original-game-soundtrack/1764593454",
           "album_link_url": ""
         }
       ]
@@ -46634,6 +46673,19 @@
       ]
     },
     {
+      "igdb_id": 310190,
+      "game_name": "Slip 'n Slime",
+      "game_url": "https://ostdb.net/games/slip-n-slime",
+      "albums": [
+        {
+          "album_name": "Slip 'n Slime (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7BltX1JFYoBDxV3gU9Vgu4",
+          "apple_music_url": "https://music.apple.com/us/album/slip-n-slime-original-soundtrack/1845315231",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 75096,
       "game_name": "Slipstream",
       "game_url": "https://ostdb.net/games/slipstream",
@@ -51070,6 +51122,19 @@
           "album_name": "System Shock (Remastered) [Original Video Game Soundtrack]",
           "spotify_url": "https://open.spotify.com/album/3nhrXH7EKXwDdC381DjD3n",
           "apple_music_url": "https://music.apple.com/us/album/system-shock-remastered-original-video-game-soundtrack/1516762314",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 310202,
+      "game_name": "Tactic Legends",
+      "game_url": "https://ostdb.net/games/tactic-legends",
+      "albums": [
+        {
+          "album_name": "Tactic Legends (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4yQ8Ib9Sg9dd3EGHKw7GVc",
+          "apple_music_url": "https://music.apple.com/us/album/tactic-legends-original-game-soundtrack/1689614455",
           "album_link_url": ""
         }
       ]
