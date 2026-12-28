@@ -1532,6 +1532,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magnetic Crane | 70952 | [70952-magnetic-crane.json](./70952-magnetic-crane.json) |
 | Magnetic Daydream | 120756 | [120756-magnetic-daydream.json](./120756-magnetic-daydream.json) |
 | Magnetic Joe | 85270 | [85270-magnetic-joe.json](./85270-magnetic-joe.json) |
+| Magnetic Mayhem | 438385 | [438385-magnetic-mayhem.json](./438385-magnetic-mayhem.json) |
 | Magnetic Merge: Number Master | 256150 | [256150-magnetic-merge-number-master.json](./256150-magnetic-merge-number-master.json) |
 | Magnetic Monopole Mayhem | 181137 | [181137-magnetic-monopole-mayhem.json](./181137-magnetic-monopole-mayhem.json) |
 | Magnetic Pairs | 102991 | [102991-magnetic-pairs.json](./102991-magnetic-pairs.json) |
@@ -2326,7 +2327,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Malicious Rebirth | 26584 | [26584-malicious-rebirth.json](./26584-malicious-rebirth.json) |
 | Malignant | 437496 | [437496-malignant.json](./437496-malignant.json) |
 | Maliguard | 278261 | [278261-maliguard.json](./278261-maliguard.json) |
-| Maline | 342141 | [342141-maline.json](./342141-maline.json) |
 | Malita: Soul of a Warrior | 118512 | [118512-malita-soul-of-a-warrior.json](./118512-malita-soul-of-a-warrior.json) |
 | Maliya | 58721 | [58721-maliya.json](./58721-maliya.json) |
 | Malkari | 71326 | [71326-malkari.json](./71326-malkari.json) |
@@ -9868,7 +9868,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mini Matches | 121597 | [121597-mini-matches.json](./121597-mini-matches.json) |
 | Mini Maze: Online | 298712 | [298712-mini-maze-online.json](./298712-mini-maze-online.json) |
 | Mini Mecum | 199228 | [199228-mini-mecum.json](./199228-mini-mecum.json) |
-| Mini Merchant | 333455 | [333455-mini-merchant.json](./333455-mini-merchant.json) |
 | Mini Metal | 33201 | [33201-mini-metal.json](./33201-mini-metal.json) |
 | Mini Metro | 7767 | [7767-mini-metro.json](./7767-mini-metro.json) |
 | Mini Micro Racing | 298386 | [298386-mini-micro-racing.json](./298386-mini-micro-racing.json) |
@@ -13057,6 +13056,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moonlit District | 257572 | [257572-moonlit-district.json](./257572-moonlit-district.json) |
 | Moonlit Lobby | 212773 | [212773-moonlit-lobby.json](./212773-moonlit-lobby.json) |
 | Moonlit Mayhem | 31402 | [31402-moonlit-mayhem.json](./31402-moonlit-mayhem.json) |
+| Moonlit Orchard | 438378 | [438378-moonlit-orchard.json](./438378-moonlit-orchard.json) |
 | Moonman | 208569 | [208569-moonman.json](./208569-moonman.json) |
 | Moonmist | 12448 | [12448-moonmist.json](./12448-moonmist.json) |
 | Moonphase Pass | 199536 | [199536-moonphase-pass.json](./199536-moonphase-pass.json) |
@@ -15477,6 +15477,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mutual Secret | 107386 | [107386-mutual-secret.json](./107386-mutual-secret.json) |
 | Mutualistic Saudade | 434721 | [434721-mutualistic-saudade.json](./434721-mutualistic-saudade.json) |
 | Mutus Meteora | 261190 | [261190-mutus-meteora.json](./261190-mutus-meteora.json) |
+| Muu-chan Pon! | 438380 | [438380-muu-chan-pon.json](./438380-muu-chan-pon.json) |
 | Muumit ja Taikalamppu | 178047 | [178047-muumit-ja-taikalamppu.json](./178047-muumit-ja-taikalamppu.json) |
 | Muumit ja Taikurin hattu | 108737 | [108737-muumit-ja-taikurin-hattu.json](./108737-muumit-ja-taikurin-hattu.json) |
 | Muumit meren aalloilla | 26376 | [26376-muumit-meren-aalloilla.json](./26376-muumit-meren-aalloilla.json) |
