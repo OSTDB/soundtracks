@@ -30228,7 +30228,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Nostalgia World | 267972 | [267972-super-nostalgia-world.json](./267972-super-nostalgia-world.json) |
 | Super Nothing World | 277061 | [277061-super-nothing-world.json](./277061-super-nothing-world.json) |
 | Super Nova | 267624 | [267624-super-nova.json](./267624-super-nova.json) |
-| Super Nova | 316558 | [316558-super-nova.json](./316558-super-nova.json) |
 | Super Nova | 414296 | [414296-super-nova.json](./414296-super-nova.json) |
 | Super Nova | 42446 | [42446-super-nova.json](./42446-super-nova.json) |
 | Super Nova Party | 219576 | [219576-super-nova-party.json](./219576-super-nova-party.json) |
