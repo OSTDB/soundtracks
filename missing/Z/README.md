@@ -1017,6 +1017,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero-G-Racer | 235554 | [235554-zero-g-racer.json](./235554-zero-g-racer.json) |
 | Zero-K | 13360 | [13360-zero-k.json](./13360-zero-k.json) |
 | Zero-Point | 149253 | [149253-zero-point.json](./149253-zero-point.json) |
+| Zero-Zero Online | 439095 | [439095-zero-zero-online.json](./439095-zero-zero-online.json) |
 | Zero: Circle of Flow | 145579 | [145579-zero-circle-of-flow.json](./145579-zero-circle-of-flow.json) |
 | Zero: Tsukihami no Kamen | 26142 | [26142-zero-tsukihami-no-kamen.json](./26142-zero-tsukihami-no-kamen.json) |
 | Zero/Sum | 101180 | [101180-zero-sum.json](./101180-zero-sum.json) |
