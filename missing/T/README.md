@@ -22673,7 +22673,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Pirates - Activity Book | 104421 | [104421-tiny-pirates-activity-book.json](./104421-tiny-pirates-activity-book.json) |
 | Tiny Pixel Farm: Go Farm Life | 248674 | [248674-tiny-pixel-farm-go-farm-life.json](./248674-tiny-pixel-farm-go-farm-life.json) |
 | Tiny Pixel Wars | 185618 | [185618-tiny-pixel-wars.json](./185618-tiny-pixel-wars.json) |
-| Tiny Pixels Vol. 1: Ninpo Blast | 308625 | [308625-tiny-pixels-vol-1-ninpo-blast.json](./308625-tiny-pixels-vol-1-ninpo-blast.json) |
 | Tiny Plane | 62613 | [62613-tiny-plane.json](./62613-tiny-plane.json) |
 | Tiny Planet | 296398 | [296398-tiny-planet.json](./296398-tiny-planet.json) |
 | Tiny Planet Airship Captain | 434259 | [434259-tiny-planet-airship-captain.json](./434259-tiny-planet-airship-captain.json) |
