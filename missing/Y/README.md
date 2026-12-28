@@ -567,6 +567,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yīnsù Fēilóng | 64045 | [64045-yinsu-feilong.json](./64045-yinsu-feilong.json) |
 | Yinyang | 115969 | [115969-yinyang.json](./115969-yinyang.json) |
 | YinYang Street | 240130 | [240130-yinyang-street.json](./240130-yinyang-street.json) |
+| Yinzillion | 439144 | [439144-yinzillion.json](./439144-yinzillion.json) |
 | Yip Quest | 277101 | [277101-yip-quest.json](./277101-yip-quest.json) |
 | Yippee Skater | 328710 | [328710-yippee-skater.json](./328710-yippee-skater.json) |
 | Yippy Cube | 208270 | [208270-yippy-cube.json](./208270-yippy-cube.json) |
