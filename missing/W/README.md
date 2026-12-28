@@ -206,7 +206,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wait For It | 184238 | [184238-wait-for-it.json](./184238-wait-for-it.json) |
 | Wait What's That | 324507 | [324507-wait-whats-that.json](./324507-wait-whats-that.json) |
 | Wait: Extended | 35815 | [35815-wait-extended.json](./35815-wait-extended.json) |
-| Wait: The Patient | 312564 | [312564-wait-the-patient.json](./312564-wait-the-patient.json) |
 | Wait! Life is beautiful! | 81163 | [81163-wait-life-is-beautiful.json](./81163-wait-life-is-beautiful.json) |
 | Wait! Where's My Lunch | 169390 | [169390-wait-wheres-my-lunch.json](./169390-wait-wheres-my-lunch.json) |
 | Wait! You can't love me! | 309246 | [309246-wait-you-cant-love-me.json](./309246-wait-you-cant-love-me.json) |
@@ -8209,7 +8208,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wormgrubber | 257522 | [257522-wormgrubber.json](./257522-wormgrubber.json) |
 | Wormhole | 195084 | [195084-wormhole.json](./195084-wormhole.json) |
 | Wormhole | 307618 | [307618-wormhole.json](./307618-wormhole.json) |
-| Wormhole | 312528 | [312528-wormhole.json](./312528-wormhole.json) |
 | Wormhole | 374611 | [374611-wormhole.json](./374611-wormhole.json) |
 | Wormhole Adventurer | 199273 | [199273-wormhole-adventurer.json](./199273-wormhole-adventurer.json) |
 | Wormhole Cafe | 235709 | [235709-wormhole-cafe.json](./235709-wormhole-cafe.json) |
