@@ -925,7 +925,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raid on Bungeling Bay | 24664 | [24664-raid-on-bungeling-bay.json](./24664-raid-on-bungeling-bay.json) |
 | Raid on Coasts | 51574 | [51574-raid-on-coasts.json](./51574-raid-on-coasts.json) |
 | Raid on Fort Knox | 122614 | [122614-raid-on-fort-knox.json](./122614-raid-on-fort-knox.json) |
-| Raid on Rift | 310806 | [310806-raid-on-rift.json](./310806-raid-on-rift.json) |
 | Raid on Taihoku | 196777 | [196777-raid-on-taihoku.json](./196777-raid-on-taihoku.json) |
 | Raid on the Ruhr | 116248 | [116248-raid-on-the-ruhr.json](./116248-raid-on-the-ruhr.json) |
 | Raid on the Zone | 157300 | [157300-raid-on-the-zone.json](./157300-raid-on-the-zone.json) |
