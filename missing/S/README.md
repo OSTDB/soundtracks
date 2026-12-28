@@ -9963,7 +9963,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sim Empire | 116820 | [116820-sim-empire.json](./116820-sim-empire.json) |
 | Sim Racing Dashboard | 104314 | [104314-sim-racing-dashboard.json](./104314-sim-racing-dashboard.json) |
 | Sim Settlements 2 | 298970 | [298970-sim-settlements-2.json](./298970-sim-settlements-2.json) |
-| Sim Solver | 309928 | [309928-sim-solver.json](./309928-sim-solver.json) |
 | Sim Taxi | 271387 | [271387-sim-taxi.json](./271387-sim-taxi.json) |
 | Sim Taxi 2 | 271379 | [271379-sim-taxi-2.json](./271379-sim-taxi-2.json) |
 | Sim the Sand | 265298 | [265298-sim-the-sand.json](./265298-sim-the-sand.json) |
