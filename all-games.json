@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T03:25:55.065Z",
-  "total_soundtracks": 5103,
+  "generated_at": "2026-12-28T03:35:54.255Z",
+  "total_soundtracks": 5104,
   "games": [
     {
       "igdb_id": 292844,
@@ -61780,6 +61780,19 @@
           "album_name": "Wyrmhall: Brush and Banter (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/53pwpP6FHKUYmRfIQFjnDE",
           "apple_music_url": "https://music.apple.com/us/album/wyrmhall-brush-and-banter-original-game-soundtrack/1801214404",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 313267,
+      "game_name": "Wyrmstooth",
+      "game_url": "https://ostdb.net/games/wyrmstooth",
+      "albums": [
+        {
+          "album_name": "Wyrmstooth (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6YNAMSogw7J4WecC5Dql2q",
+          "apple_music_url": "https://music.apple.com/us/album/wyrmstooth-original-game-soundtrack/1648491804",
           "album_link_url": ""
         }
       ]
