@@ -6,8 +6,8 @@
 <p align="center"><b>The open database of official video game soundtracks.</b><br />Every game, its OST, and where to stream it: Spotify, Apple Music and album.link.</p>
 
 <p align="center">
-<a href="https://ostdb.net"><img alt="soundtracks: 5,030" src="https://img.shields.io/badge/soundtracks-5%2C030-E2B714?style=for-the-badge&labelColor=161718" /></a>
-<a href="games/README.md"><img alt="games: 4,524" src="https://img.shields.io/badge/games-4%2C524-ECECEE?style=for-the-badge&labelColor=161718" /></a>
+<a href="https://ostdb.net"><img alt="soundtracks: 5,034" src="https://img.shields.io/badge/soundtracks-5%2C034-E2B714?style=for-the-badge&labelColor=161718" /></a>
+<a href="games/README.md"><img alt="games: 4,528" src="https://img.shields.io/badge/games-4%2C528-ECECEE?style=for-the-badge&labelColor=161718" /></a>
 <a href="missing/README.md"><img alt="missing: 272,266" src="https://img.shields.io/badge/missing-272%2C266-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
@@ -21,28 +21,30 @@
   <a href="games/README.md"><b>Browse all games</b></a>
 </p>
 
-<p align="center"><img src="assets/progress.svg" alt="5,030 soundtracks, next milestone 10,000" width="760" /></p>
+<p align="center"><img src="assets/progress.svg" alt="5,034 soundtracks, next milestone 10,000" width="760" /></p>
 
 ## 🆕 Recently added
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/that-which-surrounds"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f6/50/8c/f6508c2d-37a3-0835-f873-f77e379a2c44/199257272305_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>That Which Surrounds</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/split-brain"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/c8/8b/a3c88b26-8498-11f9-d9be-dc87ddd4237d/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Split Brain</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/coliseum"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ae/74/83/ae748381-fd38-ab3f-edc4-dfec57d2dc23/5054227044502_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Coliseum</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/islets-defense"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/c4/1a/05c41a29-995e-0300-b875-6d17ecaa2c60/199800237522.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Islets Defense</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/interstate-35"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fc/c3/28/fcc328fa-cee7-30ce-49a0-fd0240f8a256/5063585280453_cover.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Interstate 35</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hearts-of-iron-iv-gotterdammerung"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/66/75/29/66752909-9d35-3d29-d053-e100c8f9531d/8721253201250.png/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Hearts of Iron IV: Götterdämmerung</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/that-which-surrounds"></a><br /><sub><b>That Which Surrounds</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/split-brain"></a><br /><sub><b>Split Brain</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/coliseum"></a><br /><sub><b>Coliseum</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/islets-defense"></a><br /><sub><b>Islets Defense</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/interstate-35"></a><br /><sub><b>Interstate 35</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hearts-of-iron-iv-gotterdammerung"></a><br /><sub><b>Hearts of Iron IV: Götterdämmerung</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/culinarium"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d8/09/d9/d809d947-a571-e190-0fdc-6738366c38e0/199800303906.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Culinarium</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fallen-angel"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/47/c9/3e/47c93e29-2fdc-65a9-45ef-42d8834e662c/195448574562.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Fallen Angel</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/flocking-hell"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/05/0c/3e/050c3e80-2fee-041b-5e11-2b5f0cf8c417/199199574123.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Flocking Hell</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/oniriam"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fa/55/5a/fa555a7b-7912-cfd0-4276-31e2cb43ad4a/198999144390.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Oniriam</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tri-breaker-a-sacred-symbols-odyssey"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/59/df/b4/59dfb410-0edc-72bc-08d1-3ae85ca3a1ef/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Tri Breaker: A Sacred Symbols Odyssey</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/odd-remedy"><img src="https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/e9/b8/83e9b8cf-2b66-d6f6-4814-5139a7c92dd9/artwork.jpg/600x600bb.jpg" width="120" height="120" alt="" /></a><br /><sub><b>Odd Remedy</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/culinarium"></a><br /><sub><b>Culinarium</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fallen-angel"></a><br /><sub><b>Fallen Angel</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/flocking-hell"></a><br /><sub><b>Flocking Hell</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/oniriam"></a><br /><sub><b>Oniriam</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tri-breaker-a-sacred-symbols-odyssey"></a><br /><sub><b>Tri Breaker: A Sacred Symbols Odyssey</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/odd-remedy"></a><br /><sub><b>Odd Remedy</b></sub></td>
 </tr>
 </table>
+
+<sub>Game covers from <a href="https://www.igdb.com">IGDB.com</a></sub>
 
 ## 🔥 Most wanted
 
@@ -99,7 +101,7 @@ Everyone who added or fixed a soundtrack. Thank you!
 
 ## 📚 Browse
 
-All 4,524 games with a soundtrack, by letter: **[games/](games/README.md)**.
+All 4,528 games with a soundtrack, by letter: **[games/](games/README.md)**.
 
 ## License & credit
 
@@ -111,4 +113,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,030 soundtracks &middot; last updated 2026-12-28T00:25:56.861Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,034 soundtracks &middot; last updated 2026-12-28T00:36:48.226Z</sub>
