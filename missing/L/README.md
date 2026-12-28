@@ -5535,7 +5535,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lobber | 257987 | [257987-lobber.json](./257987-lobber.json) |
 | Lobby Cam by Bryn Oh | 235468 | [235468-lobby-cam-by-bryn-oh.json](./235468-lobby-cam-by-bryn-oh.json) |
 | Lobby Loitering | 244006 | [244006-lobby-loitering.json](./244006-lobby-loitering.json) |
-| Lober Lobe | 311475 | [311475-lober-lobe.json](./311475-lober-lobe.json) |
 | LoBlocks | 164144 | [164144-loblocks.json](./164144-loblocks.json) |
 | Lobo | 274668 | [274668-lobo.json](./274668-lobo.json) |
 | Lobo | 86130 | [86130-lobo.json](./86130-lobo.json) |
