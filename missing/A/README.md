@@ -13598,7 +13598,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Automaton | 148852 | [148852-automaton.json](./148852-automaton.json) |
 | Automaton | 266852 | [266852-automaton.json](./266852-automaton.json) |
 | Automaton Arena | 116891 | [116891-automaton-arena.json](./116891-automaton-arena.json) |
-| Automaton Heart | 317850 | [317850-automaton-heart.json](./317850-automaton-heart.json) |
 | Automaton Kingdom | 201665 | [201665-automaton-kingdom.json](./201665-automaton-kingdom.json) |
 | Automaton Lung | 207901 | [207901-automaton-lung.json](./207901-automaton-lung.json) |
 | Automatonics | 244263 | [244263-automatonics.json](./244263-automatonics.json) |
