@@ -622,7 +622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tails Noir | 97257 | [97257-tails-noir.json](./97257-tails-noir.json) |
 | Tails Noir Preludes | 215067 | [215067-tails-noir-preludes.json](./215067-tails-noir-preludes.json) |
 | Tails Noir Preludes: Deluxe Edition | 234977 | [234977-tails-noir-preludes-deluxe-edition.json](./234977-tails-noir-preludes-deluxe-edition.json) |
-| Tails Noir: Rebel Rush | 311881 | [311881-tails-noir-rebel-rush.json](./311881-tails-noir-rebel-rush.json) |
 | Tails of Fate | 238553 | [238553-tails-of-fate.json](./238553-tails-of-fate.json) |
 | Tails of Glimmervale | 289867 | [289867-tails-of-glimmervale.json](./289867-tails-of-glimmervale.json) |
 | Tails of Iron | 116422 | [116422-tails-of-iron.json](./116422-tails-of-iron.json) |
