@@ -8937,7 +8937,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wyrmhole: The Forbidden Knowledge | 253384 | [253384-wyrmhole-the-forbidden-knowledge.json](./253384-wyrmhole-the-forbidden-knowledge.json) |
 | Wyrmicide | 255183 | [255183-wyrmicide.json](./255183-wyrmicide.json) |
 | Wyrmicide: Tombstone Die | 256124 | [256124-wyrmicide-tombstone-die.json](./256124-wyrmicide-tombstone-die.json) |
-| Wyrmstooth | 313267 | [313267-wyrmstooth.json](./313267-wyrmstooth.json) |
 | Wyrmsun: Brising Faction Flair Pack | 224390 | [224390-wyrmsun-brising-faction-flair-pack.json](./224390-wyrmsun-brising-faction-flair-pack.json) |
 | Wyrmsun: Frankish Faction Flair Pack | 224389 | [224389-wyrmsun-frankish-faction-flair-pack.json](./224389-wyrmsun-frankish-faction-flair-pack.json) |
 | Wyrmsun: Joruvellir Faction Flair Pack | 224388 | [224388-wyrmsun-joruvellir-faction-flair-pack.json](./224388-wyrmsun-joruvellir-faction-flair-pack.json) |
