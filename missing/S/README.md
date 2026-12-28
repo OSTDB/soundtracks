@@ -12850,7 +12850,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Slinki | 35633 | [35633-slinki.json](./35633-slinki.json) |
 | Slinky | 93230 | [93230-slinky.json](./93230-slinky.json) |
 | Slip 'n Dip | 167365 | [167365-slip-n-dip.json](./167365-slip-n-dip.json) |
-| Slip 'n Slime | 310190 | [310190-slip-n-slime.json](./310190-slip-n-slime.json) |
 | Slip & Skid | 275082 | [275082-slip-and-skid.json](./275082-slip-and-skid.json) |
 | Slip Angle | 435305 | [435305-slip-angle.json](./435305-slip-angle.json) |
 | Slip Gear: Jet Pack | 28550 | [28550-slip-gear-jet-pack.json](./28550-slip-gear-jet-pack.json) |
