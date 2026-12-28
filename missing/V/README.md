@@ -1701,6 +1701,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vib-Ribbon | 9676 | [9676-vib-ribbon.json](./9676-vib-ribbon.json) |
 | Vib-Ripple | 25096 | [25096-vib-ripple.json](./25096-vib-ripple.json) |
 | Vibe Clicker | 352311 | [352311-vibe-clicker.json](./352311-vibe-clicker.json) |
+| Vibe Coders: Hashfall | 439028 | [439028-vibe-coders-hashfall.json](./439028-vibe-coders-hashfall.json) |
+| Vibe Prime 3D | 439027 | [439027-vibe-prime-3d.json](./439027-vibe-prime-3d.json) |
 | VibeDev Simulator | 435723 | [435723-vibedev-simulator.json](./435723-vibedev-simulator.json) |
 | Vibes | 354901 | [354901-vibes.json](./354901-vibes.json) |
 | Vibes | 94126 | [94126-vibes.json](./94126-vibes.json) |
