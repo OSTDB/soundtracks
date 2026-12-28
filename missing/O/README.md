@@ -4478,7 +4478,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Outrun | 325048 | [325048-outrun.json](./325048-outrun.json) |
 | OutRun | 198641 | [198641-outrun.json](./198641-outrun.json) |
 | OutRun | 200424 | [200424-outrun.json](./200424-outrun.json) |
-| OutRun | 307917 | [307917-outrun.json](./307917-outrun.json) |
 | OutRun | 307918 | [307918-outrun.json](./307918-outrun.json) |
 | OutRun | 307919 | [307919-outrun.json](./307919-outrun.json) |
 | OutRun | 307920 | [307920-outrun.json](./307920-outrun.json) |
