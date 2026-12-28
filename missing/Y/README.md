@@ -738,7 +738,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yokai: Spirits Hunt | 122961 | [122961-yokai-spirits-hunt.json](./122961-yokai-spirits-hunt.json) |
 | Yokai's Secret | 138265 | [138265-yokais-secret.json](./138265-yokais-secret.json) |
 | Yokai's Wish | 220732 | [220732-yokais-wish.json](./220732-yokais-wish.json) |
-| Yōkaimaki | 316940 | [316940-yokaimaki.json](./316940-yokaimaki.json) |
 | Yokaiware | 186313 | [186313-yokaiware.json](./186313-yokaiware.json) |
 | Yokaze | 150179 | [150179-yokaze.json](./150179-yokaze.json) |
 | YokeLight | 103421 | [103421-yokelight.json](./103421-yokelight.json) |
