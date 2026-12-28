@@ -3026,7 +3026,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cat and Watermouse | 216689 | [216689-cat-and-watermouse.json](./216689-cat-and-watermouse.json) |
 | Cat Apartment | 264135 | [264135-cat-apartment.json](./264135-cat-apartment.json) |
 | Cat Architect | 182875 | [182875-cat-architect.json](./182875-cat-architect.json) |
-| Cat Astro Phi | 314672 | [314672-cat-astro-phi.json](./314672-cat-astro-phi.json) |
 | Cat at Home | 260592 | [260592-cat-at-home.json](./260592-cat-at-home.json) |
 | Cat Attack | 162523 | [162523-cat-attack.json](./162523-cat-attack.json) |
 | Cat Attack | 267855 | [267855-cat-attack.json](./267855-cat-attack.json) |
@@ -6348,7 +6347,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chronicon Apocalyptica | 114302 | [114302-chronicon-apocalyptica.json](./114302-chronicon-apocalyptica.json) |
 | Chronicon Complete | 242676 | [242676-chronicon-complete.json](./242676-chronicon-complete.json) |
 | Chronicon: Ancient Beasts | 193139 | [193139-chronicon-ancient-beasts.json](./193139-chronicon-ancient-beasts.json) |
-| Chronicon: Survivors | 314369 | [314369-chronicon-survivors.json](./314369-chronicon-survivors.json) |
 | Chronicon: The Mechanist | 233560 | [233560-chronicon-the-mechanist.json](./233560-chronicon-the-mechanist.json) |
 | Chronime Puzzle: Birds | 435697 | [435697-chronime-puzzle-birds.json](./435697-chronime-puzzle-birds.json) |
 | Chronime Puzzle: Horses | 435701 | [435701-chronime-puzzle-horses.json](./435701-chronime-puzzle-horses.json) |
