@@ -1592,7 +1592,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kerker | 274786 | [274786-kerker.json](./274786-kerker.json) |
 | Kerkerkruip | 60120 | [60120-kerkerkruip.json](./60120-kerkerkruip.json) |
 | Kermit's Electronic StoryMaker | 65039 | [65039-kermits-electronic-storymaker.json](./65039-kermits-electronic-storymaker.json) |
-| Kernel Hearts | 318625 | [318625-kernel-hearts.json](./318625-kernel-hearts.json) |
 | Kernel Override | 436309 | [436309-kernel-override.json](./436309-kernel-override.json) |
 | Kernel Panic | 110886 | [110886-kernel-panic.json](./110886-kernel-panic.json) |
 | Kernel Quest | 240613 | [240613-kernel-quest.json](./240613-kernel-quest.json) |
