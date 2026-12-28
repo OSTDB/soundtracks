@@ -8585,7 +8585,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plünge | 126067 | [126067-plunge.json](./126067-plunge.json) |
 | Plunge the Plumber | 196934 | [196934-plunge-the-plumber.json](./196934-plunge-the-plumber.json) |
 | Plunged | 261612 | [261612-plunged.json](./261612-plunged.json) |
-| Plungeez | 309499 | [309499-plungeez.json](./309499-plungeez.json) |
 | Plunger Boyz | 190148 | [190148-plunger-boyz.json](./190148-plunger-boyz.json) |
 | Plunger Knight - Washers of Truth | 116924 | [116924-plunger-knight-washers-of-truth.json](./116924-plunger-knight-washers-of-truth.json) |
 | Plunger Lunger | 50196 | [50196-plunger-lunger.json](./50196-plunger-lunger.json) |
