@@ -196,6 +196,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cadenza: Music, Betrayal and Death | 140305 | [140305-cadenza-music-betrayal-and-death.json](./140305-cadenza-music-betrayal-and-death.json) |
 | Cadenza: Music, Betrayal and Death - Collector's Edition | 36465 | [36465-cadenza-music-betrayal-and-death-collectors-edition.json](./36465-cadenza-music-betrayal-and-death-collectors-edition.json) |
 | Cadenza: The Eternal Dance | 437091 | [437091-cadenza-the-eternal-dance.json](./437091-cadenza-the-eternal-dance.json) |
+| Cadenza: The Eternal Dance - Collector's Edition | 437092 | [437092-cadenza-the-eternal-dance-collectors-edition.json](./437092-cadenza-the-eternal-dance-collectors-edition.json) |
 | Cadenza: The Kiss of Death | 88811 | [88811-cadenza-the-kiss-of-death.json](./88811-cadenza-the-kiss-of-death.json) |
 | Cadenza: The Kiss of Death - Collector's Edition | 76703 | [76703-cadenza-the-kiss-of-death-collectors-edition.json](./76703-cadenza-the-kiss-of-death-collectors-edition.json) |
 | Cadet | 131117 | [131117-cadet.json](./131117-cadet.json) |
@@ -2534,7 +2535,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cassette Five | 153853 | [153853-cassette-five.json](./153853-cassette-five.json) |
 | Cassette Four | 153513 | [153513-cassette-four.json](./153513-cassette-four.json) |
 | Cassette Three | 148294 | [148294-cassette-three.json](./148294-cassette-three.json) |
-| Cassiculus | 306245 | [306245-cassiculus.json](./306245-cassiculus.json) |
 | Cassidy | 145032 | [145032-cassidy.json](./145032-cassidy.json) |
 | Cassiodora | 193659 | [193659-cassiodora.json](./193659-cassiodora.json) |
 | Cassius | 172197 | [172197-cassius.json](./172197-cassius.json) |
@@ -2894,6 +2894,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | CastleVille | 50351 | [50351-castleville.json](./50351-castleville.json) |
 | CastleVille Legends | 38906 | [38906-castleville-legends.json](./38906-castleville-legends.json) |
 | Castlewatch | 248006 | [248006-castlewatch.json](./248006-castlewatch.json) |
+| Castmaster | 438369 | [438369-castmaster.json](./438369-castmaster.json) |
 | Castra | 119654 | [119654-castra.json](./119654-castra.json) |
 | Castrol Honda Superbike World Champions | 47086 | [47086-castrol-honda-superbike-world-champions.json](./47086-castrol-honda-superbike-world-champions.json) |
 | Castrol Honda: World Superbike Team - Superbike 2000 | 25247 | [25247-castrol-honda-world-superbike-team-superbike-2000.json](./25247-castrol-honda-world-superbike-team-superbike-2000.json) |
@@ -3057,6 +3058,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cat President: A More Purrfect Union | 23186 | [23186-cat-president-a-more-purrfect-union.json](./23186-cat-president-a-more-purrfect-union.json) |
 | Cat Quest | 36597 | [36597-cat-quest.json](./36597-cat-quest.json) |
 | Cat Quest + Cat Quest II: Pawsome Pack | 129999 | [129999-cat-quest-cat-quest-ii-pawsome-pack.json](./129999-cat-quest-cat-quest-ii-pawsome-pack.json) |
+| Cat Quilt | 438384 | [438384-cat-quilt.json](./438384-cat-quilt.json) |
 | Cat Raid | 255010 | [255010-cat-raid.json](./255010-cat-raid.json) |
 | Cat Rekt! | 177452 | [177452-cat-rekt.json](./177452-cat-rekt.json) |
 | Cat Rescue | 243860 | [243860-cat-rescue.json](./243860-cat-rescue.json) |
@@ -6037,6 +6039,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chroma Quaternion | 146839 | [146839-chroma-quaternion.json](./146839-chroma-quaternion.json) |
 | Chroma Quaternion: Experience & RP x2 | 171029 | [171029-chroma-quaternion-experience-and-rp-x2.json](./171029-chroma-quaternion-experience-and-rp-x2.json) |
 | Chroma Quaternion: Experience x3 | 171030 | [171030-chroma-quaternion-experience-x3.json](./171030-chroma-quaternion-experience-x3.json) |
+| Chroma Rush Arena | 438364 | [438364-chroma-rush-arena.json](./438364-chroma-rush-arena.json) |
 | Chroma Squad | 9046 | [9046-chroma-squad.json](./9046-chroma-squad.json) |
 | Chroma Tower | 183778 | [183778-chroma-tower.json](./183778-chroma-tower.json) |
 | Chroma Ways | 72022 | [72022-chroma-ways.json](./72022-chroma-ways.json) |
@@ -6945,6 +6948,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | City Rush | 29126 | [29126-city-rush.json](./29126-city-rush.json) |
 | City Sandbox | 63359 | [63359-city-sandbox.json](./63359-city-sandbox.json) |
 | City Services | 435958 | [435958-city-services.json](./435958-city-services.json) |
+| City Shop Master | 438280 | [438280-city-shop-master.json](./438280-city-shop-master.json) |
 | City Siege: Faction Island | 29814 | [29814-city-siege-faction-island.json](./29814-city-siege-faction-island.json) |
 | City Sights: Hello Seattle! | 206350 | [206350-city-sights-hello-seattle.json](./206350-city-sights-hello-seattle.json) |
 | City Skater Board Master | 104416 | [104416-city-skater-board-master.json](./104416-city-skater-board-master.json) |
@@ -8088,6 +8092,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Coalhero | 154396 | [154396-coalhero.json](./154396-coalhero.json) |
 | Coast Guard: Beach Rescue Team | 96908 | [96908-coast-guard-beach-rescue-team.json](./96908-coast-guard-beach-rescue-team.json) |
 | Coast team | 118438 | [118438-coast-team.json](./118438-coast-team.json) |
+| Coast to Coast | 438366 | [438366-coast-to-coast.json](./438366-coast-to-coast.json) |
 | Coastcoil | 436789 | [436789-coastcoil.json](./436789-coastcoil.json) |
 | Coaster | 188148 | [188148-coaster.json](./188148-coaster.json) |
 | Coaster | 79883 | [79883-coaster.json](./79883-coaster.json) |
