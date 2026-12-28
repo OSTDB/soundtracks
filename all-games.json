@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T07:26:21.220Z",
-  "total_soundtracks": 5178,
+  "generated_at": "2026-12-28T08:10:54.732Z",
+  "total_soundtracks": 5179,
   "games": [
     {
       "igdb_id": 292844,
@@ -57120,6 +57120,19 @@
           "album_name": "Tomb Raider (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/44UET2RaWhgHXIwiZAF0EN",
           "apple_music_url": "https://music.apple.com/us/album/tomb-raider-original-soundtrack/1731015347",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 319749,
+      "game_name": "Tomb Raider: The Last Revelation",
+      "game_url": "https://ostdb.net/games/tomb-raider-the-last-revelation",
+      "albums": [
+        {
+          "album_name": "Tomb Raider - The Last Revelation (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0TXwhsqSzBnIvr0SVNJaew",
+          "apple_music_url": "https://music.apple.com/us/album/tomb-raider-the-last-revelation-original-game-soundtrack/1567565260",
           "album_link_url": ""
         }
       ]
