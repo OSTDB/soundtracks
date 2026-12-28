@@ -3858,7 +3858,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Marvel Kapow! | 92612 | [92612-marvel-kapow.json](./92612-marvel-kapow.json) |
 | Marvel Land | 41087 | [41087-marvel-land.json](./41087-marvel-land.json) |
 | Marvel MaXimum Collection | 392813 | [392813-marvel-maximum-collection.json](./392813-marvel-maximum-collection.json) |
-| Marvel Mystic Mayhem | 319970 | [319970-marvel-mystic-mayhem.json](./319970-marvel-mystic-mayhem.json) |
 | Marvel Nemesis: Rise of the Imperfects | 194232 | [194232-marvel-nemesis-rise-of-the-imperfects.json](./194232-marvel-nemesis-rise-of-the-imperfects.json) |
 | Marvel Nemesis: Rise of the Imperfects | 3992 | [3992-marvel-nemesis-rise-of-the-imperfects.json](./3992-marvel-nemesis-rise-of-the-imperfects.json) |
 | Marvel Pinball 3D | 23672 | [23672-marvel-pinball-3d.json](./23672-marvel-pinball-3d.json) |
@@ -13345,7 +13344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MoonFire: A Seeker's Saga | 210960 | [210960-moonfire-a-seekers-saga.json](./210960-moonfire-a-seekers-saga.json) |
 | Moonflight | 25204 | [25204-moonflight.json](./25204-moonflight.json) |
 | Moonflower | 224580 | [224580-moonflower.json](./224580-moonflower.json) |
-| Moonfrost | 319876 | [319876-moonfrost.json](./319876-moonfrost.json) |
 | Moonhaven | 192613 | [192613-moonhaven.json](./192613-moonhaven.json) |
 | Moonland | 270707 | [270707-moonland.json](./270707-moonland.json) |
 | Moonland | 57499 | [57499-moonland.json](./57499-moonland.json) |
