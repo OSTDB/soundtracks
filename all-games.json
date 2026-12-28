@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T00:46:16.487Z",
-  "total_soundtracks": 5039,
+  "generated_at": "2026-12-28T00:56:11.803Z",
+  "total_soundtracks": 5042,
   "games": [
     {
       "igdb_id": 292844,
@@ -13663,6 +13663,19 @@
           "album_name": "DINO CRISIS 2 ORIGINAL SOUNDTRACK",
           "spotify_url": "https://open.spotify.com/album/2OI8nGskwIpDJ3rXszm4nz",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 319445,
+      "game_name": "Dinocop",
+      "game_url": "https://ostdb.net/games/dinocop",
+      "albums": [
+        {
+          "album_name": "Dinocop Soundtrack (Video Game Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4N31ARtiJFIwBtROeSPvkm",
+          "apple_music_url": "https://music.apple.com/us/album/dinocop-soundtrack-video-game-original-soundtrack/1860731884",
           "album_link_url": ""
         }
       ]
@@ -40211,6 +40224,19 @@
       ]
     },
     {
+      "igdb_id": 319809,
+      "game_name": "Reaper's Odyssey",
+      "game_url": "https://ostdb.net/games/reapers-odyssey",
+      "albums": [
+        {
+          "album_name": "Reaper's Odyssey (The Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/360pMCaGlnQHUl25Dytqet",
+          "apple_music_url": "https://music.apple.com/us/album/reapers-odyssey-the-official-soundtrack/1754484715",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 11691,
       "game_name": "Reassembly",
       "game_url": "https://ostdb.net/games/reassembly",
@@ -42162,6 +42188,19 @@
           "album_name": "Rocket League: Sideswipe (Original Soundtrack), Vol. 1",
           "spotify_url": "https://open.spotify.com/album/7jIRopIWDP8zwlq6RfsWpS",
           "apple_music_url": "https://music.apple.com/us/album/rocket-league-sideswipe-original-soundtrack-vol-1/1593769389",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 319519,
+      "game_name": "Rocket Rats",
+      "game_url": "https://ostdb.net/games/rocket-rats",
+      "albums": [
+        {
+          "album_name": "Rocket Rats (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7y3VFKMXH6T2cp1FeNbvyp",
+          "apple_music_url": "https://music.apple.com/us/album/rocket-rats-original-game-soundtrack/1800596835",
           "album_link_url": ""
         }
       ]
