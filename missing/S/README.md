@@ -3406,7 +3406,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Screams from the Past | 256731 | [256731-screams-from-the-past.json](./256731-screams-from-the-past.json) |
 | Screamy Ski | 56286 | [56286-screamy-ski.json](./56286-screamy-ski.json) |
 | Scree | 236371 | [236371-scree.json](./236371-scree.json) |
-| Screech | 312788 | [312788-screech.json](./312788-screech.json) |
 | Screech of Steel: Gladiators | 216932 | [216932-screech-of-steel-gladiators.json](./216932-screech-of-steel-gladiators.json) |
 | Screen | 166391 | [166391-screen.json](./166391-screen.json) |
 | Screen | 300716 | [300716-screen.json](./300716-screen.json) |
