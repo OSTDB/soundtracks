@@ -2330,7 +2330,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | In the Dark | 165780 | [165780-in-the-dark.json](./165780-in-the-dark.json) |
 | In the Dark | 220386 | [220386-in-the-dark.json](./220386-in-the-dark.json) |
 | In the Dark | 50748 | [50748-in-the-dark.json](./50748-in-the-dark.json) |
-| In The Dark 2 | 307743 | [307743-in-the-dark-2.json](./307743-in-the-dark-2.json) |
 | In the dark forest | 158251 | [158251-in-the-dark-forest.json](./158251-in-the-dark-forest.json) |
 | In the Darkness | 212990 | [212990-in-the-darkness.json](./212990-in-the-darkness.json) |
 | In the Darkness of the Sea | 29559 | [29559-in-the-darkness-of-the-sea.json](./29559-in-the-darkness-of-the-sea.json) |
