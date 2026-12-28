@@ -3314,6 +3314,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Uta no Prince-sama: Repeat | 56300 | [56300-uta-no-prince-sama-repeat.json](./56300-uta-no-prince-sama-repeat.json) |
 | Uta no Prince-sama: Repeat Love | 56319 | [56319-uta-no-prince-sama-repeat-love.json](./56319-uta-no-prince-sama-repeat-love.json) |
 | Uta no Prince-sama: Shining Live | 71192 | [71192-uta-no-prince-sama-shining-live.json](./71192-uta-no-prince-sama-shining-live.json) |
+| Uta no Prince-sama: Shining Live for Nintendo Switch | 439089 | [439089-uta-no-prince-sama-shining-live-for-nintendo-switch.json](./439089-uta-no-prince-sama-shining-live-for-nintendo-switch.json) |
 | Uta no Prince-sama: Sweet Serenade | 56299 | [56299-uta-no-prince-sama-sweet-serenade.json](./56299-uta-no-prince-sama-sweet-serenade.json) |
 | Uta Pri Island | 56316 | [56316-uta-pri-island.json](./56316-uta-pri-island.json) |
 | Utacchi | 80482 | [80482-utacchi.json](./80482-utacchi.json) |
