@@ -2496,7 +2496,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unpatterned Cut | 333516 | [333516-unpatterned-cut.json](./333516-unpatterned-cut.json) |
 | Unpetrified: Echoes of Nature | 203925 | [203925-unpetrified-echoes-of-nature.json](./203925-unpetrified-echoes-of-nature.json) |
 | Unphased | 436654 | [436654-unphased.json](./436654-unphased.json) |
-| Unplagued | 307143 | [307143-unplagued.json](./307143-unplagued.json) |
 | Unplayable | 328969 | [328969-unplayable.json](./328969-unplayable.json) |
 | Unpleasant Horse | 66005 | [66005-unpleasant-horse.json](./66005-unpleasant-horse.json) |
 | Unplug | 249205 | [249205-unplug.json](./249205-unplug.json) |
