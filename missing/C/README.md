@@ -11922,7 +11922,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crab Raid Tactics | 247749 | [247749-crab-raid-tactics.json](./247749-crab-raid-tactics.json) |
 | Crab Rhapsody: Vol.1 | 249009 | [249009-crab-rhapsody-vol-1.json](./249009-crab-rhapsody-vol-1.json) |
 | Crab War | 114691 | [114691-crab-war.json](./114691-crab-war.json) |
-| Crab Wave | 315646 | [315646-crab-wave.json](./315646-crab-wave.json) |
 | Crabada | 213186 | [213186-crabada.json](./213186-crabada.json) |
 | Crabby Adventure | 66953 | [66953-crabby-adventure.json](./66953-crabby-adventure.json) |
 | Crabby Beach | 191830 | [191830-crabby-beach.json](./191830-crabby-beach.json) |
