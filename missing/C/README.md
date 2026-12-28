@@ -6226,7 +6226,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chroma Tower | 183778 | [183778-chroma-tower.json](./183778-chroma-tower.json) |
 | Chroma Wars | 265804 | [265804-chroma-wars.json](./265804-chroma-wars.json) |
 | Chroma Ways | 72022 | [72022-chroma-ways.json](./72022-chroma-ways.json) |
-| Chroma Zero | 319356 | [319356-chroma-zero.json](./319356-chroma-zero.json) |
 | Chroma-Null | 438175 | [438175-chroma-null.json](./438175-chroma-null.json) |
 | Chroma: Bloom and Blight | 128916 | [128916-chroma-bloom-and-blight.json](./128916-chroma-bloom-and-blight.json) |
 | Chroma+Elektron | 199564 | [199564-chroma-elektron.json](./199564-chroma-elektron.json) |
