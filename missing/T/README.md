@@ -12,6 +12,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | T_ | 178850 | [178850-t.json](./178850-t.json) |
 | T-Abyssal Virus: Origin | 324283 | [324283-t-abyssal-virus-origin.json](./324283-t-abyssal-virus-origin.json) |
 | T-Bird | 122967 | [122967-t-bird.json](./122967-t-bird.json) |
+| T-Day | 439036 | [439036-t-day.json](./439036-t-day.json) |
 | T-Dragon Quest 2: Mazoku no Daichi | 325651 | [325651-t-dragon-quest-2-mazoku-no-daichi.json](./325651-t-dragon-quest-2-mazoku-no-daichi.json) |
 | T-Dragon Quest: Joshou Yuusha no Mezame | 325650 | [325650-t-dragon-quest-joshou-yuusha-no-mezame.json](./325650-t-dragon-quest-joshou-yuusha-no-mezame.json) |
 | T-Ghoul: Dorobou Yameta Youkei Poppu! | 437023 | [437023-t-ghoul-dorobou-yameta-youkei-poppu.json](./437023-t-ghoul-dorobou-yameta-youkei-poppu.json) |
@@ -10662,6 +10663,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Irem Skins Game | 44452 | [44452-the-irem-skins-game.json](./44452-the-irem-skins-game.json) |
 | The Iron Age | 223151 | [223151-the-iron-age.json](./223151-the-iron-age.json) |
 | The Iron Forge | 262181 | [262181-the-iron-forge.json](./262181-the-iron-forge.json) |
+| The Iron Games | 438921 | [438921-the-iron-games.json](./438921-the-iron-games.json) |
 | The Iron Hand in the Velvet Glove | 141973 | [141973-the-iron-hand-in-the-velvet-glove.json](./141973-the-iron-hand-in-the-velvet-glove.json) |
 | The Iron Oath | 55966 | [55966-the-iron-oath.json](./55966-the-iron-oath.json) |
 | The Iron Union | 224716 | [224716-the-iron-union.json](./224716-the-iron-union.json) |
@@ -14524,6 +14526,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Quaddle Family Mysteries 1: The Case of the Scarce Scarab - Lobby / Kitchen | 278214 | [278214-the-quaddle-family-mysteries-1-the-case-of-the-scarce-scarab-lobby-kitchen.json](./278214-the-quaddle-family-mysteries-1-the-case-of-the-scarce-scarab-lobby-kitchen.json) |
 | The Quantum Cat | 195131 | [195131-the-quantum-cat.json](./195131-the-quantum-cat.json) |
 | The Quantum Conflict | 287806 | [287806-the-quantum-conflict.json](./287806-the-quantum-conflict.json) |
+| The Quantum Fridge | 439001 | [439001-the-quantum-fridge.json](./439001-the-quantum-fridge.json) |
 | The Quarantine | 327118 | [327118-the-quarantine.json](./327118-the-quarantine.json) |
 | The Quarry: '50s Throwback Character Outfits | 224517 | [224517-the-quarry-50s-throwback-character-outfits.json](./224517-the-quarry-50s-throwback-character-outfits.json) |
 | The Quarry: Deluxe Edition | 197608 | [197608-the-quarry-deluxe-edition.json](./197608-the-quarry-deluxe-edition.json) |
@@ -15777,6 +15780,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Sims 4: Cats & Dogs | 75675 | [75675-the-sims-4-cats-and-dogs.json](./75675-the-sims-4-cats-and-dogs.json) |
 | The Sims 4: Cats and Dogs Plus My First Pet Stuff Bundle | 136225 | [136225-the-sims-4-cats-and-dogs-plus-my-first-pet-stuff-bundle.json](./136225-the-sims-4-cats-and-dogs-plus-my-first-pet-stuff-bundle.json) |
 | The Sims 4: City Living | 25321 | [25321-the-sims-4-city-living.json](./25321-the-sims-4-city-living.json) |
+| The Sims 4: Closets & Writer's Room Bundle | 439035 | [439035-the-sims-4-closets-and-writers-room-bundle.json](./439035-the-sims-4-closets-and-writers-room-bundle.json) |
 | The Sims 4: Collector's Edition | 159074 | [159074-the-sims-4-collectors-edition.json](./159074-the-sims-4-collectors-edition.json) |
 | The Sims 4: Comfy Gamer Kit | 330391 | [330391-the-sims-4-comfy-gamer-kit.json](./330391-the-sims-4-comfy-gamer-kit.json) |
 | The Sims 4: Cool Kitchen Stuff | 13149 | [13149-the-sims-4-cool-kitchen-stuff.json](./13149-the-sims-4-cool-kitchen-stuff.json) |
@@ -15877,7 +15881,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Sims 4: Toddler Stuff | 54696 | [54696-the-sims-4-toddler-stuff.json](./54696-the-sims-4-toddler-stuff.json) |
 | The Sims 4: Urban Homage Kit | 296898 | [296898-the-sims-4-urban-homage-kit.json](./296898-the-sims-4-urban-homage-kit.json) |
 | The Sims 4: Vintage Glamour Stuff | 121025 | [121025-the-sims-4-vintage-glamour-stuff.json](./121025-the-sims-4-vintage-glamour-stuff.json) |
+| The Sims 4: Walk-In Closet Kit | 439033 | [439033-the-sims-4-walk-in-closet-kit.json](./439033-the-sims-4-walk-in-closet-kit.json) |
 | The Sims 4: Werewolves | 205567 | [205567-the-sims-4-werewolves.json](./205567-the-sims-4-werewolves.json) |
+| The Sims 4: Writer's Room Kit | 439034 | [439034-the-sims-4-writers-room-kit.json](./439034-the-sims-4-writers-room-kit.json) |
 | The Sims 5 | 222273 | [222273-the-sims-5.json](./222273-the-sims-5.json) |
 | The Sims Bustin' Out | 4151 | [4151-the-sims-bustin-out.json](./4151-the-sims-bustin-out.json) |
 | The Sims Carnival: Bumper Blast | 91768 | [91768-the-sims-carnival-bumper-blast.json](./91768-the-sims-carnival-bumper-blast.json) |
@@ -16285,6 +16291,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Stanley Parable Demonstration | 14544 | [14544-the-stanley-parable-demonstration.json](./14544-the-stanley-parable-demonstration.json) |
 | The Star and the Crescent | 59588 | [59588-the-star-and-the-crescent.json](./59588-the-star-and-the-crescent.json) |
 | The Star Bowling | 77450 | [77450-the-star-bowling.json](./77450-the-star-bowling.json) |
+| The Star Bowling Vol. 2 | 438922 | [438922-the-star-bowling-vol-2.json](./438922-the-star-bowling-vol-2.json) |
 | The Star Named Eos | 226505 | [226505-the-star-named-eos.json](./226505-the-star-named-eos.json) |
 | The Stare | 332384 | [332384-the-stare.json](./332384-the-stare.json) |
 | The Starfire Soccer Challenge | 70383 | [70383-the-starfire-soccer-challenge.json](./70383-the-starfire-soccer-challenge.json) |
