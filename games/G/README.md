@@ -4,6 +4,7 @@
 
 | Game | Albums |
 |---|---|
+| [G-Switch 4: Creator](https://ostdb.net/games/g-switch-4-creator) | **G-Switch 4: Creator (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/7xH5TnEQJRJ7u3J0VJVUXE) · [Apple Music](https://music.apple.com/us/album/g-switch-4-creator-original-soundtrack/1699993316) |
 | [Gadgeteer](https://ostdb.net/games/gadgeteer) | **Gadgeteer (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/2LHRSPTwtVROwNxGrYPfyD) · [Apple Music](https://music.apple.com/us/album/gadgeteer-original-game-soundtrack/1740600803) |
 | [Gaia Beyond](https://ostdb.net/games/gaia-beyond) | **Gaia Beyond (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/0At67YhQve73BIDC78roXB) · [Apple Music](https://music.apple.com/us/album/gaia-beyond-original-soundtrack/6788173320) |
 | [Galactic Civilizations III](https://ostdb.net/games/galactic-civilizations-iii) | **Galactic Civilizations III (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/7vJ7Wc9HoICz4AMC7hmDBY) · [Apple Music](https://music.apple.com/us/album/galactic-civilizations-iii-original-soundtrack/1133273003) |
