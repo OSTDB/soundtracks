@@ -5497,7 +5497,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Golden Voyage | 18525 | [18525-golden-voyage.json](./18525-golden-voyage.json) |
 | Golden Voyage | 377322 | [377322-golden-voyage.json](./377322-golden-voyage.json) |
 | Golden war spirit | 119607 | [119607-golden-war-spirit.json](./119607-golden-war-spirit.json) |
-| Golden Warden | 310836 | [310836-golden-warden.json](./310836-golden-warden.json) |
 | Golden Yoshi's Island | 276880 | [276880-golden-yoshis-island.json](./276880-golden-yoshis-island.json) |
 | Golden8bits | 102300 | [102300-golden8bits.json](./102300-golden8bits.json) |
 | Goldene Zeiten | 94234 | [94234-goldene-zeiten.json](./94234-goldene-zeiten.json) |
