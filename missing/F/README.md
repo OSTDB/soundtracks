@@ -4717,7 +4717,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fingle | 100682 | [100682-fingle.json](./100682-fingle.json) |
 | Fingore Fighter | 237439 | [237439-fingore-fighter.json](./237439-fingore-fighter.json) |
 | Fingun | 190783 | [190783-fingun.json](./190783-fingun.json) |
-| Fingun Forever! | 320298 | [320298-fingun-forever.json](./320298-fingun-forever.json) |
 | Finis | 213013 | [213013-finis.json](./213013-finis.json) |
 | Finish Report | 255306 | [255306-finish-report.json](./255306-finish-report.json) |
 | Finish the Kabsa | 436560 | [436560-finish-the-kabsa.json](./436560-finish-the-kabsa.json) |
