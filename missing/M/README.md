@@ -5100,7 +5100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | MazeFinger | 79863 | [79863-mazefinger.json](./79863-mazefinger.json) |
 | Mazeglaser | 65833 | [65833-mazeglaser.json](./65833-mazeglaser.json) |
 | Mazeing | 152624 | [152624-mazeing.json](./152624-mazeing.json) |
-| Mazeing | 306384 | [306384-mazeing.json](./306384-mazeing.json) |
 | Mazekko Tower | 83814 | [83814-mazekko-tower.json](./83814-mazekko-tower.json) |
 | Mazelit: Rolling With Style | 295346 | [295346-mazelit-rolling-with-style.json](./295346-mazelit-rolling-with-style.json) |
 | Mazeman | 172396 | [172396-mazeman.json](./172396-mazeman.json) |
