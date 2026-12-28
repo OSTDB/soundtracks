@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T01:36:15.811Z",
-  "total_soundtracks": 5063,
+  "generated_at": "2026-12-28T01:46:24.626Z",
+  "total_soundtracks": 5070,
   "games": [
     {
       "igdb_id": 292844,
@@ -8885,6 +8885,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/cat-quest-iii-original-game-soundtrack/1762343344?uo=4",
           "album_link_url": "https://album.link/i/1762343344"
+        }
+      ]
+    },
+    {
+      "igdb_id": 318082,
+      "game_name": "Cat-Astrophy",
+      "game_url": "https://ostdb.net/games/cat-astrophy",
+      "albums": [
+        {
+          "album_name": "Cat-Astrophy (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4CFJysNyzgg1d2kfYohtEK",
+          "apple_music_url": "https://music.apple.com/us/album/cat-astrophy-original-soundtrack/6828540087",
+          "album_link_url": ""
         }
       ]
     },
@@ -17887,6 +17900,19 @@
       ]
     },
     {
+      "igdb_id": 318266,
+      "game_name": "Fear the Timeloop",
+      "game_url": "https://ostdb.net/games/fear-the-timeloop",
+      "albums": [
+        {
+          "album_name": "Fear the Timeloop (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5inBqcBDiE31OttJKlVQX9",
+          "apple_music_url": "https://music.apple.com/us/album/fear-the-timeloop-original-game-soundtrack/1879112277",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 107222,
       "game_name": "Feather",
       "game_url": "https://ostdb.net/games/feather",
@@ -23260,6 +23286,19 @@
       ]
     },
     {
+      "igdb_id": 318083,
+      "game_name": "Harpagun",
+      "game_url": "https://ostdb.net/games/harpagun",
+      "albums": [
+        {
+          "album_name": "Harpagun (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6NZgqFR2FefpEA9zspXXyJ",
+          "apple_music_url": "https://music.apple.com/us/album/harpagun-original-game-soundtrack/1807819547",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 21983,
       "game_name": "Hartacon Tactics",
       "game_url": "https://ostdb.net/games/hartacon-tactics",
@@ -27563,6 +27602,19 @@
           "album_name": "KINGDOM HEARTS - III, II.8, Unchained χ & Union χ [Cross] – (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3e7IU11zNQe3GzMnGDeQOX",
           "apple_music_url": "https://music.apple.com/us/album/kingdom-hearts-iii-ii-8-unchained-%CF%87-union-%CF%87-cross-original/1536667542",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 317788,
+      "game_name": "Kingdom of Cards",
+      "game_url": "https://ostdb.net/games/kingdom-of-cards",
+      "albums": [
+        {
+          "album_name": "Kingdom of Cards (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0U54q0Z1qFEaoUIqAogS2s",
+          "apple_music_url": "https://music.apple.com/us/album/kingdom-of-cards-original-video-game-soundtrack/1830985052",
           "album_link_url": ""
         }
       ]
@@ -40590,6 +40642,19 @@
           "spotify_url": "https://open.spotify.com/album/4oDKarFLFHmhtrOkrxM2CV",
           "apple_music_url": "https://music.apple.com/us/album/red-faction-guerrilla-original-soundtrack/1725361977",
           "album_link_url": "https://album.link/i/1725361977"
+        }
+      ]
+    },
+    {
+      "igdb_id": 317759,
+      "game_name": "Red Rocket Defencism",
+      "game_url": "https://ostdb.net/games/red-rocket-defencism",
+      "albums": [
+        {
+          "album_name": "Red Rocket Defencism Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1VI3syeJ7GuO5GN3qeNez3",
+          "apple_music_url": "https://music.apple.com/us/album/red-rocket-defencism-original-soundtrack/6808987811",
+          "album_link_url": ""
         }
       ]
     },
@@ -55520,6 +55585,19 @@
       ]
     },
     {
+      "igdb_id": 318328,
+      "game_name": "Tiny Pixel Planets",
+      "game_url": "https://ostdb.net/games/tiny-pixel-planets",
+      "albums": [
+        {
+          "album_name": "Tiny Pixel Planets (Original Game Soundtrack), Vol.3",
+          "spotify_url": "https://open.spotify.com/album/3Yt4GkvtgKMO9A8WtxDCub",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 338928,
       "game_name": "Tiny Pixels Vol. 2: Stormy Knights",
       "game_url": "https://ostdb.net/games/tiny-pixels-vol-2-stormy-knights",
@@ -57703,6 +57781,19 @@
           "spotify_url": "https://open.spotify.com/album/0b86d8bwDsAlT8ucnsTkCN",
           "apple_music_url": "https://music.apple.com/us/album/unravel-two-original-soundtrack/1456001341",
           "album_link_url": "https://album.link/i/1456001341"
+        }
+      ]
+    },
+    {
+      "igdb_id": 317712,
+      "game_name": "Unrooted",
+      "game_url": "https://ostdb.net/games/unrooted",
+      "albums": [
+        {
+          "album_name": "Unrooted (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5geKwxyz3PmyYyexqItq33",
+          "apple_music_url": "https://music.apple.com/us/album/unrooted-original-video-game-soundtrack/1761007660",
+          "album_link_url": ""
         }
       ]
     },
