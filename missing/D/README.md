@@ -13548,7 +13548,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drums Challenge | 202159 | [202159-drums-challenge.json](./202159-drums-challenge.json) |
 | Drums Hero PC | 37398 | [37398-drums-hero-pc.json](./37398-drums-hero-pc.json) |
 | Drums of War | 123803 | [123803-drums-of-war.json](./123803-drums-of-war.json) |
-| Drums of War | 307662 | [307662-drums-of-war.json](./307662-drums-of-war.json) |
 | Drums Rock | 202539 | [202539-drums-rock.json](./202539-drums-rock.json) |
 | Drums Rock: Simple Plan Music Pack | 279387 | [279387-drums-rock-simple-plan-music-pack.json](./279387-drums-rock-simple-plan-music-pack.json) |
 | Drums Rock: Undertale DLC | 253184 | [253184-drums-rock-undertale-dlc.json](./253184-drums-rock-undertale-dlc.json) |
