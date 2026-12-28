@@ -1426,6 +1426,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sanae Toumaden X2 | 224689 | [224689-sanae-toumaden-x2.json](./224689-sanae-toumaden-x2.json) |
 | Sanae's Sylphid Breeze | 300377 | [300377-sanaes-sylphid-breeze.json](./300377-sanaes-sylphid-breeze.json) |
 | Sanalika | 180296 | [180296-sanalika.json](./180296-sanalika.json) |
+| Sanalisko | 439015 | [439015-sanalisko.json](./439015-sanalisko.json) |
 | SanaPoka | 82574 | [82574-sanapoka.json](./82574-sanapoka.json) |
 | Sanarah | 333830 | [333830-sanarah.json](./333830-sanarah.json) |
 | Sanator: Elmo's Legacy | 197090 | [197090-sanator-elmos-legacy.json](./197090-sanator-elmos-legacy.json) |
@@ -9617,6 +9618,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sil-Q | 275304 | [275304-sil-q.json](./275304-sil-q.json) |
 | Silah | 176195 | [176195-silah.json](./176195-silah.json) |
 | Silas | 91470 | [91470-silas.json](./91470-silas.json) |
+| Silbenwerk | 438992 | [438992-silbenwerk.json](./438992-silbenwerk.json) |
 | Silen House | 217085 | [217085-silen-house.json](./217085-silen-house.json) |
 | Silence | 115840 | [115840-silence.json](./115840-silence.json) |
 | Silence | 261496 | [261496-silence.json](./261496-silence.json) |
@@ -25103,6 +25105,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stillborn Slayer | 189039 | [189039-stillborn-slayer.json](./189039-stillborn-slayer.json) |
 | Stillness | 348385 | [348385-stillness.json](./348385-stillness.json) |
 | Stillness | 385149 | [385149-stillness.json](./385149-stillness.json) |
+| Stillness After All | 438931 | [438931-stillness-after-all.json](./438931-stillness-after-all.json) |
 | Stillwater | 191558 | [191558-stillwater.json](./191558-stillwater.json) |
 | Stillwater | 398402 | [398402-stillwater.json](./398402-stillwater.json) |
 | Stilstand | 138634 | [138634-stilstand.json](./138634-stilstand.json) |
