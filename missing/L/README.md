@@ -706,7 +706,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Landmine Princess | 342881 | [342881-landmine-princess.json](./342881-landmine-princess.json) |
 | Landnama | 245366 | [245366-landnama.json](./245366-landnama.json) |
 | Landnav | 197380 | [197380-landnav.json](./197380-landnav.json) |
-| Lando: Me? A Hero? | 321422 | [321422-lando-me-a-hero.json](./321422-lando-me-a-hero.json) |
 | Landon | 55648 | [55648-landon.json](./55648-landon.json) |
 | Landoria | 296637 | [296637-landoria.json](./296637-landoria.json) |
 | LandPort | 201005 | [201005-landport.json](./201005-landport.json) |
