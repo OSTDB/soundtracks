@@ -1205,7 +1205,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warframe: Initiate Pack II | 223714 | [223714-warframe-initiate-pack-ii.json](./223714-warframe-initiate-pack-ii.json) |
 | Warframe: Isleweaver | 421816 | [421816-warframe-isleweaver.json](./421816-warframe-isleweaver.json) |
 | Warframe: Jade Chorus Pack | 318444 | [318444-warframe-jade-chorus-pack.json](./318444-warframe-jade-chorus-pack.json) |
-| Warframe: Jade Shadows | 306772 | [306772-warframe-jade-shadows.json](./306772-warframe-jade-shadows.json) |
 | Warframe: Nyx Warframe | 325577 | [325577-warframe-nyx-warframe.json](./325577-warframe-nyx-warframe.json) |
 | Warframe: Octavia's Anthem | 198435 | [198435-warframe-octavias-anthem.json](./198435-warframe-octavias-anthem.json) |
 | Warframe: Plains of Eidolon | 68335 | [68335-warframe-plains-of-eidolon.json](./68335-warframe-plains-of-eidolon.json) |
