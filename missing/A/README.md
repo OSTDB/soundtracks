@@ -9107,7 +9107,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Apocrypha | 171416 | [171416-apocrypha.json](./171416-apocrypha.json) |
 | Apocryphauna | 271969 | [271969-apocryphauna.json](./271969-apocryphauna.json) |
 | ApocZ | 219193 | [219193-apocz.json](./219193-apocz.json) |
-| Apogea | 311753 | [311753-apogea.json](./311753-apogea.json) |
 | Apogee Games: Companion CD-ROM | 119059 | [119059-apogee-games-companion-cd-rom.json](./119059-apogee-games-companion-cd-rom.json) |
 | Apok-Lips | 433664 | [433664-apok-lips.json](./433664-apok-lips.json) |
 | Apokalipso | 133105 | [133105-apokalipso.json](./133105-apokalipso.json) |
