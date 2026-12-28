@@ -27152,7 +27152,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Train Sim World 4: Spirit of Steam - Liverpool Lime Street - Crewe | 332117 | [332117-train-sim-world-4-spirit-of-steam-liverpool-lime-street-crewe.json](./332117-train-sim-world-4-spirit-of-steam-liverpool-lime-street-crewe.json) |
 | Train Sim World 4: UK Regional Edition | 268835 | [268835-train-sim-world-4-uk-regional-edition.json](./268835-train-sim-world-4-uk-regional-edition.json) |
 | Train Sim World 4: USA Regional Edition | 268838 | [268838-train-sim-world-4-usa-regional-edition.json](./268838-train-sim-world-4-usa-regional-edition.json) |
-| Train Sim World 5 | 314215 | [314215-train-sim-world-5.json](./314215-train-sim-world-5.json) |
 | Train Sim World 5: Antelope Valley Line - Los Angeles - Lancaster Route Add-On | 329314 | [329314-train-sim-world-5-antelope-valley-line-los-angeles-lancaster-route-add-on.json](./329314-train-sim-world-5-antelope-valley-line-los-angeles-lancaster-route-add-on.json) |
 | Train Sim World 5: Avanti West Coast BR Class 390 Pendolino EMU | 332088 | [332088-train-sim-world-5-avanti-west-coast-br-class-390-pendolino-emu.json](./332088-train-sim-world-5-avanti-west-coast-br-class-390-pendolino-emu.json) |
 | Train Sim World 5: Avanti West Coast BR Class 390 Pendolino EMU Add-On | 360159 | [360159-train-sim-world-5-avanti-west-coast-br-class-390-pendolino-emu-add-on.json](./360159-train-sim-world-5-avanti-west-coast-br-class-390-pendolino-emu-add-on.json) |
