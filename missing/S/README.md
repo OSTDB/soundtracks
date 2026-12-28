@@ -23389,7 +23389,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Starlaxis Supernova Edition | 36072 | [36072-starlaxis-supernova-edition.json](./36072-starlaxis-supernova-edition.json) |
 | Starlaxy Cats | 321416 | [321416-starlaxy-cats.json](./321416-starlaxy-cats.json) |
 | Starless | 204092 | [204092-starless.json](./204092-starless.json) |
-| Starless Abyss | 319573 | [319573-starless-abyss.json](./319573-starless-abyss.json) |
 | Starless Hotel | 231126 | [231126-starless-hotel.json](./231126-starless-hotel.json) |
 | Starless Night | 105614 | [105614-starless-night.json](./105614-starless-night.json) |
 | Starless: Nymphomaniacs' Paradise | 19946 | [19946-starless-nymphomaniacs-paradise.json](./19946-starless-nymphomaniacs-paradise.json) |
@@ -33687,7 +33686,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Synthwaifu: Neon Space Fighter | 171314 | [171314-synthwaifu-neon-space-fighter.json](./171314-synthwaifu-neon-space-fighter.json) |
 | Synthwave Ascension | 265117 | [265117-synthwave-ascension.json](./265117-synthwave-ascension.json) |
 | Synthwave Burnout | 169733 | [169733-synthwave-burnout.json](./169733-synthwave-burnout.json) |
-| Synthwave Escape | 319296 | [319296-synthwave-escape.json](./319296-synthwave-escape.json) |
 | Synthwave Fury | 203600 | [203600-synthwave-fury.json](./203600-synthwave-fury.json) |
 | Synthwave Glider | 224604 | [224604-synthwave-glider.json](./224604-synthwave-glider.json) |
 | Synthwave Hop | 172198 | [172198-synthwave-hop.json](./172198-synthwave-hop.json) |
