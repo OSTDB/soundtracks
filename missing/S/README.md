@@ -10548,7 +10548,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sinemareul Butakae | 215846 | [215846-sinemareul-butakae.json](./215846-sinemareul-butakae.json) |
 | Sinergy | 268964 | [268964-sinergy.json](./268964-sinergy.json) |
 | Sinespace | 122467 | [122467-sinespace.json](./122467-sinespace.json) |
-| Sinesperia | 317471 | [317471-sinesperia.json](./317471-sinesperia.json) |
 | Sinewave | 115172 | [115172-sinewave.json](./115172-sinewave.json) |
 | Sinfeld Remastered | 182338 | [182338-sinfeld-remastered.json](./182338-sinfeld-remastered.json) |
 | Sinful | 181667 | [181667-sinful.json](./181667-sinful.json) |
