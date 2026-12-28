@@ -839,7 +839,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fallen Hero: Retribution | 208548 | [208548-fallen-hero-retribution.json](./208548-fallen-hero-retribution.json) |
 | Fallen Heroes: Uro's Tale | 22129 | [22129-fallen-heroes-uros-tale.json](./22129-fallen-heroes-uros-tale.json) |
 | Fallen Kingdom | 229573 | [229573-fallen-kingdom.json](./229573-fallen-kingdom.json) |
-| Fallen Kingdom | 345776 | [345776-fallen-kingdom.json](./345776-fallen-kingdom.json) |
 | Fallen Kingdom | 75023 | [75023-fallen-kingdom.json](./75023-fallen-kingdom.json) |
 | Fallen Knight | 133698 | [133698-fallen-knight.json](./133698-fallen-knight.json) |
 | Fallen Knight: Rebellion of the Fallen | 224297 | [224297-fallen-knight-rebellion-of-the-fallen.json](./224297-fallen-knight-rebellion-of-the-fallen.json) |
@@ -7479,6 +7478,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | For Honor: Season 8 - Marching Fire | 103318 | [103318-for-honor-season-8-marching-fire.json](./103318-for-honor-season-8-marching-fire.json) |
 | For Honor: Season 9 - Vortiger | 154722 | [154722-for-honor-season-9-vortiger.json](./154722-for-honor-season-9-vortiger.json) |
 | For Honor: Starter Edition | 216232 | [216232-for-honor-starter-edition.json](./216232-for-honor-starter-edition.json) |
+| For Honor: The Keeper of Chains - Conqueror Hero Skin | 438347 | [438347-for-honor-the-keeper-of-chains-conqueror-hero-skin.json](./438347-for-honor-the-keeper-of-chains-conqueror-hero-skin.json) |
+| For Honor: Thor's Chosen Bundle | 438348 | [438348-for-honor-thors-chosen-bundle.json](./438348-for-honor-thors-chosen-bundle.json) |
+| For Honor: Torleif Stormbound - Jormungandr Hero Skin | 438349 | [438349-for-honor-torleif-stormbound-jormungandr-hero-skin.json](./438349-for-honor-torleif-stormbound-jormungandr-hero-skin.json) |
 | For Honor: Warmonger Hero | 170436 | [170436-for-honor-warmonger-hero.json](./170436-for-honor-warmonger-hero.json) |
 | For Honor: Year 1 - Heroes Bundle | 256746 | [256746-for-honor-year-1-heroes-bundle.json](./256746-for-honor-year-1-heroes-bundle.json) |
 | For I, the Moon | 216276 | [216276-for-i-the-moon.json](./216276-for-i-the-moon.json) |
@@ -9663,6 +9665,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | From the Deep | 263093 | [263093-from-the-deep.json](./263093-from-the-deep.json) |
 | From the Depths | 9632 | [9632-from-the-depths.json](./9632-from-the-depths.json) |
 | From The Dust | 318853 | [318853-from-the-dust.json](./318853-from-the-dust.json) |
+| From the Fields | 438377 | [438377-from-the-fields.json](./438377-from-the-fields.json) |
 | From the Grave | 155400 | [155400-from-the-grave.json](./155400-from-the-grave.json) |
 | From the Psychothread | 278611 | [278611-from-the-psychothread.json](./278611-from-the-psychothread.json) |
 | From the Rain | 228871 | [228871-from-the-rain.json](./228871-from-the-rain.json) |
