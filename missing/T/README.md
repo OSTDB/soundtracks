@@ -2077,7 +2077,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tanuki Tales | 307160 | [307160-tanuki-tales.json](./307160-tanuki-tales.json) |
 | Tanuki Thief | 307135 | [307135-tanuki-thief.json](./307135-tanuki-thief.json) |
 | Tanuki Tiles | 180033 | [180033-tanuki-tiles.json](./180033-tanuki-tiles.json) |
-| Tanuki: Pon's Summer | 317817 | [317817-tanuki-pons-summer.json](./317817-tanuki-pons-summer.json) |
 | Tanuki's Dream | 307152 | [307152-tanukis-dream.json](./307152-tanukis-dream.json) |
 | Tanuki's Spring Walk | 229116 | [229116-tanukis-spring-walk.json](./229116-tanukis-spring-walk.json) |
 | TanukiTumble | 103143 | [103143-tanukitumble.json](./103143-tanukitumble.json) |
