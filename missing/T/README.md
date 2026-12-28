@@ -2429,7 +2429,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tarzan Goes Ape! | 93160 | [93160-tarzan-goes-ape.json](./93160-tarzan-goes-ape.json) |
 | Tarzan Unleashed | 120245 | [120245-tarzan-unleashed.json](./120245-tarzan-unleashed.json) |
 | Tarzan VR | 121058 | [121058-tarzan-vr.json](./121058-tarzan-vr.json) |
-| Tarzan VR | 305903 | [305903-tarzan-vr.json](./305903-tarzan-vr.json) |
 | Tarzan VR: #3 The Dead of the Night | 219569 | [219569-tarzan-vr-3-the-dead-of-the-night.json](./219569-tarzan-vr-3-the-dead-of-the-night.json) |
 | Tarzan: Lord of the Jungle | 228974 | [228974-tarzan-lord-of-the-jungle.json](./228974-tarzan-lord-of-the-jungle.json) |
 | Tarzan: Lord of the Jungle | 49062 | [49062-tarzan-lord-of-the-jungle.json](./49062-tarzan-lord-of-the-jungle.json) |
@@ -4600,6 +4599,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tetra Project | 122602 | [122602-tetra-project.json](./122602-tetra-project.json) |
 | Tetra Quest | 69493 | [69493-tetra-quest.json](./69493-tetra-quest.json) |
 | Tetra Tactics | 140086 | [140086-tetra-tactics.json](./140086-tetra-tactics.json) |
+| Tetra's Mansion | 438365 | [438365-tetras-mansion.json](./438365-tetras-mansion.json) |
 | Tetrachroma | 298637 | [298637-tetrachroma.json](./298637-tetrachroma.json) |
 | Tetracosm | 151585 | [151585-tetracosm.json](./151585-tetracosm.json) |
 | TetraCube | 25319 | [25319-tetracube.json](./25319-tetracube.json) |
@@ -8326,6 +8326,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Elderseed | 244571 | [244571-the-elderseed.json](./244571-the-elderseed.json) |
 | The Eldritch Monarch | 324692 | [324692-the-eldritch-monarch.json](./324692-the-eldritch-monarch.json) |
 | The Eldritch Zookeeper | 43074 | [43074-the-eldritch-zookeeper.json](./43074-the-eldritch-zookeeper.json) |
+| The Eldwaters | 438374 | [438374-the-eldwaters.json](./438374-the-eldwaters.json) |
 | The Election Game | 12951 | [12951-the-election-game.json](./12951-the-election-game.json) |
 | The Electric Company Math Fun | 41436 | [41436-the-electric-company-math-fun.json](./41436-the-electric-company-math-fun.json) |
 | The Electric Company Word Fun | 41435 | [41435-the-electric-company-word-fun.json](./41435-the-electric-company-word-fun.json) |
@@ -13177,6 +13178,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Misshitsu kara no Dasshutsu: Yukai na Saru to Family Restaurant-hen | 222024 | [222024-the-misshitsu-kara-no-dasshutsu-yukai-na-saru-to-family-restaurant-hen.json](./222024-the-misshitsu-kara-no-dasshutsu-yukai-na-saru-to-family-restaurant-hen.json) |
 | The Missing Daughter | 315408 | [315408-the-missing-daughter.json](./315408-the-missing-daughter.json) |
 | The Missing Few | 110808 | [110808-the-missing-few.json](./110808-the-missing-few.json) |
+| The Missing Guest | 438389 | [438389-the-missing-guest.json](./438389-the-missing-guest.json) |
 | The Missing Link | 190442 | [190442-the-missing-link.json](./190442-the-missing-link.json) |
 | The Missing Locksmith | 135049 | [135049-the-missing-locksmith.json](./135049-the-missing-locksmith.json) |
 | The Missing Parts of Maria Gwozdek | 236961 | [236961-the-missing-parts-of-maria-gwozdek.json](./236961-the-missing-parts-of-maria-gwozdek.json) |
