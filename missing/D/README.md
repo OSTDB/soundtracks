@@ -7539,7 +7539,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dinobreak | 264154 | [264154-dinobreak.json](./264154-dinobreak.json) |
 | Dinobreak Killer Crisis Collection | 270302 | [270302-dinobreak-killer-crisis-collection.json](./270302-dinobreak-killer-crisis-collection.json) |
 | Dinocide | 14299 | [14299-dinocide.json](./14299-dinocide.json) |
-| Dinocop | 319445 | [319445-dinocop.json](./319445-dinocop.json) |
 | DinoDash | 244601 | [244601-dinodash.json](./244601-dinodash.json) |
 | Dinodon | 238624 | [238624-dinodon.json](./238624-dinodon.json) |
 | Dinodrifters | 126317 | [126317-dinodrifters.json](./126317-dinodrifters.json) |
