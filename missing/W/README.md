@@ -90,6 +90,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wadanohara and the Great Blue Sea -Reboot- | 142190 | [142190-wadanohara-and-the-great-blue-sea-reboot.json](./142190-wadanohara-and-the-great-blue-sea-reboot.json) |
 | Waddle Home | 25568 | [25568-waddle-home.json](./25568-waddle-home.json) |
 | Waddle Knight | 321437 | [321437-waddle-knight.json](./321437-waddle-knight.json) |
+| Waddle Waddle Spider Solitaire | 439142 | [439142-waddle-waddle-spider-solitaire.json](./439142-waddle-waddle-spider-solitaire.json) |
 | Waddle Wars: Roguelike Defense | 266831 | [266831-waddle-wars-roguelike-defense.json](./266831-waddle-wars-roguelike-defense.json) |
 | Wade | 243832 | [243832-wade.json](./243832-wade.json) |
 | Wade Hixton's Counter Punch | 6676 | [6676-wade-hixtons-counter-punch.json](./6676-wade-hixtons-counter-punch.json) |
@@ -1970,6 +1971,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WarShape | 338396 | [338396-warshape.json](./338396-warshape.json) |
 | Warship | 36590 | [36590-warship.json](./36590-warship.json) |
 | WarShip | 278001 | [278001-warship.json](./278001-warship.json) |
+| Warship Arsenal | 439137 | [439137-warship-arsenal.json](./439137-warship-arsenal.json) |
 | Warship Battle Commander | 356715 | [356715-warship-battle-commander.json](./356715-warship-battle-commander.json) |
 | Warship Fury | 253647 | [253647-warship-fury.json](./253647-warship-fury.json) |
 | Warship Girls | 58119 | [58119-warship-girls.json](./58119-warship-girls.json) |
