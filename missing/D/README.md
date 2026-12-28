@@ -13795,7 +13795,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Duck Run | 87570 | [87570-duck-run.json](./87570-duck-run.json) |
 | Duck Season PC | 119449 | [119449-duck-season-pc.json](./119449-duck-season-pc.json) |
 | Duck Shoot | 46899 | [46899-duck-shoot.json](./46899-duck-shoot.json) |
-| Duck Side of the Moon | 318167 | [318167-duck-side-of-the-moon.json](./318167-duck-side-of-the-moon.json) |
 | Duck Simulator | 130547 | [130547-duck-simulator.json](./130547-duck-simulator.json) |
 | Duck Simulator 2 | 182367 | [182367-duck-simulator-2.json](./182367-duck-simulator-2.json) |
 | Duck Souls | 107774 | [107774-duck-souls.json](./107774-duck-souls.json) |
