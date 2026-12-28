@@ -14370,7 +14370,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Azur Lane: Crosswave - Sirius | 167986 | [167986-azur-lane-crosswave-sirius.json](./167986-azur-lane-crosswave-sirius.json) |
 | Azur Lane: Crosswave - Taihou | 167987 | [167987-azur-lane-crosswave-taihou.json](./167987-azur-lane-crosswave-taihou.json) |
 | Azur Ring: Virgin and Slave's Phylacteries | 156784 | [156784-azur-ring-virgin-and-slaves-phylacteries.json](./156784-azur-ring-virgin-and-slaves-phylacteries.json) |
-| Azura's Crystals | 318352 | [318352-azuras-crystals.json](./318352-azuras-crystals.json) |
 | Azurael's Circle: Chapter 1 | 107764 | [107764-azuraels-circle-chapter-1.json](./107764-azuraels-circle-chapter-1.json) |
 | Azurael's Circle: Chapter 3 | 112368 | [112368-azuraels-circle-chapter-3.json](./112368-azuraels-circle-chapter-3.json) |
 | Azurael's Circle: Chapter 4 | 117113 | [117113-azuraels-circle-chapter-4.json](./117113-azuraels-circle-chapter-4.json) |
