@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T01:46:24.626Z",
-  "total_soundtracks": 5070,
+  "generated_at": "2026-12-28T01:56:13.700Z",
+  "total_soundtracks": 5075,
   "games": [
     {
       "igdb_id": 292844,
@@ -4207,6 +4207,19 @@
           "album_name": "AUTO-ASTRA (Original Video Game Demo Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2mxMJ2U2XFwLbZlwK4gRf1",
           "apple_music_url": "https://music.apple.com/us/album/auto-astra-original-video-game-demo-soundtrack-ep/6843018581",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 317850,
+      "game_name": "Automaton Heart",
+      "game_url": "https://ostdb.net/games/automaton-heart",
+      "albums": [
+        {
+          "album_name": "Automaton Heart (Official Soundtrack) [Side-B]",
+          "spotify_url": "https://open.spotify.com/album/6edwg1w2SAT7H1cVZ04oPJ",
+          "apple_music_url": "https://music.apple.com/us/album/automaton-heart-official-soundtrack-side-b/6812507345",
           "album_link_url": ""
         }
       ]
@@ -15104,6 +15117,19 @@
           "album_name": "Drone Swarm (Original Game Soundtrack Preview)",
           "spotify_url": "https://open.spotify.com/album/45wGgR5H56tuZyJh9dY6PS",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 317865,
+      "game_name": "Drop Duchy",
+      "game_url": "https://ostdb.net/games/drop-duchy",
+      "albums": [
+        {
+          "album_name": "Drop Duchy Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/68U5C9bH5lfT3qZpijMzt2",
+          "apple_music_url": "https://music.apple.com/us/album/drop-duchy-original-soundtrack/1815801040",
           "album_link_url": ""
         }
       ]
@@ -39052,6 +39078,19 @@
       ]
     },
     {
+      "igdb_id": 317541,
+      "game_name": "Primordialis",
+      "game_url": "https://ostdb.net/games/primordialis",
+      "albums": [
+        {
+          "album_name": "Primordialis (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7sCGVVTXQjuLHJoNQSyYAz",
+          "apple_music_url": "https://music.apple.com/us/album/primordialis-original-soundtrack/1867117726",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2472,
       "game_name": "Prince of Persia",
       "game_url": "https://ostdb.net/games/prince-of-persia",
@@ -45484,6 +45523,19 @@
       ]
     },
     {
+      "igdb_id": 317471,
+      "game_name": "Sinesperia",
+      "game_url": "https://ostdb.net/games/sinesperia",
+      "albums": [
+        {
+          "album_name": "Sinesperia (Demo) [Original Game Soundtrack]",
+          "spotify_url": "https://open.spotify.com/album/4yw7j7UyKS3QwN5GsUFbNM",
+          "apple_music_url": "https://music.apple.com/us/album/sinesperia-demo-original-game-soundtrack/6841190385",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 571,
       "game_name": "Singularity",
       "game_url": "https://ostdb.net/games/singularity",
@@ -50784,6 +50836,19 @@
           "album_name": "Tank Maniacs Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2aFdXzthXcfhjUS8p3FxVB",
           "apple_music_url": "https://music.apple.com/us/album/tank-maniacs-original-soundtrack/1489116643",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 317817,
+      "game_name": "Tanuki: Pon's Summer",
+      "game_url": "https://ostdb.net/games/tanuki-pons-summer",
+      "albums": [
+        {
+          "album_name": "TANUKI: Pon's Summer (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0dwb1bP5PWnEqW5Q3DE1YB",
+          "apple_music_url": "https://music.apple.com/us/album/tanuki-pons-summer-original-game-soundtrack/6831677097",
           "album_link_url": ""
         }
       ]
