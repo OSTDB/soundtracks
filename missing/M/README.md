@@ -4970,7 +4970,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | May Club | 73791 | [73791-may-club.json](./73791-may-club.json) |
 | May God Forgive Us | 189338 | [189338-may-god-forgive-us.json](./189338-may-god-forgive-us.json) |
 | May I Take Your Order? | 123025 | [123025-may-i-take-your-order.json](./123025-may-i-take-your-order.json) |
-| May's Journey | 320058 | [320058-mays-journey.json](./320058-mays-journey.json) |
 | May's Mysteries: The Secret of Dragonville | 17928 | [17928-mays-mysteries-the-secret-of-dragonville.json](./17928-mays-mysteries-the-secret-of-dragonville.json) |
 | May's Mysteries: The Secret of Dragonville Remastered | 214272 | [214272-mays-mysteries-the-secret-of-dragonville-remastered.json](./214272-mays-mysteries-the-secret-of-dragonville-remastered.json) |
 | May's Mystery: Forbidden Memories | 21144 | [21144-mays-mystery-forbidden-memories.json](./21144-mays-mystery-forbidden-memories.json) |
