@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T02:26:00.532Z",
-  "total_soundtracks": 5081,
+  "generated_at": "2026-12-28T02:36:03.179Z",
+  "total_soundtracks": 5084,
   "games": [
     {
       "igdb_id": 292844,
@@ -10706,6 +10706,19 @@
           "album_name": "Cozy Holes (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/68HaK4ZV8H1gECtEALgFCS",
           "apple_music_url": "https://music.apple.com/us/album/cozy-holes-original-game-soundtrack/1869392385",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 315646,
+      "game_name": "Crab Wave",
+      "game_url": "https://ostdb.net/games/crab-wave",
+      "albums": [
+        {
+          "album_name": "Crab Wave (Original Score)",
+          "spotify_url": "https://open.spotify.com/album/2jvcl95trk87qRZTgzsKCN",
+          "apple_music_url": "https://music.apple.com/us/album/crab-wave-original-score/1725282203",
           "album_link_url": ""
         }
       ]
@@ -32673,6 +32686,19 @@
           "album_name": "Miss Rosen's Wowtastic! Marching Band (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5xkBDylsycCiCzJ2qprePs",
           "apple_music_url": "https://music.apple.com/us/album/miss-rosens-wowtastic-marching-band-original-game-soundtrack/1775042552",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 315973,
+      "game_name": "Missing Banban",
+      "game_url": "https://ostdb.net/games/missing-banban",
+      "albums": [
+        {
+          "album_name": "Missing Banban (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1QHU9xUyLLYAwKoGLEKeF5",
+          "apple_music_url": "https://music.apple.com/us/album/missing-banban-original-game-soundtrack/1817173535",
           "album_link_url": ""
         }
       ]
@@ -56249,6 +56275,19 @@
           "album_name": "Total Miner (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/68rMzmaRzRRZ55bsqz4Lcn",
           "apple_music_url": "https://music.apple.com/us/album/total-miner-original-game-soundtrack/1669516278",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 316046,
+      "game_name": "Total Supremacy",
+      "game_url": "https://ostdb.net/games/total-supremacy",
+      "albums": [
+        {
+          "album_name": "Total Supremacy (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7jaShb87DNFEfGGU1nyn82",
+          "apple_music_url": "https://music.apple.com/us/album/total-supremacy-original-video-game-soundtrack/1834602392",
           "album_link_url": ""
         }
       ]
