@@ -6407,7 +6407,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Devil's Tuning Fork | 67304 | [67304-devils-tuning-fork.json](./67304-devils-tuning-fork.json) |
 | Devil's Wheel | 130619 | [130619-devils-wheel.json](./130619-devils-wheel.json) |
 | Devilated | 95112 | [95112-devilated.json](./95112-devilated.json) |
-| DevilConnection | 312736 | [312736-devilconnection.json](./312736-devilconnection.json) |
 | Devileader | 152576 | [152576-devileader.json](./152576-devileader.json) |
 | Deviled | 262290 | [262290-deviled.json](./262290-deviled.json) |
 | Devilgotchi | 229844 | [229844-devilgotchi.json](./229844-devilgotchi.json) |
