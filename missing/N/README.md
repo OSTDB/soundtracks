@@ -6355,7 +6355,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nubarron: The adventure of an unlucky gnome | 126978 | [126978-nubarron-the-adventure-of-an-unlucky-gnome.json](./126978-nubarron-the-adventure-of-an-unlucky-gnome.json) |
 | Nubla | 26813 | [26813-nubla.json](./26813-nubla.json) |
 | Nubla 2 | 118539 | [118539-nubla-2.json](./118539-nubla-2.json) |
-| Nubs! Arena | 318813 | [318813-nubs-arena.json](./318813-nubs-arena.json) |
 | NUC: After the Blast | 170583 | [170583-nuc-after-the-blast.json](./170583-nuc-after-the-blast.json) |
 | Nuclear 2050 | 90269 | [90269-nuclear-2050.json](./90269-nuclear-2050.json) |
 | Nuclear Apocalypse 101 | 110032 | [110032-nuclear-apocalypse-101.json](./110032-nuclear-apocalypse-101.json) |
