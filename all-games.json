@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T03:56:21.221Z",
-  "total_soundtracks": 5111,
+  "generated_at": "2026-12-28T04:06:11.319Z",
+  "total_soundtracks": 5114,
   "games": [
     {
       "igdb_id": 292844,
@@ -59372,6 +59372,19 @@
       ]
     },
     {
+      "igdb_id": 312564,
+      "game_name": "Wait: The Patient",
+      "game_url": "https://ostdb.net/games/wait-the-patient",
+      "albums": [
+        {
+          "album_name": "Wait: The Patient (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/wait-the-patient-original-soundtrack/1816885336",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 103845,
       "game_name": "Walden, a game",
       "game_url": "https://ostdb.net/games/walden-a-game",
@@ -61622,6 +61635,19 @@
       ]
     },
     {
+      "igdb_id": 312528,
+      "game_name": "Wormhole",
+      "game_url": "https://ostdb.net/games/wormhole",
+      "albums": [
+        {
+          "album_name": "WORMHOLE (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7p1Ae7jWBs3UygwO8isPzy",
+          "apple_music_url": "https://music.apple.com/us/album/wormhole-official-game-soundtrack/1804738790",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 19696,
       "game_name": "Worms W.M.D",
       "game_url": "https://ostdb.net/games/worms-w-m-d",
@@ -62650,6 +62676,19 @@
           "album_name": "Život Není Krásný: Poslední Exekuce (Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/35u2Nt1wPWojdYfSFHv0l8",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 312498,
+      "game_name": "Zombetes",
+      "game_url": "https://ostdb.net/games/zombetes",
+      "albums": [
+        {
+          "album_name": "ZOMBETES (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0wvEtFy6ni4LlUFtrWXLwn",
+          "apple_music_url": "https://music.apple.com/us/album/zombetes-original-game-soundtrack/1762195352",
           "album_link_url": ""
         }
       ]
