@@ -10435,7 +10435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Royal Pro Wrestling: Jikkyou Live!! | 37203 | [37203-royal-pro-wrestling-jikkyou-live.json](./37203-royal-pro-wrestling-jikkyou-live.json) |
 | Royal Protectors | 102000 | [102000-royal-protectors.json](./102000-royal-protectors.json) |
 | Royal Quest | 10786 | [10786-royal-quest.json](./10786-royal-quest.json) |
-| Royal Quest Online | 309547 | [309547-royal-quest-online.json](./309547-royal-quest-online.json) |
 | Royal Randomizer | 342162 | [342162-royal-randomizer.json](./342162-royal-randomizer.json) |
 | Royal Razzle | 244437 | [244437-royal-razzle.json](./244437-royal-razzle.json) |
 | Royal Rescue | 133201 | [133201-royal-rescue.json](./133201-royal-rescue.json) |
