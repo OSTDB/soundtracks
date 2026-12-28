@@ -1030,6 +1030,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rail Rider | 23601 | [23601-rail-rider.json](./23601-rail-rider.json) |
 | Rail Romanesque Origin | 280057 | [280057-rail-romanesque-origin.json](./280057-rail-romanesque-origin.json) |
 | Rail Route | 145422 | [145422-rail-route.json](./145422-rail-route.json) |
+| Rail Route: Cargo Management | 439019 | [439019-rail-route-cargo-management.json](./439019-rail-route-cargo-management.json) |
 | Rail Route: Supporter Bundle | 336134 | [336134-rail-route-supporter-bundle.json](./336134-rail-route-supporter-bundle.json) |
 | Rail Route: The Story of Jozic | 199127 | [199127-rail-route-the-story-of-jozic.json](./199127-rail-route-the-story-of-jozic.json) |
 | Rail Rush | 57771 | [57771-rail-rush.json](./57771-rail-rush.json) |
@@ -1950,6 +1951,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ratatouille | 78482 | [78482-ratatouille.json](./78482-ratatouille.json) |
 | Ratatouille: Food Frenzy | 18296 | [18296-ratatouille-food-frenzy.json](./18296-ratatouille-food-frenzy.json) |
 | Ratatouille: Remy's New Recipes | 70688 | [70688-ratatouille-remys-new-recipes.json](./70688-ratatouille-remys-new-recipes.json) |
+| RatCat | 439011 | [439011-ratcat.json](./439011-ratcat.json) |
 | Ratchet & Clank Collection | 19994 | [19994-ratchet-and-clank-collection.json](./19994-ratchet-and-clank-collection.json) |
 | Ratchet & Clank Future: A Crack in Time | 1795 | [1795-ratchet-and-clank-future-a-crack-in-time.json](./1795-ratchet-and-clank-future-a-crack-in-time.json) |
 | Ratchet & Clank Future: Quest for Booty | 1794 | [1794-ratchet-and-clank-future-quest-for-booty.json](./1794-ratchet-and-clank-future-quest-for-booty.json) |
@@ -2023,6 +2025,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ravaged Space | 179797 | [179797-ravaged-space.json](./179797-ravaged-space.json) |
 | Ravaged: Zombie Apocalypse | 10752 | [10752-ravaged-zombie-apocalypse.json](./10752-ravaged-zombie-apocalypse.json) |
 | Ravager | 55676 | [55676-ravager.json](./55676-ravager.json) |
+| Rave 34 | 438991 | [438991-rave-34.json](./438991-rave-34.json) |
 | Rave and Claw | 184785 | [184785-rave-and-claw.json](./184785-rave-and-claw.json) |
 | Rave Asylum | 164544 | [164544-rave-asylum.json](./164544-rave-asylum.json) |
 | Rave Gazebo | 275723 | [275723-rave-gazebo.json](./275723-rave-gazebo.json) |
@@ -3863,6 +3866,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Redneck Rampage Rides Again | 9004 | [9004-redneck-rampage-rides-again.json](./9004-redneck-rampage-rides-again.json) |
 | Redneck Rampage: Possum Bayou | 44096 | [44096-redneck-rampage-possum-bayou.json](./44096-redneck-rampage-possum-bayou.json) |
 | Redneck Rampage: Suckin' Grits on Route 66 | 9003 | [9003-redneck-rampage-suckin-grits-on-route-66.json](./9003-redneck-rampage-suckin-grits-on-route-66.json) |
+| Redneck Redemption | 438924 | [438924-redneck-redemption.json](./438924-redneck-redemption.json) |
 | Redneck Rift | 207914 | [207914-redneck-rift.json](./207914-redneck-rift.json) |
 | Redneck Skeet Shooting | 120258 | [120258-redneck-skeet-shooting.json](./120258-redneck-skeet-shooting.json) |
 | RedNeg 3Stars | 208504 | [208504-redneg-3stars.json](./208504-redneg-3stars.json) |
@@ -10070,6 +10074,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rosso Rabbit in Trouble | 110414 | [110414-rosso-rabbit-in-trouble.json](./110414-rosso-rabbit-in-trouble.json) |
 | Rosttle | 319914 | [319914-rosttle.json](./319914-rosttle.json) |
 | Roswell Conspiracies: Aliens, Myths & Legends | 49883 | [49883-roswell-conspiracies-aliens-myths-and-legends.json](./49883-roswell-conspiracies-aliens-myths-and-legends.json) |
+| Roswell Machines | 438990 | [438990-roswell-machines.json](./438990-roswell-machines.json) |
 | Roswell Pinball | 314913 | [314913-roswell-pinball.json](./314913-roswell-pinball.json) |
 | Roswell Ranch | 310843 | [310843-roswell-ranch.json](./310843-roswell-ranch.json) |
 | Roswell UFO Attack | 8358 | [8358-roswell-ufo-attack.json](./8358-roswell-ufo-attack.json) |
