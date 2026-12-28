@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T02:56:31.789Z",
-  "total_soundtracks": 5093,
+  "generated_at": "2026-12-28T03:06:23.424Z",
+  "total_soundtracks": 5099,
   "games": [
     {
       "igdb_id": 292844,
@@ -19317,6 +19317,19 @@
       ]
     },
     {
+      "igdb_id": 314498,
+      "game_name": "FNF Weekly",
+      "game_url": "https://ostdb.net/games/fnf-weekly",
+      "albums": [
+        {
+          "album_name": "FNF Weekly Original Soundtrack (Clover's Side)",
+          "spotify_url": "https://open.spotify.com/album/1Z1Hze4lpdVngtExQsVPDu",
+          "apple_music_url": "https://music.apple.com/us/album/fnf-weekly-original-soundtrack-clovers-side/1768459430",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 250623,
       "game_name": "Foamstars",
       "game_url": "https://ostdb.net/games/foamstars",
@@ -30767,6 +30780,19 @@
       ]
     },
     {
+      "igdb_id": 314419,
+      "game_name": "Mars Attracts",
+      "game_url": "https://ostdb.net/games/mars-attracts",
+      "albums": [
+        {
+          "album_name": "Mars Attracts (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0ummDfnTgoIueuxMjxCrOv",
+          "apple_music_url": "https://music.apple.com/us/album/mars-attracts-original-game-soundtrack/6786971410",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 360996,
       "game_name": "Mars Kitchen",
       "game_url": "https://ostdb.net/games/mars-kitchen",
@@ -32110,6 +32136,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/the-gravewalker-from-middle-earth-shadow-of-mordor/946042331?uo=4",
           "album_link_url": "https://album.link/i/946042331"
+        }
+      ]
+    },
+    {
+      "igdb_id": 313910,
+      "game_name": "Midnight Fury",
+      "game_url": "https://ostdb.net/games/midnight-fury",
+      "albums": [
+        {
+          "album_name": "Midnight Fury (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/48gbX69jxEWl4uI3TCzYbc",
+          "apple_music_url": "https://music.apple.com/us/album/midnight-fury-original-videogame-soundtrack/1763598579",
+          "album_link_url": ""
         }
       ]
     },
@@ -48060,6 +48099,19 @@
       ]
     },
     {
+      "igdb_id": 314273,
+      "game_name": "Squid Game: Unleashed",
+      "game_url": "https://ostdb.net/games/squid-game-unleashed",
+      "albums": [
+        {
+          "album_name": "Squid Game: Unleashed (Soundtrack from the Netflix Game)",
+          "spotify_url": "https://open.spotify.com/album/3nsHL0Bqoku5scKM8O0pdh",
+          "apple_music_url": "https://music.apple.com/us/album/squid-game-unleashed-soundtrack-from-the-netflix-game/1783618315",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 19877,
       "game_name": "Squids Odyssey",
       "game_url": "https://ostdb.net/games/squids-odyssey",
@@ -50089,6 +50141,19 @@
           "album_name": "Super Mario 3D World - Piano Covers",
           "spotify_url": "https://open.spotify.com/album/08YIoqdWkIs1HWVSeiPh5c",
           "apple_music_url": "https://music.apple.com/us/album/super-mario-3d-world-piano-covers/1553158873",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 314106,
+      "game_name": "Super Mario and the Crystal Crescents",
+      "game_url": "https://ostdb.net/games/super-mario-and-the-crystal-crescents",
+      "albums": [
+        {
+          "album_name": "Super Mario and the Crystal Crescents Official Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5OtEB77TjcJW6sMKqk80y5",
+          "apple_music_url": "https://music.apple.com/us/album/super-mario-and-the-crystal-crescents-official-soundtrack/1777342732",
           "album_link_url": ""
         }
       ]
@@ -56730,6 +56795,19 @@
           "album_name": "Train Sim World 4 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6qnYSbigaLfTfuUJTi4pcj",
           "apple_music_url": "https://music.apple.com/us/album/train-sim-world-4-original-game-soundtrack/1704035982",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 314215,
+      "game_name": "Train Sim World 5",
+      "game_url": "https://ostdb.net/games/train-sim-world-5",
+      "albums": [
+        {
+          "album_name": "Train Sim World 5 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/20EkfAbIjLcigO3wIGaIVn",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
