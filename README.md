@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 5,186" src="https://img.shields.io/badge/soundtracks-5%2C186-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 4,680" src="https://img.shields.io/badge/games-4%2C680-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 266,864" src="https://img.shields.io/badge/missing-266%2C864-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 260,535" src="https://img.shields.io/badge/missing-260%2C535-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/riddlewood-manor"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8q8l.jpg" width="120" alt="" /></a><br /><sub><b>Riddlewood Manor</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-rookery"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cobdnc.jpg" width="120" alt="" /></a><br /><sub><b>The Rookery</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/neo-harbor-rescue-squad"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8ot5.jpg" width="120" alt="" /></a><br /><sub><b>Neo Harbor Rescue Squad</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/zombiehood"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cobqi0.jpg" width="120" alt="" /></a><br /><sub><b>Zombiehood</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/screech"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8q8j.jpg" width="120" alt="" /></a><br /><sub><b>Screech</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/zero-sum-heart"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8zya.jpg" width="120" alt="" /></a><br /><sub><b>Zero-Sum Heart</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fallen-kingdom"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cobu0o.jpg" width="120" alt="" /></a><br /><sub><b>Fallen Kingdom</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/streets-of-red-devils-dare-deluxe"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co293f.jpg" width="120" alt="" /></a><br /><sub><b>Streets of Red: Devil's Dare Deluxe</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/gourmet-steak-odyssey"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co9y1g.jpg" width="120" alt="" /></a><br /><sub><b>Gourmet Steak Odyssey</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/runner"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co5o6h.jpg" width="120" alt="" /></a><br /><sub><b>Runner</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/maline"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co9r1a.jpg" width="120" alt="" /></a><br /><sub><b>Maline</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mini-merchant"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co9gxd.jpg" width="120" alt="" /></a><br /><sub><b>Mini Merchant</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/devilconnection"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/coas70.jpg" width="120" alt="" /></a><br /><sub><b>DevilConnection</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/wyrmstooth"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cobtds.jpg" width="120" alt="" /></a><br /><sub><b>Wyrmstooth</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/scriptorium-master-of-manuscripts"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cob8ag.jpg" width="120" alt="" /></a><br /><sub><b>Scriptorium: Master of Manuscripts</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/twilight-horizon"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cobag7.jpg" width="120" alt="" /></a><br /><sub><b>Twilight Horizon</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sammy-jukes-twin-lakes"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8ov0.jpg" width="120" alt="" /></a><br /><sub><b>Sammy Jukes: Twin Lakes</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/smog-city"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8q1q.jpg" width="120" alt="" /></a><br /><sub><b>Smog City</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hangin-off"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cocd4l.jpg" width="120" alt="" /></a><br /><sub><b>Hangin' Off!</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tomb-raider-the-last-revelation"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co9fnl.jpg" width="120" alt="" /></a><br /><sub><b>Tomb Raider: The Last Revelation</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/psychopath-massacre"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8eiu.jpg" width="120" alt="" /></a><br /><sub><b>Psychopath Massacre</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/unlighted"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8z9b.jpg" width="120" alt="" /></a><br /><sub><b>Unlighted</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tarzan-vr"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8cvx.jpg" width="120" alt="" /></a><br /><sub><b>Tarzan VR</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/parse-o-rhythm"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8f6p.jpg" width="120" alt="" /></a><br /><sub><b>Parse-O-Rhythm</b></sub></td>
 </tr>
 </table>
 
@@ -68,7 +68,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (266,864 games).
+More in **[missing/](missing/README.md)** (260,535 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -113,4 +113,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,186 soundtracks &middot; last updated 2026-12-28T08:16:23.360Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,186 soundtracks &middot; last updated 2026-12-28T12:41:04.470Z</sub>
