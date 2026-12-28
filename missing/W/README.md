@@ -380,6 +380,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Walking Simulator A Month Club (Complete Edition) | 136100 | [136100-walking-simulator-a-month-club-complete-edition.json](./136100-walking-simulator-a-month-club-complete-edition.json) |
 | Walking Steel | 313645 | [313645-walking-steel.json](./313645-walking-steel.json) |
 | Walking Street Survivors | 436210 | [436210-walking-street-survivors.json](./436210-walking-street-survivors.json) |
+| Walking the Mirrored Night With the Moon | 439000 | [439000-walking-the-mirrored-night-with-the-moon.json](./439000-walking-the-mirrored-night-with-the-moon.json) |
 | Walking Tourist | 134935 | [134935-walking-tourist.json](./134935-walking-tourist.json) |
 | Walking War Robots | 59759 | [59759-walking-war-robots.json](./59759-walking-war-robots.json) |
 | Walking With Beasts: Operation Salvage | 147898 | [147898-walking-with-beasts-operation-salvage.json](./147898-walking-with-beasts-operation-salvage.json) |
@@ -8325,6 +8326,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Worthy Opponent | 70275 | [70275-worthy-opponent.json](./70275-worthy-opponent.json) |
 | Wortpfad | 438988 | [438988-wortpfad.json](./438988-wortpfad.json) |
 | WortWechsel | 58232 | [58232-wortwechsel.json](./58232-wortwechsel.json) |
+| Wortzirkus | 438999 | [438999-wortzirkus.json](./438999-wortzirkus.json) |
 | Woten | 107584 | [107584-woten.json](./107584-woten.json) |
 | Woten DX: Traveller's Dream | 220723 | [220723-woten-dx-travellers-dream.json](./220723-woten-dx-travellers-dream.json) |
 | Woter-a tale of two water cans | 134754 | [134754-woter-a-tale-of-two-water-cans.json](./134754-woter-a-tale-of-two-water-cans.json) |
@@ -8340,6 +8342,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Would You Rather? For Battle Royale | 106779 | [106779-would-you-rather-for-battle-royale.json](./106779-would-you-rather-for-battle-royale.json) |
 | Would you rather?! | 90677 | [90677-would-you-rather.json](./90677-would-you-rather.json) |
 | Would You Still Love Me? | 335321 | [335321-would-you-still-love-me.json](./335321-would-you-still-love-me.json) |
+| Wound Down | 439007 | [439007-wound-down.json](./439007-wound-down.json) |
 | Wound Man | 273385 | [273385-wound-man.json](./273385-wound-man.json) |
 | Wound of the West | 143582 | [143582-wound-of-the-west.json](./143582-wound-of-the-west.json) |
 | Wounded by Words | 57241 | [57241-wounded-by-words.json](./57241-wounded-by-words.json) |
