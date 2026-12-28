@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T04:56:19.952Z",
-  "total_soundtracks": 5132,
+  "generated_at": "2026-12-28T05:06:08.245Z",
+  "total_soundtracks": 5136,
   "games": [
     {
       "igdb_id": 292844,
@@ -935,6 +935,19 @@
           "album_name": "Ad Infinitum (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1IHaOvoxtp2RFqd8iyKekF",
           "apple_music_url": "https://music.apple.com/us/album/ad-infinitum-original-game-soundtrack/1746294778",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 310244,
+      "game_name": "Ad Shoot",
+      "game_url": "https://ostdb.net/games/ad-shoot",
+      "albums": [
+        {
+          "album_name": "Ad Shoot Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6y1aeL6oJ1gcsbDmouVd5X",
+          "apple_music_url": "https://music.apple.com/us/album/ad-shoot-original-soundtrack/1817782248",
           "album_link_url": ""
         }
       ]
@@ -4673,6 +4686,19 @@
           "album_name": "Baldur's Gate 3 Guitar Collection",
           "spotify_url": "https://open.spotify.com/album/5DZhuqUUpEHCknlL7tSplR",
           "apple_music_url": "https://music.apple.com/us/album/baldurs-gate-3-guitar-collection/1749241998",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 310726,
+      "game_name": "Balkan Bloodbath",
+      "game_url": "https://ostdb.net/games/balkan-bloodbath",
+      "albums": [
+        {
+          "album_name": "Balkan Bloodbath (The Official Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7avXewAFXBDvkUEjLsPWJW",
+          "apple_music_url": "https://music.apple.com/us/album/balkan-bloodbath-the-official-soundtrack-ep/1745680954",
           "album_link_url": ""
         }
       ]
@@ -10102,6 +10128,19 @@
           "album_name": "The Cold Dark: Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2VD6G4tKSvpMa12Cc3DjIO",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 310254,
+      "game_name": "ColdRidge",
+      "game_url": "https://ostdb.net/games/coldridge",
+      "albums": [
+        {
+          "album_name": "Coldridge (Original Score)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/coldridge-original-score/1867483249",
           "album_link_url": ""
         }
       ]
@@ -40345,6 +40384,19 @@
           "album_name": "Ragnarok Online BGM, Pt.2 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7BDoHwSZD324g4na77mPog",
           "apple_music_url": "https://music.apple.com/us/album/ragnarok-online-bgm-pt-2-original-soundtrack/1887773798",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 310806,
+      "game_name": "Raid on Rift",
+      "game_url": "https://ostdb.net/games/raid-on-rift",
+      "albums": [
+        {
+          "album_name": "Raid on Rift (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0p9WQMBJe7Isu2mGnCfPP0",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
