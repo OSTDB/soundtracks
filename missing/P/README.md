@@ -14314,7 +14314,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PUBG: Battlegrounds - Season 24 | 279575 | [279575-pubg-battlegrounds-season-24.json](./279575-pubg-battlegrounds-season-24.json) |
 | PUBG: Battlegrounds - Season 25 | 279576 | [279576-pubg-battlegrounds-season-25.json](./279576-pubg-battlegrounds-season-25.json) |
 | PUBG: Battlegrounds - Season 26 | 279578 | [279578-pubg-battlegrounds-season-26.json](./279578-pubg-battlegrounds-season-26.json) |
-| PUBG: Blindspot | 321135 | [321135-pubg-blindspot.json](./321135-pubg-blindspot.json) |
 | Public Access TV: Superstar! | 184235 | [184235-public-access-tv-superstar.json](./184235-public-access-tv-superstar.json) |
 | Public Backrooms | 436631 | [436631-public-backrooms.json](./436631-public-backrooms.json) |
 | Public Bounce | 216940 | [216940-public-bounce.json](./216940-public-bounce.json) |
