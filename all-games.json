@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T01:26:37.833Z",
-  "total_soundtracks": 5058,
+  "generated_at": "2026-12-28T01:36:15.811Z",
+  "total_soundtracks": 5063,
   "games": [
     {
       "igdb_id": 292844,
@@ -1738,6 +1738,19 @@
           "album_name": "Alchemy Story (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4cKGHCqNnRv5joo58sokH4",
           "apple_music_url": "https://music.apple.com/us/album/alchemy-story-original-game-soundtrack/1513243924",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 318114,
+      "game_name": "Aldo: Memory of the Kingdom",
+      "game_url": "https://ostdb.net/games/aldo-memory-of-the-kingdom",
+      "albums": [
+        {
+          "album_name": "Aldo: Memory of the Kingdom (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5GT8xhwlN6XLhIZXXuQHAv",
+          "apple_music_url": "https://music.apple.com/us/album/aldo-memory-of-the-kingdom-original-video-game-soundtrack/1805864152",
           "album_link_url": ""
         }
       ]
@@ -8267,6 +8280,19 @@
           "album_name": "Call of Duty®: Modern Warfare III (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ckWCNAs9yTEdoEq6LVYZX",
           "apple_music_url": "https://music.apple.com/us/album/call-of-duty-modern-warfare-iii-original-soundtrack/1714908531",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 318510,
+      "game_name": "Call of Duty: Modern Warfare III - Season 6",
+      "game_url": "https://ostdb.net/games/call-of-duty-modern-warfare-iii-season-6",
+      "albums": [
+        {
+          "album_name": "Call of Duty®: Modern Warfare III Season 6 (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3t6uj7TK9inQERCqkBSnQp",
+          "apple_music_url": "https://music.apple.com/us/album/call-of-duty-modern-warfare-iii-season-6-original/1771949796",
           "album_link_url": ""
         }
       ]
@@ -15143,6 +15169,19 @@
           "album_name": "Duck Season (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/10yYFeR6qHi1F80ajpAEFk",
           "apple_music_url": "https://music.apple.com/us/album/duck-season-original-soundtrack/1351088176",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 318167,
+      "game_name": "Duck Side of the Moon",
+      "game_url": "https://ostdb.net/games/duck-side-of-the-moon",
+      "albums": [
+        {
+          "album_name": "Duck Side of the Moon (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0ZvlIG1IyjJvgpq09M8zfL",
+          "apple_music_url": "https://music.apple.com/us/album/duck-side-of-the-moon-original-soundtrack/6776787203",
           "album_link_url": ""
         }
       ]
@@ -23786,6 +23825,19 @@
           "album_name": "Hellgate: London Original Video Game Soundtrack",
           "spotify_url": "https://open.spotify.com/album/0z8WtBB9fInccrwLHMCjkx",
           "apple_music_url": "https://music.apple.com/us/album/hellgate-london-original-video-game-soundtrack/278601564",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 318223,
+      "game_name": "Hello Counsel",
+      "game_url": "https://ostdb.net/games/hello-counsel",
+      "albums": [
+        {
+          "album_name": "Hello Counsel (Original Visual Novel Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3ZFskxKFUCENOvpQDPIy5v",
+          "apple_music_url": "https://music.apple.com/us/album/hello-counsel-original-visual-novel-soundtrack/1698441223",
           "album_link_url": ""
         }
       ]
@@ -42643,6 +42695,19 @@
           "album_name": "Rosewater (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/30iETJbZvcB3p2tTHdwrOR",
           "apple_music_url": "https://music.apple.com/us/album/rosewater-original-game-soundtrack/1805620926",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 318124,
+      "game_name": "Rot in Paradise",
+      "game_url": "https://ostdb.net/games/rot-in-paradise",
+      "albums": [
+        {
+          "album_name": "Rot in Paradise (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4xZJhHwP4oQCPp8L8N79wK",
+          "apple_music_url": "https://music.apple.com/us/album/rot-in-paradise-original-soundtrack/1816368080",
           "album_link_url": ""
         }
       ]
