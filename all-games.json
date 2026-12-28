@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T02:46:03.621Z",
-  "total_soundtracks": 5087,
+  "generated_at": "2026-12-28T02:56:31.789Z",
+  "total_soundtracks": 5093,
   "games": [
     {
       "igdb_id": 292844,
@@ -5450,6 +5450,19 @@
       ]
     },
     {
+      "igdb_id": 314394,
+      "game_name": "Bauhaus Bonk",
+      "game_url": "https://ostdb.net/games/bauhaus-bonk",
+      "albums": [
+        {
+          "album_name": "Bauhaus Bonk (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4F4fLAcHkum2kIwNKlnWsa",
+          "apple_music_url": "https://music.apple.com/us/album/bauhaus-bonk-original-game-soundtrack-ep/1794282995",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2136,
       "game_name": "Bayonetta",
       "game_url": "https://ostdb.net/games/bayonetta",
@@ -8889,6 +8902,19 @@
       ]
     },
     {
+      "igdb_id": 314672,
+      "game_name": "Cat Astro Phi",
+      "game_url": "https://ostdb.net/games/cat-astro-phi",
+      "albums": [
+        {
+          "album_name": "Cat Astro Phi (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6TLe6pRAS2lXntMuWFQcoE",
+          "apple_music_url": "https://music.apple.com/us/album/cat-astro-phi-original-game-soundtrack/1766926892",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 101869,
       "game_name": "Cat Quest II",
       "game_url": "https://ostdb.net/games/cat-quest-ii",
@@ -9533,6 +9559,19 @@
           "album_name": "Chronicon (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5sidGxAGdozW3diqAWOZcu",
           "apple_music_url": "https://music.apple.com/us/album/chronicon-original-game-soundtrack/1528627362",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 314369,
+      "game_name": "Chronicon: Survivors",
+      "game_url": "https://ostdb.net/games/chronicon-survivors",
+      "albums": [
+        {
+          "album_name": "Chronicon: Survivors (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1ammGp0fGXpjFzb2UFlCD9",
+          "apple_music_url": "https://music.apple.com/us/album/chronicon-survivors-official-game-soundtrack/1761989809",
           "album_link_url": ""
         }
       ]
@@ -27465,6 +27504,19 @@
       ]
     },
     {
+      "igdb_id": 314705,
+      "game_name": "Kimi sae Ireba",
+      "game_url": "https://ostdb.net/games/kimi-sae-ireba",
+      "albums": [
+        {
+          "album_name": "Kimi Sae Ireba (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1a87M7ZonCPyu0A7Yx1WzM",
+          "apple_music_url": "https://music.apple.com/us/album/kimi-sae-ireba-original-soundtrack/1704249055",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 360209,
       "game_name": "Kimochii Classroom",
       "game_url": "https://ostdb.net/games/kimochii-classroom",
@@ -38648,6 +38700,19 @@
           "album_name": "Poinpy (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3Vn06TejZbBUWPNlR6QxZ1",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 314720,
+      "game_name": "Pokémon Berilo",
+      "game_url": "https://ostdb.net/games/pokemon-berilo",
+      "albums": [
+        {
+          "album_name": "Pokémon Berilo Soundtrack (Vol. 1)",
+          "spotify_url": "https://open.spotify.com/album/5K4WHJL4Rz0yzRnE9PV9DV",
+          "apple_music_url": "https://music.apple.com/us/album/pok%C3%A9mon-berilo-soundtrack-vol-1/1674661313",
           "album_link_url": ""
         }
       ]
@@ -59731,6 +59796,19 @@
           "spotify_url": "https://open.spotify.com/album/5PRIjjUUjKFJyFQIMvlj85",
           "apple_music_url": "https://music.apple.com/us/album/warhammer-vermintide-2-original-soundtrack/1745067094",
           "album_link_url": "https://album.link/i/1745067094"
+        }
+      ]
+    },
+    {
+      "igdb_id": 314400,
+      "game_name": "Warhammer: Vermintide 2 - Versus",
+      "game_url": "https://ostdb.net/games/warhammer-vermintide-2-versus",
+      "albums": [
+        {
+          "album_name": "Warhammer: Vermintide 2 - Versus (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/36tbhNfd3wbMmjIoQfhiJf",
+          "apple_music_url": "https://music.apple.com/us/album/warhammer-vermintide-2-versus-original-soundtrack/1818765714",
+          "album_link_url": ""
         }
       ]
     },
