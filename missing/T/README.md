@@ -9235,7 +9235,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fox Hare Disaster: Chapter One | 321882 | [321882-the-fox-hare-disaster-chapter-one.json](./321882-the-fox-hare-disaster-chapter-one.json) |
 | The Fox in the Forest | 177618 | [177618-the-fox-in-the-forest.json](./177618-the-fox-in-the-forest.json) |
 | The Fox's Drawing World | 188748 | [188748-the-foxs-drawing-world.json](./188748-the-foxs-drawing-world.json) |
-| The Fox's Way Home | 308875 | [308875-the-foxs-way-home.json](./308875-the-foxs-way-home.json) |
 | The Foxglove Catcher | 229755 | [229755-the-foxglove-catcher.json](./229755-the-foxglove-catcher.json) |
 | The Fractured Shimmer | 328688 | [328688-the-fractured-shimmer.json](./328688-the-fractured-shimmer.json) |
 | The Fragment | 120369 | [120369-the-fragment.json](./120369-the-fragment.json) |
