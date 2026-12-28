@@ -5261,6 +5261,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chickhack | 41169 | [41169-chickhack.json](./41169-chickhack.json) |
 | Chickie Catchers | 238667 | [238667-chickie-catchers.json](./238667-chickie-catchers.json) |
 | Chickip Dancers: Nori-nori Dance de Kokoro mo Odoru | 222365 | [222365-chickip-dancers-nori-nori-dance-de-kokoro-mo-odoru.json](./222365-chickip-dancers-nori-nori-dance-de-kokoro-mo-odoru.json) |
+| Chicks vs Ducks | 439039 | [439039-chicks-vs-ducks.json](./439039-chicks-vs-ducks.json) |
 | Chicku | 181397 | [181397-chicku.json](./181397-chicku.json) |
 | Chickweed | 203626 | [203626-chickweed.json](./203626-chickweed.json) |
 | Chicky Woggy | 41421 | [41421-chicky-woggy.json](./41421-chicky-woggy.json) |
@@ -10074,6 +10075,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Conquest of the New World: Deluxe Edition | 2616 | [2616-conquest-of-the-new-world-deluxe-edition.json](./2616-conquest-of-the-new-world-deluxe-edition.json) |
 | Conquest of the World | 47293 | [47293-conquest-of-the-world.json](./47293-conquest-of-the-world.json) |
 | Conquest Online | 77718 | [77718-conquest-online.json](./77718-conquest-online.json) |
+| Conquest Tactics: Judgment Day - Expansion | 439031 | [439031-conquest-tactics-judgment-day-expansion.json](./439031-conquest-tactics-judgment-day-expansion.json) |
+| Conquest Tactics: Realm of Sin - Belladonna Seraphim Costume | 439030 | [439030-conquest-tactics-realm-of-sin-belladonna-seraphim-costume.json](./439030-conquest-tactics-realm-of-sin-belladonna-seraphim-costume.json) |
 | Conquest Tides | 434652 | [434652-conquest-tides.json](./434652-conquest-tides.json) |
 | Conquest: Divide and Conquer | 66262 | [66262-conquest-divide-and-conquer.json](./66262-conquest-divide-and-conquer.json) |
 | Conquest: Medieval Kingdoms | 147368 | [147368-conquest-medieval-kingdoms.json](./147368-conquest-medieval-kingdoms.json) |
