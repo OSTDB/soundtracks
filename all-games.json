@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T00:35:44.439Z",
-  "total_soundtracks": 5030,
+  "generated_at": "2026-12-28T00:36:52.410Z",
+  "total_soundtracks": 5034,
   "games": [
     {
       "igdb_id": 292844,
@@ -13676,6 +13676,19 @@
           "album_name": "dirtbag MAHJONG Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4YDtiXycxg4HJ4mUajmhTi",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 320425,
+      "game_name": "Disaster Blaster",
+      "game_url": "https://ostdb.net/games/disaster-blaster",
+      "albums": [
+        {
+          "album_name": "Disaster Blaster Original Soundtrack (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5HUmxPveSoPbdqnhGSXyEN",
+          "apple_music_url": "https://music.apple.com/us/album/disaster-blaster-original-soundtrack-original-videogame/1806335588",
           "album_link_url": ""
         }
       ]
@@ -30429,6 +30442,19 @@
       ]
     },
     {
+      "igdb_id": 319970,
+      "game_name": "Marvel Mystic Mayhem",
+      "game_url": "https://ostdb.net/games/marvel-mystic-mayhem",
+      "albums": [
+        {
+          "album_name": "MARVEL Mystic Mayhem (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1bD6OMF3w8ctFvf7eHNnx3",
+          "apple_music_url": "https://music.apple.com/us/album/marvel-mystic-mayhem-original-video-game-soundtrack/1820478663",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 294041,
       "game_name": "Marvel Rivals",
       "game_url": "https://ostdb.net/games/marvel-rivals",
@@ -32766,6 +32792,19 @@
           "album_name": "Moon Mystery (Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5H47WwTqoiqFQ2l5KrzUH4",
           "apple_music_url": "https://music.apple.com/us/album/moon-mystery-video-game-soundtrack/1774673651",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 319876,
+      "game_name": "Moonfrost",
+      "game_url": "https://ostdb.net/games/moonfrost",
+      "albums": [
+        {
+          "album_name": "Moonfrost (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5ddQe04YmCI8Ct9wkK9xVR",
+          "apple_music_url": "https://music.apple.com/us/album/moonfrost-original-soundtrack/1762865668",
           "album_link_url": ""
         }
       ]
@@ -50446,6 +50485,19 @@
           "album_name": "Teardown, Relics of Barkuna (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5b05gllgUmCdyDzXJzGZPr",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 319867,
+      "game_name": "Techno Drive",
+      "game_url": "https://ostdb.net/games/techno-drive",
+      "albums": [
+        {
+          "album_name": "Techno Drive (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7g1Ot0njtsEhhTiQ1xuzKx",
+          "apple_music_url": "https://music.apple.com/us/album/techno-drive-original-soundtrack/1765051449",
           "album_link_url": ""
         }
       ]
