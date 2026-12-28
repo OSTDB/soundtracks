@@ -3565,7 +3565,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What Now? | 183534 | [183534-what-now.json](./183534-what-now.json) |
 | What Remains | 121834 | [121834-what-remains.json](./121834-what-remains.json) |
 | What Remains | 260665 | [260665-what-remains.json](./260665-what-remains.json) |
-| What Remains | 318969 | [318969-what-remains.json](./318969-what-remains.json) |
 | What Remains of Us | 256288 | [256288-what-remains-of-us.json](./256288-what-remains-of-us.json) |
 | What She Didn't Say | 62366 | [62366-what-she-didnt-say.json](./62366-what-she-didnt-say.json) |
 | What Should I Eat | 360853 | [360853-what-should-i-eat.json](./360853-what-should-i-eat.json) |
