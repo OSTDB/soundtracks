@@ -1319,7 +1319,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Venge.io | 137531 | [137531-venge-io.json](./137531-venge-io.json) |
 | Vengeance | 34876 | [34876-vengeance.json](./34876-vengeance.json) |
 | Vengeance | 55019 | [55019-vengeance.json](./55019-vengeance.json) |
-| Vengeance Hunters | 309302 | [309302-vengeance-hunters.json](./309302-vengeance-hunters.json) |
 | Vengeance is Mine | 173089 | [173089-vengeance-is-mine.json](./173089-vengeance-is-mine.json) |
 | Vengeance of Excalibur | 72015 | [72015-vengeance-of-excalibur.json](./72015-vengeance-of-excalibur.json) |
 | Vengeance of Mr. Peppermint | 250012 | [250012-vengeance-of-mr-peppermint.json](./250012-vengeance-of-mr-peppermint.json) |
