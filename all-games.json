@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-27T07:06:05.722Z",
-  "total_soundtracks": 5018,
+  "generated_at": "2026-12-28T00:06:11.047Z",
+  "total_soundtracks": 5023,
   "games": [
     {
       "igdb_id": 292844,
@@ -6683,6 +6683,19 @@
       ]
     },
     {
+      "igdb_id": 321312,
+      "game_name": "Blood West: Dead Man’s Promise",
+      "game_url": "https://ostdb.net/games/blood-west-dead-man-s-promise",
+      "albums": [
+        {
+          "album_name": "Blood West: Dead Man's Promise (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/50aBl8ybuBzVJjTTcnuUrf",
+          "apple_music_url": "https://music.apple.com/us/album/blood-west-dead-mans-promise-original-game-soundtrack/1840191990",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 369770,
       "game_name": "Blood West: Scavengers",
       "game_url": "https://ostdb.net/games/blood-west-scavengers",
@@ -11501,6 +11514,19 @@
           "album_name": "Dance Collider (VR OST)",
           "spotify_url": "https://open.spotify.com/album/45U8mNKMXx4kmkDymkfyU8",
           "apple_music_url": "https://music.apple.com/us/album/dance-collider-vr-ost/1644835638",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 321579,
+      "game_name": "Danchi Days",
+      "game_url": "https://ostdb.net/games/danchi-days",
+      "albums": [
+        {
+          "album_name": "Danchi Days (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6w7KgcY5xJgL6ZeiSn4BMY",
+          "apple_music_url": "https://music.apple.com/us/album/danchi-days-original-game-soundtrack/6827807996",
           "album_link_url": ""
         }
       ]
@@ -19907,6 +19933,19 @@
       ]
     },
     {
+      "igdb_id": 321440,
+      "game_name": "G-Switch 4: Creator",
+      "game_url": "https://ostdb.net/games/g-switch-4-creator",
+      "albums": [
+        {
+          "album_name": "G-Switch 4: Creator (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7xH5TnEQJRJ7u3J0VJVUXE",
+          "apple_music_url": "https://music.apple.com/us/album/g-switch-4-creator-original-soundtrack/1699993316",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 103264,
       "game_name": "Gadgeteer",
       "game_url": "https://ostdb.net/games/gadgeteer",
@@ -24179,6 +24218,19 @@
       ]
     },
     {
+      "igdb_id": 321267,
+      "game_name": "Holy Undead",
+      "game_url": "https://ostdb.net/games/holy-undead",
+      "albums": [
+        {
+          "album_name": "Holy Undead Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5QiGw5VXRnewfKpZukIpuU",
+          "apple_music_url": "https://music.apple.com/us/album/holy-undead-original-soundtrack/1847292184",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 397543,
       "game_name": "Home Invader",
       "game_url": "https://ostdb.net/games/home-invader",
@@ -27732,6 +27784,19 @@
           "album_name": "Landinar: Into the Void (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7sfEizNlqI0SgPHj8dZ1qU",
           "apple_music_url": "https://music.apple.com/us/album/landinar-into-the-void-original-game-soundtrack/1464952578",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 321422,
+      "game_name": "Lando: Me? A Hero?",
+      "game_url": "https://ostdb.net/games/lando-me-a-hero",
+      "albums": [
+        {
+          "album_name": "Lando Me? A Hero? (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0e2ftdhRygTgx7iVVZKkCM",
+          "apple_music_url": "https://music.apple.com/us/album/lando-me-a-hero-official-soundtrack/1777218023",
           "album_link_url": ""
         }
       ]
