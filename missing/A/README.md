@@ -8620,7 +8620,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anomaly Hunter | 136495 | [136495-anomaly-hunter.json](./136495-anomaly-hunter.json) |
 | Anomaly Manual: Aquarium | 436048 | [436048-anomaly-manual-aquarium.json](./436048-anomaly-manual-aquarium.json) |
 | Anomaly Planet | 437616 | [437616-anomaly-planet.json](./437616-anomaly-planet.json) |
-| Anomaly President | 320975 | [320975-anomaly-president.json](./320975-anomaly-president.json) |
 | Anomaly Report | 257424 | [257424-anomaly-report.json](./257424-anomaly-report.json) |
 | Anomaly Zone | 126299 | [126299-anomaly-zone.json](./126299-anomaly-zone.json) |
 | Anomaly: Girls Beyond Science | 231417 | [231417-anomaly-girls-beyond-science.json](./231417-anomaly-girls-beyond-science.json) |
