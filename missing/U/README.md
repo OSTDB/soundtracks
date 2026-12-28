@@ -2594,7 +2594,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unroaded | 115440 | [115440-unroaded.json](./115440-unroaded.json) |
 | Unroll Me | 100083 | [100083-unroll-me.json](./100083-unroll-me.json) |
 | Unrooted | 204366 | [204366-unrooted.json](./204366-unrooted.json) |
-| Unrooted | 317712 | [317712-unrooted.json](./317712-unrooted.json) |
 | Unruly Ghouls | 31452 | [31452-unruly-ghouls.json](./31452-unruly-ghouls.json) |
 | Unruly Heroes | 37026 | [37026-unruly-heroes.json](./37026-unruly-heroes.json) |
 | Unruly Octopus | 193789 | [193789-unruly-octopus.json](./193789-unruly-octopus.json) |
