@@ -6769,7 +6769,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dice: Devils Game | 188041 | [188041-dice-devils-game.json](./188041-dice-devils-game.json) |
 | Dice: DNA Intergrated Cybernetic Enterprises | 65514 | [65514-dice-dna-intergrated-cybernetic-enterprises.json](./65514-dice-dna-intergrated-cybernetic-enterprises.json) |
 | Dice: The Dice Game! | 229971 | [229971-dice-the-dice-game.json](./229971-dice-the-dice-game.json) |
-| Dicealot | 319726 | [319726-dicealot.json](./319726-dicealot.json) |
 | Diced Pilot | 236648 | [236648-diced-pilot.json](./236648-diced-pilot.json) |
 | Dicefeat | 184459 | [184459-dicefeat.json](./184459-dicefeat.json) |
 | Diceheart | 237034 | [237034-diceheart.json](./237034-diceheart.json) |
