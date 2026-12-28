@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T00:06:11.047Z",
-  "total_soundtracks": 5023,
+  "generated_at": "2026-12-28T00:16:07.913Z",
+  "total_soundtracks": 5027,
   "games": [
     {
       "igdb_id": 292844,
@@ -2563,6 +2563,19 @@
           "album_name": "Anomaly Agent (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/43W7ieSDXe7pAVYh6PIBi1",
           "apple_music_url": "https://music.apple.com/us/album/anomaly-agent-original-game-soundtrack/1721945744",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 320975,
+      "game_name": "Anomaly President",
+      "game_url": "https://ostdb.net/games/anomaly-president",
+      "albums": [
+        {
+          "album_name": "Anomaly President (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2yThXFfZVCwgT2wb3V0aLC",
+          "apple_music_url": "https://music.apple.com/us/album/anomaly-president-original-game-soundtrack/6786798923",
           "album_link_url": ""
         }
       ]
@@ -39064,6 +39077,19 @@
       ]
     },
     {
+      "igdb_id": 321135,
+      "game_name": "PUBG: Blindspot",
+      "game_url": "https://ostdb.net/games/pubg-blindspot",
+      "albums": [
+        {
+          "album_name": "PUBG: BLINDSPOT (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1ToCWqBRzYHRSJr4CGrgQy",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 351592,
       "game_name": "Pullback Racers",
       "game_url": "https://ostdb.net/games/pullback-racers",
@@ -41346,6 +41372,19 @@
           "album_name": "Rez Infinite Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/3TZLYfPfAg5TrIYZ1xfelA",
           "apple_music_url": "https://music.apple.com/us/album/rez-infinite-original-soundtrack/1590791625",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 320841,
+      "game_name": "Ribbit Rogue",
+      "game_url": "https://ostdb.net/games/ribbit-rogue",
+      "albums": [
+        {
+          "album_name": "Ribbit Rogue (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0qTlJoeQF3QHIohaCNFMNT",
+          "apple_music_url": "https://music.apple.com/us/album/ribbit-rogue-original-soundtrack/6809096966",
           "album_link_url": ""
         }
       ]
@@ -43822,6 +43861,19 @@
           "album_name": "Seven Days Until Morning (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1gObQOkfFidSpOG1VdHS2B",
           "apple_music_url": "https://music.apple.com/us/album/seven-days-until-morning-original-game-soundtrack/1824200482",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 321013,
+      "game_name": "Seven Seas: Adventures",
+      "game_url": "https://ostdb.net/games/seven-seas-adventures",
+      "albums": [
+        {
+          "album_name": "Seven Seas: Adventures (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/72ouWVfrDq9NzoxGm2qFGu",
+          "apple_music_url": "https://music.apple.com/us/album/seven-seas-adventures-original-video-game-soundtrack/6831190725",
           "album_link_url": ""
         }
       ]
