@@ -1730,7 +1730,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haron: The Riverside | 188822 | [188822-haron-the-riverside.json](./188822-haron-the-riverside.json) |
 | Harp | 145597 | [145597-harp.json](./145597-harp.json) |
 | Harp | 72346 | [72346-harp.json](./72346-harp.json) |
-| Harpagun | 318083 | [318083-harpagun.json](./318083-harpagun.json) |
 | Harpman: Fight Against Evil | 114658 | [114658-harpman-fight-against-evil.json](./114658-harpman-fight-against-evil.json) |
 | Harpoon | 14874 | [14874-harpoon.json](./14874-harpoon.json) |
 | Harpoon | 209239 | [209239-harpoon.json](./209239-harpoon.json) |
