@@ -1017,7 +1017,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zero-G-Racer | 235554 | [235554-zero-g-racer.json](./235554-zero-g-racer.json) |
 | Zero-K | 13360 | [13360-zero-k.json](./13360-zero-k.json) |
 | Zero-Point | 149253 | [149253-zero-point.json](./149253-zero-point.json) |
-| Zero-Sum Heart | 312497 | [312497-zero-sum-heart.json](./312497-zero-sum-heart.json) |
 | Zero: Circle of Flow | 145579 | [145579-zero-circle-of-flow.json](./145579-zero-circle-of-flow.json) |
 | Zero: Tsukihami no Kamen | 26142 | [26142-zero-tsukihami-no-kamen.json](./26142-zero-tsukihami-no-kamen.json) |
 | Zero/Sum | 101180 | [101180-zero-sum.json](./101180-zero-sum.json) |
@@ -1963,7 +1962,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | ZombieGirl 2: The Lovers | 137335 | [137335-zombiegirl-2-the-lovers.json](./137335-zombiegirl-2-the-lovers.json) |
 | ZombieGirl Side:S Sister | 137336 | [137336-zombiegirl-side-s-sister.json](./137336-zombiegirl-side-s-sister.json) |
 | Zombiegrinder 60000 | 11343 | [11343-zombiegrinder-60000.json](./11343-zombiegrinder-60000.json) |
-| Zombiehood | 312490 | [312490-zombiehood.json](./312490-zombiehood.json) |
 | ZombieHunt | 86573 | [86573-zombiehunt.json](./86573-zombiehunt.json) |
 | ZombieHunterZ | 101335 | [101335-zombiehunterz.json](./101335-zombiehunterz.json) |
 | Zombieland: Headshot Fever | 145065 | [145065-zombieland-headshot-fever.json](./145065-zombieland-headshot-fever.json) |
