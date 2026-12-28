@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 5,034" src="https://img.shields.io/badge/soundtracks-5%2C034-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 4,528" src="https://img.shields.io/badge/games-4%2C528-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 272,266" src="https://img.shields.io/badge/missing-272%2C266-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 270,780" src="https://img.shields.io/badge/missing-270%2C780-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/that-which-surrounds"></a><br /><sub><b>That Which Surrounds</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/split-brain"></a><br /><sub><b>Split Brain</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/coliseum"></a><br /><sub><b>Coliseum</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/islets-defense"></a><br /><sub><b>Islets Defense</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/interstate-35"></a><br /><sub><b>Interstate 35</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hearts-of-iron-iv-gotterdammerung"></a><br /><sub><b>Hearts of Iron IV: Götterdämmerung</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/that-which-surrounds"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co90qj.jpg" width="120" alt="" /></a><br /><sub><b>That Which Surrounds</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/split-brain"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co93p4.jpg" width="120" alt="" /></a><br /><sub><b>Split Brain</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/coliseum"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co90rs.jpg" width="120" alt="" /></a><br /><sub><b>Coliseum</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fling-with-a-tiefling"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co919s.jpg" width="120" alt="" /></a><br /><sub><b>Fling with a Tiefling</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/islets-defense"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/coa08g.jpg" width="120" alt="" /></a><br /><sub><b>Islets Defense</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/interstate-35"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co91hv.jpg" width="120" alt="" /></a><br /><sub><b>Interstate 35</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/culinarium"></a><br /><sub><b>Culinarium</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fallen-angel"></a><br /><sub><b>Fallen Angel</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/flocking-hell"></a><br /><sub><b>Flocking Hell</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/oniriam"></a><br /><sub><b>Oniriam</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tri-breaker-a-sacred-symbols-odyssey"></a><br /><sub><b>Tri Breaker: A Sacred Symbols Odyssey</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/odd-remedy"></a><br /><sub><b>Odd Remedy</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/hearts-of-iron-iv-gotterdammerung"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co91n5.jpg" width="120" alt="" /></a><br /><sub><b>Hearts of Iron IV: Götterdämmerung</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/culinarium"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co9l89.jpg" width="120" alt="" /></a><br /><sub><b>Culinarium</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sagas-of-lumin"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cocl5l.jpg" width="120" alt="" /></a><br /><sub><b>Sagas of Lumin</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/fallen-angel"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co91xx.jpg" width="120" alt="" /></a><br /><sub><b>Fallen Angel</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/flocking-hell"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co9203.jpg" width="120" alt="" /></a><br /><sub><b>Flocking Hell</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dixit-world"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co91z6.jpg" width="120" alt="" /></a><br /><sub><b>Dixit World</b></sub></td>
 </tr>
 </table>
 
@@ -68,7 +68,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (272,266 games).
+More in **[missing/](missing/README.md)** (270,780 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -113,4 +113,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,034 soundtracks &middot; last updated 2026-12-28T00:36:48.226Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,034 soundtracks &middot; last updated 2026-12-28T00:41:04.604Z</sub>
