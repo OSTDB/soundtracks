@@ -3350,6 +3350,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | FFFFFF | 184543 | [184543-ffffff.json](./184543-ffffff.json) |
 | FFFL: Brutalball Manager | 248972 | [248972-fffl-brutalball-manager.json](./248972-fffl-brutalball-manager.json) |
 | Ffflood | 138326 | [138326-ffflood.json](./138326-ffflood.json) |
+| FFX Recomp | 439004 | [439004-ffx-recomp.json](./439004-ffx-recomp.json) |
 | FFX Runner | 8776 | [8776-ffx-runner.json](./8776-ffx-runner.json) |
 | FGTeev Goozy | 167683 | [167683-fgteev-goozy.json](./167683-fgteev-goozy.json) |
 | FhaMazein | 109723 | [109723-fhamazein.json](./109723-fhamazein.json) |
@@ -4101,6 +4102,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Fantasy V-Pixel Freemaster | 315635 | [315635-final-fantasy-v-pixel-freemaster.json](./315635-final-fantasy-v-pixel-freemaster.json) |
 | Final Fantasy VI | 288348 | [288348-final-fantasy-vi.json](./288348-final-fantasy-vi.json) |
 | Final Fantasy VI Advance | 20655 | [20655-final-fantasy-vi-advance.json](./20655-final-fantasy-vi-advance.json) |
+| Final Fantasy VI HD-2D | 439010 | [439010-final-fantasy-vi-hd-2d.json](./439010-final-fantasy-vi-hd-2d.json) |
 | Final Fantasy VI T-Edition + EX | 186095 | [186095-final-fantasy-vi-t-edition-ex.json](./186095-final-fantasy-vi-t-edition-ex.json) |
 | Final Fantasy VI: Brave New World | 148455 | [148455-final-fantasy-vi-brave-new-world.json](./148455-final-fantasy-vi-brave-new-world.json) |
 | Final Fantasy VI: Return of the Dark Sorcerer | 246588 | [246588-final-fantasy-vi-return-of-the-dark-sorcerer.json](./246588-final-fantasy-vi-return-of-the-dark-sorcerer.json) |
@@ -10706,6 +10708,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Futa University | 209487 | [209487-futa-university.json](./209487-futa-university.json) |
 | FutaDomWorld | 138902 | [138902-futadomworld.json](./138902-futadomworld.json) |
 | Futagoza No Paradox | 143521 | [143521-futagoza-no-paradox.json](./143521-futagoza-no-paradox.json) |
+| Futakoi | 439017 | [439017-futakoi.json](./439017-futakoi.json) |
+| Futakoi Alternative: Koi to Shoujo to Machine Gun | 439018 | [439018-futakoi-alternative-koi-to-shoujo-to-machine-gun.json](./439018-futakoi-alternative-koi-to-shoujo-to-machine-gun.json) |
 | Futanari College: Episode 1 | 277995 | [277995-futanari-college-episode-1.json](./277995-futanari-college-episode-1.json) |
 | Futanari di Funghi | 260333 | [260333-futanari-di-funghi.json](./260333-futanari-di-funghi.json) |
 | Futanari Fantasy XX | 97840 | [97840-futanari-fantasy-xx.json](./97840-futanari-fantasy-xx.json) |
