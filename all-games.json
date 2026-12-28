@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T01:56:13.700Z",
-  "total_soundtracks": 5075,
+  "generated_at": "2026-12-28T02:05:58.579Z",
+  "total_soundtracks": 5077,
   "games": [
     {
       "igdb_id": 292844,
@@ -7131,6 +7131,19 @@
           "album_name": "Bombslinger (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ufOHSkPxuMaVfKVgS1oNX",
           "apple_music_url": "https://music.apple.com/us/album/bombslinger-original-soundtrack/1370975348",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 316799,
+      "game_name": "Bonesaw",
+      "game_url": "https://ostdb.net/games/bonesaw",
+      "albums": [
+        {
+          "album_name": "Bonesaw: Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1C3F8Nq8HWlSr82lEMIfCf",
+          "apple_music_url": "https://music.apple.com/us/album/bonesaw-original-soundtrack/884346005",
           "album_link_url": ""
         }
       ]
@@ -42955,6 +42968,19 @@
           "album_name": "Runaway 3 - A Twist of Fate (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0zh21RwHVQrnlMdgR4djQ2",
           "apple_music_url": "https://music.apple.com/us/album/runaway-3-a-twist-of-fate-original-score/1814552933",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 317052,
+      "game_name": "Runeborn",
+      "game_url": "https://ostdb.net/games/runeborn",
+      "albums": [
+        {
+          "album_name": "Runeborn (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/69jT9MPTOI8HvhJMyTVZIq",
+          "apple_music_url": "https://music.apple.com/us/album/runeborn-original-soundtrack/6767541282",
           "album_link_url": ""
         }
       ]
