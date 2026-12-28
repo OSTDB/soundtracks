@@ -7563,6 +7563,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shift 0 | 352204 | [352204-shift-0.json](./352204-shift-0.json) |
 | Shift 2 | 273276 | [273276-shift-2.json](./273276-shift-2.json) |
 | Shift 247 | 94411 | [94411-shift-247.json](./94411-shift-247.json) |
+| Shift 49: CCTV Rules Horror | 438355 | [438355-shift-49-cctv-rules-horror.json](./438355-shift-49-cctv-rules-horror.json) |
 | Shift 87 | 308077 | [308077-shift-87.json](./308077-shift-87.json) |
 | Shift at Midnight | 352789 | [352789-shift-at-midnight.json](./352789-shift-at-midnight.json) |
 | Shift Change | 299868 | [299868-shift-change.json](./299868-shift-change.json) |
@@ -14444,6 +14445,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snowbound: Dead of Winter | 310131 | [310131-snowbound-dead-of-winter.json](./310131-snowbound-dead-of-winter.json) |
 | SnowBrawl | 207685 | [207685-snowbrawl.json](./207685-snowbrawl.json) |
 | Snowbrawll | 235461 | [235461-snowbrawll.json](./235461-snowbrawll.json) |
+| Snowburied! | 438363 | [438363-snowburied.json](./438363-snowburied.json) |
 | Snowcat Simulator | 9479 | [9479-snowcat-simulator.json](./9479-snowcat-simulator.json) |
 | Snowcat Simulator 2011 | 9480 | [9480-snowcat-simulator-2011.json](./9480-snowcat-simulator-2011.json) |
 | Snowcraft | 79725 | [79725-snowcraft.json](./79725-snowcraft.json) |
@@ -17083,6 +17085,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort the Cats | 436635 | [436635-sort-the-cats.json](./436635-sort-the-cats.json) |
 | Sort the Cube | 106392 | [106392-sort-the-cube.json](./106392-sort-the-cube.json) |
 | Sort the Dumplings | 434180 | [434180-sort-the-dumplings.json](./434180-sort-the-dumplings.json) |
+| Sort the Lot | 438350 | [438350-sort-the-lot.json](./438350-sort-the-lot.json) |
 | Sort the Mons | 434755 | [434755-sort-the-mons.json](./434755-sort-the-mons.json) |
 | Sort the Pandas | 435425 | [435425-sort-the-pandas.json](./435425-sort-the-pandas.json) |
 | Sort the Socks | 87624 | [87624-sort-the-socks.json](./87624-sort-the-socks.json) |
@@ -27050,6 +27053,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Subsistence | 34071 | [34071-subsistence.json](./34071-subsistence.json) |
 | SubSpace | 19148 | [19148-subspace.json](./19148-subspace.json) |
 | Subspace Continuum | 308108 | [308108-subspace-continuum.json](./308108-subspace-continuum.json) |
+| Subspace Infinity | 438353 | [438353-subspace-infinity.json](./438353-subspace-infinity.json) |
 | Substantia Cana | 160027 | [160027-substantia-cana.json](./160027-substantia-cana.json) |
 | Substation | 93247 | [93247-substation.json](./93247-substation.json) |
 | Substitute Priest | 271559 | [271559-substitute-priest.json](./271559-substitute-priest.json) |
@@ -30076,6 +30080,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Metroid: Subversion | 222771 | [222771-super-metroid-subversion.json](./222771-super-metroid-subversion.json) |
 | Super Metroid: Unhundred % | 223019 | [223019-super-metroid-unhundred.json](./223019-super-metroid-unhundred.json) |
 | Super Metroid: Z-Factor | 213755 | [213755-super-metroid-z-factor.json](./213755-super-metroid-z-factor.json) |
+| Super Midnight Motorist | 438370 | [438370-super-midnight-motorist.json](./438370-super-midnight-motorist.json) |
 | Super Mighty Power Man: The Champion of the Galaxy | 76258 | [76258-super-mighty-power-man-the-champion-of-the-galaxy.json](./76258-super-mighty-power-man-the-champion-of-the-galaxy.json) |
 | Super Mike: Classic Adventure Game | 199810 | [199810-super-mike-classic-adventure-game.json](./199810-super-mike-classic-adventure-game.json) |
 | Super Miller Land | 355998 | [355998-super-miller-land.json](./355998-super-miller-land.json) |
