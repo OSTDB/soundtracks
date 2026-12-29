@@ -1897,7 +1897,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unfathomable Villa | 112971 | [112971-unfathomable-villa.json](./112971-unfathomable-villa.json) |
 | Unfazed | 31948 | [31948-unfazed.json](./31948-unfazed.json) |
 | Unferat | 135566 | [135566-unferat.json](./135566-unferat.json) |
-| Unfinished | 297902 | [297902-unfinished.json](./297902-unfinished.json) |
 | Unfinished 2 | 338589 | [338589-unfinished-2.json](./338589-unfinished-2.json) |
 | Unfinished Battle | 89389 | [89389-unfinished-battle.json](./89389-unfinished-battle.json) |
 | Unfolded Cube | 295321 | [295321-unfolded-cube.json](./295321-unfolded-cube.json) |
