@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T04:46:20.449Z",
-  "total_soundtracks": 5302,
+  "generated_at": "2026-12-29T04:56:10.632Z",
+  "total_soundtracks": 5306,
   "games": [
     {
       "igdb_id": 292844,
@@ -7655,6 +7655,19 @@
       ]
     },
     {
+      "igdb_id": 293110,
+      "game_name": "Bot Hunt",
+      "game_url": "https://ostdb.net/games/bot-hunt",
+      "albums": [
+        {
+          "album_name": "Bot Hunt! (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/33ONouGyiwF76hEBC6APl8",
+          "apple_music_url": "https://music.apple.com/us/album/bot-hunt-original-game-soundtrack/1784006338",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 22751,
       "game_name": "Bot Vice",
       "game_url": "https://ostdb.net/games/bot-vice",
@@ -11531,6 +11544,19 @@
           "album_name": "Critical Annihilation (Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/53Mqe1enzy5m4wCae2x22T",
           "apple_music_url": "https://music.apple.com/us/album/critical-annihilation-video-game-soundtrack/1082788155",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 293594,
+      "game_name": "Critterball Derby",
+      "game_url": "https://ostdb.net/games/critterball-derby",
+      "albums": [
+        {
+          "album_name": "Critterball Derby (The Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0vINkDISRIAOJtLuupbIZD",
+          "apple_music_url": "https://music.apple.com/us/album/critterball-derby-the-official-soundtrack/1732616538",
           "album_link_url": ""
         }
       ]
@@ -33297,6 +33323,19 @@
       ]
     },
     {
+      "igdb_id": 293155,
+      "game_name": "Microtopia",
+      "game_url": "https://ostdb.net/games/microtopia",
+      "albums": [
+        {
+          "album_name": "Microtopia (original game score)",
+          "spotify_url": "https://open.spotify.com/album/2vJ5icxRWz2va54Fkhpt5u",
+          "apple_music_url": "https://music.apple.com/us/album/microtopia-original-game-score/1793970072",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 120024,
       "game_name": "MicroTown",
       "game_url": "https://ostdb.net/games/microtown",
@@ -47598,6 +47637,19 @@
           "album_name": "Sins of a Solar Empire: Rebellion Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7xuAvuOZH36yFfosvVy6wM",
           "apple_music_url": "https://music.apple.com/us/album/sins-of-a-solar-empire-rebellion-soundtrack/661714136",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 293255,
+      "game_name": "Sipher Odyssey",
+      "game_url": "https://ostdb.net/games/sipher-odyssey",
+      "albums": [
+        {
+          "album_name": "Sipher Odyssey Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/49j4YKj5IIXn4c2bAdSjsG",
+          "apple_music_url": "https://music.apple.com/us/album/sipher-odyssey-original-soundtrack/1782287652",
           "album_link_url": ""
         }
       ]
