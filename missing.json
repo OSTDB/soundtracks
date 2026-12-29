@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T00:47:01.243Z",
-  "total_missing": 252565,
+  "generated_at": "2026-12-29T00:52:37.665Z",
+  "total_missing": 252615,
   "games": [
     {
       "igdb_id": 191680,
@@ -18410,6 +18410,11 @@
       "igdb_id": 120610,
       "game_name": "A Kingdom of Flesh and Stone",
       "file": "missing/A/120610-a-kingdom-of-flesh-and-stone.json"
+    },
+    {
+      "igdb_id": 439272,
+      "game_name": "A Kingdom Slightly Out of Tune",
+      "file": "missing/A/439272-a-kingdom-slightly-out-of-tune.json"
     },
     {
       "igdb_id": 134688,
@@ -38162,6 +38167,11 @@
       "file": "missing/A/97773-akina-dotei-hunt-hen.json"
     },
     {
+      "igdb_id": 439270,
+      "game_name": "Akinashi Haru Birthday-kai Suru zo!",
+      "file": "missing/A/439270-akinashi-haru-birthday-kai-suru-zo.json"
+    },
+    {
       "igdb_id": 18124,
       "game_name": "Akinator",
       "file": "missing/A/18124-akinator.json"
@@ -48260,6 +48270,11 @@
       "igdb_id": 131785,
       "game_name": "Amnesia: Rebirth",
       "file": "missing/A/131785-amnesia-rebirth.json"
+    },
+    {
+      "igdb_id": 439308,
+      "game_name": "Amnesia: The Dark Descent - Remastered 2.0",
+      "file": "missing/A/439308-amnesia-the-dark-descent-remastered-2-0.json"
     },
     {
       "igdb_id": 196001,
@@ -106112,6 +106127,11 @@
       "file": "missing/B/24524-big-city-stories.json"
     },
     {
+      "igdb_id": 439283,
+      "game_name": "Big Cock Inc.",
+      "file": "missing/B/439283-big-cock-inc.json"
+    },
+    {
       "igdb_id": 156194,
       "game_name": "Big Cock Simulator",
       "file": "missing/B/156194-big-cock-simulator.json"
@@ -128905,6 +128925,11 @@
       "igdb_id": 67539,
       "game_name": "Bow and Arrow",
       "file": "missing/B/67539-bow-and-arrow.json"
+    },
+    {
+      "igdb_id": 439277,
+      "game_name": "Bow Before the Horde",
+      "file": "missing/B/439277-bow-before-the-horde.json"
     },
     {
       "igdb_id": 239660,
@@ -172617,6 +172642,11 @@
       "file": "missing/C/263447-chrono-trigger.json"
     },
     {
+      "igdb_id": 439261,
+      "game_name": "Chrono Trigger Decompilation",
+      "file": "missing/C/439261-chrono-trigger-decompilation.json"
+    },
+    {
       "igdb_id": 79447,
       "game_name": "Chrono Trigger: Character Library",
       "file": "missing/C/79447-chrono-trigger-character-library.json"
@@ -194472,6 +194502,11 @@
       "file": "missing/C/150883-cosmic-disco.json"
     },
     {
+      "igdb_id": 439280,
+      "game_name": "Cosmic disOrder",
+      "file": "missing/C/439280-cosmic-disorder.json"
+    },
+    {
       "igdb_id": 229429,
       "game_name": "Cosmic Dream",
       "file": "missing/C/229429-cosmic-dream.json"
@@ -202435,6 +202470,11 @@
       "igdb_id": 245796,
       "game_name": "Crimson Moon",
       "file": "missing/C/245796-crimson-moon.json"
+    },
+    {
+      "igdb_id": 439298,
+      "game_name": "Crimson Moon Tower",
+      "file": "missing/C/439298-crimson-moon-tower.json"
     },
     {
       "igdb_id": 31005,
@@ -247190,6 +247230,11 @@
       "igdb_id": 121581,
       "game_name": "Dino Delivery",
       "file": "missing/D/121581-dino-delivery.json"
+    },
+    {
+      "igdb_id": 439316,
+      "game_name": "Dino Dig Tycoon",
+      "file": "missing/D/439316-dino-dig-tycoon.json"
     },
     {
       "igdb_id": 19591,
@@ -326542,6 +326587,11 @@
       "file": "missing/F/187315-felt-mansion.json"
     },
     {
+      "igdb_id": 439278,
+      "game_name": "Feltcast.tv",
+      "file": "missing/F/439278-feltcast-tv.json"
+    },
+    {
       "igdb_id": 97285,
       "game_name": "Female Knight Fllay: Tentacle Party",
       "file": "missing/F/97285-female-knight-fllay-tentacle-party.json"
@@ -336605,6 +336655,11 @@
       "igdb_id": 198019,
       "game_name": "Fishbowl Racer",
       "file": "missing/F/198019-fishbowl-racer.json"
+    },
+    {
+      "igdb_id": 439301,
+      "game_name": "FishbusinessQuestbusinessfish",
+      "file": "missing/F/439301-fishbusinessquestbusinessfish.json"
     },
     {
       "igdb_id": 206764,
@@ -357842,6 +357897,11 @@
       "file": "missing/F/91360-frontiersman.json"
     },
     {
+      "igdb_id": 439310,
+      "game_name": "Frontizen",
+      "file": "missing/F/439310-frontizen.json"
+    },
+    {
       "igdb_id": 14771,
       "game_name": "Frontline",
       "file": "missing/F/14771-frontline.json"
@@ -369040,6 +369100,11 @@
       "igdb_id": 209592,
       "game_name": "Gamefest Puzzle Classic",
       "file": "missing/G/209592-gamefest-puzzle-classic.json"
+    },
+    {
+      "igdb_id": 439292,
+      "game_name": "GameFrame",
+      "file": "missing/G/439292-gameframe.json"
     },
     {
       "igdb_id": 250211,
@@ -398515,6 +398580,11 @@
       "igdb_id": 39731,
       "game_name": "Gridiron Fight",
       "file": "missing/G/39731-gridiron-fight.json"
+    },
+    {
+      "igdb_id": 439287,
+      "game_name": "Gridiron Football GM",
+      "file": "missing/G/439287-gridiron-football-gm.json"
     },
     {
       "igdb_id": 436990,
@@ -528222,6 +528292,11 @@
       "file": "missing/L/123552-last-chance-vr.json"
     },
     {
+      "igdb_id": 439321,
+      "game_name": "Last Chance: New Paradise",
+      "file": "missing/L/439321-last-chance-new-paradise.json"
+    },
+    {
       "igdb_id": 90316,
       "game_name": "Last Chaos",
       "file": "missing/L/90316-last-chaos.json"
@@ -605630,6 +605705,11 @@
       "igdb_id": 106212,
       "game_name": "Million Dollar Question",
       "file": "missing/M/106212-million-dollar-question.json"
+    },
+    {
+      "igdb_id": 439290,
+      "game_name": "Million Drags",
+      "file": "missing/M/439290-million-drags.json"
     },
     {
       "igdb_id": 130059,
@@ -691467,6 +691547,11 @@
       "file": "missing/O/279499-orbius.json"
     },
     {
+      "igdb_id": 439262,
+      "game_name": "Orbivore",
+      "file": "missing/O/439262-orbivore.json"
+    },
+    {
       "igdb_id": 30115,
       "game_name": "Orbiz",
       "file": "missing/O/30115-orbiz.json"
@@ -696295,6 +696380,11 @@
       "igdb_id": 107054,
       "game_name": "Out of Tune",
       "file": "missing/O/107054-out-of-tune.json"
+    },
+    {
+      "igdb_id": 439271,
+      "game_name": "Out of Tune",
+      "file": "missing/O/439271-out-of-tune.json"
     },
     {
       "igdb_id": 318319,
@@ -715310,6 +715400,11 @@
       "igdb_id": 130122,
       "game_name": "PC Futbol Stars",
       "file": "missing/P/130122-pc-futbol-stars.json"
+    },
+    {
+      "igdb_id": 439263,
+      "game_name": "PC Gamer Chaos: PC Building & Tidy Up",
+      "file": "missing/P/439263-pc-gamer-chaos-pc-building-and-tidy-up.json"
     },
     {
       "igdb_id": 37663,
@@ -749617,6 +749712,11 @@
       "file": "missing/P/307462-poorgirl.json"
     },
     {
+      "igdb_id": 439285,
+      "game_name": "Poorimagesuperstars",
+      "file": "missing/P/439285-poorimagesuperstars.json"
+    },
+    {
       "igdb_id": 236361,
       "game_name": "Poosh XL",
       "file": "missing/P/236361-poosh-xl.json"
@@ -761740,6 +761840,11 @@
       "igdb_id": 58989,
       "game_name": "Progress to 100",
       "file": "missing/P/58989-progress-to-100.json"
+    },
+    {
+      "igdb_id": 439319,
+      "game_name": "ProgressBar",
+      "file": "missing/P/439319-progressbar.json"
     },
     {
       "igdb_id": 250015,
@@ -792957,6 +793062,16 @@
       "file": "missing/R/213911-re-dreamer.json"
     },
     {
+      "igdb_id": 439259,
+      "game_name": "RE:Enhance - RE2",
+      "file": "missing/R/439259-re-enhance-re2.json"
+    },
+    {
+      "igdb_id": 439260,
+      "game_name": "RE:Enhance - RE3",
+      "file": "missing/R/439260-re-enhance-re3.json"
+    },
+    {
       "igdb_id": 340709,
       "game_name": "Re:Flex",
       "file": "missing/R/340709-re-flex.json"
@@ -793255,6 +793370,11 @@
       "igdb_id": 76362,
       "game_name": "Reach Me",
       "file": "missing/R/76362-reach-me.json"
+    },
+    {
+      "igdb_id": 439306,
+      "game_name": "Reach Out / Let Go",
+      "file": "missing/R/439306-reach-out-let-go.json"
     },
     {
       "igdb_id": 297900,
@@ -797735,6 +797855,11 @@
       "igdb_id": 151825,
       "game_name": "Red Book: Discordia Tales",
       "file": "missing/R/151825-red-book-discordia-tales.json"
+    },
+    {
+      "igdb_id": 439302,
+      "game_name": "Red Bourbon: Coffee Story",
+      "file": "missing/R/439302-red-bourbon-coffee-story.json"
     },
     {
       "igdb_id": 118122,
@@ -861737,6 +861862,11 @@
       "file": "missing/S/177635-self.json"
     },
     {
+      "igdb_id": 439314,
+      "game_name": "Self Care Vampire",
+      "file": "missing/S/439314-self-care-vampire.json"
+    },
+    {
       "igdb_id": 180461,
       "game_name": "Self Golf",
       "file": "missing/S/180461-self-golf.json"
@@ -873915,6 +874045,11 @@
       "igdb_id": 351642,
       "game_name": "Shibuya Scramble Stories",
       "file": "missing/S/351642-shibuya-scramble-stories.json"
+    },
+    {
+      "igdb_id": 439296,
+      "game_name": "ShibuyaTres",
+      "file": "missing/S/439296-shibuyatres.json"
     },
     {
       "igdb_id": 78095,
@@ -907542,6 +907677,11 @@
       "file": "missing/S/64582-snowshine.json"
     },
     {
+      "igdb_id": 439282,
+      "game_name": "Snowstead",
+      "file": "missing/S/439282-snowstead.json"
+    },
+    {
       "igdb_id": 228130,
       "game_name": "Snowsted Royale",
       "file": "missing/S/228130-snowsted-royale.json"
@@ -913135,6 +913275,11 @@
       "igdb_id": 179108,
       "game_name": "Somewhere Near Romance",
       "file": "missing/S/179108-somewhere-near-romance.json"
+    },
+    {
+      "igdb_id": 439279,
+      "game_name": "Somewhere on Earth",
+      "file": "missing/S/439279-somewhere-on-earth.json"
     },
     {
       "igdb_id": 184091,
@@ -919782,6 +919927,11 @@
       "file": "missing/S/433404-sort-their-teeth.json"
     },
     {
+      "igdb_id": 439266,
+      "game_name": "Sort Them Dice",
+      "file": "missing/S/439266-sort-them-dice.json"
+    },
+    {
       "igdb_id": 439087,
       "game_name": "Sort Them Flags",
       "file": "missing/S/439087-sort-them-flags.json"
@@ -919792,6 +919942,11 @@
       "file": "missing/S/435711-sort-them-frogs.json"
     },
     {
+      "igdb_id": 439264,
+      "game_name": "Sort Them Guns: Tidy Up",
+      "file": "missing/S/439264-sort-them-guns-tidy-up.json"
+    },
+    {
       "igdb_id": 437450,
       "game_name": "Sort Them Pebbles",
       "file": "missing/S/437450-sort-them-pebbles.json"
@@ -919800,6 +919955,11 @@
       "igdb_id": 438167,
       "game_name": "Sort Them Sheep",
       "file": "missing/S/438167-sort-them-sheep.json"
+    },
+    {
+      "igdb_id": 439265,
+      "game_name": "Sort Them Socks",
+      "file": "missing/S/439265-sort-them-socks.json"
     },
     {
       "igdb_id": 183218,
@@ -956672,6 +956832,11 @@
       "file": "missing/S/209380-steve-rpg.json"
     },
     {
+      "igdb_id": 439304,
+      "game_name": "Steve Sits Down",
+      "file": "missing/S/439304-steve-sits-down.json"
+    },
+    {
       "igdb_id": 295010,
       "game_name": "Steve: Operation Nuts",
       "file": "missing/S/295010-steve-operation-nuts.json"
@@ -956680,6 +956845,11 @@
       "igdb_id": 153973,
       "game_name": "Steve's HardCore WorldTour",
       "file": "missing/S/153973-steves-hardcore-worldtour.json"
+    },
+    {
+      "igdb_id": 439295,
+      "game_name": "Steve's Place",
+      "file": "missing/S/439295-steves-place.json"
     },
     {
       "igdb_id": 76215,
@@ -975275,6 +975445,11 @@
       "igdb_id": 210984,
       "game_name": "Super Demon Survivors",
       "file": "missing/S/210984-super-demon-survivors.json"
+    },
+    {
+      "igdb_id": 439294,
+      "game_name": "Super Demon's Escape",
+      "file": "missing/S/439294-super-demons-escape.json"
     },
     {
       "igdb_id": 223087,
@@ -1007717,6 +1007892,11 @@
       "file": "missing/T/65312-tanggles-magic-square.json"
     },
     {
+      "igdb_id": 439313,
+      "game_name": "Tanghulu Master",
+      "file": "missing/T/439313-tanghulu-master.json"
+    },
+    {
       "igdb_id": 11578,
       "game_name": "Tangiers",
       "file": "missing/T/11578-tangiers.json"
@@ -1017800,6 +1017980,11 @@
       "igdb_id": 54808,
       "game_name": "Tenet",
       "file": "missing/T/54808-tenet.json"
+    },
+    {
+      "igdb_id": 439281,
+      "game_name": "Tenfold",
+      "file": "missing/T/439281-tenfold.json"
     },
     {
       "igdb_id": 290856,
@@ -1032480,6 +1032665,11 @@
       "igdb_id": 151465,
       "game_name": "The Chatters Show",
       "file": "missing/T/151465-the-chatters-show.json"
+    },
+    {
+      "igdb_id": 439315,
+      "game_name": "The Cheap House",
+      "file": "missing/T/439315-the-cheap-house.json"
     },
     {
       "igdb_id": 319772,
@@ -1048397,6 +1048587,11 @@
       "file": "missing/T/335122-the-hollow-line.json"
     },
     {
+      "igdb_id": 439303,
+      "game_name": "The Hollowmarch",
+      "file": "missing/T/439303-the-hollowmarch.json"
+    },
+    {
       "igdb_id": 206123,
       "game_name": "The Holoween collection",
       "file": "missing/T/206123-the-holoween-collection.json"
@@ -1063277,6 +1063472,11 @@
       "file": "missing/T/165021-the-moon-relax.json"
     },
     {
+      "igdb_id": 439289,
+      "game_name": "The Moon Tower: Collect!",
+      "file": "missing/T/439289-the-moon-tower-collect.json"
+    },
+    {
       "igdb_id": 217588,
       "game_name": "The Moon Watch",
       "file": "missing/T/217588-the-moon-watch.json"
@@ -1070620,6 +1070820,11 @@
       "igdb_id": 35513,
       "game_name": "The Reject Demon: Toko Chapter 0 - Prelude",
       "file": "missing/T/35513-the-reject-demon-toko-chapter-0-prelude.json"
+    },
+    {
+      "igdb_id": 439286,
+      "game_name": "The Relay",
+      "file": "missing/T/439286-the-relay.json"
     },
     {
       "igdb_id": 74219,
@@ -1091777,6 +1091982,11 @@
       "file": "missing/T/169462-this-rain-will-never-end.json"
     },
     {
+      "igdb_id": 439284,
+      "game_name": "This Role: You Are Hamster",
+      "file": "missing/T/439284-this-role-you-are-hamster.json"
+    },
+    {
       "igdb_id": 183171,
       "game_name": "This Room Will Kill You",
       "file": "missing/T/183171-this-room-will-kill-you.json"
@@ -1106997,6 +1107207,11 @@
       "file": "missing/T/235056-time-wasters.json"
     },
     {
+      "igdb_id": 439269,
+      "game_name": "Time Well Spent: Tidy Up the Watch Shop",
+      "file": "missing/T/439269-time-well-spent-tidy-up-the-watch-shop.json"
+    },
+    {
       "igdb_id": 14574,
       "game_name": "Time Zone",
       "file": "missing/T/14574-time-zone.json"
@@ -1108375,6 +1108590,11 @@
       "igdb_id": 177568,
       "game_name": "Tiny Crate",
       "file": "missing/T/177568-tiny-crate.json"
+    },
+    {
+      "igdb_id": 439291,
+      "game_name": "Tiny Damned",
+      "file": "missing/T/439291-tiny-damned.json"
     },
     {
       "igdb_id": 114972,
@@ -1153397,6 +1153617,11 @@
       "file": "missing/T/231092-tutorial.json"
     },
     {
+      "igdb_id": 439276,
+      "game_name": "Tutorial Hell",
+      "file": "missing/T/439276-tutorial-hell.json"
+    },
+    {
       "igdb_id": 425546,
       "game_name": "Tutsak",
       "file": "missing/T/425546-tutsak.json"
@@ -1163117,6 +1163342,11 @@
       "file": "missing/U/337009-unbox-the-cats.json"
     },
     {
+      "igdb_id": 439268,
+      "game_name": "Unbox Us",
+      "file": "missing/U/439268-unbox-us.json"
+    },
+    {
       "igdb_id": 27529,
       "game_name": "Unbox: Newbie's Adventure",
       "file": "missing/U/27529-unbox-newbies-adventure.json"
@@ -1170045,6 +1170275,11 @@
       "igdb_id": 24977,
       "game_name": "Until I Have You",
       "file": "missing/U/24977-until-i-have-you.json"
+    },
+    {
+      "igdb_id": 439293,
+      "game_name": "Until It's Done",
+      "file": "missing/U/439293-until-its-done.json"
     },
     {
       "igdb_id": 185345,
@@ -1179940,6 +1180175,11 @@
       "igdb_id": 269565,
       "game_name": "Venturous in the Footsteps of the Fallen",
       "file": "missing/V/269565-venturous-in-the-footsteps-of-the-fallen.json"
+    },
+    {
+      "igdb_id": 439317,
+      "game_name": "Venue",
+      "file": "missing/V/439317-venue.json"
     },
     {
       "igdb_id": 294615,
@@ -1196705,6 +1196945,11 @@
       "igdb_id": 64101,
       "game_name": "War of Eclipse",
       "file": "missing/W/64101-war-of-eclipse.json"
+    },
+    {
+      "igdb_id": 439300,
+      "game_name": "War of Fantasy",
+      "file": "missing/W/439300-war-of-fantasy.json"
     },
     {
       "igdb_id": 158523,
@@ -1246810,6 +1247055,11 @@
       "igdb_id": 202395,
       "game_name": "Youngblood: Search and Destroy",
       "file": "missing/Y/202395-youngblood-search-and-destroy.json"
+    },
+    {
+      "igdb_id": 439305,
+      "game_name": "Youngsin Fleshdynamics",
+      "file": "missing/Y/439305-youngsin-fleshdynamics.json"
     },
     {
       "igdb_id": 174036,
