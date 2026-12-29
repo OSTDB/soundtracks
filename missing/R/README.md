@@ -6810,7 +6810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rise of Immortals | 1053 | [1053-rise-of-immortals.json](./1053-rise-of-immortals.json) |
 | Rise of Immortals: Battle for Graxia | 2046 | [2046-rise-of-immortals-battle-for-graxia.json](./2046-rise-of-immortals-battle-for-graxia.json) |
 | Rise of Incarnates | 14704 | [14704-rise-of-incarnates.json](./14704-rise-of-incarnates.json) |
-| Rise of Industry 2 | 296295 | [296295-rise-of-industry-2.json](./296295-rise-of-industry-2.json) |
 | Rise of Industry: 2130 | 154521 | [154521-rise-of-industry-2130.json](./154521-rise-of-industry-2130.json) |
 | Rise of Keepers | 33994 | [33994-rise-of-keepers.json](./33994-rise-of-keepers.json) |
 | Rise of Kenshin | 310731 | [310731-rise-of-kenshin.json](./310731-rise-of-kenshin.json) |
