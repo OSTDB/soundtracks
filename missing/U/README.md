@@ -1130,6 +1130,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Umokay 64DS 8: The End is Near... | 270374 | [270374-umokay-64ds-8-the-end-is-near.json](./270374-umokay-64ds-8-the-end-is-near.json) |
 | Umokay 64DS 9: The Purple Comet | 270375 | [270375-umokay-64ds-9-the-purple-comet.json](./270375-umokay-64ds-9-the-purple-comet.json) |
 | Umokay 64DS X: To Infinity And Beyond! | 270376 | [270376-umokay-64ds-x-to-infinity-and-beyond.json](./270376-umokay-64ds-x-to-infinity-and-beyond.json) |
+| Ump's Count | 439071 | [439071-umps-count.json](./439071-umps-count.json) |
 | Umpire Simulator | 88113 | [88113-umpire-simulator.json](./88113-umpire-simulator.json) |
 | UMS II: Nations at War | 74007 | [74007-ums-ii-nations-at-war.json](./74007-ums-ii-nations-at-war.json) |
 | UMS: The Universal Military Simulator | 37154 | [37154-ums-the-universal-military-simulator.json](./37154-ums-the-universal-military-simulator.json) |
@@ -2867,7 +2868,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Upstage | 434203 | [434203-upstage.json](./434203-upstage.json) |
 | Upstream | 325350 | [325350-upstream.json](./325350-upstream.json) |
 | Upstream | 340936 | [340936-upstream.json](./340936-upstream.json) |
-| Upstream Ante | 298324 | [298324-upstream-ante.json](./298324-upstream-ante.json) |
 | Uptasia | 81127 | [81127-uptasia.json](./81127-uptasia.json) |
 | UpTogether.io | 278320 | [278320-uptogether-io.json](./278320-uptogether-io.json) |
 | UptownRanger's Halloween | 314101 | [314101-uptownrangers-halloween.json](./314101-uptownrangers-halloween.json) |
