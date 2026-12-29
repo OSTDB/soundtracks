@@ -14854,7 +14854,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solmec: Among Stars | 55413 | [55413-solmec-among-stars.json](./55413-solmec-among-stars.json) |
 | Solmec: Colony Adrift | 52079 | [52079-solmec-colony-adrift.json](./52079-solmec-colony-adrift.json) |
 | Solmec: Hollow Planet | 52070 | [52070-solmec-hollow-planet.json](./52070-solmec-hollow-planet.json) |
-| Solnox: Grimoire of Seasons | 302321 | [302321-solnox-grimoire-of-seasons.json](./302321-solnox-grimoire-of-seasons.json) |
 | Solo | 145987 | [145987-solo.json](./145987-solo.json) |
 | Solo | 185292 | [185292-solo.json](./185292-solo.json) |
 | Solo | 240562 | [240562-solo.json](./240562-solo.json) |
@@ -16502,7 +16501,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soul Historica | 118181 | [118181-soul-historica.json](./118181-soul-historica.json) |
 | Soul Hunters | 60345 | [60345-soul-hunters.json](./60345-soul-hunters.json) |
 | Soul In the Chamber | 192494 | [192494-soul-in-the-chamber.json](./192494-soul-in-the-chamber.json) |
-| Soul Interface | 302382 | [302382-soul-interface.json](./302382-soul-interface.json) |
 | Soul Island | 116743 | [116743-soul-island.json](./116743-soul-island.json) |
 | Soul Janitor | 201365 | [201365-soul-janitor.json](./201365-soul-janitor.json) |
 | Soul Journey | 202115 | [202115-soul-journey.json](./202115-soul-journey.json) |
@@ -17336,6 +17334,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Fight | 216763 | [216763-space-fight.json](./216763-space-fight.json) |
 | Space Fight | 217627 | [217627-space-fight.json](./217627-space-fight.json) |
 | Space Fighter | 172531 | [172531-space-fighter.json](./172531-space-fighter.json) |
+| Space Fighter | 439181 | [439181-space-fighter.json](./439181-space-fighter.json) |
 | Space Fighter | 55674 | [55674-space-fighter.json](./55674-space-fighter.json) |
 | Space Fighter | 80830 | [80830-space-fighter.json](./80830-space-fighter.json) |
 | Space Fighter 4000: Training Missions | 61457 | [61457-space-fighter-4000-training-missions.json](./61457-space-fighter-4000-training-missions.json) |
