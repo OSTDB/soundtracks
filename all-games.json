@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T07:05:57.796Z",
-  "total_soundtracks": 5352,
+  "generated_at": "2026-12-29T07:15:55.491Z",
+  "total_soundtracks": 5353,
   "games": [
     {
       "igdb_id": 292844,
@@ -60096,6 +60096,19 @@
           "album_name": "TROLLHEIM GNOMES (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ehJdnSIjjihoY7IPHxFBh",
           "apple_music_url": "https://music.apple.com/us/album/trollheim-gnomes-original-game-soundtrack/6840078647",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 288316,
+      "game_name": "Trom",
+      "game_url": "https://ostdb.net/games/trom",
+      "albums": [
+        {
+          "album_name": "TROM (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3XSRsv7fRTsiLH1RMfhaZZ",
+          "apple_music_url": "https://music.apple.com/us/album/trom-original-videogame-soundtrack/1733344506",
           "album_link_url": ""
         }
       ]
