@@ -23612,7 +23612,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stellaris: First Contact | 231845 | [231845-stellaris-first-contact.json](./231845-stellaris-first-contact.json) |
 | Stellaris: Galaxy Command | 138570 | [138570-stellaris-galaxy-command.json](./138570-stellaris-galaxy-command.json) |
 | Stellaris: Galaxy Edition | 53670 | [53670-stellaris-galaxy-edition.json](./53670-stellaris-galaxy-edition.json) |
-| Stellaris: Grand Archive | 298125 | [298125-stellaris-grand-archive.json](./298125-stellaris-grand-archive.json) |
 | Stellaris: Horizon Signal | 124856 | [124856-stellaris-horizon-signal.json](./124856-stellaris-horizon-signal.json) |
 | Stellaris: Humanoids | 114426 | [114426-stellaris-humanoids.json](./114426-stellaris-humanoids.json) |
 | Stellaris: Leviathans | 25566 | [25566-stellaris-leviathans.json](./25566-stellaris-leviathans.json) |
