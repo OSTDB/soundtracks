@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T03:37:25.083Z",
-  "total_missing": 252692,
+  "generated_at": "2026-12-29T03:47:07.759Z",
+  "total_missing": 252689,
   "games": [
     {
       "igdb_id": 191680,
@@ -14150,11 +14150,6 @@
       "igdb_id": 133765,
       "game_name": "625 Sandwich Stacker",
       "file": "missing/0-9/133765-625-sandwich-stacker.json"
-    },
-    {
-      "igdb_id": 296541,
-      "game_name": "63 Days",
-      "file": "missing/0-9/296541-63-days.json"
     },
     {
       "igdb_id": 323899,
@@ -815702,11 +815697,6 @@
       "file": "missing/R/14704-rise-of-incarnates.json"
     },
     {
-      "igdb_id": 296295,
-      "game_name": "Rise of Industry 2",
-      "file": "missing/R/296295-rise-of-industry-2.json"
-    },
-    {
       "igdb_id": 154521,
       "game_name": "Rise of Industry: 2130",
       "file": "missing/R/154521-rise-of-industry-2130.json"
@@ -913845,11 +913835,6 @@
       "igdb_id": 182153,
       "game_name": "Sonder",
       "file": "missing/S/182153-sonder.json"
-    },
-    {
-      "igdb_id": 296200,
-      "game_name": "Sonder",
-      "file": "missing/S/296200-sonder.json"
     },
     {
       "igdb_id": 219589,
