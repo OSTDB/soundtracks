@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T03:47:07.759Z",
-  "total_missing": 252689,
+  "generated_at": "2026-12-29T03:56:22.278Z",
+  "total_missing": 252687,
   "games": [
     {
       "igdb_id": 191680,
@@ -153600,11 +153600,6 @@
       "igdb_id": 97997,
       "game_name": "Cards of Curse",
       "file": "missing/C/97997-cards-of-curse.json"
-    },
-    {
-      "igdb_id": 296029,
-      "game_name": "Cards of Heart",
-      "file": "missing/C/296029-cards-of-heart.json"
     },
     {
       "igdb_id": 110149,
@@ -1250205,11 +1250200,6 @@
       "igdb_id": 433516,
       "game_name": "Yummy Chicken Dragon",
       "file": "missing/Y/433516-yummy-chicken-dragon.json"
-    },
-    {
-      "igdb_id": 295930,
-      "game_name": "Yummy Drink Factory",
-      "file": "missing/Y/295930-yummy-drink-factory.json"
     },
     {
       "igdb_id": 147537,
