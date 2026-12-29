@@ -1057,7 +1057,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Idle Moon Rabbit: AFK RPG | 204487 | [204487-idle-moon-rabbit-afk-rpg.json](./204487-idle-moon-rabbit-afk-rpg.json) |
 | Idle Mortician Tycoon | 216069 | [216069-idle-mortician-tycoon.json](./216069-idle-mortician-tycoon.json) |
 | Idle Obelisk Miner | 256567 | [256567-idle-obelisk-miner.json](./256567-idle-obelisk-miner.json) |
-| Idle Outpost | 302674 | [302674-idle-outpost.json](./302674-idle-outpost.json) |
 | Idle Paladin | 192181 | [192181-idle-paladin.json](./192181-idle-paladin.json) |
 | Idle Panzer | 165288 | [165288-idle-panzer.json](./165288-idle-panzer.json) |
 | idle Party Leader | 235653 | [235653-idle-party-leader.json](./235653-idle-party-leader.json) |
