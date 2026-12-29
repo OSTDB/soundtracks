@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T01:36:10.226Z",
-  "total_soundtracks": 5231,
+  "generated_at": "2026-12-29T01:45:54.057Z",
+  "total_soundtracks": 5232,
   "games": [
     {
       "igdb_id": 292844,
@@ -59853,6 +59853,19 @@
           "album_name": "Uru: Ages Beyond Myst (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6BM2LOzGnMQ2Mwn7fzSzBp",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 301870,
+      "game_name": "Utopia Must Fall",
+      "game_url": "https://ostdb.net/games/utopia-must-fall",
+      "albums": [
+        {
+          "album_name": "Utopia Must Fall (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5275jMW3FjIOdGooYKp7RX",
+          "apple_music_url": "https://music.apple.com/us/album/utopia-must-fall-official-game-soundtrack/1790067302",
           "album_link_url": ""
         }
       ]
