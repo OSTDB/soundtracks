@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T00:06:24.956Z",
-  "total_soundtracks": 5191,
+  "generated_at": "2026-12-29T00:16:16.011Z",
+  "total_soundtracks": 5196,
   "games": [
     {
       "igdb_id": 292844,
@@ -20067,6 +20067,19 @@
       ]
     },
     {
+      "igdb_id": 305518,
+      "game_name": "Fray",
+      "game_url": "https://ostdb.net/games/fray",
+      "albums": [
+        {
+          "album_name": "Fray (Extended Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2B5D13N3E2BmMVfQZkzBD5",
+          "apple_music_url": "https://music.apple.com/us/album/fray-extended-soundtrack/1550790736",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 27711,
       "game_name": "Freaky Awesome",
       "game_url": "https://ostdb.net/games/freaky-awesome",
@@ -22851,6 +22864,19 @@
           "album_name": "Gun Godz Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6qrtNl0i27kJp3kxg45CYc",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 305189,
+      "game_name": "Gunboat God",
+      "game_url": "https://ostdb.net/games/gunboat-god",
+      "albums": [
+        {
+          "album_name": "Gunboat God (The Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0jltWil9stdgYjFhaES6mF",
+          "apple_music_url": "https://music.apple.com/us/album/gunboat-god-the-original-soundtrack/1884788156",
           "album_link_url": ""
         }
       ]
@@ -28343,6 +28369,19 @@
           "album_name": "Koala Kids Golf (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0Dz7IDRNfummwpxpGZgDqO",
           "apple_music_url": "https://music.apple.com/us/album/koala-kids-golf-original-game-soundtrack/1705567340",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 305480,
+      "game_name": "Kokoa",
+      "game_url": "https://ostdb.net/games/kokoa",
+      "albums": [
+        {
+          "album_name": "Kokoa (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4MHUSB22NwxyEpQLBDrcog",
+          "apple_music_url": "https://music.apple.com/us/album/kokoa-original-game-soundtrack/1698857470",
           "album_link_url": ""
         }
       ]
@@ -39897,6 +39936,19 @@
       ]
     },
     {
+      "igdb_id": 305240,
+      "game_name": "Prince of Persia: The Lost Crown - Mask of Darkness",
+      "game_url": "https://ostdb.net/games/prince-of-persia-the-lost-crown-mask-of-darkness",
+      "albums": [
+        {
+          "album_name": "Prince of Persia: The Lost Crown - Mask of Darkness (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5FfSsdtFsdZbXKaZV4rA2t",
+          "apple_music_url": "https://music.apple.com/us/album/prince-of-persia-the-lost-crown-mask-of/1770095598",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 22791,
       "game_name": "Princess Connect! Re:Dive",
       "game_url": "https://ostdb.net/games/princess-connect-re-dive",
@@ -39905,6 +39957,19 @@
           "album_name": "PRINCESS CONNECT! Re:Dive ORIGINAL SOUNDTRACK",
           "spotify_url": "https://open.spotify.com/album/5QpiF0FZd8JIKHO4YOhy5w",
           "apple_music_url": "https://music.apple.com/us/album/princess-connect-re-dive-original-soundtrack/1458053429",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 305586,
+      "game_name": "Princess Dress Up",
+      "game_url": "https://ostdb.net/games/princess-dress-up",
+      "albums": [
+        {
+          "album_name": "Princess Dress Up (Original Videogame Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7DGuAB7icGU0WYtt2zBX3B",
+          "apple_music_url": "https://music.apple.com/us/album/princess-dress-up-original-videogame-soundtrack-ep/1750605115",
           "album_link_url": ""
         }
       ]
