@@ -1760,6 +1760,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Basketball Court VR | 32166 | [32166-basketball-court-vr.json](./32166-basketball-court-vr.json) |
 | Basketball Crew 2k18: Dunk Stars Street Battle! | 216094 | [216094-basketball-crew-2k18-dunk-stars-street-battle.json](./216094-basketball-crew-2k18-dunk-stars-street-battle.json) |
 | Basketball Dunk Tournament | 197336 | [197336-basketball-dunk-tournament.json](./197336-basketball-dunk-tournament.json) |
+| Basketball Dynasty | 439382 | [439382-basketball-dynasty.json](./439382-basketball-dynasty.json) |
 | Basketball Dynasty Manager 16 | 99175 | [99175-basketball-dynasty-manager-16.json](./99175-basketball-dynasty-manager-16.json) |
 | Basketball GM | 82242 | [82242-basketball-gm.json](./82242-basketball-gm.json) |
 | Basketball Hall-of-Fame: Ultimate Hoops Challenge | 50662 | [50662-basketball-hall-of-fame-ultimate-hoops-challenge.json](./50662-basketball-hall-of-fame-ultimate-hoops-challenge.json) |
@@ -4408,6 +4409,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bible Word Puzzle | 103547 | [103547-bible-word-puzzle.json](./103547-bible-word-puzzle.json) |
 | BibleGirl's Big Apple | 56448 | [56448-biblegirls-big-apple.json](./56448-biblegirls-big-apple.json) |
 | BibleKrillion | 435047 | [435047-biblekrillion.json](./435047-biblekrillion.json) |
+| Biblically Accurate Sheeps | 439372 | [439372-biblically-accurate-sheeps.json](./439372-biblically-accurate-sheeps.json) |
 | Biblinthus | 130586 | [130586-biblinthus.json](./130586-biblinthus.json) |
 | BiblioMania | 204963 | [204963-bibliomania.json](./204963-bibliomania.json) |
 | Biblistry | 58797 | [58797-biblistry.json](./58797-biblistry.json) |
@@ -7640,6 +7642,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boiling Point: Road to Hell | 9508 | [9508-boiling-point-road-to-hell.json](./9508-boiling-point-road-to-hell.json) |
 | Boiling Static | 433883 | [433883-boiling-static.json](./433883-boiling-static.json) |
 | Boiling Steel: Preface | 128081 | [128081-boiling-steel-preface.json](./128081-boiling-steel-preface.json) |
+| Boils, Otters, Valor, and Death | 439409 | [439409-boils-otters-valor-and-death.json](./439409-boils-otters-valor-and-death.json) |
 | Boing | 13886 | [13886-boing.json](./13886-boing.json) |
 | Boing | 223338 | [223338-boing.json](./223338-boing.json) |
 | Boing Noir | 140356 | [140356-boing-noir.json](./140356-boing-noir.json) |
@@ -10503,6 +10506,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bucket Knight | 118262 | [118262-bucket-knight.json](./118262-bucket-knight.json) |
 | Bucket Knight River Adventures | 114608 | [114608-bucket-knight-river-adventures.json](./114608-bucket-knight-river-adventures.json) |
 | Bucket List | 22741 | [22741-bucket-list.json](./22741-bucket-list.json) |
+| Bucket List of a Ghost | 439378 | [439378-bucket-list-of-a-ghost.json](./439378-bucket-list-of-a-ghost.json) |
 | Bucketneers | 176281 | [176281-bucketneers.json](./176281-bucketneers.json) |
 | Buckle up! | 77742 | [77742-buckle-up.json](./77742-buckle-up.json) |
 | Buckler 2 | 116720 | [116720-buckler-2.json](./116720-buckler-2.json) |
