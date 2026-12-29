@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T04:56:10.632Z",
-  "total_soundtracks": 5306,
+  "generated_at": "2026-12-29T05:06:09.195Z",
+  "total_soundtracks": 5310,
   "games": [
     {
       "igdb_id": 292844,
@@ -11083,6 +11083,19 @@
           "album_name": "Corsair Cove (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1u8LXGO99K2zUcvkWq4HvW",
           "apple_music_url": "https://music.apple.com/us/album/corsair-cove-original-soundtrack/6818074535",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 292852,
+      "game_name": "Cosmic Reach",
+      "game_url": "https://ostdb.net/games/cosmic-reach",
+      "albums": [
+        {
+          "album_name": "Cosmic Reach (Original Game Soundtrack), Vol. 1",
+          "spotify_url": "https://open.spotify.com/album/77Aj7teKhtPZBGgxtfNAap",
+          "apple_music_url": "https://music.apple.com/us/album/cosmic-reach-original-game-soundtrack-vol-1/1786192897",
           "album_link_url": ""
         }
       ]
@@ -23759,6 +23772,19 @@
       ]
     },
     {
+      "igdb_id": 293014,
+      "game_name": "Hadley's Run: A Starship Saga",
+      "game_url": "https://ostdb.net/games/hadleys-run-a-starship-saga",
+      "albums": [
+        {
+          "album_name": "HADLEY'S RUN: A STARSHIP SAGA Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6BvgO38oZqKJdfhaZzVV9Y",
+          "apple_music_url": "https://music.apple.com/us/album/hadleys-run-a-starship-saga-soundtrack/1774707654",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 17921,
       "game_name": "Hail to the King: Deathbat",
       "game_url": "https://ostdb.net/games/hail-to-the-king-deathbat",
@@ -25565,6 +25591,19 @@
           "album_name": "HoloVillage: Our Cozy Days (Selections from the Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1Nn6lKOvgYvZWFYS061KHI",
           "apple_music_url": "https://music.apple.com/us/album/holovillage-our-cozy-days-selections-from-the/1895865917",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 292514,
+      "game_name": "Holy Shoot",
+      "game_url": "https://ostdb.net/games/holy-shoot",
+      "albums": [
+        {
+          "album_name": "Holy Shoot (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2zGTexYzs4OjnPwft5ggN4",
+          "apple_music_url": "https://music.apple.com/us/album/holy-shoot-original-game-soundtrack-ep/1832915000",
           "album_link_url": ""
         }
       ]
@@ -35353,6 +35392,19 @@
           "album_name": "Mythic Ocean (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ixsGKCMullowL5YPkNckS",
           "apple_music_url": "https://music.apple.com/us/album/mythic-ocean-original-game-soundtrack/6813305639",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 292747,
+      "game_name": "Mythical Party",
+      "game_url": "https://ostdb.net/games/mythical-party",
+      "albums": [
+        {
+          "album_name": "Mythical Party (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2KXHwl5d5Rcv1xsBhU2nil",
+          "apple_music_url": "https://music.apple.com/us/album/mythical-party-original-game-soundtrack/6791861690",
           "album_link_url": ""
         }
       ]
