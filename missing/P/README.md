@@ -8564,7 +8564,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pogo Rage: The Awakening | 220649 | [220649-pogo-rage-the-awakening.json](./220649-pogo-rage-the-awakening.json) |
 | Pogo Rogue | 293565 | [293565-pogo-rogue.json](./293565-pogo-rogue.json) |
 | Pogo Sticker | 94584 | [94584-pogo-sticker.json](./94584-pogo-sticker.json) |
-| Pogo-Gogo | 291784 | [291784-pogo-gogo.json](./291784-pogo-gogo.json) |
 | Pogo-Rocket | 154030 | [154030-pogo-rocket.json](./154030-pogo-rocket.json) |
 | Pogo: Addiction Solitaire | 209352 | [209352-pogo-addiction-solitaire.json](./209352-pogo-addiction-solitaire.json) |
 | PogoChamp | 142797 | [142797-pogochamp.json](./142797-pogochamp.json) |
