@@ -3835,7 +3835,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Duel 2: Deathmatch arena | 73775 | [73775-final-duel-2-deathmatch-arena.json](./73775-final-duel-2-deathmatch-arena.json) |
 | Final Duty: Zombie Nation | 104388 | [104388-final-duty-zombie-nation.json](./104388-final-duty-zombie-nation.json) |
 | Final Earth | 79508 | [79508-final-earth.json](./79508-final-earth.json) |
-| Final Eden | 291412 | [291412-final-eden.json](./291412-final-eden.json) |
 | Final Equinox: The Arrival | 109151 | [109151-final-equinox-the-arrival.json](./109151-final-equinox-the-arrival.json) |
 | Final Exam | 7306 | [7306-final-exam.json](./7306-final-exam.json) |
 | Final Exam | 80480 | [80480-final-exam.json](./80480-final-exam.json) |
