@@ -1195,6 +1195,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gamedle | 204658 | [204658-gamedle.json](./204658-gamedle.json) |
 | GameEllen | 111088 | [111088-gameellen.json](./111088-gameellen.json) |
 | Gamefest Puzzle Classic | 209592 | [209592-gamefest-puzzle-classic.json](./209592-gamefest-puzzle-classic.json) |
+| GameFrame | 439292 | [439292-gameframe.json](./439292-gameframe.json) |
 | GameFutebol | 250211 | [250211-gamefutebol.json](./250211-gamefutebol.json) |
 | GameGuru | 59978 | [59978-gameguru.json](./59978-gameguru.json) |
 | GameGuru: Industrial Sewer Pack | 166190 | [166190-gameguru-industrial-sewer-pack.json](./166190-gameguru-industrial-sewer-pack.json) |
@@ -7089,6 +7090,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gridiron Champions | 130407 | [130407-gridiron-champions.json](./130407-gridiron-champions.json) |
 | Gridiron Dynasty | 436274 | [436274-gridiron-dynasty.json](./436274-gridiron-dynasty.json) |
 | Gridiron Fight | 39731 | [39731-gridiron-fight.json](./39731-gridiron-fight.json) |
+| Gridiron Football GM | 439287 | [439287-gridiron-football-gm.json](./439287-gridiron-football-gm.json) |
 | Gridiron Foundry Pro Football Manager | 436990 | [436990-gridiron-foundry-pro-football-manager.json](./436990-gridiron-foundry-pro-football-manager.json) |
 | Gridiron Manager 2026 | 436988 | [436988-gridiron-manager-2026.json](./436988-gridiron-manager-2026.json) |
 | Gridiron Thunder | 51171 | [51171-gridiron-thunder.json](./51171-gridiron-thunder.json) |
