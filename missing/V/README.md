@@ -226,6 +226,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valbrace | 318603 | [318603-valbrace.json](./318603-valbrace.json) |
 | Valbruma | 436497 | [436497-valbruma.json](./436497-valbruma.json) |
 | Valcarta: Rise of the Demon | 32887 | [32887-valcarta-rise-of-the-demon.json](./32887-valcarta-rise-of-the-demon.json) |
+| Valdarion | 439472 | [439472-valdarion.json](./439472-valdarion.json) |
 | Valden Saga | 250694 | [250694-valden-saga.json](./250694-valden-saga.json) |
 | Valdis | 361991 | [361991-valdis.json](./361991-valdis.json) |
 | Vale Wardens | 436852 | [436852-vale-wardens.json](./436852-vale-wardens.json) |
@@ -1964,6 +1965,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Viktaram | 30343 | [30343-viktaram.json](./30343-viktaram.json) |
 | Viktor Crysworth | 132731 | [132731-viktor-crysworth.json](./132731-viktor-crysworth.json) |
 | Viktor: Enforcer Edition | 53871 | [53871-viktor-enforcer-edition.json](./53871-viktor-enforcer-edition.json) |
+| Vila das Patinhas | 439489 | [439489-vila-das-patinhas.json](./439489-vila-das-patinhas.json) |
 | Vilde | 253827 | [253827-vilde.json](./253827-vilde.json) |
 | Vile Flesh | 311296 | [311296-vile-flesh.json](./311296-vile-flesh.json) |
 | Vile Matter | 126997 | [126997-vile-matter.json](./126997-vile-matter.json) |
@@ -3185,6 +3187,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vovu | 57745 | [57745-vovu.json](./57745-vovu.json) |
 | Vow of Heroes | 106981 | [106981-vow-of-heroes.json](./106981-vow-of-heroes.json) |
 | Vowel Movements | 201364 | [201364-vowel-movements.json](./201364-vowel-movements.json) |
+| Vowkeepers | 439463 | [439463-vowkeepers.json](./439463-vowkeepers.json) |
 | Vows of Eternity | 298872 | [298872-vows-of-eternity.json](./298872-vows-of-eternity.json) |
 | Vox Populi: Brazil 2022 | 220522 | [220522-vox-populi-brazil-2022.json](./220522-vox-populi-brazil-2022.json) |
 | Vox Populi: Europa 2024 | 288488 | [288488-vox-populi-europa-2024.json](./288488-vox-populi-europa-2024.json) |
