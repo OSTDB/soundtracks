@@ -833,6 +833,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Take town | 163402 | [163402-take-town.json](./163402-take-town.json) |
 | Take Us North | 325216 | [325216-take-us-north.json](./325216-take-us-north.json) |
 | Take Your Altushka | 310106 | [310106-take-your-altushka.json](./310106-take-your-altushka.json) |
+| Take Your Meds Darling | 439393 | [439393-take-your-meds-darling.json](./439393-take-your-meds-darling.json) |
 | Take your time Race Game | 185197 | [185197-take-your-time-race-game.json](./185197-take-your-time-race-game.json) |
 | Take Yutaka G1 Memory | 37795 | [37795-take-yutaka-g1-memory.json](./37795-take-yutaka-g1-memory.json) |
 | Take-out Weight Curling | 70949 | [70949-take-out-weight-curling.json](./70949-take-out-weight-curling.json) |
@@ -4142,6 +4143,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Terres: Supporter Pack | 323240 | [323240-terres-supporter-pack.json](./323240-terres-supporter-pack.json) |
 | Terrestial | 250929 | [250929-terrestial.json](./250929-terrestial.json) |
 | Terrestrial | 311826 | [311826-terrestrial.json](./311826-terrestrial.json) |
+| Terreur | 439383 | [439383-terreur.json](./439383-terreur.json) |
 | Terri-Fried | 135074 | [135074-terri-fried.json](./135074-terri-fried.json) |
 | Terrianis | 269759 | [269759-terrianis.json](./269759-terrianis.json) |
 | Terriball | 438125 | [438125-terriball.json](./438125-terriball.json) |
@@ -6378,6 +6380,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Cat in the Hat By Dr Seuss | 49507 | [49507-the-cat-in-the-hat-by-dr-seuss.json](./49507-the-cat-in-the-hat-by-dr-seuss.json) |
 | The Cat in the Hijab | 55930 | [55930-the-cat-in-the-hijab.json](./55930-the-cat-in-the-hijab.json) |
 | The Cat Maze | 218709 | [218709-the-cat-maze.json](./218709-the-cat-maze.json) |
+| The Cat's Garden | 439400 | [439400-the-cats-garden.json](./439400-the-cats-garden.json) |
 | The Catacombs | 231801 | [231801-the-catacombs.json](./231801-the-catacombs.json) |
 | The Catacombs of Solaris | 25257 | [25257-the-catacombs-of-solaris.json](./25257-the-catacombs-of-solaris.json) |
 | The Catacombs of Solaris Revisited | 142873 | [142873-the-catacombs-of-solaris-revisited.json](./142873-the-catacombs-of-solaris-revisited.json) |
@@ -7564,6 +7567,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Door | 188138 | [188138-the-door.json](./188138-the-door.json) |
 | The Door | 338423 | [338423-the-door.json](./338423-the-door.json) |
 | The Door | 339212 | [339212-the-door.json](./339212-the-door.json) |
+| The Door Authority | 439396 | [439396-the-door-authority.json](./439396-the-door-authority.json) |
 | The Door in the Basement | 146206 | [146206-the-door-in-the-basement.json](./146206-the-door-in-the-basement.json) |
 | The Door Museum | 177483 | [177483-the-door-museum.json](./177483-the-door-museum.json) |
 | The Door of Ice | 81692 | [81692-the-door-of-ice.json](./81692-the-door-of-ice.json) |
@@ -8213,6 +8217,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Fae King Is My Roommate | 342076 | [342076-the-fae-king-is-my-roommate.json](./342076-the-fae-king-is-my-roommate.json) |
 | The Faery Tale Adventure | 12087 | [12087-the-faery-tale-adventure.json](./12087-the-faery-tale-adventure.json) |
 | The Failure of Aniconfuku: Convention Murder Episode | 293332 | [293332-the-failure-of-aniconfuku-convention-murder-episode.json](./293332-the-failure-of-aniconfuku-convention-murder-episode.json) |
+| The Fair | 439408 | [439408-the-fair.json](./439408-the-fair.json) |
 | The Fairies' Curse | 128601 | [128601-the-fairies-curse.json](./128601-the-fairies-curse.json) |
 | The Fairly OddParents: Battle of the Futurebots | 210350 | [210350-the-fairly-oddparents-battle-of-the-futurebots.json](./210350-the-fairly-oddparents-battle-of-the-futurebots.json) |
 | The Fairly OddParents: Big Superhero Wish | 321804 | [321804-the-fairly-oddparents-big-superhero-wish.json](./321804-the-fairly-oddparents-big-superhero-wish.json) |
@@ -16624,6 +16629,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Vision | 401826 | [401826-the-vision.json](./401826-the-vision.json) |
 | The Vision of Escaflowne | 65406 | [65406-the-vision-of-escaflowne.json](./65406-the-vision-of-escaflowne.json) |
 | The Vision of the Ant | 186682 | [186682-the-vision-of-the-ant.json](./186682-the-vision-of-the-ant.json) |
+| The Visionary | 439399 | [439399-the-visionary.json](./439399-the-visionary.json) |
 | The Visit | 128660 | [128660-the-visit.json](./128660-the-visit.json) |
 | The Visit | 201289 | [201289-the-visit.json](./201289-the-visit.json) |
 | The Visit | 212153 | [212153-the-visit.json](./212153-the-visit.json) |
@@ -20709,6 +20715,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TiliMili ABC writing for kids | 107345 | [107345-tilimili-abc-writing-for-kids.json](./107345-tilimili-abc-writing-for-kids.json) |
 | Tiling Towers | 249811 | [249811-tiling-towers.json](./249811-tiling-towers.json) |
 | Tilk | 92108 | [92108-tilk.json](./92108-tilk.json) |
+| Till Hell Is Empty | 439407 | [439407-till-hell-is-empty.json](./439407-till-hell-is-empty.json) |
 | Till Midnight | 352048 | [352048-till-midnight.json](./352048-till-midnight.json) |
 | Tilligence | 185022 | [185022-tilligence.json](./185022-tilligence.json) |
 | Tilt | 100102 | [100102-tilt.json](./100102-tilt.json) |
@@ -22033,6 +22040,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Toast Girl | 82577 | [82577-toast-girl.json](./82577-toast-girl.json) |
 | Toast Hell | 350556 | [350556-toast-hell.json](./350556-toast-hell.json) |
 | Toast Jammer | 180642 | [180642-toast-jammer.json](./180642-toast-jammer.json) |
+| Toast Rush | 439387 | [439387-toast-rush.json](./439387-toast-rush.json) |
 | Toast the Chicken: Hard Puzzle Game Unique Brain Teaser | 232534 | [232534-toast-the-chicken-hard-puzzle-game-unique-brain-teaser.json](./232534-toast-the-chicken-hard-puzzle-game-unique-brain-teaser.json) |
 | Toast the Ghost | 220146 | [220146-toast-the-ghost.json](./220146-toast-the-ghost.json) |
 | Toast Time: Smash Up! | 112079 | [112079-toast-time-smash-up.json](./112079-toast-time-smash-up.json) |
@@ -22140,6 +22148,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Todesangst | 324866 | [324866-todesangst.json](./324866-todesangst.json) |
 | Todesangst 2: Der Echte Feind | 324868 | [324868-todesangst-2-der-echte-feind.json](./324868-todesangst-2-der-echte-feind.json) |
 | Todlio | 107074 | [107074-todlio.json](./107074-todlio.json) |
+| Todo Crew | 439367 | [439367-todo-crew.json](./439367-todo-crew.json) |
 | Todo Ryuunosuke Tantei Nikki: Kohaku-iro no Yuigon | 65304 | [65304-todo-ryuunosuke-tantei-nikki-kohaku-iro-no-yuigon.json](./65304-todo-ryuunosuke-tantei-nikki-kohaku-iro-no-yuigon.json) |
 | Todomiro | 288594 | [288594-todomiro.json](./288594-todomiro.json) |
 | Todos Contra Tcheco | 321780 | [321780-todos-contra-tcheco.json](./321780-todos-contra-tcheco.json) |
