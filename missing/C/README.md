@@ -2915,7 +2915,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catastronauts | 96322 | [96322-catastronauts.json](./96322-catastronauts.json) |
 | Catastrophe | 203935 | [203935-catastrophe.json](./203935-catastrophe.json) |
 | Catastrophe | 380059 | [380059-catastrophe.json](./380059-catastrophe.json) |
-| Catastrophe Crow | 304149 | [304149-catastrophe-crow.json](./304149-catastrophe-crow.json) |
 | Catastrophe Escape | 101935 | [101935-catastrophe-escape.json](./101935-catastrophe-escape.json) |
 | Catastrophies | 13466 | [13466-catastrophies.json](./13466-catastrophies.json) |
 | Catatonic Game | 360857 | [360857-catatonic-game.json](./360857-catatonic-game.json) |
