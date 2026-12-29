@@ -29824,7 +29824,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | True Lies | 9702 | [9702-true-lies.json](./9702-true-lies.json) |
 | True Love | 320026 | [320026-true-love.json](./320026-true-love.json) |
 | True Love | 76455 | [76455-true-love.json](./76455-true-love.json) |
-| True Love For Her | 297042 | [297042-true-love-for-her.json](./297042-true-love-for-her.json) |
 | True Love Story | 137873 | [137873-true-love-story.json](./137873-true-love-story.json) |
 | True Love Story 2 | 137221 | [137221-true-love-story-2.json](./137221-true-love-story-2.json) |
 | True Love Story 3 | 138012 | [138012-true-love-story-3.json](./138012-true-love-story-3.json) |
