@@ -1736,7 +1736,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yummimons | 363015 | [363015-yummimons.json](./363015-yummimons.json) |
 | Yummy | 156590 | [156590-yummy.json](./156590-yummy.json) |
 | Yummy Chicken Dragon | 433516 | [433516-yummy-chicken-dragon.json](./433516-yummy-chicken-dragon.json) |
-| Yummy Drink Factory | 295930 | [295930-yummy-drink-factory.json](./295930-yummy-drink-factory.json) |
 | Yummy Girl | 147537 | [147537-yummy-girl.json](./147537-yummy-girl.json) |
 | Yummy Girl 2 | 195243 | [195243-yummy-girl-2.json](./195243-yummy-girl-2.json) |
 | Yummy Girls | 203631 | [203631-yummy-girls.json](./203631-yummy-girls.json) |
