@@ -7100,7 +7100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Piyotama | 21882 | [21882-piyotama.json](./21882-piyotama.json) |
 | Piyotan Oyashiki Sennyuu Daisakusen! | 204656 | [204656-piyotan-oyashiki-sennyuu-daisakusen.json](./204656-piyotan-oyashiki-sennyuu-daisakusen.json) |
 | Pizz.Uno | 141909 | [141909-pizz-uno.json](./141909-pizz-uno.json) |
-| Pizz'Amore | 304233 | [304233-pizzamore.json](./304233-pizzamore.json) |
 | Pizza Apocalypse | 169748 | [169748-pizza-apocalypse.json](./169748-pizza-apocalypse.json) |
 | Pizza Arena | 192481 | [192481-pizza-arena.json](./192481-pizza-arena.json) |
 | Pizza Bar Tycoon | 125058 | [125058-pizza-bar-tycoon.json](./125058-pizza-bar-tycoon.json) |
