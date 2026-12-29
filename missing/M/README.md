@@ -1795,7 +1795,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Maid PizzaHub | 201252 | [201252-maid-pizzahub.json](./201252-maid-pizzahub.json) |
 | Maid Survivors: Little Angels | 298032 | [298032-maid-survivors-little-angels.json](./298032-maid-survivors-little-angels.json) |
 | Maid to Maze: Anata no Soba ni | 77919 | [77919-maid-to-maze-anata-no-soba-ni.json](./77919-maid-to-maze-anata-no-soba-ni.json) |
-| Maid With Perfection | 304238 | [304238-maid-with-perfection.json](./304238-maid-with-perfection.json) |
 | Maid-san Crisis: The Elegant Region Power | 210562 | [210562-maid-san-crisis-the-elegant-region-power.json](./210562-maid-san-crisis-the-elegant-region-power.json) |
 | Maid-san no Iru Kurashi | 136738 | [136738-maid-san-no-iru-kurashi.json](./136738-maid-san-no-iru-kurashi.json) |
 | Maid-san no Iru Kurashi: Premium Edition | 167026 | [167026-maid-san-no-iru-kurashi-premium-edition.json](./167026-maid-san-no-iru-kurashi-premium-edition.json) |
@@ -14168,7 +14167,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mumsaren | 92938 | [92938-mumsaren.json](./92938-mumsaren.json) |
 | Mumu's Soup Adventure | 250314 | [250314-mumus-soup-adventure.json](./250314-mumus-soup-adventure.json) |
 | Muncell | 135426 | [135426-muncell.json](./135426-muncell.json) |
-| Munch | 304300 | [304300-munch.json](./304300-munch.json) |
 | Munch Man | 44389 | [44389-munch-man.json](./44389-munch-man.json) |
 | Munch Mobile | 40204 | [40204-munch-mobile.json](./40204-munch-mobile.json) |
 | Munch Time 2 | 60168 | [60168-munch-time-2.json](./60168-munch-time-2.json) |
