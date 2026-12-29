@@ -2164,7 +2164,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neophyte: Koplio's Story | 145695 | [145695-neophyte-koplios-story.json](./145695-neophyte-koplios-story.json) |
 | Neophyte: The Journey Begins | 66403 | [66403-neophyte-the-journey-begins.json](./66403-neophyte-the-journey-begins.json) |
 | Neophyte: The Spirit Master | 145696 | [145696-neophyte-the-spirit-master.json](./145696-neophyte-the-spirit-master.json) |
-| Neoproxima | 290545 | [290545-neoproxima.json](./290545-neoproxima.json) |
 | Neopunk | 224684 | [224684-neopunk.json](./224684-neopunk.json) |
 | NeoQuest | 229025 | [229025-neoquest.json](./229025-neoquest.json) |
 | NeoQuest II | 229026 | [229026-neoquest-ii.json](./229026-neoquest-ii.json) |
@@ -5726,7 +5725,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Notre-Dame de Paris: Journey Back in Time | 151074 | [151074-notre-dame-de-paris-journey-back-in-time.json](./151074-notre-dame-de-paris-journey-back-in-time.json) |
 | Nótt & Dagr | 135039 | [135039-nott-and-dagr.json](./135039-nott-and-dagr.json) |
 | Nott Longa | 181090 | [181090-nott-longa.json](./181090-nott-longa.json) |
-| Nottolot | 290648 | [290648-nottolot.json](./290648-nottolot.json) |
 | Notyet | 57352 | [57352-notyet.json](./57352-notyet.json) |
 | NotZilla Ice Cream Vendor | 179533 | [179533-notzilla-ice-cream-vendor.json](./179533-notzilla-ice-cream-vendor.json) |
 | Noughts & Crosses | 239943 | [239943-noughts-and-crosses.json](./239943-noughts-and-crosses.json) |
