@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T06:56:39.213Z",
-  "total_missing": 248986,
+  "generated_at": "2026-12-29T07:06:55.661Z",
+  "total_missing": 248985,
   "games": [
     {
       "igdb_id": 191680,
@@ -1239850,11 +1239850,6 @@
       "igdb_id": 20871,
       "game_name": "Zombie Army Trilogy",
       "file": "missing/Z/20871-zombie-army-trilogy.json"
-    },
-    {
-      "igdb_id": 288444,
-      "game_name": "Zombie Army VR",
-      "file": "missing/Z/288444-zombie-army-vr.json"
     },
     {
       "igdb_id": 172551,
