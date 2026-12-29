@@ -6978,7 +6978,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dirty Blood | 150822 | [150822-dirty-blood.json](./150822-dirty-blood.json) |
 | Dirty Bomb | 1902 | [1902-dirty-bomb.json](./1902-dirty-bomb.json) |
 | Dirty Cop Simulator | 149910 | [149910-dirty-cop-simulator.json](./149910-dirty-cop-simulator.json) |
-| Dirty Crown Scandal | 303302 | [303302-dirty-crown-scandal.json](./303302-dirty-crown-scandal.json) |
 | Dirty Dirty Pirates | 236790 | [236790-dirty-dirty-pirates.json](./236790-dirty-dirty-pirates.json) |
 | Dirty Dogs | 435224 | [435224-dirty-dogs.json](./435224-dirty-dogs.json) |
 | Dirty Drivin' | 124298 | [124298-dirty-drivin.json](./124298-dirty-drivin.json) |
