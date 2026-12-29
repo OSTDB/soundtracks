@@ -4426,6 +4426,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wijita: City of Makers | 292271 | [292271-wijita-city-of-makers.json](./292271-wijita-city-of-makers.json) |
 | Wika Wicked's Egg | 199450 | [199450-wika-wickeds-egg.json](./199450-wika-wickeds-egg.json) |
 | Wiki Hunt | 86062 | [86062-wiki-hunt.json](./86062-wiki-hunt.json) |
+| Wiki Races | 439457 | [439457-wiki-races.json](./439457-wiki-races.json) |
 | Wiki-Pick | 436749 | [436749-wiki-pick.json](./436749-wiki-pick.json) |
 | WikiAdventure | 143253 | [143253-wikiadventure.json](./143253-wikiadventure.json) |
 | WikiArena | 194710 | [194710-wikiarena.json](./194710-wikiarena.json) |
