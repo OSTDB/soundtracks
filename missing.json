@@ -3,7 +3,7 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T01:37:15.693Z",
+  "generated_at": "2026-12-29T01:46:53.670Z",
   "total_missing": 252632,
   "games": [
     {
@@ -223760,6 +223760,11 @@
       "igdb_id": 219143,
       "game_name": "Datura Time",
       "file": "missing/D/219143-datura-time.json"
+    },
+    {
+      "igdb_id": 439221,
+      "game_name": "Daub Mob",
+      "file": "missing/D/439221-daub-mob.json"
     },
     {
       "igdb_id": 434695,
@@ -1173430,11 +1173435,6 @@
       "igdb_id": 131680,
       "game_name": "Utopia Colony",
       "file": "missing/U/131680-utopia-colony.json"
-    },
-    {
-      "igdb_id": 301870,
-      "game_name": "Utopia Must Fall",
-      "file": "missing/U/301870-utopia-must-fall.json"
     },
     {
       "igdb_id": 153390,
