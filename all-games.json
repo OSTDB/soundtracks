@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T03:06:20.693Z",
-  "total_soundtracks": 5261,
+  "generated_at": "2026-12-29T03:16:14.921Z",
+  "total_soundtracks": 5266,
   "games": [
     {
       "igdb_id": 292844,
@@ -5237,6 +5237,19 @@
       ]
     },
     {
+      "igdb_id": 297784,
+      "game_name": "BattleClaws",
+      "game_url": "https://ostdb.net/games/battleclaws",
+      "albums": [
+        {
+          "album_name": "Battleclaws Original Video Game Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5bKxMfrx9t5naEm1ayOxH8",
+          "apple_music_url": "https://music.apple.com/us/album/battleclaws-original-video-game-soundtrack/1784038709",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 18320,
       "game_name": "Battlefield 1",
       "game_url": "https://ostdb.net/games/battlefield-1",
@@ -6080,6 +6093,19 @@
           "album_name": "Berserk Boy Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6T3cg7TCXXi6MJZ9ILhLhu",
           "apple_music_url": "https://music.apple.com/us/album/berserk-boy-original-soundtrack/1732573712",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 297805,
+      "game_name": "Besotted",
+      "game_url": "https://ostdb.net/games/besotted",
+      "albums": [
+        {
+          "album_name": "Besotted (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5lACMJVijC8f0l3NAVJ5T9",
+          "apple_music_url": "https://music.apple.com/us/album/besotted-original-soundtrack/1796375291",
           "album_link_url": ""
         }
       ]
@@ -7300,6 +7326,19 @@
           "album_name": "Bombslinger (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ufOHSkPxuMaVfKVgS1oNX",
           "apple_music_url": "https://music.apple.com/us/album/bombslinger-original-soundtrack/1370975348",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 298073,
+      "game_name": "Bones Beneath",
+      "game_url": "https://ostdb.net/games/bones-beneath",
+      "albums": [
+        {
+          "album_name": "Bones Beneath (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/40EhF46rxhYyjFb64VxYs7",
+          "apple_music_url": "https://music.apple.com/us/album/bones-beneath-original-game-soundtrack/1797621722",
           "album_link_url": ""
         }
       ]
@@ -33770,6 +33809,19 @@
       ]
     },
     {
+      "igdb_id": 297845,
+      "game_name": "Mission Rovee",
+      "game_url": "https://ostdb.net/games/mission-rovee",
+      "albums": [
+        {
+          "album_name": "Mission Rovee Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7do2w6shD39m41JV6xPmSQ",
+          "apple_music_url": "https://music.apple.com/us/album/mission-rovee-original-soundtrack/1739421915",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 373277,
       "game_name": "Mistpaw Ravine",
       "game_url": "https://ostdb.net/games/mistpaw-ravine",
@@ -59789,6 +59841,19 @@
           "album_name": "Unfamiliar (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5YqH31tfSiVOGtshh0Hz9A",
           "apple_music_url": "https://music.apple.com/us/album/unfamiliar-original-video-game-soundtrack/1808404568",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 297902,
+      "game_name": "Unfinished",
+      "game_url": "https://ostdb.net/games/unfinished",
+      "albums": [
+        {
+          "album_name": "Unfinished (Full Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/unfinished-full-original-soundtrack/1747200856",
           "album_link_url": ""
         }
       ]
