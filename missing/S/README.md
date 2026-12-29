@@ -4730,6 +4730,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Selenwald | 190988 | [190988-selenwald.json](./190988-selenwald.json) |
 | Seleos | 334443 | [334443-seleos.json](./334443-seleos.json) |
 | Self | 177635 | [177635-self.json](./177635-self.json) |
+| Self Care Vampire | 439314 | [439314-self-care-vampire.json](./439314-self-care-vampire.json) |
 | Self Golf | 180461 | [180461-self-golf.json](./180461-self-golf.json) |
 | Self Gunsbase | 149386 | [149386-self-gunsbase.json](./149386-self-gunsbase.json) |
 | Self Layout Shooter | 331194 | [331194-self-layout-shooter.json](./331194-self-layout-shooter.json) |
@@ -7166,6 +7167,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shibuya Grandmaster | 133825 | [133825-shibuya-grandmaster.json](./133825-shibuya-grandmaster.json) |
 | Shibuya Marble Texture | 184310 | [184310-shibuya-marble-texture.json](./184310-shibuya-marble-texture.json) |
 | Shibuya Scramble Stories | 351642 | [351642-shibuya-scramble-stories.json](./351642-shibuya-scramble-stories.json) |
+| ShibuyaTres | 439296 | [439296-shibuyatres.json](./439296-shibuyatres.json) |
 | Shichi-nin no Online Gamers Offline | 78095 | [78095-shichi-nin-no-online-gamers-offline.json](./78095-shichi-nin-no-online-gamers-offline.json) |
 | Shichisei Tantei Club: Koganemushi-tachi no Kisou | 226111 | [226111-shichisei-tantei-club-koganemushi-tachi-no-kisou.json](./226111-shichisei-tantei-club-koganemushi-tachi-no-kisou.json) |
 | Shichisei Toushin Guyferd: Crown Kaimetsu Sakusen | 229700 | [229700-shichisei-toushin-guyferd-crown-kaimetsu-sakusen.json](./229700-shichisei-toushin-guyferd-crown-kaimetsu-sakusen.json) |
@@ -13891,6 +13893,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snowsalvo: Snowball Battle | 433712 | [433712-snowsalvo-snowball-battle.json](./433712-snowsalvo-snowball-battle.json) |
 | Snowset | 180391 | [180391-snowset.json](./180391-snowset.json) |
 | Snowshine | 64582 | [64582-snowshine.json](./64582-snowshine.json) |
+| Snowstead | 439282 | [439282-snowstead.json](./439282-snowstead.json) |
 | Snowsted Royale | 228130 | [228130-snowsted-royale.json](./228130-snowsted-royale.json) |
 | Snowstorm of despair | 192596 | [192596-snowstorm-of-despair.json](./192596-snowstorm-of-despair.json) |
 | Snowsync | 434967 | [434967-snowsync.json](./434967-snowsync.json) |
@@ -15010,6 +15013,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Somewhere in the Shadow | 163663 | [163663-somewhere-in-the-shadow.json](./163663-somewhere-in-the-shadow.json) |
 | Somewhere in Time | 273723 | [273723-somewhere-in-time.json](./273723-somewhere-in-time.json) |
 | Somewhere Near Romance | 179108 | [179108-somewhere-near-romance.json](./179108-somewhere-near-romance.json) |
+| Somewhere on Earth | 439279 | [439279-somewhere-on-earth.json](./439279-somewhere-on-earth.json) |
 | Somewhere Strange | 184091 | [184091-somewhere-strange.json](./184091-somewhere-strange.json) |
 | Somewhere Under the Sea | 276366 | [276366-somewhere-under-the-sea.json](./276366-somewhere-under-the-sea.json) |
 | Somewhere: Sect of Relic | 56440 | [56440-somewhere-sect-of-relic.json](./56440-somewhere-sect-of-relic.json) |
@@ -16338,10 +16342,13 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort the Socks | 87624 | [87624-sort-the-socks.json](./87624-sort-the-socks.json) |
 | Sort the Teddies | 434847 | [434847-sort-the-teddies.json](./434847-sort-the-teddies.json) |
 | Sort Their Teeth | 433404 | [433404-sort-their-teeth.json](./433404-sort-their-teeth.json) |
+| Sort Them Dice | 439266 | [439266-sort-them-dice.json](./439266-sort-them-dice.json) |
 | Sort Them Flags | 439087 | [439087-sort-them-flags.json](./439087-sort-them-flags.json) |
 | Sort Them Frogs | 435711 | [435711-sort-them-frogs.json](./435711-sort-them-frogs.json) |
+| Sort Them Guns: Tidy Up | 439264 | [439264-sort-them-guns-tidy-up.json](./439264-sort-them-guns-tidy-up.json) |
 | Sort Them Pebbles | 437450 | [437450-sort-them-pebbles.json](./437450-sort-them-pebbles.json) |
 | Sort Them Sheep | 438167 | [438167-sort-them-sheep.json](./438167-sort-them-sheep.json) |
+| Sort Them Socks | 439265 | [439265-sort-them-socks.json](./439265-sort-them-socks.json) |
 | Sort Your Life Out | 183218 | [183218-sort-your-life-out.json](./183218-sort-your-life-out.json) |
 | Sorted in the Stars | 437959 | [437959-sorted-in-the-stars.json](./437959-sorted-in-the-stars.json) |
 | Sorted! | 219586 | [219586-sorted.json](./219586-sorted.json) |
@@ -23715,8 +23722,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Steve McQueen Westphaser | 14786 | [14786-steve-mcqueen-westphaser.json](./14786-steve-mcqueen-westphaser.json) |
 | Steve Reich’s Clapping Music | 312322 | [312322-steve-reich-s-clapping-music.json](./312322-steve-reich-s-clapping-music.json) |
 | Steve RPG | 209380 | [209380-steve-rpg.json](./209380-steve-rpg.json) |
+| Steve Sits Down | 439304 | [439304-steve-sits-down.json](./439304-steve-sits-down.json) |
 | Steve: Operation Nuts | 295010 | [295010-steve-operation-nuts.json](./295010-steve-operation-nuts.json) |
 | Steve's HardCore WorldTour | 153973 | [153973-steves-hardcore-worldtour.json](./153973-steves-hardcore-worldtour.json) |
+| Steve's Place | 439295 | [439295-steves-place.json](./439295-steves-place.json) |
 | Steve's Pub - Soda on tap | 76215 | [76215-steves-pub-soda-on-tap.json](./76215-steves-pub-soda-on-tap.json) |
 | Stevedore 2024 | 291861 | [291861-stevedore-2024.json](./291861-stevedore-2024.json) |
 | Steven Gerrard's Total Soccer 2002 | 49249 | [49249-steven-gerrards-total-soccer-2002.json](./49249-steven-gerrards-total-soccer-2002.json) |
@@ -27435,6 +27444,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Demon Attack | 44376 | [44376-super-demon-attack.json](./44376-super-demon-attack.json) |
 | Super Demon Boy | 120677 | [120677-super-demon-boy.json](./120677-super-demon-boy.json) |
 | Super Demon Survivors | 210984 | [210984-super-demon-survivors.json](./210984-super-demon-survivors.json) |
+| Super Demon's Escape | 439294 | [439294-super-demons-escape.json](./439294-super-demons-escape.json) |
 | Super Depressed Bro... | 223087 | [223087-super-depressed-bro.json](./223087-super-depressed-bro.json) |
 | Super Depth | 239567 | [239567-super-depth.json](./239567-super-depth.json) |
 | Super Derby | 56092 | [56092-super-derby.json](./56092-super-derby.json) |
