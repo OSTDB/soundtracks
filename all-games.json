@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T06:56:03.015Z",
-  "total_soundtracks": 5350,
+  "generated_at": "2026-12-29T07:05:57.796Z",
+  "total_soundtracks": 5352,
   "games": [
     {
       "igdb_id": 292844,
@@ -61933,6 +61933,19 @@
       ]
     },
     {
+      "igdb_id": 288496,
+      "game_name": "Vertical Velocity",
+      "game_url": "https://ostdb.net/games/vertical-velocity",
+      "albums": [
+        {
+          "album_name": "Vertical Velocity (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3fs4pKGoQIlSP4ejVdKH6D",
+          "apple_music_url": "https://music.apple.com/us/album/vertical-velocity-original-game-soundtrack/1849055765",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 120529,
       "game_name": "Vertigo 2",
       "game_url": "https://ostdb.net/games/vertigo-2",
@@ -65770,6 +65783,19 @@
           "album_name": "Zombie Army 4: Dead War (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3CqXiVrkvWxbjhddXWz4jn",
           "apple_music_url": "https://music.apple.com/us/album/zombie-army-4-dead-war-original-game-soundtrack/1645628343",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 288444,
+      "game_name": "Zombie Army VR",
+      "game_url": "https://ostdb.net/games/zombie-army-vr",
+      "albums": [
+        {
+          "album_name": "Zombie Army VR (Original Score)",
+          "spotify_url": "https://open.spotify.com/album/6ENSRjz5RIKB4DG3T03JDz",
+          "apple_music_url": "https://music.apple.com/us/album/zombie-army-vr-original-score/1769038027",
           "album_link_url": ""
         }
       ]
