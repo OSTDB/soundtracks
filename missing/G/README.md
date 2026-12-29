@@ -1684,6 +1684,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gas Hog | 85742 | [85742-gas-hog.json](./85742-gas-hog.json) |
 | Gas See who likes you | 223942 | [223942-gas-see-who-likes-you.json](./223942-gas-see-who-likes-you.json) |
 | Gas Station Inc. | 255753 | [255753-gas-station-inc.json](./255753-gas-station-inc.json) |
+| Gas Station Isolation: The Late Visitor | 439177 | [439177-gas-station-isolation-the-late-visitor.json](./439177-gas-station-isolation-the-late-visitor.json) |
 | Gas Station Simulator | 122522 | [122522-gas-station-simulator.json](./122522-gas-station-simulator.json) |
 | Gas Station Simulator: Can Touch This | 200839 | [200839-gas-station-simulator-can-touch-this.json](./200839-gas-station-simulator-can-touch-this.json) |
 | Gas Station Simulator: Drive & Pumping | 279143 | [279143-gas-station-simulator-drive-and-pumping.json](./279143-gas-station-simulator-drive-and-pumping.json) |
@@ -3165,6 +3166,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ghostly Moans | 211252 | [211252-ghostly-moans.json](./211252-ghostly-moans.json) |
 | GhostlyRyokan | 317894 | [317894-ghostlyryokan.json](./317894-ghostlyryokan.json) |
 | Ghostman: The Council Calamity | 105627 | [105627-ghostman-the-council-calamity.json](./105627-ghostman-the-council-calamity.json) |
+| GhostNet: Kage | 439205 | [439205-ghostnet-kage.json](./439205-ghostnet-kage.json) |
 | Ghostory | 68661 | [68661-ghostory.json](./68661-ghostory.json) |
 | GhostPad | 110267 | [110267-ghostpad.json](./110267-ghostpad.json) |
 | Ghostpia Season One | 135418 | [135418-ghostpia-season-one.json](./135418-ghostpia-season-one.json) |
@@ -6615,6 +6617,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gravity Rush | 11701 | [11701-gravity-rush.json](./11701-gravity-rush.json) |
 | Gravity Rush 2: The Ark of Time - Raven's Choice | 26230 | [26230-gravity-rush-2-the-ark-of-time-ravens-choice.json](./26230-gravity-rush-2-the-ark-of-time-ravens-choice.json) |
 | Gravity Rush Remastered | 12529 | [12529-gravity-rush-remastered.json](./12529-gravity-rush-remastered.json) |
+| Gravity Rush Remastered Native PC Port | 438552 | [438552-gravity-rush-remastered-native-pc-port.json](./438552-gravity-rush-remastered-native-pc-port.json) |
 | Gravity Rush Remastered: Collector's Edition | 205265 | [205265-gravity-rush-remastered-collectors-edition.json](./205265-gravity-rush-remastered-collectors-edition.json) |
 | Gravity Shift | 180556 | [180556-gravity-shift.json](./180556-gravity-shift.json) |
 | Gravity Shifter | 157056 | [157056-gravity-shifter.json](./157056-gravity-shifter.json) |
@@ -6973,6 +6976,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gretzky NHL 2005 | 24162 | [24162-gretzky-nhl-2005.json](./24162-gretzky-nhl-2005.json) |
 | Grey | 128869 | [128869-grey.json](./128869-grey.json) |
 | Grey Area | 240765 | [240765-grey-area.json](./240765-grey-area.json) |
+| Grey Badge | 439053 | [439053-grey-badge.json](./439053-grey-badge.json) |
 | Grey Block | 190454 | [190454-grey-block.json](./190454-grey-block.json) |
 | Grey Bones | 164505 | [164505-grey-bones.json](./164505-grey-bones.json) |
 | Grey Cat | 272988 | [272988-grey-cat.json](./272988-grey-cat.json) |
