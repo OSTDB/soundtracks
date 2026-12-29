@@ -630,7 +630,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kanokon: Esuii | 72556 | [72556-kanokon-esuii.json](./72556-kanokon-esuii.json) |
 | Kanon | 11410 | [11410-kanon.json](./11410-kanon.json) |
 | Kanon | 290848 | [290848-kanon.json](./290848-kanon.json) |
-| Kanon | 290878 | [290878-kanon.json](./290878-kanon.json) |
 | Kanon | 290906 | [290906-kanon.json](./290906-kanon.json) |
 | Kanon | 290968 | [290968-kanon.json](./290968-kanon.json) |
 | Kanon | 290969 | [290969-kanon.json](./290969-kanon.json) |
