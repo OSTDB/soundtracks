@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T01:26:11.044Z",
-  "total_soundtracks": 5227,
+  "generated_at": "2026-12-29T01:36:10.226Z",
+  "total_soundtracks": 5231,
   "games": [
     {
       "igdb_id": 292844,
@@ -3017,6 +3017,19 @@
           "album_name": "Argebe (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/40XguD5ejs9R4vqEHfa7D7",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 302312,
+      "game_name": "Aria Skies",
+      "game_url": "https://ostdb.net/games/aria-skies",
+      "albums": [
+        {
+          "album_name": "Aria Skies (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3lElDNDz84G9ARdD88xqQJ",
+          "apple_music_url": "https://music.apple.com/us/album/aria-skies-original-game-soundtrack/1797519204",
           "album_link_url": ""
         }
       ]
@@ -33276,6 +33289,19 @@
       ]
     },
     {
+      "igdb_id": 302438,
+      "game_name": "Mineral",
+      "game_url": "https://ostdb.net/games/mineral",
+      "albums": [
+        {
+          "album_name": "Mineral (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1rMnxi134UC6VSZ8fZZvTf",
+          "apple_music_url": "https://music.apple.com/us/album/mineral-original-game-soundtrack-ep/6824924863",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 112260,
       "game_name": "MineRalph",
       "game_url": "https://ostdb.net/games/mineralph",
@@ -47804,6 +47830,19 @@
       ]
     },
     {
+      "igdb_id": 302321,
+      "game_name": "Solnox: Grimoire of Seasons",
+      "game_url": "https://ostdb.net/games/solnox-grimoire-of-seasons",
+      "albums": [
+        {
+          "album_name": "Solnox: Grimoire of Seasons (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0fbJ2w07wpr1QD92bNwIoo",
+          "apple_music_url": "https://music.apple.com/us/album/solnox-grimoire-of-seasons-original-game-soundtrack/6785094031",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 36253,
       "game_name": "Solstice",
       "game_url": "https://ostdb.net/games/solstice",
@@ -48278,6 +48317,19 @@
           "album_name": "Soul Cards (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6a5ZfxxTZZyozXE6hkx6cm",
           "apple_music_url": "https://music.apple.com/us/album/soul-cards-original-soundtrack/1818919315",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 302382,
+      "game_name": "Soul Interface",
+      "game_url": "https://ostdb.net/games/soul-interface",
+      "albums": [
+        {
+          "album_name": "Soul Interface (The digital Soundtrack to the Video Game Soul Interface)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/soul-interface-the-digital-soundtrack-to-the-video/6786329689",
           "album_link_url": ""
         }
       ]
