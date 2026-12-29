@@ -15073,7 +15073,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sonata | 271137 | [271137-sonata.json](./271137-sonata.json) |
 | Sonata Theory | 155028 | [155028-sonata-theory.json](./155028-sonata-theory.json) |
 | Sonder | 182153 | [182153-sonder.json](./182153-sonder.json) |
-| Sonder | 296200 | [296200-sonder.json](./296200-sonder.json) |
 | Sonder: Lights of Little Tokyo | 219589 | [219589-sonder-lights-of-little-tokyo.json](./219589-sonder-lights-of-little-tokyo.json) |
 | Sonder. Episode ONE | 34546 | [34546-sonder-episode-one.json](./34546-sonder-episode-one.json) |
 | SonderDo | 197306 | [197306-sonderdo.json](./197306-sonderdo.json) |
