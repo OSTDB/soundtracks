@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T03:09:57.357Z",
-  "total_missing": 252707,
+  "generated_at": "2026-12-29T03:16:49.315Z",
+  "total_missing": 252703,
   "games": [
     {
       "igdb_id": 191680,
@@ -95522,11 +95522,6 @@
       "file": "missing/B/188670-battlecaster.json"
     },
     {
-      "igdb_id": 297784,
-      "game_name": "BattleClaws",
-      "file": "missing/B/297784-battleclaws.json"
-    },
-    {
       "igdb_id": 59612,
       "game_name": "Battlecode",
       "file": "missing/B/59612-battlecode.json"
@@ -103325,11 +103320,6 @@
       "igdb_id": 434434,
       "game_name": "Besiege Together",
       "file": "missing/B/434434-besiege-together.json"
-    },
-    {
-      "igdb_id": 297805,
-      "game_name": "Besotted",
-      "file": "missing/B/297805-besotted.json"
     },
     {
       "igdb_id": 188690,
@@ -124955,11 +124945,6 @@
       "igdb_id": 197431,
       "game_name": "Bones and Magic",
       "file": "missing/B/197431-bones-and-magic.json"
-    },
-    {
-      "igdb_id": 298073,
-      "game_name": "Bones Beneath",
-      "file": "missing/B/298073-bones-beneath.json"
     },
     {
       "igdb_id": 435468,
@@ -582927,6 +582912,11 @@
       "file": "missing/M/48784-masuzoe-youichi-asa-made-famicom.json"
     },
     {
+      "igdb_id": 422025,
+      "game_name": "Masyanya: Eurotour",
+      "file": "missing/M/422025-masyanya-eurotour.json"
+    },
+    {
       "igdb_id": 85275,
       "game_name": "Masyu by Nikoli",
       "file": "missing/M/85275-masyu-by-nikoli.json"
@@ -613310,11 +613300,6 @@
       "igdb_id": 141901,
       "game_name": "Mission Ring Possible",
       "file": "missing/M/141901-mission-ring-possible.json"
-    },
-    {
-      "igdb_id": 297845,
-      "game_name": "Mission Rovee",
-      "file": "missing/M/297845-mission-rovee.json"
     },
     {
       "igdb_id": 15795,
@@ -1167205,11 +1167190,6 @@
       "igdb_id": 135566,
       "game_name": "Unferat",
       "file": "missing/U/135566-unferat.json"
-    },
-    {
-      "igdb_id": 297902,
-      "game_name": "Unfinished",
-      "file": "missing/U/297902-unfinished.json"
     },
     {
       "igdb_id": 338589,
