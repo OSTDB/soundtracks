@@ -12810,7 +12810,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mortal Kombat II | 239169 | [239169-mortal-kombat-ii.json](./239169-mortal-kombat-ii.json) |
 | Mortal Kombat II | 242248 | [242248-mortal-kombat-ii.json](./242248-mortal-kombat-ii.json) |
 | Mortal Kombat II | 242249 | [242249-mortal-kombat-ii.json](./242249-mortal-kombat-ii.json) |
-| Mortal Kombat II | 299167 | [299167-mortal-kombat-ii.json](./299167-mortal-kombat-ii.json) |
 | Mortal Kombat II Special | 45157 | [45157-mortal-kombat-ii-special.json](./45157-mortal-kombat-ii-special.json) |
 | Mortal Kombat II Unlimited | 45152 | [45152-mortal-kombat-ii-unlimited.json](./45152-mortal-kombat-ii-unlimited.json) |
 | Mortal Kombat Kollection | 43251 | [43251-mortal-kombat-kollection.json](./43251-mortal-kombat-kollection.json) |
