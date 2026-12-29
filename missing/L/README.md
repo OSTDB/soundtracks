@@ -792,6 +792,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Larger Than Light | 157017 | [157017-larger-than-light.json](./157017-larger-than-light.json) |
 | Largo Winch .// Commando SAR | 78290 | [78290-largo-winch-commando-sar.json](./78290-largo-winch-commando-sar.json) |
 | Largo Winch: Empire Under Threat | 3971 | [3971-largo-winch-empire-under-threat.json](./3971-largo-winch-empire-under-threat.json) |
+| Larinka in Lagos | 439194 | [439194-larinka-in-lagos.json](./439194-larinka-in-lagos.json) |
 | Larkin building by Frank Lloyd Wright | 101272 | [101272-larkin-building-by-frank-lloyd-wright.json](./101272-larkin-building-by-frank-lloyd-wright.json) |
 | Larn | 2889 | [2889-larn.json](./2889-larn.json) |
 | Larp It | 434817 | [434817-larp-it.json](./434817-larp-it.json) |
@@ -6226,6 +6227,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lost Frontier | 58398 | [58398-lost-frontier.json](./58398-lost-frontier.json) |
 | Lost Game | 166585 | [166585-lost-game.json](./166585-lost-game.json) |
 | Lost Gems | 156519 | [156519-lost-gems.json](./156519-lost-gems.json) |
+| Lost Gifts | 438603 | [438603-lost-gifts.json](./438603-lost-gifts.json) |
 | Lost Girl | 184900 | [184900-lost-girl.json](./184900-lost-girl.json) |
 | Lost Girl | 288416 | [288416-lost-girl.json](./288416-lost-girl.json) |
 | Lost Girl: The Game | 60836 | [60836-lost-girl-the-game.json](./60836-lost-girl-the-game.json) |
@@ -6561,6 +6563,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lotus Bloom | 149724 | [149724-lotus-bloom.json](./149724-lotus-bloom.json) |
 | Lotus Digital | 90973 | [90973-lotus-digital.json](./90973-lotus-digital.json) |
 | Lotus Esprit Turbo Challenge | 12671 | [12671-lotus-esprit-turbo-challenge.json](./12671-lotus-esprit-turbo-challenge.json) |
+| Lotus Fall | 438554 | [438554-lotus-fall.json](./438554-lotus-fall.json) |
 | Lotus II | 46272 | [46272-lotus-ii.json](./46272-lotus-ii.json) |
 | Lotus III: The Ultimate Challenge | 12672 | [12672-lotus-iii-the-ultimate-challenge.json](./12672-lotus-iii-the-ultimate-challenge.json) |
 | Lotus Knight | 212046 | [212046-lotus-knight.json](./212046-lotus-knight.json) |
@@ -7010,6 +7013,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Löwenzahn 2: Geschichten aus Natur, Umwelt und Technik | 250589 | [250589-lowenzahn-2-geschichten-aus-natur-umwelt-und-technik.json](./250589-lowenzahn-2-geschichten-aus-natur-umwelt-und-technik.json) |
 | Löwenzahn: Geschichten aus Natur, Umwelt und Technik | 250534 | [250534-lowenzahn-geschichten-aus-natur-umwelt-und-technik.json](./250534-lowenzahn-geschichten-aus-natur-umwelt-und-technik.json) |
 | Lower to Higher | 102072 | [102072-lower-to-higher.json](./102072-lower-to-higher.json) |
+| Lowgate | 439065 | [439065-lowgate.json](./439065-lowgate.json) |
 | Lowlander II: Lowerlander | 104706 | [104706-lowlander-ii-lowerlander.json](./104706-lowlander-ii-lowerlander.json) |
 | Lowlife | 208016 | [208016-lowlife.json](./208016-lowlife.json) |
 | LowPolis | 150791 | [150791-lowpolis.json](./150791-lowpolis.json) |
