@@ -7024,6 +7024,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RivWorld | 144530 | [144530-rivworld.json](./144530-rivworld.json) |
 | Riya's Cha Cha Cha World | 98094 | [98094-riyas-cha-cha-cha-world.json](./98094-riyas-cha-cha-cha-world.json) |
 | Rize of the Summonds | 25594 | [25594-rize-of-the-summonds.json](./25594-rize-of-the-summonds.json) |
+| Rizoba Report: Ritou no Ryokan de Resort Baito! | 439465 | [439465-rizoba-report-ritou-no-ryokan-de-resort-baito.json](./439465-rizoba-report-ritou-no-ryokan-de-resort-baito.json) |
 | Rizuhuritan! Rhythmic Flip (Re)Turn | 339977 | [339977-rizuhuritan-rhythmic-flip-re-turn.json](./339977-rizuhuritan-rhythmic-flip-re-turn.json) |
 | Rizzoli and Isles: The Boston Butcher | 57370 | [57370-rizzoli-and-isles-the-boston-butcher.json](./57370-rizzoli-and-isles-the-boston-butcher.json) |
 | Rizzoli and Isles: The Masterpiece Murders | 57369 | [57369-rizzoli-and-isles-the-masterpiece-murders.json](./57369-rizzoli-and-isles-the-masterpiece-murders.json) |
