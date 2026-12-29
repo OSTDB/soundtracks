@@ -399,6 +399,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eat my Shuriken and Die! | 105433 | [105433-eat-my-shuriken-and-die.json](./105433-eat-my-shuriken-and-die.json) |
 | Eat or DIE! | 148791 | [148791-eat-or-die.json](./148791-eat-or-die.json) |
 | Eat Sheep & Die | 179546 | [179546-eat-sheep-and-die.json](./179546-eat-sheep-and-die.json) |
+| Eat the Earth | 439450 | [439450-eat-the-earth.json](./439450-eat-the-earth.json) |
 | Eat the Fish 2016 | 90680 | [90680-eat-the-fish-2016.json](./90680-eat-the-fish-2016.json) |
 | Eat the Rich | 176802 | [176802-eat-the-rich.json](./176802-eat-the-rich.json) |
 | Eat the Whistle | 72254 | [72254-eat-the-whistle.json](./72254-eat-the-whistle.json) |
@@ -975,6 +976,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ehandcipation | 119874 | [119874-ehandcipation.json](./119874-ehandcipation.json) |
 | Ehrgeiz | 1361 | [1361-ehrgeiz.json](./1361-ehrgeiz.json) |
 | Eia | 149319 | [149319-eia.json](./149319-eia.json) |
+| Eider Cake | 439508 | [439508-eider-cake.json](./439508-eider-cake.json) |
 | Eidetus | 125898 | [125898-eidetus.json](./125898-eidetus.json) |
 | Eidolon | 122709 | [122709-eidolon.json](./122709-eidolon.json) |
 | Eidolon | 183752 | [183752-eidolon.json](./183752-eidolon.json) |
@@ -5111,6 +5113,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exsys | 126230 | [126230-exsys.json](./126230-exsys.json) |
 | Extase | 94197 | [94197-extase.json](./94197-extase.json) |
 | Exteel | 77809 | [77809-exteel.json](./77809-exteel.json) |
+| Extended Sabbatical | 439498 | [439498-extended-sabbatical.json](./439498-extended-sabbatical.json) |
 | Extended Stay | 158401 | [158401-extended-stay.json](./158401-extended-stay.json) |
 | Extensor | 85951 | [85951-extensor.json](./85951-extensor.json) |
 | Exteria | 31056 | [31056-exteria.json](./31056-exteria.json) |
