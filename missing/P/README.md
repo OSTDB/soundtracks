@@ -3977,7 +3977,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pesco | 69748 | [69748-pesco.json](./69748-pesco.json) |
 | Pesky Humans | 169912 | [169912-pesky-humans.json](./169912-pesky-humans.json) |
 | Pesky Humans | 23493 | [23493-pesky-humans.json](./23493-pesky-humans.json) |
-| Pest Apocalypse | 297182 | [297182-pest-apocalypse.json](./297182-pest-apocalypse.json) |
 | Pest Control | 120123 | [120123-pest-control.json](./120123-pest-control.json) |
 | Pest Control | 214069 | [214069-pest-control.json](./214069-pest-control.json) |
 | Pest Control | 68159 | [68159-pest-control.json](./68159-pest-control.json) |
@@ -11318,7 +11317,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Price of Resurrection | 212700 | [212700-price-of-resurrection.json](./212700-price-of-resurrection.json) |
 | PriceRPG | 111217 | [111217-pricerpg.json](./111217-pricerpg.json) |
 | Pricia Defense | 225204 | [225204-pricia-defense.json](./225204-pricia-defense.json) |
-| Prickle | 297186 | [297186-prickle.json](./297186-prickle.json) |
 | Prickles | 436343 | [436343-prickles.json](./436343-prickles.json) |
 | Priconne! Grand Masters | 196523 | [196523-priconne-grand-masters.json](./196523-priconne-grand-masters.json) |
 | Pride | 181737 | [181737-pride.json](./181737-pride.json) |
