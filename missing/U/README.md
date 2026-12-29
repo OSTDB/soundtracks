@@ -3030,6 +3030,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ushiro | 92685 | [92685-ushiro.json](./92685-ushiro.json) |
 | Ushuaïa, Le Jeu: À la Poursuite des Biotrafiquants | 298409 | [298409-ushuaia-le-jeu-a-la-poursuite-des-biotrafiquants.json](./298409-ushuaia-le-jeu-a-la-poursuite-des-biotrafiquants.json) |
 | UsoNatsu: The Summer Romance Bloomed From a Lie | 234340 | [234340-usonatsu-the-summer-romance-bloomed-from-a-lie.json](./234340-usonatsu-the-summer-romance-bloomed-from-a-lie.json) |
+| UsoNatsu: The Summer Romance Bloomed From a Lie - Limited Edition | 439493 | [439493-usonatsu-the-summer-romance-bloomed-from-a-lie-limited-edition.json](./439493-usonatsu-the-summer-romance-bloomed-from-a-lie-limited-edition.json) |
 | Usotsuki Game | 83528 | [83528-usotsuki-game.json](./83528-usotsuki-game.json) |
 | Usotsuki Shangurira | 132090 | [132090-usotsuki-shangurira.json](./132090-usotsuki-shangurira.json) |
 | Uspavanka | 168000 | [168000-uspavanka.json](./168000-uspavanka.json) |
