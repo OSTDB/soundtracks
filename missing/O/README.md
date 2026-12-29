@@ -3963,7 +3963,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Out of Shapes | 133382 | [133382-out-of-shapes.json](./133382-out-of-shapes.json) |
 | Out Of Shapes | 274795 | [274795-out-of-shapes.json](./274795-out-of-shapes.json) |
 | Out of Sight | 199126 | [199126-out-of-sight.json](./199126-out-of-sight.json) |
-| Out of Sight | 298497 | [298497-out-of-sight.json](./298497-out-of-sight.json) |
 | Out of Sight | 312565 | [312565-out-of-sight.json](./312565-out-of-sight.json) |
 | Out of Sight | 398074 | [398074-out-of-sight.json](./398074-out-of-sight.json) |
 | Out of Sight | 67447 | [67447-out-of-sight.json](./67447-out-of-sight.json) |
