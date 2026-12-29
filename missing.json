@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T03:30:26.803Z",
-  "total_missing": 252698,
+  "generated_at": "2026-12-29T03:37:25.083Z",
+  "total_missing": 252692,
   "games": [
     {
       "igdb_id": 191680,
@@ -67900,11 +67900,6 @@
       "igdb_id": 216470,
       "game_name": "Artificial Extinction 2",
       "file": "missing/A/216470-artificial-extinction-2.json"
-    },
-    {
-      "igdb_id": 296862,
-      "game_name": "Artificial Fashionista",
-      "file": "missing/A/296862-artificial-fashionista.json"
     },
     {
       "igdb_id": 70686,
@@ -217525,11 +217520,6 @@
       "igdb_id": 27435,
       "game_name": "Dandara",
       "file": "missing/D/27435-dandara.json"
-    },
-    {
-      "igdb_id": 296666,
-      "game_name": "Dandara",
-      "file": "missing/D/296666-dandara.json"
     },
     {
       "igdb_id": 155057,
@@ -685367,11 +685357,6 @@
       "file": "missing/O/171875-one-fateful-night.json"
     },
     {
-      "igdb_id": 297172,
-      "game_name": "One Fenix Down",
-      "file": "missing/O/297172-one-fenix-down.json"
-    },
-    {
       "igdb_id": 11644,
       "game_name": "One Final Breath",
       "file": "missing/O/11644-one-final-breath.json"
@@ -720205,11 +720190,6 @@
       "igdb_id": 23493,
       "game_name": "Pesky Humans",
       "file": "missing/P/23493-pesky-humans.json"
-    },
-    {
-      "igdb_id": 297182,
-      "game_name": "Pest Apocalypse",
-      "file": "missing/P/297182-pest-apocalypse.json"
     },
     {
       "igdb_id": 120123,
@@ -756910,11 +756890,6 @@
       "igdb_id": 225204,
       "game_name": "Pricia Defense",
       "file": "missing/P/225204-pricia-defense.json"
-    },
-    {
-      "igdb_id": 297186,
-      "game_name": "Prickle",
-      "file": "missing/P/297186-prickle.json"
     },
     {
       "igdb_id": 436343,
@@ -1149240,11 +1149215,6 @@
       "igdb_id": 76455,
       "game_name": "True Love",
       "file": "missing/T/76455-true-love.json"
-    },
-    {
-      "igdb_id": 297042,
-      "game_name": "True Love For Her",
-      "file": "missing/T/297042-true-love-for-her.json"
     },
     {
       "igdb_id": 137873,
