@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T06:46:14.033Z",
-  "total_soundtracks": 5347,
+  "generated_at": "2026-12-29T06:56:03.015Z",
+  "total_soundtracks": 5350,
   "games": [
     {
       "igdb_id": 292844,
@@ -16189,6 +16189,19 @@
           "album_name": "Dungeon of the Endless (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/74BTQabh5GLhYcgQDqXGqc",
           "apple_music_url": "https://music.apple.com/us/album/dungeon-of-the-endless-original-game-soundtrack/1551606632",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 288782,
+      "game_name": "Dungeon Settlers",
+      "game_url": "https://ostdb.net/games/dungeon-settlers",
+      "albums": [
+        {
+          "album_name": "Dungeon Settlers Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3vcwXXa0kyyNb0dnNFdmvM",
+          "apple_music_url": "https://music.apple.com/us/album/dungeon-settlers-original-soundtrack/6831498771",
           "album_link_url": ""
         }
       ]
@@ -32662,6 +32675,19 @@
       ]
     },
     {
+      "igdb_id": 288987,
+      "game_name": "Massacre at the Mirage",
+      "game_url": "https://ostdb.net/games/massacre-at-the-mirage",
+      "albums": [
+        {
+          "album_name": "Massacre At The Mirage (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6TNjAIuzcl6Hj6T8cZyOrU",
+          "apple_music_url": "https://music.apple.com/us/album/massacre-at-the-mirage-original-video-game-soundtrack/1852510354",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 15861,
       "game_name": "Massive Chalice",
       "game_url": "https://ostdb.net/games/massive-chalice",
@@ -41906,6 +41932,19 @@
           "album_name": "Quantum Curse Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/51sipP4mftQXQSCvJCciOw",
           "apple_music_url": "https://music.apple.com/us/album/quantum-curse-original-soundtrack/6777728681",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 288758,
+      "game_name": "Quantum Void",
+      "game_url": "https://ostdb.net/games/quantum-void",
+      "albums": [
+        {
+          "album_name": "Quantum Void Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2TRT877jkMXmKhDeRmJFCZ",
+          "apple_music_url": "https://music.apple.com/us/album/quantum-void-original-soundtrack/6841366610",
           "album_link_url": ""
         }
       ]
