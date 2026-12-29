@@ -4121,7 +4121,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Koko Adventure | 54899 | [54899-koko-adventure.json](./54899-koko-adventure.json) |
 | Koko wa Rakuensou | 77446 | [77446-koko-wa-rakuensou.json](./77446-koko-wa-rakuensou.json) |
 | Koko: The Last Leaf | 199288 | [199288-koko-the-last-leaf.json](./199288-koko-the-last-leaf.json) |
-| Kokoa | 305480 | [305480-kokoa.json](./305480-kokoa.json) |
 | Kokoda VR | 74947 | [74947-kokoda-vr.json](./74947-kokoda-vr.json) |
 | Kokodi | 300617 | [300617-kokodi.json](./300617-kokodi.json) |
 | Kokohore! Pukka: Dig-a-Dig Pukka | 138825 | [138825-kokohore-pukka-dig-a-dig-pukka.json](./138825-kokohore-pukka-dig-a-dig-pukka.json) |
