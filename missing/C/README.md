@@ -11736,7 +11736,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Critter Kart | 122216 | [122216-critter-kart.json](./122216-critter-kart.json) |
 | Critter Panic! | 212410 | [212410-critter-panic.json](./212410-critter-panic.json) |
 | Critter Round-Up | 21824 | [21824-critter-round-up.json](./21824-critter-round-up.json) |
-| Critterball Derby | 293594 | [293594-critterball-derby.json](./293594-critterball-derby.json) |
 | Critterland | 167458 | [167458-critterland.json](./167458-critterland.json) |
 | Critters for Sale | 123420 | [123420-critters-for-sale.json](./123420-critters-for-sale.json) |
 | Critters for Sale: Snake | 158055 | [158055-critters-for-sale-snake.json](./158055-critters-for-sale-snake.json) |
