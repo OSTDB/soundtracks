@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T02:29:37.453Z",
-  "total_missing": 252722,
+  "generated_at": "2026-12-29T02:37:11.090Z",
+  "total_missing": 252721,
   "games": [
     {
       "igdb_id": 191680,
@@ -43445,11 +43445,6 @@
       "igdb_id": 115257,
       "game_name": "All You Can Shoot",
       "file": "missing/A/115257-all-you-can-shoot.json"
-    },
-    {
-      "igdb_id": 299592,
-      "game_name": "All You Need is Help",
-      "file": "missing/A/299592-all-you-need-is-help.json"
     },
     {
       "igdb_id": 231294,
@@ -289707,6 +289702,11 @@
       "file": "missing/E/184104-elementalist-io.json"
     },
     {
+      "igdb_id": 437442,
+      "game_name": "Elementalists",
+      "file": "missing/E/437442-elementalists.json"
+    },
+    {
       "igdb_id": 140804,
       "game_name": "Elementallis",
       "file": "missing/E/140804-elementallis.json"
@@ -453320,11 +453320,6 @@
       "igdb_id": 33776,
       "game_name": "Hydra Slayer",
       "file": "missing/H/33776-hydra-slayer.json"
-    },
-    {
-      "igdb_id": 299171,
-      "game_name": "Hydrangea",
-      "file": "missing/H/299171-hydrangea.json"
     },
     {
       "igdb_id": 314911,
@@ -626715,11 +626710,6 @@
       "igdb_id": 242249,
       "game_name": "Mortal Kombat II",
       "file": "missing/M/242249-mortal-kombat-ii.json"
-    },
-    {
-      "igdb_id": 299167,
-      "game_name": "Mortal Kombat II",
-      "file": "missing/M/299167-mortal-kombat-ii.json"
     },
     {
       "igdb_id": 45157,
@@ -959040,6 +959030,11 @@
       "igdb_id": 332623,
       "game_name": "StockSim",
       "file": "missing/S/332623-stocksim.json"
+    },
+    {
+      "igdb_id": 437837,
+      "game_name": "StockTrainer",
+      "file": "missing/S/437837-stocktrainer.json"
     },
     {
       "igdb_id": 68176,
