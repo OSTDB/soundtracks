@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T04:57:12.997Z",
-  "total_missing": 252663,
+  "generated_at": "2026-12-29T05:07:10.673Z",
+  "total_missing": 252659,
   "games": [
     {
       "igdb_id": 191680,
@@ -194810,11 +194810,6 @@
       "igdb_id": 105588,
       "game_name": "Cosmic Ray",
       "file": "missing/C/105588-cosmic-ray.json"
-    },
-    {
-      "igdb_id": 292852,
-      "game_name": "Cosmic Reach",
-      "file": "missing/C/292852-cosmic-reach.json"
     },
     {
       "igdb_id": 12282,
@@ -408032,11 +408027,6 @@
       "file": "missing/H/208167-hades-star-dark-nebula.json"
     },
     {
-      "igdb_id": 293014,
-      "game_name": "Hadley's Run: A Starship Saga",
-      "file": "missing/H/293014-hadleys-run-a-starship-saga.json"
-    },
-    {
       "igdb_id": 77562,
       "game_name": "Hadou no Hyouteki",
       "file": "missing/H/77562-hadou-no-hyouteki.json"
@@ -441025,11 +441015,6 @@
       "igdb_id": 202726,
       "game_name": "Holy Shit",
       "file": "missing/H/202726-holy-shit.json"
-    },
-    {
-      "igdb_id": 292514,
-      "game_name": "Holy Shoot",
-      "file": "missing/H/292514-holy-shoot.json"
     },
     {
       "igdb_id": 157037,
@@ -644770,11 +644755,6 @@
       "igdb_id": 319018,
       "game_name": "Mythical Love",
       "file": "missing/M/319018-mythical-love.json"
-    },
-    {
-      "igdb_id": 292747,
-      "game_name": "Mythical Party",
-      "file": "missing/M/292747-mythical-party.json"
     },
     {
       "igdb_id": 210109,
