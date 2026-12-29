@@ -10506,7 +10506,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Potion Permit: Halloween Bundle | 272286 | [272286-potion-permit-halloween-bundle.json](./272286-potion-permit-halloween-bundle.json) |
 | Potion Permit: Lunar New Year Bundle | 335621 | [335621-potion-permit-lunar-new-year-bundle.json](./335621-potion-permit-lunar-new-year-bundle.json) |
 | Potion Pipeline | 216548 | [216548-potion-pipeline.json](./216548-potion-pipeline.json) |
-| Potion Problem | 290113 | [290113-potion-problem.json](./290113-potion-problem.json) |
 | Potion Prodigy | 175939 | [175939-potion-prodigy.json](./175939-potion-prodigy.json) |
 | Potion Quest | 306773 | [306773-potion-quest.json](./306773-potion-quest.json) |
 | Potion Stand Story | 316809 | [316809-potion-stand-story.json](./316809-potion-stand-story.json) |
