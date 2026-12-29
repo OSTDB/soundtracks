@@ -7149,7 +7149,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grim Ball | 241127 | [241127-grim-ball.json](./241127-grim-ball.json) |
 | Grim Blaster | 64778 | [64778-grim-blaster.json](./64778-grim-blaster.json) |
 | Grim Dawn: Crucible Mode DLC | 75683 | [75683-grim-dawn-crucible-mode-dlc.json](./75683-grim-dawn-crucible-mode-dlc.json) |
-| Grim Dawn: Fangs of Asterkarn | 298931 | [298931-grim-dawn-fangs-of-asterkarn.json](./298931-grim-dawn-fangs-of-asterkarn.json) |
 | Grim Dawn: Forgotten Gods | 105041 | [105041-grim-dawn-forgotten-gods.json](./105041-grim-dawn-forgotten-gods.json) |
 | Grim Earth | 107957 | [107957-grim-earth.json](./107957-grim-earth.json) |
 | Grim Ember | 149524 | [149524-grim-ember.json](./149524-grim-ember.json) |
