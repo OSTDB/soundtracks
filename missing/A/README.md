@@ -395,6 +395,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A King's Tale: Final Fantasy XV | 19600 | [19600-a-kings-tale-final-fantasy-xv.json](./19600-a-kings-tale-final-fantasy-xv.json) |
 | A Kingdom for Keflings | 15860 | [15860-a-kingdom-for-keflings.json](./15860-a-kingdom-for-keflings.json) |
 | A Kingdom of Flesh and Stone | 120610 | [120610-a-kingdom-of-flesh-and-stone.json](./120610-a-kingdom-of-flesh-and-stone.json) |
+| A Kingdom Slightly Out of Tune | 439272 | [439272-a-kingdom-slightly-out-of-tune.json](./439272-a-kingdom-slightly-out-of-tune.json) |
 | A Kishoutenketsu in the Countryside | 134688 | [134688-a-kishoutenketsu-in-the-countryside.json](./134688-a-kishoutenketsu-in-the-countryside.json) |
 | A Kiss for the Petals - Remembering How We Met | 34585 | [34585-a-kiss-for-the-petals-remembering-how-we-met.json](./34585-a-kiss-for-the-petals-remembering-how-we-met.json) |
 | A Kiss from Death | 154248 | [154248-a-kiss-from-death.json](./154248-a-kiss-from-death.json) |
@@ -4342,6 +4343,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Akin | 85902 | [85902-akin.json](./85902-akin.json) |
 | Akin Vol 2 | 50505 | [50505-akin-vol-2.json](./50505-akin-vol-2.json) |
 | Akina: Dotei Hunt Hen | 97773 | [97773-akina-dotei-hunt-hen.json](./97773-akina-dotei-hunt-hen.json) |
+| Akinashi Haru Birthday-kai Suru zo! | 439270 | [439270-akinashi-haru-birthday-kai-suru-zo.json](./439270-akinashi-haru-birthday-kai-suru-zo.json) |
 | Akinator | 18124 | [18124-akinator.json](./18124-akinator.json) |
 | Akindo | 200052 | [200052-akindo.json](./200052-akindo.json) |
 | Akinofa | 152700 | [152700-akinofa.json](./152700-akinofa.json) |
@@ -6360,6 +6362,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Amnesia: Justine | 15534 | [15534-amnesia-justine.json](./15534-amnesia-justine.json) |
 | Amnesia: Memories | 13199 | [13199-amnesia-memories.json](./13199-amnesia-memories.json) |
 | Amnesia: Rebirth | 131785 | [131785-amnesia-rebirth.json](./131785-amnesia-rebirth.json) |
+| Amnesia: The Dark Descent - Remastered 2.0 | 439308 | [439308-amnesia-the-dark-descent-remastered-2-0.json](./439308-amnesia-the-dark-descent-remastered-2-0.json) |
 | Amnesia: The Great Work | 196001 | [196001-amnesia-the-great-work.json](./196001-amnesia-the-great-work.json) |
 | Amnios | 14254 | [14254-amnios.json](./14254-amnios.json) |
 | Amnon's Beginning | 172266 | [172266-amnons-beginning.json](./172266-amnons-beginning.json) |
