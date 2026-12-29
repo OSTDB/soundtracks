@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T02:57:32.857Z",
-  "total_missing": 252710,
+  "generated_at": "2026-12-29T03:09:57.357Z",
+  "total_missing": 252707,
   "games": [
     {
       "igdb_id": 191680,
@@ -267772,11 +267772,6 @@
       "file": "missing/D/125895-dragon-rpg-dragon-village-m.json"
     },
     {
-      "igdb_id": 298282,
-      "game_name": "Dragon Ruins",
-      "file": "missing/D/298282-dragon-ruins.json"
-    },
-    {
       "igdb_id": 218553,
       "game_name": "Dragon Run Classic",
       "file": "missing/D/218553-dragon-run-classic.json"
@@ -468710,11 +468705,6 @@
       "igdb_id": 295262,
       "game_name": "Infinicity",
       "file": "missing/I/295262-infinicity.json"
-    },
-    {
-      "igdb_id": 298280,
-      "game_name": "Infinicrypt",
-      "file": "missing/I/298280-infinicrypt.json"
     },
     {
       "igdb_id": 297823,
@@ -890430,11 +890420,6 @@
       "igdb_id": 115075,
       "game_name": "Sirius: Age of the Free Agents",
       "file": "missing/S/115075-sirius-age-of-the-free-agents.json"
-    },
-    {
-      "igdb_id": 298272,
-      "game_name": "Sirocco",
-      "file": "missing/S/298272-sirocco.json"
     },
     {
       "igdb_id": 334563,
