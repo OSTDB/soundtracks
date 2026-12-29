@@ -1476,6 +1476,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Elementalia the Invasion | 114661 | [114661-elementalia-the-invasion.json](./114661-elementalia-the-invasion.json) |
 | Elementalist: 0 | 182995 | [182995-elementalist-0.json](./182995-elementalist-0.json) |
 | Elementalist.io | 184104 | [184104-elementalist-io.json](./184104-elementalist-io.json) |
+| Elementalists | 437442 | [437442-elementalists.json](./437442-elementalists.json) |
 | Elementallis | 140804 | [140804-elementallis.json](./140804-elementallis.json) |
 | ElementalMaster Luna: The Moon Goddess And Lost Memories | 219247 | [219247-elementalmaster-luna-the-moon-goddess-and-lost-memories.json](./219247-elementalmaster-luna-the-moon-goddess-and-lost-memories.json) |
 | Elementals | 130933 | [130933-elementals.json](./130933-elementals.json) |
@@ -4467,7 +4468,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Europa Universalis IV: Utopia Holy Roman Empire Music Pack | 285108 | [285108-europa-universalis-iv-utopia-holy-roman-empire-music-pack.json](./285108-europa-universalis-iv-utopia-holy-roman-empire-music-pack.json) |
 | Europa Universalis IV: Wealth of Nations | 10284 | [10284-europa-universalis-iv-wealth-of-nations.json](./10284-europa-universalis-iv-wealth-of-nations.json) |
 | Europa Universalis IV: Wealth of Nations Collection | 52995 | [52995-europa-universalis-iv-wealth-of-nations-collection.json](./52995-europa-universalis-iv-wealth-of-nations-collection.json) |
-| Europa Universalis IV: Winds of Change | 298306 | [298306-europa-universalis-iv-winds-of-change.json](./298306-europa-universalis-iv-winds-of-change.json) |
 | Europa Universalis: Crown of the North | 24092 | [24092-europa-universalis-crown-of-the-north.json](./24092-europa-universalis-crown-of-the-north.json) |
 | Europa Universalis: Rome | 10285 | [10285-europa-universalis-rome.json](./10285-europa-universalis-rome.json) |
 | Europa Universalis: Rome - Gold Edition | 27829 | [27829-europa-universalis-rome-gold-edition.json](./27829-europa-universalis-rome-gold-edition.json) |
