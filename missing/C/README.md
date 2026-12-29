@@ -12786,7 +12786,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cubecois | 161530 | [161530-cubecois.json](./161530-cubecois.json) |
 | CubeCube | 170599 | [170599-cubecube.json](./170599-cubecube.json) |
 | Cubed | 120996 | [120996-cubed.json](./120996-cubed.json) |
-| Cubed and Dangerous | 300586 | [300586-cubed-and-dangerous.json](./300586-cubed-and-dangerous.json) |
 | Cubed Rally Redline | 238291 | [238291-cubed-rally-redline.json](./238291-cubed-rally-redline.json) |
 | CubeDood in the Memory Snatcher | 239336 | [239336-cubedood-in-the-memory-snatcher.json](./239336-cubedood-in-the-memory-snatcher.json) |
 | CubeDrift | 57568 | [57568-cubedrift.json](./57568-cubedrift.json) |
