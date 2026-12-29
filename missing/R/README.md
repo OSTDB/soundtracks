@@ -9373,7 +9373,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ronnie O'Sullivan's Snooker | 312350 | [312350-ronnie-osullivans-snooker.json](./312350-ronnie-osullivans-snooker.json) |
 | Ronnie O'Sullivan's Snooker | 64669 | [64669-ronnie-osullivans-snooker.json](./64669-ronnie-osullivans-snooker.json) |
 | Ronny Runs Around Robots | 53526 | [53526-ronny-runs-around-robots.json](./53526-ronny-runs-around-robots.json) |
-| Ronny's Climb | 291079 | [291079-ronnys-climb.json](./291079-ronnys-climb.json) |
 | RonRon | 229462 | [229462-ronron.json](./229462-ronron.json) |
 | Rony: Rise of New York | 170605 | [170605-rony-rise-of-new-york.json](./170605-rony-rise-of-new-york.json) |
 | Roober | 251993 | [251993-roober.json](./251993-roober.json) |
