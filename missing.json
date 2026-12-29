@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T01:57:07.887Z",
-  "total_missing": 252629,
+  "generated_at": "2026-12-29T02:07:00.487Z",
+  "total_missing": 252677,
   "games": [
     {
       "igdb_id": 191680,
@@ -1760,6 +1760,11 @@
       "igdb_id": 216772,
       "game_name": "10 Dead Doves",
       "file": "missing/0-9/216772-10-dead-doves.json"
+    },
+    {
+      "igdb_id": 439085,
+      "game_name": "10 Finger Challenge",
+      "file": "missing/0-9/439085-10-finger-challenge.json"
     },
     {
       "igdb_id": 195018,
@@ -6757,6 +6762,16 @@
       "file": "missing/0-9/135143-1v1-cube-game.json"
     },
     {
+      "igdb_id": 439076,
+      "game_name": "1V1 Euchre",
+      "file": "missing/0-9/439076-1v1-euchre.json"
+    },
+    {
+      "igdb_id": 439075,
+      "game_name": "1V1 Spades",
+      "file": "missing/0-9/439075-1v1-spades.json"
+    },
+    {
       "igdb_id": 130457,
       "game_name": "1v1.LOL",
       "file": "missing/0-9/130457-1v1-lol.json"
@@ -8370,6 +8385,11 @@
       "igdb_id": 298202,
       "game_name": "21 Mayble Drive",
       "file": "missing/0-9/298202-21-mayble-drive.json"
+    },
+    {
+      "igdb_id": 439148,
+      "game_name": "21 Questions",
+      "file": "missing/0-9/439148-21-questions.json"
     },
     {
       "igdb_id": 27115,
@@ -43975,6 +43995,11 @@
       "igdb_id": 436644,
       "game_name": "Almost a Planet",
       "file": "missing/A/436644-almost-a-planet.json"
+    },
+    {
+      "igdb_id": 439156,
+      "game_name": "Almost Basketball",
+      "file": "missing/A/439156-almost-basketball.json"
     },
     {
       "igdb_id": 56692,
@@ -90762,6 +90787,11 @@
       "file": "missing/B/236192-baseless.json"
     },
     {
+      "igdb_id": 439161,
+      "game_name": "Baseline",
+      "file": "missing/B/439161-baseline.json"
+    },
+    {
       "igdb_id": 19376,
       "game_name": "Basement",
       "file": "missing/B/19376-basement.json"
@@ -122617,6 +122647,11 @@
       "file": "missing/B/51277-bofh-servers-under-siege.json"
     },
     {
+      "igdb_id": 439163,
+      "game_name": "Bofi's Adventure",
+      "file": "missing/B/439163-bofis-adventure.json"
+    },
+    {
       "igdb_id": 137670,
       "game_name": "Bofuri: I Don't Want to Get Hurt, so I'll Max Out My Defense. - Line Wars",
       "file": "missing/B/137670-bofuri-i-dont-want-to-get-hurt-so-ill-max-out-my-defense-line-wars.json"
@@ -130745,6 +130780,11 @@
       "igdb_id": 71278,
       "game_name": "BrainBurst!",
       "file": "missing/B/71278-brainburst.json"
+    },
+    {
+      "igdb_id": 439074,
+      "game_name": "BrainClash",
+      "file": "missing/B/439074-brainclash.json"
     },
     {
       "igdb_id": 120400,
@@ -170562,6 +170602,11 @@
       "file": "missing/C/174381-chop-chop-tennis.json"
     },
     {
+      "igdb_id": 439151,
+      "game_name": "Chop Chop! Juice Shop",
+      "file": "missing/C/439151-chop-chop-juice-shop.json"
+    },
+    {
       "igdb_id": 112387,
       "game_name": "Chop is Dish",
       "file": "missing/C/112387-chop-is-dish.json"
@@ -178310,6 +178355,11 @@
       "igdb_id": 301287,
       "game_name": "Clean Sweep",
       "file": "missing/C/301287-clean-sweep.json"
+    },
+    {
+      "igdb_id": 439062,
+      "game_name": "Clean That Starship!",
+      "file": "missing/C/439062-clean-that-starship.json"
     },
     {
       "igdb_id": 284820,
@@ -193730,6 +193780,11 @@
       "igdb_id": 45492,
       "game_name": "Corpse Killer: Graveyard Edition",
       "file": "missing/C/45492-corpse-killer-graveyard-edition.json"
+    },
+    {
+      "igdb_id": 439152,
+      "game_name": "Corpse Light",
+      "file": "missing/C/439152-corpse-light.json"
     },
     {
       "igdb_id": 167353,
@@ -229150,6 +229205,11 @@
       "igdb_id": 51981,
       "game_name": "Deadly Sky",
       "file": "missing/D/51981-deadly-sky.json"
+    },
+    {
+      "igdb_id": 439164,
+      "game_name": "Deadly Smile",
+      "file": "missing/D/439164-deadly-smile.json"
     },
     {
       "igdb_id": 242569,
@@ -285142,6 +285202,11 @@
       "file": "missing/E/277851-echoes-of-steel.json"
     },
     {
+      "igdb_id": 439160,
+      "game_name": "Echoes of the Abyss",
+      "file": "missing/E/439160-echoes-of-the-abyss.json"
+    },
+    {
       "igdb_id": 288686,
       "game_name": "Echoes of the Emergent",
       "file": "missing/E/288686-echoes-of-the-emergent.json"
@@ -285240,6 +285305,11 @@
       "igdb_id": 105074,
       "game_name": "Echoes of War: The Last Heartbeat",
       "file": "missing/E/105074-echoes-of-war-the-last-heartbeat.json"
+    },
+    {
+      "igdb_id": 439159,
+      "game_name": "Echoes of Yesterday",
+      "file": "missing/E/439159-echoes-of-yesterday.json"
     },
     {
       "igdb_id": 111119,
@@ -292777,6 +292847,11 @@
       "file": "missing/E/232687-emoteguesser.json"
     },
     {
+      "igdb_id": 439060,
+      "game_name": "EmoteRacer",
+      "file": "missing/E/439060-emoteracer.json"
+    },
+    {
       "igdb_id": 209205,
       "game_name": "Emoticon Swirl",
       "file": "missing/E/209205-emoticon-swirl.json"
@@ -294615,6 +294690,11 @@
       "igdb_id": 197784,
       "game_name": "Endless Depths 2 RPG",
       "file": "missing/E/197784-endless-depths-2-rpg.json"
+    },
+    {
+      "igdb_id": 439082,
+      "game_name": "Endless Descent",
+      "file": "missing/E/439082-endless-descent.json"
     },
     {
       "igdb_id": 275340,
@@ -326742,6 +326822,11 @@
       "file": "missing/F/185146-fency-krabby.json"
     },
     {
+      "igdb_id": 439050,
+      "game_name": "Fendra",
+      "file": "missing/F/439050-fendra.json"
+    },
+    {
       "igdb_id": 228259,
       "game_name": "Feng Se Lv Ren",
       "file": "missing/F/228259-feng-se-lv-ren.json"
@@ -336490,6 +336575,11 @@
       "igdb_id": 150678,
       "game_name": "Fish Memory",
       "file": "missing/F/150678-fish-memory.json"
+    },
+    {
+      "igdb_id": 439166,
+      "game_name": "Fish of Ganymede",
+      "file": "missing/F/439166-fish-of-ganymede.json"
     },
     {
       "igdb_id": 93930,
@@ -351177,6 +351267,11 @@
       "file": "missing/F/192777-fossilfuel-vr-raptor-isolation.json"
     },
     {
+      "igdb_id": 439084,
+      "game_name": "Fossils and Archeology",
+      "file": "missing/F/439084-fossils-and-archeology.json"
+    },
+    {
       "igdb_id": 124519,
       "game_name": "Fost - Ghost Vs Fox",
       "file": "missing/F/124519-fost-ghost-vs-fox.json"
@@ -359000,6 +359095,11 @@
       "igdb_id": 68439,
       "game_name": "Frutakia 2",
       "file": "missing/F/68439-frutakia-2.json"
+    },
+    {
+      "igdb_id": 439054,
+      "game_name": "Frutiger Sportsplex",
+      "file": "missing/F/439054-frutiger-sportsplex.json"
     },
     {
       "igdb_id": 62949,
@@ -398040,6 +398140,11 @@
       "igdb_id": 240765,
       "game_name": "Grey Area",
       "file": "missing/G/240765-grey-area.json"
+    },
+    {
+      "igdb_id": 439053,
+      "game_name": "Grey Badge",
+      "file": "missing/G/439053-grey-badge.json"
     },
     {
       "igdb_id": 190454,
@@ -439717,6 +439822,11 @@
       "file": "missing/H/436031-holdem-back.json"
     },
     {
+      "igdb_id": 439222,
+      "game_name": "Holdfast",
+      "file": "missing/H/439222-holdfast.json"
+    },
+    {
       "igdb_id": 193625,
       "game_name": "Holdfast: Frontlines WW1",
       "file": "missing/H/193625-holdfast-frontlines-ww1.json"
@@ -440445,6 +440555,11 @@
       "igdb_id": 84517,
       "game_name": "Hollywood Fame: Hidden Object Adventure",
       "file": "missing/H/84517-hollywood-fame-hidden-object-adventure.json"
+    },
+    {
+      "igdb_id": 439165,
+      "game_name": "Hollywood Hacker",
+      "file": "missing/H/439165-hollywood-hacker.json"
     },
     {
       "igdb_id": 161701,
@@ -458867,6 +458982,11 @@
       "file": "missing/I/240158-ice-reverse.json"
     },
     {
+      "igdb_id": 439155,
+      "game_name": "Ice Scraper Inc.",
+      "file": "missing/I/439155-ice-scraper-inc.json"
+    },
+    {
       "igdb_id": 212573,
       "game_name": "Ice Scream",
       "file": "missing/I/212573-ice-scream.json"
@@ -471655,11 +471775,6 @@
       "igdb_id": 192060,
       "game_name": "Insert Before Flight",
       "file": "missing/I/192060-insert-before-flight.json"
-    },
-    {
-      "igdb_id": 300763,
-      "game_name": "Insert Coin",
-      "file": "missing/I/300763-insert-coin.json"
     },
     {
       "igdb_id": 251382,
@@ -497047,6 +497162,11 @@
       "file": "missing/J/320686-just-dance-2025-ultimate-edition.json"
     },
     {
+      "igdb_id": 439052,
+      "game_name": "Just Dance 2026 Edition: Limited Edition",
+      "file": "missing/J/439052-just-dance-2026-edition-limited-edition.json"
+    },
+    {
       "igdb_id": 2705,
       "game_name": "Just Dance 3",
       "file": "missing/J/2705-just-dance-3.json"
@@ -497095,6 +497215,11 @@
       "igdb_id": 409690,
       "game_name": "Just Dance: Decades of Hits",
       "file": "missing/J/409690-just-dance-decades-of-hits.json"
+    },
+    {
+      "igdb_id": 439067,
+      "game_name": "Just Dance: Decades of Hits - Limited Edition",
+      "file": "missing/J/439067-just-dance-decades-of-hits-limited-edition.json"
     },
     {
       "igdb_id": 3254,
@@ -507620,6 +507745,11 @@
       "igdb_id": 97462,
       "game_name": "Kieta Sekai to Tsuki to Shoujo: The World was Prayed by The Girl Living A Thousand Years",
       "file": "missing/K/97462-kieta-sekai-to-tsuki-to-shoujo-the-world-was-prayed-by-the-girl-living-a-thousand-years.json"
+    },
+    {
+      "igdb_id": 439066,
+      "game_name": "Kiezpakt",
+      "file": "missing/K/439066-kiezpakt.json"
     },
     {
       "igdb_id": 294656,
@@ -558550,6 +558680,11 @@
       "igdb_id": 102072,
       "game_name": "Lower to Higher",
       "file": "missing/L/102072-lower-to-higher.json"
+    },
+    {
+      "igdb_id": 439065,
+      "game_name": "Lowgate",
+      "file": "missing/L/439065-lowgate.json"
     },
     {
       "igdb_id": 104706,
@@ -616987,6 +617122,11 @@
       "file": "missing/M/222483-moji-puzzle-kotoda-maru.json"
     },
     {
+      "igdb_id": 439049,
+      "game_name": "Moji Snake",
+      "file": "missing/M/439049-moji-snake.json"
+    },
+    {
       "igdb_id": 25097,
       "game_name": "Mojib-Ribbon",
       "file": "missing/M/25097-mojib-ribbon.json"
@@ -633097,6 +633237,11 @@
       "file": "missing/M/185509-multiverse-racer.json"
     },
     {
+      "igdb_id": 439158,
+      "game_name": "Multiverse: Rise of Champions",
+      "file": "missing/M/439158-multiverse-rise-of-champions.json"
+    },
+    {
       "igdb_id": 223745,
       "game_name": "Multiversepool",
       "file": "missing/M/223745-multiversepool.json"
@@ -641490,6 +641635,11 @@
       "igdb_id": 163577,
       "game_name": "My Wife",
       "file": "missing/M/163577-my-wife.json"
+    },
+    {
+      "igdb_id": 439055,
+      "game_name": "My Wife Doesn't Know About the Mountain",
+      "file": "missing/M/439055-my-wife-doesnt-know-about-the-mountain.json"
     },
     {
       "igdb_id": 216992,
@@ -691280,6 +691430,11 @@
       "igdb_id": 337343,
       "game_name": "Orbit Economica",
       "file": "missing/O/337343-orbit-economica.json"
+    },
+    {
+      "igdb_id": 439157,
+      "game_name": "Orbit Garden",
+      "file": "missing/O/439157-orbit-garden.json"
     },
     {
       "igdb_id": 26023,
@@ -806037,6 +806192,11 @@
       "file": "missing/R/971-resident-evil-dead-aim.json"
     },
     {
+      "igdb_id": 439070,
+      "game_name": "Resident Evil: Dead Aim PC Port",
+      "file": "missing/R/439070-resident-evil-dead-aim-pc-port.json"
+    },
+    {
       "igdb_id": 20456,
       "game_name": "Resident Evil: Deadly Silence",
       "file": "missing/R/20456-resident-evil-deadly-silence.json"
@@ -850907,6 +851067,11 @@
       "file": "missing/S/104228-scary-teacher-3d.json"
     },
     {
+      "igdb_id": 439092,
+      "game_name": "Scary Trucker",
+      "file": "missing/S/439092-scary-trucker.json"
+    },
+    {
       "igdb_id": 231815,
       "game_name": "Scary Turnaround",
       "file": "missing/S/231815-scary-turnaround.json"
@@ -881160,6 +881325,11 @@
       "igdb_id": 153770,
       "game_name": "ShrineSpark",
       "file": "missing/S/153770-shrinespark.json"
+    },
+    {
+      "igdb_id": 439081,
+      "game_name": "Shrinewake",
+      "file": "missing/S/439081-shrinewake.json"
     },
     {
       "igdb_id": 339971,
@@ -920007,6 +920177,11 @@
       "file": "missing/S/439264-sort-them-guns-tidy-up.json"
     },
     {
+      "igdb_id": 439072,
+      "game_name": "Sort Them Otters",
+      "file": "missing/S/439072-sort-them-otters.json"
+    },
+    {
       "igdb_id": 437450,
       "game_name": "Sort Them Pebbles",
       "file": "missing/S/437450-sort-them-pebbles.json"
@@ -932000,6 +932175,11 @@
       "igdb_id": 71087,
       "game_name": "Speed Racer in the Challenge of Racer X",
       "file": "missing/S/71087-speed-racer-in-the-challenge-of-racer-x.json"
+    },
+    {
+      "igdb_id": 439057,
+      "game_name": "Speed Racer: The Great Plan",
+      "file": "missing/S/439057-speed-racer-the-great-plan.json"
     },
     {
       "igdb_id": 5176,
@@ -961110,6 +961290,11 @@
       "igdb_id": 186597,
       "game_name": "Strange Horticulture",
       "file": "missing/S/186597-strange-horticulture.json"
+    },
+    {
+      "igdb_id": 439083,
+      "game_name": "Strange Horticulture & Strange Antiquities Double Pack",
+      "file": "missing/S/439083-strange-horticulture-and-strange-antiquities-double-pack.json"
     },
     {
       "igdb_id": 236241,
@@ -1024137,6 +1024322,11 @@
       "file": "missing/T/169520-thats-life-of-ralph.json"
     },
     {
+      "igdb_id": 439086,
+      "game_name": "Thaumaturge",
+      "file": "missing/T/439086-thaumaturge.json"
+    },
+    {
       "igdb_id": 232786,
       "game_name": "Thaumcraft",
       "file": "missing/T/232786-thaumcraft.json"
@@ -1024730,6 +1024920,11 @@
       "igdb_id": 239717,
       "game_name": "The Abyss",
       "file": "missing/T/239717-the-abyss.json"
+    },
+    {
+      "igdb_id": 439150,
+      "game_name": "The Abyss Answers",
+      "file": "missing/T/439150-the-abyss-answers.json"
     },
     {
       "igdb_id": 342525,
@@ -1034615,6 +1034810,11 @@
       "igdb_id": 327514,
       "game_name": "The Coyote Kills The Road Runner!",
       "file": "missing/T/327514-the-coyote-kills-the-road-runner.json"
+    },
+    {
+      "igdb_id": 439064,
+      "game_name": "The Cozy Tree Co.",
+      "file": "missing/T/439064-the-cozy-tree-co.json"
     },
     {
       "igdb_id": 290034,
@@ -1066747,6 +1066947,11 @@
       "file": "missing/T/438937-the-outlast-trials-sweet-release-pack.json"
     },
     {
+      "igdb_id": 439077,
+      "game_name": "The Outlast Trials: Unholy Night Pack",
+      "file": "missing/T/439077-the-outlast-trials-unholy-night-pack.json"
+    },
+    {
       "igdb_id": 216998,
       "game_name": "The Outlaw and the Newcomer",
       "file": "missing/T/216998-the-outlaw-and-the-newcomer.json"
@@ -1081025,6 +1081230,11 @@
       "igdb_id": 194735,
       "game_name": "The Time I Have Left",
       "file": "missing/T/194735-the-time-i-have-left.json"
+    },
+    {
+      "igdb_id": 439078,
+      "game_name": "The Time I Spent With Ciel",
+      "file": "missing/T/439078-the-time-i-spent-with-ciel.json"
     },
     {
       "igdb_id": 24689,
@@ -1162997,6 +1163207,11 @@
       "file": "missing/U/270376-umokay-64ds-x-to-infinity-and-beyond.json"
     },
     {
+      "igdb_id": 439071,
+      "game_name": "Ump's Count",
+      "file": "missing/U/439071-umps-count.json"
+    },
+    {
       "igdb_id": 88113,
       "game_name": "Umpire Simulator",
       "file": "missing/U/88113-umpire-simulator.json"
@@ -1175135,6 +1175350,11 @@
       "igdb_id": 64388,
       "game_name": "Valhalla Chronicles",
       "file": "missing/V/64388-valhalla-chronicles.json"
+    },
+    {
+      "igdb_id": 439167,
+      "game_name": "Valhalla Drive",
+      "file": "missing/V/439167-valhalla-drive.json"
     },
     {
       "igdb_id": 12080,
@@ -1203117,6 +1203337,11 @@
       "file": "missing/W/135107-waste-walkers-subsistence.json"
     },
     {
+      "igdb_id": 439051,
+      "game_name": "Wasteborn",
+      "file": "missing/W/439051-wasteborn.json"
+    },
+    {
       "igdb_id": 205101,
       "game_name": "Wastebraver",
       "file": "missing/W/205101-wastebraver.json"
@@ -1210162,6 +1210387,11 @@
       "file": "missing/W/65327-what-the-block.json"
     },
     {
+      "igdb_id": 439147,
+      "game_name": "What the Boom Am I?",
+      "file": "missing/W/439147-what-the-boom-am-i.json"
+    },
+    {
       "igdb_id": 23943,
       "game_name": "What the Box?",
       "file": "missing/W/23943-what-the-box.json"
@@ -1210210,11 +1210440,6 @@
       "igdb_id": 307625,
       "game_name": "What The Floosh Game",
       "file": "missing/W/307625-what-the-floosh-game.json"
-    },
-    {
-      "igdb_id": 300793,
-      "game_name": "What the Fog",
-      "file": "missing/W/300793-what-the-fog.json"
     },
     {
       "igdb_id": 139685,
@@ -1211955,6 +1212180,11 @@
       "igdb_id": 198361,
       "game_name": "Where It All Began",
       "file": "missing/W/198361-where-it-all-began.json"
+    },
+    {
+      "igdb_id": 439162,
+      "game_name": "Where Iz It?!",
+      "file": "missing/W/439162-where-iz-it.json"
     },
     {
       "igdb_id": 279091,
@@ -1214700,6 +1214930,11 @@
       "igdb_id": 214921,
       "game_name": "Who's Who?",
       "file": "missing/W/214921-whos-who.json"
+    },
+    {
+      "igdb_id": 439058,
+      "game_name": "Who's Your Monkey",
+      "file": "missing/W/439058-whos-your-monkey.json"
     },
     {
       "igdb_id": 181664,
@@ -1231740,6 +1231975,11 @@
       "igdb_id": 94271,
       "game_name": "World Wide Rally",
       "file": "missing/W/94271-world-wide-rally.json"
+    },
+    {
+      "igdb_id": 439080,
+      "game_name": "World Wide War",
+      "file": "missing/W/439080-world-wide-war.json"
     },
     {
       "igdb_id": 200763,
