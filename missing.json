@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T00:40:22.517Z",
-  "total_missing": 252567,
+  "generated_at": "2026-12-29T00:47:01.243Z",
+  "total_missing": 252565,
   "games": [
     {
       "igdb_id": 191680,
@@ -158905,11 +158905,6 @@
       "igdb_id": 380059,
       "game_name": "Catastrophe",
       "file": "missing/C/380059-catastrophe.json"
-    },
-    {
-      "igdb_id": 304149,
-      "game_name": "Catastrophe Crow",
-      "file": "missing/C/304149-catastrophe-crow.json"
     },
     {
       "igdb_id": 101935,
@@ -690755,11 +690750,6 @@
       "igdb_id": 124648,
       "game_name": "Oracle of Askigaga",
       "file": "missing/O/124648-oracle-of-askigaga.json"
-    },
-    {
-      "igdb_id": 304382,
-      "game_name": "Oracle of Meles",
-      "file": "missing/O/304382-oracle-of-meles.json"
     },
     {
       "igdb_id": 131084,
