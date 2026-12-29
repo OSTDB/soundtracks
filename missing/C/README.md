@@ -4752,6 +4752,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chicken of the Farm | 124612 | [124612-chicken-of-the-farm.json](./124612-chicken-of-the-farm.json) |
 | Chicken Outbreak | 96850 | [96850-chicken-outbreak.json](./96850-chicken-outbreak.json) |
 | Chicken Pox: Scrambled Eggs! | 200074 | [200074-chicken-pox-scrambled-eggs.json](./200074-chicken-pox-scrambled-eggs.json) |
+| Chicken Problem | 438605 | [438605-chicken-problem.json](./438605-chicken-problem.json) |
 | Chicken Ranch | 150813 | [150813-chicken-ranch.json](./150813-chicken-ranch.json) |
 | Chicken Range | 84572 | [84572-chicken-range.json](./84572-chicken-range.json) |
 | Chicken Range Bundle | 139947 | [139947-chicken-range-bundle.json](./139947-chicken-range-bundle.json) |
@@ -5456,6 +5457,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Christmas Run | 188136 | [188136-christmas-run.json](./188136-christmas-run.json) |
 | Christmas Run 2 | 228333 | [228333-christmas-run-2.json](./228333-christmas-run-2.json) |
 | Christmas Santa Troubles | 81904 | [81904-christmas-santa-troubles.json](./81904-christmas-santa-troubles.json) |
+| Christmas Shift: Sorting Santa's Sacks | 438584 | [438584-christmas-shift-sorting-santas-sacks.json](./438584-christmas-shift-sorting-santas-sacks.json) |
 | Christmas Shooter | 213309 | [213309-christmas-shooter.json](./213309-christmas-shooter.json) |
 | Christmas Shooting | 178355 | [178355-christmas-shooting.json](./178355-christmas-shooting.json) |
 | Christmas Shop: Tidy Up Together | 438198 | [438198-christmas-shop-tidy-up-together.json](./438198-christmas-shop-tidy-up-together.json) |
@@ -8618,6 +8620,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Command Ops: Battles for Greece | 74324 | [74324-command-ops-battles-for-greece.json](./74324-command-ops-battles-for-greece.json) |
 | Command Ops: Battles from the Bulge | 54653 | [54653-command-ops-battles-from-the-bulge.json](./54653-command-ops-battles-from-the-bulge.json) |
 | Command Ops: Highway to the Reich | 63093 | [63093-command-ops-highway-to-the-reich.json](./63093-command-ops-highway-to-the-reich.json) |
+| Command Zero | 438569 | [438569-command-zero.json](./438569-command-zero.json) |
 | Command: Aces of the Deep | 72276 | [72276-command-aces-of-the-deep.json](./72276-command-aces-of-the-deep.json) |
 | Command: Modern Air / Naval Operations | 79974 | [79974-command-modern-air-naval-operations.json](./79974-command-modern-air-naval-operations.json) |
 | Command: Modern Operations | 123352 | [123352-command-modern-operations.json](./123352-command-modern-operations.json) |
@@ -9663,6 +9666,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cool World | 7825 | [7825-cool-world.json](./7825-cool-world.json) |
 | Coolbit | 181004 | [181004-coolbit.json](./181004-coolbit.json) |
 | Cooldog Teaches Typing | 179850 | [179850-cooldog-teaches-typing.json](./179850-cooldog-teaches-typing.json) |
+| Cooldown MMO | 438575 | [438575-cooldown-mmo.json](./438575-cooldown-mmo.json) |
 | Coolmath Games: The Game | 234707 | [234707-coolmath-games-the-game.json](./234707-coolmath-games-the-game.json) |
 | Coolors | 161696 | [161696-coolors.json](./161696-coolors.json) |
 | CoolPaintr VR | 104022 | [104022-coolpaintr-vr.json](./104022-coolpaintr-vr.json) |
@@ -9824,6 +9828,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Corona Blossom Vol.2 The Truth from Beyond | 31199 | [31199-corona-blossom-vol-2-the-truth-from-beyond.json](./31199-corona-blossom-vol-2-the-truth-from-beyond.json) |
 | Corona Borealis | 113186 | [113186-corona-borealis.json](./113186-corona-borealis.json) |
 | Corona Cannon | 103914 | [103914-corona-cannon.json](./103914-corona-cannon.json) |
+| Corona de Plomo | 438567 | [438567-corona-de-plomo.json](./438567-corona-de-plomo.json) |
 | Corona Find Us | 150419 | [150419-corona-find-us.json](./150419-corona-find-us.json) |
 | Corona Frustration Elimination | 165001 | [165001-corona-frustration-elimination.json](./165001-corona-frustration-elimination.json) |
 | Corona Kombat | 159582 | [159582-corona-kombat.json](./159582-corona-kombat.json) |
@@ -12165,6 +12170,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cruise Ship Vacation Games | 50653 | [50653-cruise-ship-vacation-games.json](./50653-cruise-ship-vacation-games.json) |
 | Cruise Ships Manager | 218698 | [218698-cruise-ships-manager.json](./218698-cruise-ships-manager.json) |
 | Cruise Tycoon HD | 99137 | [99137-cruise-tycoon-hd.json](./99137-cruise-tycoon-hd.json) |
+| Cruises Ahoy! | 438582 | [438582-cruises-ahoy.json](./438582-cruises-ahoy.json) |
 | Cruising on Broadway | 14020 | [14020-cruising-on-broadway.json](./14020-cruising-on-broadway.json) |
 | Crumb Circuit Simulator | 225986 | [225986-crumb-circuit-simulator.json](./225986-crumb-circuit-simulator.json) |
 | Crumbellion | 435508 | [435508-crumbellion.json](./435508-crumbellion.json) |
@@ -12246,6 +12252,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crusaders of Might and Magic | 11376 | [11376-crusaders-of-might-and-magic.json](./11376-crusaders-of-might-and-magic.json) |
 | Crusaders of Might and Magic | 44809 | [44809-crusaders-of-might-and-magic.json](./44809-crusaders-of-might-and-magic.json) |
 | Crusaders of Solaria | 61380 | [61380-crusaders-of-solaria.json](./61380-crusaders-of-solaria.json) |
+| Crusaders of the Blessed League | 438583 | [438583-crusaders-of-the-blessed-league.json](./438583-crusaders-of-the-blessed-league.json) |
 | Crusaders Quest | 24560 | [24560-crusaders-quest.json](./24560-crusaders-quest.json) |
 | Crusaders: Thy Kingdom Come | 2011 | [2011-crusaders-thy-kingdom-come.json](./2011-crusaders-thy-kingdom-come.json) |
 | Crush | 102296 | [102296-crush.json](./102296-crush.json) |
@@ -13268,6 +13275,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Curvatron | 34417 | [34417-curvatron.json](./34417-curvatron.json) |
 | Curvature | 213524 | [213524-curvature.json](./213524-curvature.json) |
 | Curve Ball | 435516 | [435516-curve-ball.json](./435516-curve-ball.json) |
+| Curve Chaos | 438572 | [438572-curve-chaos.json](./438572-curve-chaos.json) |
 | Curve Digital PS4 Mega Bundle | 99807 | [99807-curve-digital-ps4-mega-bundle.json](./99807-curve-digital-ps4-mega-bundle.json) |
 | Curve Digital Triple Features - Action Pack | 99806 | [99806-curve-digital-triple-features-action-pack.json](./99806-curve-digital-triple-features-action-pack.json) |
 | Curve Digital Triple Features - Adventure Pack | 99805 | [99805-curve-digital-triple-features-adventure-pack.json](./99805-curve-digital-triple-features-adventure-pack.json) |
