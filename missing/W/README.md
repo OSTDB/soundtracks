@@ -2033,6 +2033,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Waste Walkers | 35208 | [35208-waste-walkers.json](./35208-waste-walkers.json) |
 | Waste Walkers Deliverance | 135106 | [135106-waste-walkers-deliverance.json](./135106-waste-walkers-deliverance.json) |
 | Waste Walkers Subsistence | 135107 | [135107-waste-walkers-subsistence.json](./135107-waste-walkers-subsistence.json) |
+| Wasteborn | 439051 | [439051-wasteborn.json](./439051-wasteborn.json) |
 | Wastebraver | 205101 | [205101-wastebraver.json](./205101-wastebraver.json) |
 | Wastebraver: A Tiny Survival Tale | 207348 | [207348-wastebraver-a-tiny-survival-tale.json](./207348-wastebraver-a-tiny-survival-tale.json) |
 | Wasted | 17925 | [17925-wasted.json](./17925-wasted.json) |
@@ -3442,6 +3443,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What She Didn't Say | 62366 | [62366-what-she-didnt-say.json](./62366-what-she-didnt-say.json) |
 | What Should I Eat | 360853 | [360853-what-should-i-eat.json](./360853-what-should-i-eat.json) |
 | What the Block | 65327 | [65327-what-the-block.json](./65327-what-the-block.json) |
+| What the Boom Am I? | 439147 | [439147-what-the-boom-am-i.json](./439147-what-the-boom-am-i.json) |
 | What the Box? | 23943 | [23943-what-the-box.json](./23943-what-the-box.json) |
 | What the Bus? | 139606 | [139606-what-the-bus.json](./139606-what-the-bus.json) |
 | What the Car? | 248580 | [248580-what-the-car.json](./248580-what-the-car.json) |
@@ -3801,6 +3803,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Where is the Meaning? | 161396 | [161396-where-is-the-meaning.json](./161396-where-is-the-meaning.json) |
 | Where is the Tutorial | 322722 | [322722-where-is-the-tutorial.json](./322722-where-is-the-tutorial.json) |
 | Where It All Began | 198361 | [198361-where-it-all-began.json](./198361-where-it-all-began.json) |
+| Where Iz It?! | 439162 | [439162-where-iz-it.json](./439162-where-iz-it.json) |
 | Where Jellyfish | 279091 | [279091-where-jellyfish.json](./279091-where-jellyfish.json) |
 | Where Kiwis | 306780 | [306780-where-kiwis.json](./306780-where-kiwis.json) |
 | Where Memory Fails | 437205 | [437205-where-memory-fails.json](./437205-where-memory-fails.json) |
@@ -4350,6 +4353,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Who's There | 318664 | [318664-whos-there.json](./318664-whos-there.json) |
 | Who's Who 2.0 | 336393 | [336393-whos-who-2-0.json](./336393-whos-who-2-0.json) |
 | Who's Who? | 214921 | [214921-whos-who.json](./214921-whos-who.json) |
+| Who's Your Monkey | 439058 | [439058-whos-your-monkey.json](./439058-whos-your-monkey.json) |
 | Who's Your Weapon | 181664 | [181664-whos-your-weapon.json](./181664-whos-your-weapon.json) |
 | Whodunnit | 387577 | [387577-whodunnit.json](./387577-whodunnit.json) |
 | Whole | 323619 | [323619-whole.json](./323619-whole.json) |
@@ -7758,6 +7762,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World Weaver | 309157 | [309157-world-weaver.json](./309157-world-weaver.json) |
 | World Wide Hack | 138931 | [138931-world-wide-hack.json](./138931-world-wide-hack.json) |
 | World Wide Rally | 94271 | [94271-world-wide-rally.json](./94271-world-wide-rally.json) |
+| World Wide War | 439080 | [439080-world-wide-war.json](./439080-world-wide-war.json) |
 | World Witches: United Front | 200763 | [200763-world-witches-united-front.json](./200763-world-witches-united-front.json) |
 | World Without Reason | 284410 | [284410-world-without-reason.json](./284410-world-without-reason.json) |
 | World Wonders: Hidden Histories | 359099 | [359099-world-wonders-hidden-histories.json](./359099-world-wonders-hidden-histories.json) |
