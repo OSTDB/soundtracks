@@ -21476,7 +21476,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Time Trials | 310788 | [310788-time-trials.json](./310788-time-trials.json) |
 | Time Tripper | 209128 | [209128-time-tripper.json](./209128-time-tripper.json) |
 | Time Tunnel | 12968 | [12968-time-tunnel.json](./12968-time-tunnel.json) |
-| Time Turned | 291469 | [291469-time-turned.json](./291469-time-turned.json) |
 | Time Turner | 133029 | [133029-time-turner.json](./133029-time-turner.json) |
 | Time Twist: Rekishi no Katasumi de... | 178257 | [178257-time-twist-rekishi-no-katasumi-de.json](./178257-time-twist-rekishi-no-katasumi-de.json) |
 | Time Twist: Rekishi no Katasumi de... - Kouhen | 41360 | [41360-time-twist-rekishi-no-katasumi-de-kouhen.json](./41360-time-twist-rekishi-no-katasumi-de-kouhen.json) |
