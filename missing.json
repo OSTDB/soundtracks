@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T00:57:09.988Z",
-  "total_missing": 252608,
+  "generated_at": "2026-12-29T01:07:13.688Z",
+  "total_missing": 252630,
   "games": [
     {
       "igdb_id": 191680,
@@ -26385,6 +26385,11 @@
       "igdb_id": 125562,
       "game_name": "Act 1",
       "file": "missing/A/125562-act-1.json"
+    },
+    {
+      "igdb_id": 439209,
+      "game_name": "Act as If",
+      "file": "missing/A/439209-act-as-if.json"
     },
     {
       "igdb_id": 81156,
@@ -112012,6 +112017,11 @@
       "file": "missing/B/142278-black-resin.json"
     },
     {
+      "igdb_id": 439192,
+      "game_name": "Black Resonance: Obelisk Siege",
+      "file": "missing/B/439192-black-resonance-obelisk-siege.json"
+    },
+    {
       "igdb_id": 113370,
       "game_name": "Black Rims Wanted",
       "file": "missing/B/113370-black-rims-wanted.json"
@@ -119532,6 +119542,11 @@
       "file": "missing/B/188266-bloody-bastards.json"
     },
     {
+      "igdb_id": 439197,
+      "game_name": "Bloody Blackjack",
+      "file": "missing/B/439197-bloody-blackjack.json"
+    },
+    {
       "igdb_id": 175386,
       "game_name": "Bloody Bunny: First Blood",
       "file": "missing/B/175386-bloody-bunny-first-blood.json"
@@ -124580,6 +124595,11 @@
       "igdb_id": 186047,
       "game_name": "BombParty",
       "file": "missing/B/186047-bombparty.json"
+    },
+    {
+      "igdb_id": 439213,
+      "game_name": "BombPlane",
+      "file": "missing/B/439213-bombplane.json"
     },
     {
       "igdb_id": 241612,
@@ -140492,6 +140512,11 @@
       "file": "missing/B/13825-bumble-bee.json"
     },
     {
+      "igdb_id": 439198,
+      "game_name": "Bumble Bloom",
+      "file": "missing/B/439198-bumble-bloom.json"
+    },
+    {
       "igdb_id": 132926,
       "game_name": "Bumble Butt",
       "file": "missing/B/132926-bumble-butt.json"
@@ -141295,6 +141320,11 @@
       "igdb_id": 192106,
       "game_name": "BunnyBuns",
       "file": "missing/B/192106-bunnybuns.json"
+    },
+    {
+      "igdb_id": 439190,
+      "game_name": "Bunnyhop",
+      "file": "missing/B/439190-bunnyhop.json"
     },
     {
       "igdb_id": 120234,
@@ -178292,6 +178322,11 @@
       "file": "missing/C/284820-clean-the-sea.json"
     },
     {
+      "igdb_id": 439210,
+      "game_name": "Clean Those Carpets!: Carpet Cleaning Simulator",
+      "file": "missing/C/439210-clean-those-carpets-carpet-cleaning-simulator.json"
+    },
+    {
       "igdb_id": 103115,
       "game_name": "Clean Up Kids",
       "file": "missing/C/103115-clean-up-kids.json"
@@ -184670,6 +184705,11 @@
       "igdb_id": 234168,
       "game_name": "Color Matching",
       "file": "missing/C/234168-color-matching.json"
+    },
+    {
+      "igdb_id": 439188,
+      "game_name": "Color Matching Game",
+      "file": "missing/C/439188-color-matching-game.json"
     },
     {
       "igdb_id": 184114,
@@ -205292,11 +205332,6 @@
       "file": "missing/C/204200-crunky.json"
     },
     {
-      "igdb_id": 303441,
-      "game_name": "Crunky's Fun Rager",
-      "file": "missing/C/303441-crunkys-fun-rager.json"
-    },
-    {
       "igdb_id": 196989,
       "game_name": "Crupt",
       "file": "missing/C/196989-crupt.json"
@@ -211520,6 +211555,11 @@
       "igdb_id": 435417,
       "game_name": "Cutteridge Estate: Gracious Host Pack",
       "file": "missing/C/435417-cutteridge-estate-gracious-host-pack.json"
+    },
+    {
+      "igdb_id": 439193,
+      "game_name": "CutThePic",
+      "file": "missing/C/439193-cutthepic.json"
     },
     {
       "igdb_id": 80929,
@@ -248835,11 +248875,6 @@
       "igdb_id": 149910,
       "game_name": "Dirty Cop Simulator",
       "file": "missing/D/149910-dirty-cop-simulator.json"
-    },
-    {
-      "igdb_id": 303302,
-      "game_name": "Dirty Crown Scandal",
-      "file": "missing/D/303302-dirty-crown-scandal.json"
     },
     {
       "igdb_id": 236790,
@@ -378952,6 +378987,11 @@
       "file": "missing/G/105627-ghostman-the-council-calamity.json"
     },
     {
+      "igdb_id": 439205,
+      "game_name": "GhostNet: Kage",
+      "file": "missing/G/439205-ghostnet-kage.json"
+    },
+    {
       "igdb_id": 68661,
       "game_name": "Ghostory",
       "file": "missing/G/68661-ghostory.json"
@@ -427652,6 +427692,11 @@
       "file": "missing/H/207453-hermea.json"
     },
     {
+      "igdb_id": 439184,
+      "game_name": "Hermelin Race",
+      "file": "missing/H/439184-hermelin-race.json"
+    },
+    {
       "igdb_id": 94255,
       "game_name": "Hermes",
       "file": "missing/H/94255-hermes.json"
@@ -444142,6 +444187,11 @@
       "file": "missing/H/100474-horde-of-plenty.json"
     },
     {
+      "igdb_id": 439211,
+      "game_name": "Horde Rider",
+      "file": "missing/H/439211-horde-rider.json"
+    },
+    {
       "igdb_id": 144440,
       "game_name": "Horde Slayer",
       "file": "missing/H/144440-horde-slayer.json"
@@ -454590,11 +454640,6 @@
       "igdb_id": 142704,
       "game_name": "HyperShot",
       "file": "missing/H/142704-hypershot.json"
-    },
-    {
-      "igdb_id": 303556,
-      "game_name": "Hyperslice",
-      "file": "missing/H/303556-hyperslice.json"
     },
     {
       "igdb_id": 249782,
@@ -487500,6 +487545,11 @@
       "igdb_id": 148666,
       "game_name": "Jgsw",
       "file": "missing/J/148666-jgsw.json"
+    },
+    {
+      "igdb_id": 439187,
+      "game_name": "JHESS",
+      "file": "missing/J/439187-jhess.json"
     },
     {
       "igdb_id": 434168,
@@ -522412,6 +522462,11 @@
       "file": "missing/K/154245-kuro-tactics.json"
     },
     {
+      "igdb_id": 439199,
+      "game_name": "Kuro Tsuki: Rise of the Shadows",
+      "file": "missing/K/439199-kuro-tsuki-rise-of-the-shadows.json"
+    },
+    {
       "igdb_id": 150190,
       "game_name": "Kuro-senpai to Kuroyashiki no Yami ni Mayowanai",
       "file": "missing/K/150190-kuro-senpai-to-kuroyashiki-no-yami-ni-mayowanai.json"
@@ -527385,6 +527440,11 @@
       "igdb_id": 3971,
       "game_name": "Largo Winch: Empire Under Threat",
       "file": "missing/L/3971-largo-winch-empire-under-threat.json"
+    },
+    {
+      "igdb_id": 439194,
+      "game_name": "Larinka in Lagos",
+      "file": "missing/L/439194-larinka-in-lagos.json"
     },
     {
       "igdb_id": 101272,
@@ -609360,6 +609420,11 @@
       "igdb_id": 144376,
       "game_name": "Mini Rogue",
       "file": "missing/M/144376-mini-rogue.json"
+    },
+    {
+      "igdb_id": 439212,
+      "game_name": "Mini Rogues",
+      "file": "missing/M/439212-mini-rogues.json"
     },
     {
       "igdb_id": 36518,
@@ -751347,6 +751412,11 @@
       "file": "missing/P/300449-portal-defenders.json"
     },
     {
+      "igdb_id": 439214,
+      "game_name": "Portal Defenders: Fast Break!",
+      "file": "missing/P/439214-portal-defenders-fast-break.json"
+    },
+    {
       "igdb_id": 207516,
       "game_name": "Portal Defense",
       "file": "missing/P/207516-portal-defense.json"
@@ -828472,6 +828542,11 @@
       "file": "missing/R/116357-rookie-tank.json"
     },
     {
+      "igdb_id": 439200,
+      "game_name": "Rooklite",
+      "file": "missing/R/439200-rooklite.json"
+    },
+    {
       "igdb_id": 208264,
       "game_name": "Rooky Moves",
       "file": "missing/R/208264-rooky-moves.json"
@@ -835145,6 +835220,11 @@
       "igdb_id": 357131,
       "game_name": "Runaway Mole",
       "file": "missing/R/357131-runaway-mole.json"
+    },
+    {
+      "igdb_id": 439217,
+      "game_name": "Runaway Rabbit",
+      "file": "missing/R/439217-runaway-rabbit.json"
     },
     {
       "igdb_id": 203107,
@@ -870657,11 +870737,6 @@
       "file": "missing/S/18299-shaolin.json"
     },
     {
-      "igdb_id": 303478,
-      "game_name": "Shaolin Bao",
-      "file": "missing/S/303478-shaolin-bao.json"
-    },
-    {
       "igdb_id": 270235,
       "game_name": "Shaolin Carcará",
       "file": "missing/S/270235-shaolin-carcara.json"
@@ -891355,6 +891430,11 @@
       "igdb_id": 143632,
       "game_name": "Skateboarding: Breakthrough Gaming Arcade",
       "file": "missing/S/143632-skateboarding-breakthrough-gaming-arcade.json"
+    },
+    {
+      "igdb_id": 439189,
+      "game_name": "Skatebots",
+      "file": "missing/S/439189-skatebots.json"
     },
     {
       "igdb_id": 433709,
@@ -968907,6 +968987,11 @@
       "file": "missing/S/157852-sudoku-forever.json"
     },
     {
+      "igdb_id": 439201,
+      "game_name": "Sudoku Free Online",
+      "file": "missing/S/439201-sudoku-free-online.json"
+    },
+    {
       "igdb_id": 266910,
       "game_name": "Sudoku G1",
       "file": "missing/S/266910-sudoku-g1.json"
@@ -998382,6 +998467,11 @@
       "file": "missing/S/50-syndicate-american-revolt.json"
     },
     {
+      "igdb_id": 439215,
+      "game_name": "Syndicated",
+      "file": "missing/S/439215-syndicated.json"
+    },
+    {
       "igdb_id": 148613,
       "game_name": "Syndication Cyberpunk",
       "file": "missing/S/148613-syndication-cyberpunk.json"
@@ -1009110,6 +1009200,11 @@
       "igdb_id": 121635,
       "game_name": "Tankman",
       "file": "missing/T/121635-tankman.json"
+    },
+    {
+      "igdb_id": 439208,
+      "game_name": "Tankmas ADVENTure 2026",
+      "file": "missing/T/439208-tankmas-adventure-2026.json"
     },
     {
       "igdb_id": 117826,
@@ -1035942,6 +1036037,11 @@
       "file": "missing/T/218617-the-dark-conjunction.json"
     },
     {
+      "igdb_id": 439207,
+      "game_name": "The Dark Connects: Lost Phone",
+      "file": "missing/T/439207-the-dark-connects-lost-phone.json"
+    },
+    {
       "igdb_id": 171839,
       "game_name": "The Dark Convergence",
       "file": "missing/T/171839-the-dark-convergence.json"
@@ -1038895,6 +1038995,11 @@
       "igdb_id": 272892,
       "game_name": "The Dungeon",
       "file": "missing/T/272892-the-dungeon.json"
+    },
+    {
+      "igdb_id": 439206,
+      "game_name": "The Dungeon",
+      "file": "missing/T/439206-the-dungeon.json"
     },
     {
       "igdb_id": 80016,
@@ -1086870,6 +1086975,11 @@
       "igdb_id": 181937,
       "game_name": "The Wish",
       "file": "missing/T/181937-the-wish.json"
+    },
+    {
+      "igdb_id": 439196,
+      "game_name": "The Wish Inside",
+      "file": "missing/T/439196-the-wish-inside.json"
     },
     {
       "igdb_id": 225761,
