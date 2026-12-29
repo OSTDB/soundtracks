@@ -1126,6 +1126,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Panilla Saga | 159068 | [159068-panilla-saga.json](./159068-panilla-saga.json) |
 | Panini Adventure | 208104 | [208104-panini-adventure.json](./208104-panini-adventure.json) |
 | Panique | 85937 | [85937-panique.json](./85937-panique.json) |
+| Pankapu: Complete Edition | 439398 | [439398-pankapu-complete-edition.json](./439398-pankapu-complete-edition.json) |
 | Pankapu: Episode 2 | 170225 | [170225-pankapu-episode-2.json](./170225-pankapu-episode-2.json) |
 | Panmorphia | 96536 | [96536-panmorphia.json](./96536-panmorphia.json) |
 | Panmorphia: Awakened | 197256 | [197256-panmorphia-awakened.json](./197256-panmorphia-awakened.json) |
@@ -2796,6 +2797,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Payback | 387404 | [387404-payback.json](./387404-payback.json) |
 | Payback | 6531 | [6531-payback.json](./6531-payback.json) |
 | Payback 2 | 212494 | [212494-payback-2.json](./212494-payback-2.json) |
+| Payback GP | 439389 | [439389-payback-gp.json](./439389-payback-gp.json) |
 | Payback Showdown | 174876 | [174876-payback-showdown.json](./174876-payback-showdown.json) |
 | Payback time | 154106 | [154106-payback-time.json](./154106-payback-time.json) |
 | Payblood | 177588 | [177588-payblood.json](./177588-payblood.json) |
@@ -3507,6 +3509,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perdition | 121580 | [121580-perdition.json](./121580-perdition.json) |
 | Perdition | 262208 | [262208-perdition.json](./262208-perdition.json) |
 | Perdition | 273054 | [273054-perdition.json](./273054-perdition.json) |
+| Perdition Sphere | 439380 | [439380-perdition-sphere.json](./439380-perdition-sphere.json) |
 | Perdition's Gate | 65733 | [65733-perditions-gate.json](./65733-perditions-gate.json) |
 | Peregrin | 29934 | [29934-peregrin.json](./29934-peregrin.json) |
 | Peregrine | 217421 | [217421-peregrine.json](./217421-peregrine.json) |
@@ -3666,6 +3669,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Peropero Seduction | 98527 | [98527-peropero-seduction.json](./98527-peropero-seduction.json) |
 | Perpetual Blast | 59670 | [59670-perpetual-blast.json](./59670-perpetual-blast.json) |
 | Perpetual Dream | 131781 | [131781-perpetual-dream.json](./131781-perpetual-dream.json) |
+| Perpetual Foreigner | 439384 | [439384-perpetual-foreigner.json](./439384-perpetual-foreigner.json) |
 | Perpetuum Mobile | 126063 | [126063-perpetuum-mobile.json](./126063-perpetuum-mobile.json) |
 | Perplex City | 71320 | [71320-perplex-city.json](./71320-perplex-city.json) |
 | Perplexigon | 36827 | [36827-perplexigon.json](./36827-perplexigon.json) |
@@ -8845,6 +8849,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pokonyan! Balloon | 140850 | [140850-pokonyan-balloon.json](./140850-pokonyan-balloon.json) |
 | Pokonyan! Henpokorin Adventure | 135497 | [135497-pokonyan-henpokorin-adventure.json](./135497-pokonyan-henpokorin-adventure.json) |
 | Pokonyan! Yume no Daibouken | 205705 | [205705-pokonyan-yume-no-daibouken.json](./205705-pokonyan-yume-no-daibouken.json) |
+| Pokot | 439397 | [439397-pokot.json](./439397-pokot.json) |
 | Pokremental | 433454 | [433454-pokremental.json](./433454-pokremental.json) |
 | Pokris | 116099 | [116099-pokris.json](./116099-pokris.json) |
 | Pokubittu | 97836 | [97836-pokubittu.json](./97836-pokubittu.json) |
