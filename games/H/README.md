@@ -6,6 +6,7 @@ Game covers from [IGDB.com](https://www.igdb.com).
 
 | | Game | Albums |
 |---|---|---|
+|  | [Habitatrix](https://ostdb.net/games/habitatrix) | **Habitatrix (Original Soundtrack)** · [Spotify](https://open.spotify.com/album/55t6DAEhh88d1ycVZILdjn) · [Apple Music](https://music.apple.com/us/album/habitatrix-original-soundtrack/1750160537) |
 | <a href="https://ostdb.net/games/hablet"><img src="https://images.igdb.com/igdb/image/upload/t_cover_small/co9u49.jpg" width="60" alt=""></a> | [Hablet](https://ostdb.net/games/hablet) | **Hablet (Official Soundtrack)** · [Spotify](https://open.spotify.com/album/0fOod43BYxrEWQG0qaDWZU) |
 | <a href="https://ostdb.net/games/habromania"><img src="https://images.igdb.com/igdb/image/upload/t_cover_small/co9qq9.jpg" width="60" alt=""></a> | [Habromania](https://ostdb.net/games/habromania) | **HABROMANIA (Original Game Soundtrack)** · [Apple Music](https://music.apple.com/us/album/habromania-original-game-soundtrack/1846580881?uo=4) · [Album](https://album.link/i/1846580881) |
 | <a href="https://ostdb.net/games/habroxia-2"><img src="https://images.igdb.com/igdb/image/upload/t_cover_small/co2lc4.jpg" width="60" alt=""></a> | [Habroxia 2](https://ostdb.net/games/habroxia-2) | **Habroxia 2 (Original Game Soundtrack)** · [Spotify](https://open.spotify.com/album/2ti1XSYeL2CZ7mkS1oZALk) · [Apple Music](https://music.apple.com/us/album/habroxia-2-original-game-soundtrack/1551658674) |
