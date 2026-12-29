@@ -685,6 +685,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quest for the Golden Duck | 114111 | [114111-quest-for-the-golden-duck.json](./114111-quest-for-the-golden-duck.json) |
 | Quest for the Holy Grail | 45247 | [45247-quest-for-the-holy-grail.json](./45247-quest-for-the-holy-grail.json) |
 | Quest for the Pinnacle | 238508 | [238508-quest-for-the-pinnacle.json](./238508-quest-for-the-pinnacle.json) |
+| Quest for the Radiant Cake! Starring Slime and Goo | 439403 | [439403-quest-for-the-radiant-cake-starring-slime-and-goo.json](./439403-quest-for-the-radiant-cake-starring-slime-and-goo.json) |
 | Quest for the Royal Jelly | 26827 | [26827-quest-for-the-royal-jelly.json](./26827-quest-for-the-royal-jelly.json) |
 | Quest for the Shaven Yak Starring Ren Hoëk and Stimpy | 7986 | [7986-quest-for-the-shaven-yak-starring-ren-hoek-and-stimpy.json](./7986-quest-for-the-shaven-yak-starring-ren-hoek-and-stimpy.json) |
 | Quest for the Traitor Saint | 57497 | [57497-quest-for-the-traitor-saint.json](./57497-quest-for-the-traitor-saint.json) |
