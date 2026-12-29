@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T01:06:08.910Z",
-  "total_soundtracks": 5217,
+  "generated_at": "2026-12-29T01:16:18.067Z",
+  "total_soundtracks": 5223,
   "games": [
     {
       "igdb_id": 292844,
@@ -138,6 +138,19 @@
           "album_name": "1666 Amsterdam (Original Video Soundtrack) - volume 1",
           "spotify_url": "https://open.spotify.com/album/4KHS0VyB8R3BTcZn0uNXKK",
           "apple_music_url": "https://music.apple.com/us/album/1666-amsterdam-original-video-soundtrack-volume-1/6814567004",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 302999,
+      "game_name": "18Trip",
+      "game_url": "https://ostdb.net/games/18trip",
+      "albums": [
+        {
+          "album_name": "18TRIP Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7bMthZmxnWi7Q8oQk9fh0y",
+          "apple_music_url": "https://music.apple.com/us/album/18trip-original-soundtrack/1772225657",
           "album_link_url": ""
         }
       ]
@@ -9971,6 +9984,19 @@
       ]
     },
     {
+      "igdb_id": 302833,
+      "game_name": "Clawpunk",
+      "game_url": "https://ostdb.net/games/clawpunk",
+      "albums": [
+        {
+          "album_name": "CLAWPUNK ORIGINAL SOUNDTRACK",
+          "spotify_url": "https://open.spotify.com/album/2vy0nmPVVZj61E6aHvISES",
+          "apple_music_url": "https://music.apple.com/us/album/clawpunk-original-soundtrack/1854080031",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 189246,
       "game_name": "Cleared Hot",
       "game_url": "https://ostdb.net/games/cleared-hot",
@@ -14916,6 +14942,19 @@
           "album_name": "Doors (Original Game Soundtrack), Vol. 5",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/doors-original-game-soundtrack-vol-5/1841963986",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 302882,
+      "game_name": "Doot-Type",
+      "game_url": "https://ostdb.net/games/doot-type",
+      "albums": [
+        {
+          "album_name": "Doot-Type (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/36Xms7DO1PSiIVJlNbr1ln",
+          "apple_music_url": "https://music.apple.com/us/album/doot-type-original-game-soundtrack/1746896473",
           "album_link_url": ""
         }
       ]
@@ -45530,6 +45569,19 @@
       ]
     },
     {
+      "igdb_id": 302897,
+      "game_name": "Set Sail! Arena",
+      "game_url": "https://ostdb.net/games/set-sail-arena",
+      "albums": [
+        {
+          "album_name": "Set Sail! Arena (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/6oifL74PEu1AOD0waWfmN8",
+          "apple_music_url": "https://music.apple.com/us/album/set-sail-arena-original-video-game-soundtrack-ep/1752330871",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 26160,
       "game_name": "Sethian",
       "game_url": "https://ostdb.net/games/sethian",
@@ -48122,6 +48174,19 @@
           "album_name": "Sorcery (Original Videogame Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6CCMeXwBdj82bkPiK987jC",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 302802,
+      "game_name": "Sorelle",
+      "game_url": "https://ostdb.net/games/sorelle",
+      "albums": [
+        {
+          "album_name": "Sorelle Original Videogame Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2121GzNsDyaA1NV8MXYU2k",
+          "apple_music_url": "https://music.apple.com/us/album/sorelle-original-videogame-soundtrack/1745661988",
           "album_link_url": ""
         }
       ]
@@ -62043,6 +62108,19 @@
           "album_name": "Whispering Willows (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5D9kzbHR6KNFpUHY0Zf4pF",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 302844,
+      "game_name": "Whispers of the Eyeless",
+      "game_url": "https://ostdb.net/games/whispers-of-the-eyeless",
+      "albums": [
+        {
+          "album_name": "Whispers of the Eyeless (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7tclZAkJxzT6gJpQ6gqAlG",
+          "apple_music_url": "https://music.apple.com/us/album/whispers-of-the-eyeless-original-game-soundtrack/1895356611",
           "album_link_url": ""
         }
       ]
