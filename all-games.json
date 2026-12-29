@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T05:46:30.350Z",
-  "total_soundtracks": 5329,
+  "generated_at": "2026-12-29T05:56:00.006Z",
+  "total_soundtracks": 5331,
   "games": [
     {
       "igdb_id": 292844,
@@ -28325,6 +28325,19 @@
       ]
     },
     {
+      "igdb_id": 290878,
+      "game_name": "Kanon",
+      "game_url": "https://ostdb.net/games/kanon",
+      "albums": [
+        {
+          "album_name": "Kanon Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1hm2p1VtpoJa1LPjwHd0jD",
+          "apple_music_url": "https://music.apple.com/us/album/kanon-original-soundtrack/813627592",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 134528,
       "game_name": "Kao the Kangaroo",
       "game_url": "https://ostdb.net/games/kao-the-kangaroo",
@@ -41594,6 +41607,19 @@
           "album_name": "Puyo Puyo 7 Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2nZoPTMgvx0RGcrYbA2aT6",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 291210,
+      "game_name": "Puyo Puyo Puzzle Pop",
+      "game_url": "https://ostdb.net/games/puyo-puyo-puzzle-pop",
+      "albums": [
+        {
+          "album_name": "Puyo Puyo Puzzle Pop (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/puyo-puyo-puzzle-pop-original-soundtrack/1789245044",
           "album_link_url": ""
         }
       ]
