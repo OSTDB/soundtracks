@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T02:36:02.506Z",
-  "total_soundtracks": 5245,
+  "generated_at": "2026-12-29T02:46:18.070Z",
+  "total_soundtracks": 5251,
   "games": [
     {
       "igdb_id": 292844,
@@ -1168,6 +1168,19 @@
         {
           "album_name": "AFK Journey: Original Game Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4Xy4DzUdKo7VbaqK4j84hr",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 298816,
+      "game_name": "After a While",
+      "game_url": "https://ostdb.net/games/after-a-while",
+      "albums": [
+        {
+          "album_name": "After a While (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0qUjrTylNoTQHltLyzturd",
           "apple_music_url": "",
           "album_link_url": ""
         }
@@ -9144,6 +9157,19 @@
           "album_name": "Cataclysm: Even Angels Sin (Overture) [Original Game Soundtrack]",
           "spotify_url": "https://open.spotify.com/album/5SYVpRyRBAhQVM2RkgIclS",
           "apple_music_url": "https://music.apple.com/us/album/cataclysm-even-angels-sin-overture-original-game-soundtrack/1797715186",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 299087,
+      "game_name": "Catamyst",
+      "game_url": "https://ostdb.net/games/catamyst",
+      "albums": [
+        {
+          "album_name": "Catamyst Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4zoZ8hcCQMPABlHzAxRMFS",
+          "apple_music_url": "https://music.apple.com/us/album/catamyst-soundtrack/1764616658",
           "album_link_url": ""
         }
       ]
@@ -22808,6 +22834,19 @@
           "album_name": "Grim Dawn (Ashes of Malmouth Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/16OX47Xzj8FCml5IXbD1Of",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 298931,
+      "game_name": "Grim Dawn: Fangs of Asterkarn",
+      "game_url": "https://ostdb.net/games/grim-dawn-fangs-of-asterkarn",
+      "albums": [
+        {
+          "album_name": "Grim Dawn: Fangs of Asterkarn (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2Ww4qsB0DKJrhkABf44UZ2",
+          "apple_music_url": "https://music.apple.com/us/album/grim-dawn-fangs-of-asterkarn-original-video-game/6789071276",
           "album_link_url": ""
         }
       ]
@@ -37607,6 +37646,19 @@
       ]
     },
     {
+      "igdb_id": 298497,
+      "game_name": "Out of Sight",
+      "game_url": "https://ostdb.net/games/out-of-sight",
+      "albums": [
+        {
+          "album_name": "Out Of Sight (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6ZiBZavfvUvd6zYZBMrrZ1",
+          "apple_music_url": "https://music.apple.com/us/album/out-of-sight-original-game-soundtrack/1815389480",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 9878,
       "game_name": "Out There Somewhere",
       "game_url": "https://ostdb.net/games/out-there-somewhere",
@@ -44872,6 +44924,19 @@
           "album_name": "Sun Is Forever (from \"SAROS\" Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0nKFCGDoMQCFbGzaus4pQo",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 298729,
+      "game_name": "Satan is an Astronaut",
+      "game_url": "https://ostdb.net/games/satan-is-an-astronaut",
+      "albums": [
+        {
+          "album_name": "Satan is an Astronaut (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/satan-is-an-astronaut-original-game-soundtrack/1762269726",
           "album_link_url": ""
         }
       ]
@@ -62588,6 +62653,19 @@
           "album_name": "Windbound (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/77LOpuObbIxGRfOZFR8ubd",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 298621,
+      "game_name": "Windward Horizon",
+      "game_url": "https://ostdb.net/games/windward-horizon",
+      "albums": [
+        {
+          "album_name": "Windward Horizon (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6EIJkEblLVgGmpvfGLdgqe",
+          "apple_music_url": "https://music.apple.com/us/album/windward-horizon-original-soundtrack/1813164414",
           "album_link_url": ""
         }
       ]
