@@ -1155,7 +1155,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PanicBoy go: Pixel man run | 175086 | [175086-panicboy-go-pixel-man-run.json](./175086-panicboy-go-pixel-man-run.json) |
 | Panicked and Surrounded by Hot Vampires | 186626 | [186626-panicked-and-surrounded-by-hot-vampires.json](./186626-panicked-and-surrounded-by-hot-vampires.json) |
 | Panicore | 277278 | [277278-panicore.json](./277278-panicore.json) |
-| Panik | 289300 | [289300-panik.json](./289300-panik.json) |
 | Panilla Saga | 159068 | [159068-panilla-saga.json](./159068-panilla-saga.json) |
 | Panini Adventure | 208104 | [208104-panini-adventure.json](./208104-panini-adventure.json) |
 | Panique | 85937 | [85937-panique.json](./85937-panique.json) |
