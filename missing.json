@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T07:06:55.661Z",
-  "total_missing": 248985,
+  "generated_at": "2026-12-29T07:16:48.881Z",
+  "total_missing": 248984,
   "games": [
     {
       "igdb_id": 191680,
@@ -1128795,11 +1128795,6 @@
       "igdb_id": 256199,
       "game_name": "Trololo: The Game",
       "file": "missing/T/256199-trololo-the-game.json"
-    },
-    {
-      "igdb_id": 288316,
-      "game_name": "Trom",
-      "file": "missing/T/288316-trom.json"
     },
     {
       "igdb_id": 93143,
