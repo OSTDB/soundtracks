@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T02:46:18.070Z",
-  "total_soundtracks": 5251,
+  "generated_at": "2026-12-29T02:56:20.074Z",
+  "total_soundtracks": 5258,
   "games": [
     {
       "igdb_id": 292844,
@@ -14518,6 +14518,19 @@
       ]
     },
     {
+      "igdb_id": 298350,
+      "game_name": "Dissociative",
+      "game_url": "https://ostdb.net/games/dissociative",
+      "albums": [
+        {
+          "album_name": "Dissociative Original Soundtrack Side B",
+          "spotify_url": "https://open.spotify.com/album/73CCW9IfvCyEM7OGWxapuf",
+          "apple_music_url": "https://music.apple.com/us/album/dissociative-original-soundtrack-side-b/6776887762",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 18364,
       "game_name": "Divide",
       "game_url": "https://ostdb.net/games/divide",
@@ -17439,6 +17452,19 @@
           "album_name": "Europa Universalis IV: Fredman's Epistles (Original Expansion Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2qjUDiRsmkgrnRCnaNOwBA",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 298306,
+      "game_name": "Europa Universalis IV: Winds of Change",
+      "game_url": "https://ostdb.net/games/europa-universalis-iv-winds-of-change",
+      "albums": [
+        {
+          "album_name": "Europa Universalis IV: Winds of Change (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2kUjneTtoXqs8AjjutEHuW",
+          "apple_music_url": "https://music.apple.com/us/album/europa-universalis-iv-winds-of-change-original-game/1756455399",
           "album_link_url": ""
         }
       ]
@@ -27649,6 +27675,19 @@
       ]
     },
     {
+      "igdb_id": 298230,
+      "game_name": "JudgeSim",
+      "game_url": "https://ostdb.net/games/judgesim",
+      "albums": [
+        {
+          "album_name": "JudgeSim (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1AGnSPISeWFLMDd12aK5zf",
+          "apple_music_url": "https://music.apple.com/us/album/judgesim-original-video-game-soundtrack/1823489309",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 165356,
       "game_name": "Jumanji: The Curse Returns",
       "game_url": "https://ostdb.net/games/jumanji-the-curse-returns",
@@ -32007,6 +32046,19 @@
           "album_name": "Massive Chalice (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2qInh9XMnHXDFXINUun5CO",
           "apple_music_url": "https://music.apple.com/us/album/massive-chalice-original-soundtrack/966662446",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 298178,
+      "game_name": "Master of Command",
+      "game_url": "https://ostdb.net/games/master-of-command",
+      "albums": [
+        {
+          "album_name": "Master of Command (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1BmcxPa5xCFBaL2L5XvQo0",
+          "apple_music_url": "https://music.apple.com/us/album/master-of-command-original-soundtrack/1846339593",
           "album_link_url": ""
         }
       ]
@@ -50420,6 +50472,19 @@
       ]
     },
     {
+      "igdb_id": 298125,
+      "game_name": "Stellaris: Grand Archive",
+      "game_url": "https://ostdb.net/games/stellaris-grand-archive",
+      "albums": [
+        {
+          "album_name": "Stellaris: Grand Archive (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4wxtRr3hPPzLe28lveBMWo",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 111331,
       "game_name": "Stellaris: MegaCorp",
       "game_url": "https://ostdb.net/games/stellaris-megacorp",
@@ -60040,6 +60105,19 @@
       ]
     },
     {
+      "igdb_id": 298324,
+      "game_name": "Upstream Ante",
+      "game_url": "https://ostdb.net/games/upstream-ante",
+      "albums": [
+        {
+          "album_name": "Upstream Ante (The Official Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0idEUedRU5JkIqow8132br",
+          "apple_music_url": "https://music.apple.com/us/album/upstream-ante-the-official-soundtrack-ep/1740713639",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 216784,
       "game_name": "Urban Myth Dissolution Center",
       "game_url": "https://ostdb.net/games/urban-myth-dissolution-center",
@@ -64119,6 +64197,19 @@
           "album_name": "Yooka Replaylee (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4UU4hFrS51YLGo9xQFbYEr",
           "apple_music_url": "https://music.apple.com/us/album/yooka-replaylee-original-game-soundtrack/6813163572",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 298383,
+      "game_name": "Yoru ga Kuru!: Square of the Moon - Remastered",
+      "game_url": "https://ostdb.net/games/yoru-ga-kuru-square-of-the-moon-remastered",
+      "albums": [
+        {
+          "album_name": "Yoru Ga Kuru! -Square of the Moon- Remastered Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3rHKkWdck6j6iUk4KAa9ht",
+          "apple_music_url": "https://music.apple.com/us/album/yoru-ga-kuru-square-of-the-moon-remastered/1740985795",
           "album_link_url": ""
         }
       ]
