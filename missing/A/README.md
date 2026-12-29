@@ -5396,7 +5396,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | All You Can Play: 10 Handels-Simulationen | 138306 | [138306-all-you-can-play-10-handels-simulationen.json](./138306-all-you-can-play-10-handels-simulationen.json) |
 | All You Can Play: 10 Racing Games | 138305 | [138305-all-you-can-play-10-racing-games.json](./138305-all-you-can-play-10-racing-games.json) |
 | All You Can Shoot | 115257 | [115257-all-you-can-shoot.json](./115257-all-you-can-shoot.json) |
-| All You Need is Help | 299592 | [299592-all-you-need-is-help.json](./299592-all-you-need-is-help.json) |
 | All You Want Bundle | 231294 | [231294-all-you-want-bundle.json](./231294-all-you-want-bundle.json) |
 | All Your Creeps | 65438 | [65438-all-your-creeps.json](./65438-all-your-creeps.json) |
 | All Your Time-Tossed Selves | 134379 | [134379-all-your-time-tossed-selves.json](./134379-all-your-time-tossed-selves.json) |
