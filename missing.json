@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T05:47:39.243Z",
-  "total_missing": 252640,
+  "generated_at": "2026-12-29T06:06:59.787Z",
+  "total_missing": 252636,
   "games": [
     {
       "igdb_id": 191680,
@@ -489257,11 +489257,6 @@
       "file": "missing/J/241056-jims-gym.json"
     },
     {
-      "igdb_id": 290735,
-      "game_name": "Jim's Nightmare: Chapter 1",
-      "file": "missing/J/290735-jims-nightmare-chapter-1.json"
-    },
-    {
       "igdb_id": 199073,
       "game_name": "Jimbob and the Magic Chain",
       "file": "missing/J/199073-jimbob-and-the-magic-chain.json"
@@ -501140,11 +501135,6 @@
       "igdb_id": 290848,
       "game_name": "Kanon",
       "file": "missing/K/290848-kanon.json"
-    },
-    {
-      "igdb_id": 290878,
-      "game_name": "Kanon",
-      "file": "missing/K/290878-kanon.json"
     },
     {
       "igdb_id": 290906,
@@ -772347,11 +772337,6 @@
       "file": "missing/P/63992-puyo-puyo-narabe.json"
     },
     {
-      "igdb_id": 291210,
-      "game_name": "Puyo Puyo Puzzle Pop",
-      "file": "missing/P/291210-puyo-puyo-puzzle-pop.json"
-    },
-    {
       "igdb_id": 22847,
       "game_name": "Puyo Puyo Quest",
       "file": "missing/P/22847-puyo-puyo-quest.json"
@@ -828345,11 +828330,6 @@
       "igdb_id": 53526,
       "game_name": "Ronny Runs Around Robots",
       "file": "missing/R/53526-ronny-runs-around-robots.json"
-    },
-    {
-      "igdb_id": 291079,
-      "game_name": "Ronny's Climb",
-      "file": "missing/R/291079-ronnys-climb.json"
     },
     {
       "igdb_id": 229462,
