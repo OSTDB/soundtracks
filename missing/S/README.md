@@ -1888,7 +1888,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Satama Puzzle | 190461 | [190461-satama-puzzle.json](./190461-satama-puzzle.json) |
 | Satan | 311182 | [311182-satan.json](./311182-satan.json) |
 | Satan | 94933 | [94933-satan.json](./94933-satan.json) |
-| Satan is an Astronaut | 298729 | [298729-satan-is-an-astronaut.json](./298729-satan-is-an-astronaut.json) |
 | Satan Loves Cake | 134776 | [134776-satan-loves-cake.json](./134776-satan-loves-cake.json) |
 | Satan's Castle | 88077 | [88077-satans-castle.json](./88077-satans-castle.json) |
 | Satan's Dungeon | 329593 | [329593-satans-dungeon.json](./329593-satans-dungeon.json) |
@@ -24087,6 +24086,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stockfish Chess | 87155 | [87155-stockfish-chess.json](./87155-stockfish-chess.json) |
 | Stockpile | 109839 | [109839-stockpile.json](./109839-stockpile.json) |
 | StockSim | 332623 | [332623-stocksim.json](./332623-stocksim.json) |
+| StockTrainer | 437837 | [437837-stocktrainer.json](./437837-stocktrainer.json) |
 | StockUp | 68176 | [68176-stockup.json](./68176-stockup.json) |
 | Stockwrk7 | 221475 | [221475-stockwrk7.json](./221475-stockwrk7.json) |
 | StoicScape | 289255 | [289255-stoicscape.json](./289255-stoicscape.json) |
