@@ -8040,7 +8040,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Microspace Invaders | 97442 | [97442-microspace-invaders.json](./97442-microspace-invaders.json) |
 | MicroSpy | 46486 | [46486-microspy.json](./46486-microspy.json) |
 | Microsurgeon | 5684 | [5684-microsurgeon.json](./5684-microsurgeon.json) |
-| Microtopia | 293155 | [293155-microtopia.json](./293155-microtopia.json) |
 | Microtransaction Simulator | 56631 | [56631-microtransaction-simulator.json](./56631-microtransaction-simulator.json) |
 | Microtransaction Simulator Game of the Decade: Deluxe Edition | 89399 | [89399-microtransaction-simulator-game-of-the-decade-deluxe-edition.json](./89399-microtransaction-simulator-game-of-the-decade-deluxe-edition.json) |
 | Microvania | 185053 | [185053-microvania.json](./185053-microvania.json) |
