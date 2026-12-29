@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T01:16:18.067Z",
-  "total_soundtracks": 5223,
+  "generated_at": "2026-12-29T01:26:11.044Z",
+  "total_soundtracks": 5227,
   "games": [
     {
       "igdb_id": 292844,
@@ -8664,6 +8664,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/pens%C3%A9e-d%C3%A9rob%C3%A9e-from-caravan-sandwitch-single/1760169435?uo=4",
           "album_link_url": "https://album.link/i/1760169435"
+        }
+      ]
+    },
+    {
+      "igdb_id": 302562,
+      "game_name": "Carceri",
+      "game_url": "https://ostdb.net/games/carceri",
+      "albums": [
+        {
+          "album_name": "Carceri (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1MtP8uhYUlH4SKV0GfwzwW",
+          "apple_music_url": "https://music.apple.com/us/album/carceri-original-soundtrack/1746632191",
+          "album_link_url": ""
         }
       ]
     },
@@ -26019,6 +26032,19 @@
           "album_name": "Identity V Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1U9qM2E45jEOETpwd7gRY5",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 302674,
+      "game_name": "Idle Outpost",
+      "game_url": "https://ostdb.net/games/idle-outpost",
+      "albums": [
+        {
+          "album_name": "Idle Outpost (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6UOjkEh3x1a5HXYm0ro30Z",
+          "apple_music_url": "https://music.apple.com/us/album/idle-outpost-original-game-soundtrack/6768401809",
           "album_link_url": ""
         }
       ]
@@ -49907,6 +49933,19 @@
       ]
     },
     {
+      "igdb_id": 302672,
+      "game_name": "Stars Collapse",
+      "game_url": "https://ostdb.net/games/stars-collapse",
+      "albums": [
+        {
+          "album_name": "Stars Collapse (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2pMKAmoWOS84hFEGHKwwjV",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 392237,
       "game_name": "Starship Crafter",
       "game_url": "https://ostdb.net/games/starship-crafter",
@@ -56763,6 +56802,19 @@
           "album_name": "Therapy (Original Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/4syepSmxhBReLgWGZhVjE7",
           "apple_music_url": "https://music.apple.com/us/album/therapy-original-soundtrack-ep/1706192699",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 302764,
+      "game_name": "There's Always a Madman: Do Your Worst",
+      "game_url": "https://ostdb.net/games/theres-always-a-madman-do-your-worst",
+      "albums": [
+        {
+          "album_name": "There's Always a Madman: Do Your Worst (Original Game Soundtrack) - Single",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/theres-always-a-madman-do-your-worst-original-game/1772990374",
           "album_link_url": ""
         }
       ]
