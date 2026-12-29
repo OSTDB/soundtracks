@@ -3874,7 +3874,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Master of Alchemy | 10540 | [10540-master-of-alchemy.json](./10540-master-of-alchemy.json) |
 | Master of Alchemy - Rise of the Mechanologists | 54208 | [54208-master-of-alchemy-rise-of-the-mechanologists.json](./54208-master-of-alchemy-rise-of-the-mechanologists.json) |
 | Master of Chess | 235519 | [235519-master-of-chess.json](./235519-master-of-chess.json) |
-| Master of Command | 298178 | [298178-master-of-command.json](./298178-master-of-command.json) |
 | Master of Defense | 64729 | [64729-master-of-defense.json](./64729-master-of-defense.json) |
 | Master of Dimensions | 7695 | [7695-master-of-dimensions.json](./7695-master-of-dimensions.json) |
 | Master of Earth | 211213 | [211213-master-of-earth.json](./211213-master-of-earth.json) |
