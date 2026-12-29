@@ -16870,7 +16870,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mystillion | 245910 | [245910-mystillion.json](./245910-mystillion.json) |
 | Mystina Online | 319462 | [319462-mystina-online.json](./319462-mystina-online.json) |
 | Mystiqa | 134476 | [134476-mystiqa.json](./134476-mystiqa.json) |
-| Mystopia | 305683 | [305683-mystopia.json](./305683-mystopia.json) |
 | Mystragedy | 97475 | [97475-mystragedy.json](./97475-mystragedy.json) |
 | Mystwood Manor | 207450 | [207450-mystwood-manor.json](./207450-mystwood-manor.json) |
 | MyStylist | 68303 | [68303-mystylist.json](./68303-mystylist.json) |
