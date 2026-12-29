@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T05:06:09.195Z",
-  "total_soundtracks": 5310,
+  "generated_at": "2026-12-29T05:16:00.041Z",
+  "total_soundtracks": 5312,
   "games": [
     {
       "igdb_id": 292844,
@@ -16542,6 +16542,19 @@
       ]
     },
     {
+      "igdb_id": 292411,
+      "game_name": "Eclipse Breaker",
+      "game_url": "https://ostdb.net/games/eclipse-breaker",
+      "albums": [
+        {
+          "album_name": "Eclipse Breaker Ost",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/eclipse-breaker-ost/1856065324",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 250722,
       "game_name": "Eclipsium",
       "game_url": "https://ostdb.net/games/eclipsium",
@@ -31738,6 +31751,19 @@
           "album_name": "Maize Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/5L9O9mISxkqWHuGrqSNWi5",
           "apple_music_url": "https://music.apple.com/us/album/maize-original-soundtrack/1186947217",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 292630,
+      "game_name": "Major Bullet",
+      "game_url": "https://ostdb.net/games/major-bullet",
+      "albums": [
+        {
+          "album_name": "Major Bullet (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7dFpSxjF9P2L2KkV4HrAFJ",
+          "apple_music_url": "https://music.apple.com/us/album/major-bullet-original-soundtrack-ep/1742763107",
           "album_link_url": ""
         }
       ]
