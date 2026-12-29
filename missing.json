@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T04:17:09.051Z",
-  "total_missing": 252682,
+  "generated_at": "2026-12-29T04:26:55.923Z",
+  "total_missing": 252676,
   "games": [
     {
       "igdb_id": 191680,
@@ -49030,11 +49030,6 @@
       "igdb_id": 179314,
       "game_name": "An Essay on Insipidity II",
       "file": "missing/A/179314-an-essay-on-insipidity-ii.json"
-    },
-    {
-      "igdb_id": 294276,
-      "game_name": "An Eternity Gone By",
-      "file": "missing/A/294276-an-eternity-gone-by.json"
     },
     {
       "igdb_id": 183938,
@@ -173982,11 +173977,6 @@
       "file": "missing/C/231639-cinenerdle.json"
     },
     {
-      "igdb_id": 295008,
-      "game_name": "Cinnabunny",
-      "file": "missing/C/295008-cinnabunny.json"
-    },
-    {
       "igdb_id": 123299,
       "game_name": "Cinnamon Ball: Kuru-kuru Sweets Paradise",
       "file": "missing/C/123299-cinnamon-ball-kuru-kuru-sweets-paradise.json"
@@ -287167,11 +287157,6 @@
       "file": "missing/E/169767-eggineer.json"
     },
     {
-      "igdb_id": 294270,
-      "game_name": "Egging On",
-      "file": "missing/E/294270-egging-on.json"
-    },
-    {
       "igdb_id": 187474,
       "game_name": "Egglia Rebirth",
       "file": "missing/E/187474-egglia-rebirth.json"
@@ -321875,11 +321860,6 @@
       "igdb_id": 86737,
       "game_name": "Farm Together",
       "file": "missing/F/86737-farm-together.json"
-    },
-    {
-      "igdb_id": 295197,
-      "game_name": "Farm Together 2",
-      "file": "missing/F/295197-farm-together-2.json"
     },
     {
       "igdb_id": 223573,
@@ -954722,11 +954702,6 @@
       "file": "missing/S/295643-steamworld-build-deluxe-edition.json"
     },
     {
-      "igdb_id": 294897,
-      "game_name": "SteamWorld Build: Mechanized",
-      "file": "missing/S/294897-steamworld-build-mechanized.json"
-    },
-    {
       "igdb_id": 24421,
       "game_name": "SteamWorld Collection",
       "file": "missing/S/24421-steamworld-collection.json"
@@ -1056460,11 +1056435,6 @@
       "igdb_id": 207191,
       "game_name": "The Legend of Azarias",
       "file": "missing/T/207191-the-legend-of-azarias.json"
-    },
-    {
-      "igdb_id": 294994,
-      "game_name": "The Legend of Azarias Rebirth",
-      "file": "missing/T/294994-the-legend-of-azarias-rebirth.json"
     },
     {
       "igdb_id": 320143,
