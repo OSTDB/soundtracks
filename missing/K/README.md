@@ -3738,6 +3738,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kokuu Hyouryuu Nirgends | 45951 | [45951-kokuu-hyouryuu-nirgends.json](./45951-kokuu-hyouryuu-nirgends.json) |
 | Kolb Antarctica Experience | 96830 | [96830-kolb-antarctica-experience.json](./96830-kolb-antarctica-experience.json) |
 | Kolbeinn | 74648 | [74648-kolbeinn.json](./74648-kolbeinn.json) |
+| Koldmora | 439468 | [439468-koldmora.json](./439468-koldmora.json) |
 | Kolf | 218779 | [218779-kolf.json](./218779-kolf.json) |
 | Kolhii Champions AU | 213314 | [213314-kolhii-champions-au.json](./213314-kolhii-champions-au.json) |
 | Kolibri | 19733 | [19733-kolibri.json](./19733-kolibri.json) |
