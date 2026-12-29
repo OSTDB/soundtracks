@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T00:16:16.011Z",
-  "total_soundtracks": 5196,
+  "generated_at": "2026-12-29T00:25:59.791Z",
+  "total_soundtracks": 5198,
   "games": [
     {
       "igdb_id": 292844,
@@ -1571,6 +1571,19 @@
           "album_name": "Air Defender (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5XNNRsCMyNi0jJUCDguOxh",
           "apple_music_url": "https://music.apple.com/us/album/air-defender-original-soundtrack/6815966079",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 305380,
+      "game_name": "Air Garden",
+      "game_url": "https://ostdb.net/games/air-garden",
+      "albums": [
+        {
+          "album_name": "Air Garden (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5PmrlOW6Yc5nOyqfQAsjcD",
+          "apple_music_url": "https://music.apple.com/us/album/air-garden-original-game-soundtrack/1786134393",
           "album_link_url": ""
         }
       ]
@@ -19156,6 +19169,19 @@
           "album_name": "Fishing at the Lake Full of Cats (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2uobrkVLxzpEQk2uX8q3az",
           "apple_music_url": "https://music.apple.com/us/album/fishing-at-the-lake-full-of-cats-original-soundtrack/6831468288",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 304934,
+      "game_name": "Fishtronomy",
+      "game_url": "https://ostdb.net/games/fishtronomy",
+      "albums": [
+        {
+          "album_name": "Fishtronomy (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1QzKjK3xnOsdoSCJQMnDiK",
+          "apple_music_url": "https://music.apple.com/us/album/fishtronomy-original-game-soundtrack-ep/1771577445",
           "album_link_url": ""
         }
       ]
