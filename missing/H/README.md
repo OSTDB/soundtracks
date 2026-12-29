@@ -64,7 +64,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Habitat | 192111 | [192111-habitat.json](./192111-habitat.json) |
 | Habitat | 28717 | [28717-habitat.json](./28717-habitat.json) |
 | Habitat Rescue: Lion's Pride | 227447 | [227447-habitat-rescue-lions-pride.json](./227447-habitat-rescue-lions-pride.json) |
-| Habitatrix | 292242 | [292242-habitatrix.json](./292242-habitatrix.json) |
 | Habitking RPG | 127585 | [127585-habitking-rpg.json](./127585-habitking-rpg.json) |
 | Habitrail Hamster Ball | 9606 | [9606-habitrail-hamster-ball.json](./9606-habitrail-hamster-ball.json) |
 | Habitus | 34647 | [34647-habitus.json](./34647-habitus.json) |
