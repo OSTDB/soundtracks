@@ -863,6 +863,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Takelshin | 148456 | [148456-takelshin.json](./148456-takelshin.json) |
 | Takemiya Masaki Kudan no Igo Taishou | 37794 | [37794-takemiya-masaki-kudan-no-igo-taishou.json](./37794-takemiya-masaki-kudan-no-igo-taishou.json) |
 | Taken Away | 137735 | [137735-taken-away.json](./137735-taken-away.json) |
+| Taken Ground | 438566 | [438566-taken-ground.json](./438566-taken-ground.json) |
 | Taken Soul | 273400 | [273400-taken-soul.json](./273400-taken-soul.json) |
 | Taken Souls: Blood Ritual | 139427 | [139427-taken-souls-blood-ritual.json](./139427-taken-souls-blood-ritual.json) |
 | Taken Souls: Blood Ritual - Collector's Edition | 29577 | [29577-taken-souls-blood-ritual-collectors-edition.json](./29577-taken-souls-blood-ritual-collectors-edition.json) |
@@ -2546,6 +2547,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Taxi in the Rain | 150177 | [150177-taxi-in-the-rain.json](./150177-taxi-in-the-rain.json) |
 | Taxi Journey | 133832 | [133832-taxi-journey.json](./133832-taxi-journey.json) |
 | Taxi Life: A City Driving Simulator | 215898 | [215898-taxi-life-a-city-driving-simulator.json](./215898-taxi-life-a-city-driving-simulator.json) |
+| Taxi Life: A City Driving Simulator - Black Cab | 438588 | [438588-taxi-life-a-city-driving-simulator-black-cab.json](./438588-taxi-life-a-city-driving-simulator-black-cab.json) |
+| Taxi Life: A City Driving Simulator - Christmas Cosmetic Pack | 438592 | [438592-taxi-life-a-city-driving-simulator-christmas-cosmetic-pack.json](./438592-taxi-life-a-city-driving-simulator-christmas-cosmetic-pack.json) |
+| Taxi Life: A City Driving Simulator - Delivery Driver | 438590 | [438590-taxi-life-a-city-driving-simulator-delivery-driver.json](./438590-taxi-life-a-city-driving-simulator-delivery-driver.json) |
+| Taxi Life: A City Driving Simulator - Halloween Cosmetic Pack | 438591 | [438591-taxi-life-a-city-driving-simulator-halloween-cosmetic-pack.json](./438591-taxi-life-a-city-driving-simulator-halloween-cosmetic-pack.json) |
+| Taxi Life: A City Driving Simulator - Summer Cosmetic Pack | 438589 | [438589-taxi-life-a-city-driving-simulator-summer-cosmetic-pack.json](./438589-taxi-life-a-city-driving-simulator-summer-cosmetic-pack.json) |
 | Taxi Life: A City Driving Simulator - Supporter Edition | 290110 | [290110-taxi-life-a-city-driving-simulator-supporter-edition.json](./290110-taxi-life-a-city-driving-simulator-supporter-edition.json) |
 | Taxi Life: A City Driving Simulator - VIP City Guide | 435316 | [435316-taxi-life-a-city-driving-simulator-vip-city-guide.json](./435316-taxi-life-a-city-driving-simulator-vip-city-guide.json) |
 | Taxi Life: Supporter Pack | 293400 | [293400-taxi-life-supporter-pack.json](./293400-taxi-life-supporter-pack.json) |
@@ -4089,6 +4095,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Terra Pulse | 142433 | [142433-terra-pulse.json](./142433-terra-pulse.json) |
 | Terra Puzzle 3D | 199697 | [199697-terra-puzzle-3d.json](./199697-terra-puzzle-3d.json) |
 | Terra Randoma | 121411 | [121411-terra-randoma.json](./121411-terra-randoma.json) |
+| Terra Rara Teryons | 438593 | [438593-terra-rara-teryons.json](./438593-terra-rara-teryons.json) |
 | Terra Revive | 311901 | [311901-terra-revive.json](./311901-terra-revive.json) |
 | Terra Tanks: Defenders of the Earth | 75662 | [75662-terra-tanks-defenders-of-the-earth.json](./75662-terra-tanks-defenders-of-the-earth.json) |
 | Terra Toy | 251911 | [251911-terra-toy.json](./251911-terra-toy.json) |
@@ -4852,6 +4859,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Thatcher's Techbase: Arcade Edition | 214821 | [214821-thatchers-techbase-arcade-edition.json](./214821-thatchers-techbase-arcade-edition.json) |
 | Thatre of Pain | 234474 | [234474-thatre-of-pain.json](./234474-thatre-of-pain.json) |
 | Thats Life of Ralph | 169520 | [169520-thats-life-of-ralph.json](./169520-thats-life-of-ralph.json) |
+| Thaumaturge | 439086 | [439086-thaumaturge.json](./439086-thaumaturge.json) |
 | Thaumcraft | 232786 | [232786-thaumcraft.json](./232786-thaumcraft.json) |
 | Thaumistry: In Charm's Way | 27280 | [27280-thaumistry-in-charms-way.json](./27280-thaumistry-in-charms-way.json) |
 | ThaumOS | 184462 | [184462-thaumos.json](./184462-thaumos.json) |
@@ -4971,6 +4979,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Absolutely Hilarious Cat Game | 153959 | [153959-the-absolutely-hilarious-cat-game.json](./153959-the-absolutely-hilarious-cat-game.json) |
 | The Abyss | 237353 | [237353-the-abyss.json](./237353-the-abyss.json) |
 | The Abyss | 239717 | [239717-the-abyss.json](./239717-the-abyss.json) |
+| The Abyss Answers | 439150 | [439150-the-abyss-answers.json](./439150-the-abyss-answers.json) |
 | The Abyss Desire | 342525 | [342525-the-abyss-desire.json](./342525-the-abyss-desire.json) |
 | The Abyss Has Walls | 195760 | [195760-the-abyss-has-walls.json](./195760-the-abyss-has-walls.json) |
 | The Abyss Within | 250773 | [250773-the-abyss-within.json](./250773-the-abyss-within.json) |
@@ -6948,6 +6957,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Cowlitz Gamers' 2nd Adventure | 122455 | [122455-the-cowlitz-gamers-2nd-adventure.json](./122455-the-cowlitz-gamers-2nd-adventure.json) |
 | The Cows Are Watching | 30313 | [30313-the-cows-are-watching.json](./30313-the-cows-are-watching.json) |
 | The Coyote Kills The Road Runner! | 327514 | [327514-the-coyote-kills-the-road-runner.json](./327514-the-coyote-kills-the-road-runner.json) |
+| The Cozy Tree Co. | 439064 | [439064-the-cozy-tree-co.json](./439064-the-cozy-tree-co.json) |
 | The Crack | 290034 | [290034-the-crack.json](./290034-the-crack.json) |
 | The Crack of Doom | 70056 | [70056-the-crack-of-doom.json](./70056-the-crack-of-doom.json) |
 | The Crackpet Show | 154039 | [154039-the-crackpet-show.json](./154039-the-crackpet-show.json) |
@@ -7265,6 +7275,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Dark Journey | 192803 | [192803-the-dark-journey.json](./192803-the-dark-journey.json) |
 | The Dark Kingdom | 356670 | [356670-the-dark-kingdom.json](./356670-the-dark-kingdom.json) |
 | The Dark Knight Rises | 64769 | [64769-the-dark-knight-rises.json](./64769-the-dark-knight-rises.json) |
+| The Dark Lord's Heroes | 438555 | [438555-the-dark-lords-heroes.json](./438555-the-dark-lords-heroes.json) |
 | The Dark Matter | 23920 | [23920-the-dark-matter.json](./23920-the-dark-matter.json) |
 | The Dark Meadow | 38957 | [38957-the-dark-meadow.json](./38957-the-dark-meadow.json) |
 | The Dark Method | 150353 | [150353-the-dark-method.json](./150353-the-dark-method.json) |
@@ -11035,6 +11046,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Look | 32871 | [32871-the-last-look.json](./32871-the-last-look.json) |
 | The Last Love Letter | 351359 | [351359-the-last-love-letter.json](./351359-the-last-love-letter.json) |
 | The Last Lover | 224973 | [224973-the-last-lover.json](./224973-the-last-lover.json) |
+| The Last Majority | 438581 | [438581-the-last-majority.json](./438581-the-last-majority.json) |
 | The Last Man | 201220 | [201220-the-last-man.json](./201220-the-last-man.json) |
 | The Last Map | 434067 | [434067-the-last-map.json](./434067-the-last-map.json) |
 | The Last Martian | 267812 | [267812-the-last-martian.json](./267812-the-last-martian.json) |
@@ -13373,6 +13385,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Outlast Trials: Project Relapse | 342069 | [342069-the-outlast-trials-project-relapse.json](./342069-the-outlast-trials-project-relapse.json) |
 | The Outlast Trials: Reagent Starter Pack | 289436 | [289436-the-outlast-trials-reagent-starter-pack.json](./289436-the-outlast-trials-reagent-starter-pack.json) |
 | The Outlast Trials: Sweet Release Pack | 438937 | [438937-the-outlast-trials-sweet-release-pack.json](./438937-the-outlast-trials-sweet-release-pack.json) |
+| The Outlast Trials: Unholy Night Pack | 439077 | [439077-the-outlast-trials-unholy-night-pack.json](./439077-the-outlast-trials-unholy-night-pack.json) |
 | The Outlaw and the Newcomer | 216998 | [216998-the-outlaw-and-the-newcomer.json](./216998-the-outlaw-and-the-newcomer.json) |
 | The Outlaw, the Drunk, & the Whore | 99284 | [99284-the-outlaw-the-drunk-and-the-whore.json](./99284-the-outlaw-the-drunk-and-the-whore.json) |
 | The Outlived | 108658 | [108658-the-outlived.json](./108658-the-outlived.json) |
@@ -16229,6 +16242,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Time Game | 310054 | [310054-the-time-game.json](./310054-the-time-game.json) |
 | The Time Has Come | 177873 | [177873-the-time-has-come.json](./177873-the-time-has-come.json) |
 | The Time I Have Left | 194735 | [194735-the-time-i-have-left.json](./194735-the-time-i-have-left.json) |
+| The Time I Spent With Ciel | 439078 | [439078-the-time-i-spent-with-ciel.json](./439078-the-time-i-spent-with-ciel.json) |
 | The Time Machine | 24689 | [24689-the-time-machine.json](./24689-the-time-machine.json) |
 | The Time Machine | 278354 | [278354-the-time-machine.json](./278354-the-time-machine.json) |
 | The Time Machine: Trapped in Time | 93704 | [93704-the-time-machine-trapped-in-time.json](./93704-the-time-machine-trapped-in-time.json) |
@@ -16870,6 +16884,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Unseen Fears: Outlive - Collector's Edition | 360664 | [360664-the-unseen-fears-outlive-collectors-edition.json](./360664-the-unseen-fears-outlive-collectors-edition.json) |
 | The Unseen Fears: Stories Untold | 187940 | [187940-the-unseen-fears-stories-untold.json](./187940-the-unseen-fears-stories-untold.json) |
 | The Unseen Fears: Stories Untold - Collector's Edition | 202738 | [202738-the-unseen-fears-stories-untold-collectors-edition.json](./202738-the-unseen-fears-stories-untold-collectors-edition.json) |
+| The Unseen War | 438565 | [438565-the-unseen-war.json](./438565-the-unseen-war.json) |
 | The Unsettled | 199665 | [199665-the-unsettled.json](./199665-the-unsettled.json) |
 | The Unsolved | 66216 | [66216-the-unsolved.json](./66216-the-unsolved.json) |
 | The Untamed | 193893 | [193893-the-untamed.json](./193893-the-untamed.json) |
@@ -21801,6 +21816,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Hands Adventure | 102226 | [102226-tiny-hands-adventure.json](./102226-tiny-hands-adventure.json) |
 | Tiny Hawk | 61523 | [61523-tiny-hawk.json](./61523-tiny-hawk.json) |
 | Tiny Heist | 26670 | [26670-tiny-heist.json](./26670-tiny-heist.json) |
+| Tiny Hell | 438595 | [438595-tiny-hell.json](./438595-tiny-hell.json) |
 | Tiny Hero Courier | 330140 | [330140-tiny-hero-courier.json](./330140-tiny-hero-courier.json) |
 | Tiny Hero Idle | 279471 | [279471-tiny-hero-idle.json](./279471-tiny-hero-idle.json) |
 | Tiny Heroes | 22317 | [22317-tiny-heroes.json](./22317-tiny-heroes.json) |
@@ -21830,6 +21846,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tiny Klepto | 116673 | [116673-tiny-klepto.json](./116673-tiny-klepto.json) |
 | Tiny Knight | 33472 | [33472-tiny-knight.json](./33472-tiny-knight.json) |
 | Tiny Knights | 180481 | [180481-tiny-knights.json](./180481-tiny-knights.json) |
+| Tiny Knit | 438607 | [438607-tiny-knit.json](./438607-tiny-knit.json) |
 | Tiny Landlord | 213996 | [213996-tiny-landlord.json](./213996-tiny-landlord.json) |
 | Tiny Lands | 142488 | [142488-tiny-lands.json](./142488-tiny-lands.json) |
 | Tiny Lands & Not Not: A Brain Buster | 334979 | [334979-tiny-lands-and-not-not-a-brain-buster.json](./334979-tiny-lands-and-not-not-a-brain-buster.json) |
@@ -23566,6 +23583,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Too Human | 5648 | [5648-too-human.json](./5648-too-human.json) |
 | Too Impatient | 191470 | [191470-too-impatient.json](./191470-too-impatient.json) |
 | Too Loud | 120694 | [120694-too-loud.json](./120694-too-loud.json) |
+| Too Many Batteries! | 438557 | [438557-too-many-batteries.json](./438557-too-many-batteries.json) |
 | Too Many Cooks | 250700 | [250700-too-many-cooks.json](./250700-too-many-cooks.json) |
 | Too Many Crates! | 436139 | [436139-too-many-crates.json](./436139-too-many-crates.json) |
 | Too many Geckos! | 148127 | [148127-too-many-geckos.json](./148127-too-many-geckos.json) |
@@ -25077,6 +25095,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tower of Ardia | 169453 | [169453-tower-of-ardia.json](./169453-tower-of-ardia.json) |
 | Tower of Ascension | 192834 | [192834-tower-of-ascension.json](./192834-tower-of-ascension.json) |
 | Tower of Ashes | 360190 | [360190-tower-of-ashes.json](./360190-tower-of-ashes.json) |
+| Tower of Awakening | 439220 | [439220-tower-of-awakening.json](./439220-tower-of-awakening.json) |
 | Tower of Ba*bel | 362411 | [362411-tower-of-ba-bel.json](./362411-tower-of-ba-bel.json) |
 | Tower of Babel | 12800 | [12800-tower-of-babel.json](./12800-tower-of-babel.json) |
 | Tower of Babel | 180726 | [180726-tower-of-babel.json](./180726-tower-of-babel.json) |
@@ -29909,6 +29928,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Truth Loop | 218735 | [218735-truth-loop.json](./218735-truth-loop.json) |
 | Truth of Falchion | 95203 | [95203-truth-of-falchion.json](./95203-truth-of-falchion.json) |
 | Truth of Mind: Kokoro no Yami ni Hisomu Akuma to Tenshi | 108114 | [108114-truth-of-mind-kokoro-no-yami-ni-hisomu-akuma-to-tenshi.json](./108114-truth-of-mind-kokoro-no-yami-ni-hisomu-akuma-to-tenshi.json) |
+| Truth or Dare | 438562 | [438562-truth-or-dare.json](./438562-truth-or-dare.json) |
 | Truth or Dare | 91133 | [91133-truth-or-dare.json](./91133-truth-or-dare.json) |
 | Truth or Dare Party | 86909 | [86909-truth-or-dare-party.json](./86909-truth-or-dare-party.json) |
 | Truth or Dare? | 74918 | [74918-truth-or-dare.json](./74918-truth-or-dare.json) |
@@ -31374,6 +31394,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Type the Entire of Ulysses. That's It. That's the Game. | 198526 | [198526-type-the-entire-of-ulysses-thats-it-thats-the-game.json](./198526-type-the-entire-of-ulysses-thats-it-thats-the-game.json) |
 | Type Them All | 331062 | [331062-type-them-all.json](./331062-type-them-all.json) |
 | Type to Continue | 177971 | [177971-type-to-continue.json](./177971-type-to-continue.json) |
+| Type to Destroy | 438551 | [438551-type-to-destroy.json](./438551-type-to-destroy.json) |
 | Type to Learn 3 | 186073 | [186073-type-to-learn-3.json](./186073-type-to-learn-3.json) |
 | Type To Report | 308045 | [308045-type-to-report.json](./308045-type-to-report.json) |
 | Type Your Fate | 274814 | [274814-type-your-fate.json](./274814-type-your-fate.json) |
