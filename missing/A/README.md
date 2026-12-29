@@ -7087,7 +7087,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Angry Gran Run | 93852 | [93852-angry-gran-run.json](./93852-angry-gran-run.json) |
 | Angry Granny 2-Angry Neighbor | 102852 | [102852-angry-granny-2-angry-neighbor.json](./102852-angry-granny-2-angry-neighbor.json) |
 | Angry King | 111220 | [111220-angry-king.json](./111220-angry-king.json) |
-| Angry King | 301121 | [301121-angry-king.json](./301121-angry-king.json) |
 | Angry Mountain Gods | 183440 | [183440-angry-mountain-gods.json](./183440-angry-mountain-gods.json) |
 | Angry Neighbor | 99218 | [99218-angry-neighbor.json](./99218-angry-neighbor.json) |
 | Angry Neighbor: The Strange House | 241833 | [241833-angry-neighbor-the-strange-house.json](./241833-angry-neighbor-the-strange-house.json) |
