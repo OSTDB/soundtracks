@@ -2906,7 +2906,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reaper's Goodbye | 297559 | [297559-reapers-goodbye.json](./297559-reapers-goodbye.json) |
 | Reaper's Interin Program | 292639 | [292639-reapers-interin-program.json](./292639-reapers-interin-program.json) |
 | Reaper's Isle | 255968 | [255968-reapers-isle.json](./255968-reapers-isle.json) |
-| Reaper's Rite | 297561 | [297561-reapers-rite.json](./297561-reapers-rite.json) |
 | Reapers | 267448 | [267448-reapers.json](./267448-reapers.json) |
 | Reapers' Tide | 437860 | [437860-reapers-tide.json](./437860-reapers-tide.json) |
 | Reapertom | 217130 | [217130-reapertom.json](./217130-reapertom.json) |
