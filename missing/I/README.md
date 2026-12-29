@@ -3315,7 +3315,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Insensato | 215196 | [215196-insensato.json](./215196-insensato.json) |
 | Inseparable | 140291 | [140291-inseparable.json](./140291-inseparable.json) |
 | Insert Before Flight | 192060 | [192060-insert-before-flight.json](./192060-insert-before-flight.json) |
-| Insert Coin | 300763 | [300763-insert-coin.json](./300763-insert-coin.json) |
 | Insert Title Here | 251382 | [251382-insert-title-here.json](./251382-insert-title-here.json) |
 | Insertion | 274187 | [274187-insertion.json](./274187-insertion.json) |
 | Insexsity | 165920 | [165920-insexsity.json](./165920-insexsity.json) |
