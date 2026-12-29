@@ -22714,7 +22714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stars Arisen | 189260 | [189260-stars-arisen.json](./189260-stars-arisen.json) |
 | Stars Below | 177518 | [177518-stars-below.json](./177518-stars-below.json) |
 | Stars Beyond Reach | 13208 | [13208-stars-beyond-reach.json](./13208-stars-beyond-reach.json) |
-| Stars Collapse | 302672 | [302672-stars-collapse.json](./302672-stars-collapse.json) |
 | Stars Commander | 311532 | [311532-stars-commander.json](./311532-stars-commander.json) |
 | Stars Die | 134715 | [134715-stars-die.json](./134715-stars-die.json) |
 | Stars Era: Abyss Frontier | 289303 | [289303-stars-era-abyss-frontier.json](./289303-stars-era-abyss-frontier.json) |
