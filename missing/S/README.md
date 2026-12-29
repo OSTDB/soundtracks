@@ -6493,7 +6493,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shao-Lin's Road | 28954 | [28954-shao-lins-road.json](./28954-shao-lins-road.json) |
 | Shaola | 57769 | [57769-shaola.json](./57769-shaola.json) |
 | Shaolin | 18299 | [18299-shaolin.json](./18299-shaolin.json) |
-| Shaolin Bao | 303478 | [303478-shaolin-bao.json](./303478-shaolin-bao.json) |
 | Shaolin Carcará | 270235 | [270235-shaolin-carcara.json](./270235-shaolin-carcara.json) |
 | Shaolin Master | 123063 | [123063-shaolin-master.json](./123063-shaolin-master.json) |
 | Shaolin Master Plus | 123062 | [123062-shaolin-master-plus.json](./123062-shaolin-master-plus.json) |
@@ -10633,6 +10632,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skateboard Party 3 Pro | 95103 | [95103-skateboard-party-3-pro.json](./95103-skateboard-party-3-pro.json) |
 | Skateboarding 2: Breakthrough Gaming Arcade | 207076 | [207076-skateboarding-2-breakthrough-gaming-arcade.json](./207076-skateboarding-2-breakthrough-gaming-arcade.json) |
 | Skateboarding: Breakthrough Gaming Arcade | 143632 | [143632-skateboarding-breakthrough-gaming-arcade.json](./143632-skateboarding-breakthrough-gaming-arcade.json) |
+| Skatebots | 439189 | [439189-skatebots.json](./439189-skatebots.json) |
 | SkateFPS | 433709 | [433709-skatefps.json](./433709-skatefps.json) |
 | Skategirl Destroys the Universe | 147275 | [147275-skategirl-destroys-the-universe.json](./147275-skategirl-destroys-the-universe.json) |
 | Skatehouse | 325338 | [325338-skatehouse.json](./325338-skatehouse.json) |
@@ -26141,6 +26141,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sudoku for Kids | 88625 | [88625-sudoku-for-kids.json](./88625-sudoku-for-kids.json) |
 | Sudoku for PSP Mini | 131459 | [131459-sudoku-for-psp-mini.json](./131459-sudoku-for-psp-mini.json) |
 | Sudoku Forever | 157852 | [157852-sudoku-forever.json](./157852-sudoku-forever.json) |
+| Sudoku Free Online | 439201 | [439201-sudoku-free-online.json](./439201-sudoku-free-online.json) |
 | Sudoku G1 | 266910 | [266910-sudoku-g1.json](./266910-sudoku-g1.json) |
 | Sudoku Haven | 408723 | [408723-sudoku-haven.json](./408723-sudoku-haven.json) |
 | Sudoku HD | 97911 | [97911-sudoku-hd.json](./97911-sudoku-hd.json) |
@@ -32034,6 +32035,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Syndicate Wars | 214456 | [214456-syndicate-wars.json](./214456-syndicate-wars.json) |
 | Syndicate Wars | 51 | [51-syndicate-wars.json](./51-syndicate-wars.json) |
 | Syndicate: American Revolt | 50 | [50-syndicate-american-revolt.json](./50-syndicate-american-revolt.json) |
+| Syndicated | 439215 | [439215-syndicated.json](./439215-syndicated.json) |
 | Syndication Cyberpunk | 148613 | [148613-syndication-cyberpunk.json](./148613-syndication-cyberpunk.json) |
 | Syndoy | 251064 | [251064-syndoy.json](./251064-syndoy.json) |
 | Syndrome | 13366 | [13366-syndrome.json](./13366-syndrome.json) |
