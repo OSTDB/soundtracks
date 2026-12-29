@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T04:16:05.631Z",
-  "total_soundtracks": 5287,
+  "generated_at": "2026-12-29T04:26:17.928Z",
+  "total_soundtracks": 5293,
   "games": [
     {
       "igdb_id": 292844,
@@ -2336,6 +2336,19 @@
           "album_name": "An Easter to Remember (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6zXZ7j9Iqh5IoLgab39X7h",
           "apple_music_url": "https://music.apple.com/us/album/an-easter-to-remember-original-soundtrack-ep/1891396828",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 294276,
+      "game_name": "An Eternity Gone By",
+      "game_url": "https://ostdb.net/games/an-eternity-gone-by",
+      "albums": [
+        {
+          "album_name": "An Eternity Gone by (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/099i3SfdoxkTfJiU732eXF",
+          "apple_music_url": "https://music.apple.com/us/album/an-eternity-gone-by-original-soundtrack/1805390257",
           "album_link_url": ""
         }
       ]
@@ -9967,6 +9980,19 @@
       ]
     },
     {
+      "igdb_id": 295008,
+      "game_name": "Cinnabunny",
+      "game_url": "https://ostdb.net/games/cinnabunny",
+      "albums": [
+        {
+          "album_name": "Cinnabunny (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1o9MRLGr7dsArWvECyNHIj",
+          "apple_music_url": "https://music.apple.com/us/album/cinnabunny-official-soundtrack/1799759386",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 185757,
       "game_name": "Circus Electrique",
       "game_url": "https://ostdb.net/games/circus-electrique",
@@ -16516,6 +16542,19 @@
       ]
     },
     {
+      "igdb_id": 294270,
+      "game_name": "Egging On",
+      "game_url": "https://ostdb.net/games/egging-on",
+      "albums": [
+        {
+          "album_name": "Egging On (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1aZNIjICnIupPDIjp5nqtr",
+          "apple_music_url": "https://music.apple.com/us/album/egging-on-official-game-soundtrack/1852394358",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 17161,
       "game_name": "Eidolon",
       "game_url": "https://ostdb.net/games/eidolon",
@@ -18467,6 +18506,19 @@
           "album_name": "Farm & Feast (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/517no8oDdnEacvHrJxZ8WZ",
           "apple_music_url": "https://music.apple.com/us/album/farm-feast-original-game-soundtrack/6832129740",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 295197,
+      "game_name": "Farm Together 2",
+      "game_url": "https://ostdb.net/games/farm-together-2",
+      "albums": [
+        {
+          "album_name": "Farm Together 2 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3wumOd44vcWHBA015ElfIj",
+          "apple_music_url": "https://music.apple.com/us/album/farm-together-2-original-game-soundtrack/1868869433",
           "album_link_url": ""
         }
       ]
@@ -50674,6 +50726,19 @@
       ]
     },
     {
+      "igdb_id": 294897,
+      "game_name": "SteamWorld Build: Mechanized",
+      "game_url": "https://ostdb.net/games/steamworld-build-mechanized",
+      "albums": [
+        {
+          "album_name": "SteamWorld Build \"Mechanized\" (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5cai3WKRnfYDP4G4lALa7Z",
+          "apple_music_url": "https://music.apple.com/us/album/steamworld-build-mechanized-original-game-soundtrack/1738950644",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 298315,
       "game_name": "SteamWorld Heist II",
       "game_url": "https://ostdb.net/games/steamworld-heist-ii",
@@ -55797,6 +55862,19 @@
           "album_name": "The Last Zeppelin: The Official Soundtrack",
           "spotify_url": "https://open.spotify.com/album/0Yy2noaykglvzTiezlR50S",
           "apple_music_url": "https://music.apple.com/us/album/the-last-zeppelin-the-official-soundtrack/6795670321",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 294994,
+      "game_name": "The Legend of Azarias Rebirth",
+      "game_url": "https://ostdb.net/games/the-legend-of-azarias-rebirth",
+      "albums": [
+        {
+          "album_name": "The Legend of Azarias Rebirth (The Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/23hOkCm7zp1HZHsWMNTrau",
+          "apple_music_url": "https://music.apple.com/us/album/the-legend-of-azarias-rebirth-the-official-soundtrack/1737524535",
           "album_link_url": ""
         }
       ]
