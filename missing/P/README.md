@@ -14439,7 +14439,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Puyo Puyo Gaiden: Puyo Wars | 64088 | [64088-puyo-puyo-gaiden-puyo-wars.json](./64088-puyo-puyo-gaiden-puyo-wars.json) |
 | Puyo Puyo Love Story | 253122 | [253122-puyo-puyo-love-story.json](./253122-puyo-puyo-love-story.json) |
 | Puyo Puyo Narabe | 63992 | [63992-puyo-puyo-narabe.json](./63992-puyo-puyo-narabe.json) |
-| Puyo Puyo Puzzle Pop | 291210 | [291210-puyo-puyo-puzzle-pop.json](./291210-puyo-puyo-puzzle-pop.json) |
 | Puyo Puyo Quest | 22847 | [22847-puyo-puyo-quest.json](./22847-puyo-puyo-quest.json) |
 | Puyo Puyo Solitare | 251503 | [251503-puyo-puyo-solitare.json](./251503-puyo-puyo-solitare.json) |
 | Puyo Puyo Sun | 250340 | [250340-puyo-puyo-sun.json](./250340-puyo-puyo-sun.json) |
