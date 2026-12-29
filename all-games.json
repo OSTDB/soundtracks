@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T04:36:06.597Z",
-  "total_soundtracks": 5296,
+  "generated_at": "2026-12-29T04:46:20.449Z",
+  "total_soundtracks": 5302,
   "games": [
     {
       "igdb_id": 292844,
@@ -3242,6 +3242,19 @@
           "album_name": "Welcome to Endfield Industries (ARKNIGHTS:ENDFIELD)",
           "spotify_url": "https://open.spotify.com/album/1zrHuNbd6pF2x9GMfwIvFR",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 293467,
+      "game_name": "Arma 3: Creator DLC - Reaction Forces",
+      "game_url": "https://ostdb.net/games/arma-3-creator-dlc-reaction-forces",
+      "albums": [
+        {
+          "album_name": "Arma 3 Creator DLC: Reaction Forces (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0xKjUUy6nfRbPxNdLsOYgc",
+          "apple_music_url": "https://music.apple.com/us/album/arma-3-creator-dlc-reaction-forces-original-game-soundtrack/1783091436",
           "album_link_url": ""
         }
       ]
@@ -9694,6 +9707,19 @@
       ]
     },
     {
+      "igdb_id": 293541,
+      "game_name": "Childhood's Rush",
+      "game_url": "https://ostdb.net/games/childhoods-rush",
+      "albums": [
+        {
+          "album_name": "CHILDHOOD'S RUSH Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5Qgk6lGfGbYSbEcsbav9dF",
+          "apple_music_url": "https://music.apple.com/us/album/childhoods-rush-original-soundtrack/1742799233",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 410489,
       "game_name": "ChildMare",
       "game_url": "https://ostdb.net/games/childmare",
@@ -11427,6 +11453,19 @@
           "album_name": "Crimson Desert (Original Soundtrack Volume 1)",
           "spotify_url": "https://open.spotify.com/album/3xBqRAc33PNlIQPDPxfCXJ",
           "apple_music_url": "https://music.apple.com/us/album/crimson-desert-original-soundtrack-vol-1/1894809053?l=cs",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 293512,
+      "game_name": "Crimson Hell",
+      "game_url": "https://ostdb.net/games/crimson-hell",
+      "albums": [
+        {
+          "album_name": "Crimson Hell (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2efVClaEVrcZes8d1JpZPW",
+          "apple_music_url": "https://music.apple.com/us/album/crimson-hell-original-soundtrack/1746628803",
           "album_link_url": ""
         }
       ]
@@ -14253,6 +14292,19 @@
       ]
     },
     {
+      "igdb_id": 294204,
+      "game_name": "Digital Monster: Net Driver",
+      "game_url": "https://ostdb.net/games/digital-monster-net-driver",
+      "albums": [
+        {
+          "album_name": "Digital Monster: Net Driver (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0kKuRHLWKmG5K6fNQ15JZ9",
+          "apple_music_url": "https://music.apple.com/us/album/digital-monster-net-driver-original-soundtrack/1825405373",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 26743,
       "game_name": "Diluvion",
       "game_url": "https://ostdb.net/games/diluvion",
@@ -14656,6 +14708,19 @@
           "album_name": "DISSIDIA FINAL FANTASY NT Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6c58mozNE3n4CgRneJVM27",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 293516,
+      "game_name": "Dissimilar",
+      "game_url": "https://ostdb.net/games/dissimilar",
+      "albums": [
+        {
+          "album_name": "Dissimilar (Original Score)",
+          "spotify_url": "https://open.spotify.com/album/6z3ejS9pfldzW5t8g9zxNQ",
+          "apple_music_url": "https://music.apple.com/us/album/dissimilar-original-score/1867146748",
           "album_link_url": ""
         }
       ]
@@ -38871,6 +38936,19 @@
           "album_name": "PAYDAY: Aces High (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5CINWYV9WNHUowNrRmOUcK",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 293852,
+      "game_name": "Peaches and Dreams",
+      "game_url": "https://ostdb.net/games/peaches-and-dreams",
+      "albums": [
+        {
+          "album_name": "Peaches and Dreams Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/05uqZpJUyr5oJUjwKZe4qH",
+          "apple_music_url": "https://music.apple.com/us/album/peaches-and-dreams-original-soundtrack/1751572014",
           "album_link_url": ""
         }
       ]
