@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T03:36:17.146Z",
-  "total_soundtracks": 5277,
+  "generated_at": "2026-12-29T03:46:04.636Z",
+  "total_soundtracks": 5280,
   "games": [
     {
       "igdb_id": 292844,
@@ -286,6 +286,19 @@
           "album_name": "404sight Original Soundtrack - Single",
           "spotify_url": "https://open.spotify.com/album/2MuoBfSwXuPww8OJAjWaHh",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 296541,
+      "game_name": "63 Days",
+      "game_url": "https://ostdb.net/games/63-days",
+      "albums": [
+        {
+          "album_name": "63 Days Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0usWORQ6h41UnAIEKOdYWZ",
+          "apple_music_url": "https://music.apple.com/us/album/63-days-soundtrack/1784943460",
           "album_link_url": ""
         }
       ]
@@ -43766,6 +43779,19 @@
       ]
     },
     {
+      "igdb_id": 296295,
+      "game_name": "Rise of Industry 2",
+      "game_url": "https://ostdb.net/games/rise-of-industry-2",
+      "albums": [
+        {
+          "album_name": "Rise of Industry 2: Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/52QUqku0CWmb7F0d2mjuiy",
+          "apple_music_url": "https://music.apple.com/us/album/rise-of-industry-2-original-soundtrack/1816392363",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 34665,
       "game_name": "Rise of Insanity",
       "game_url": "https://ostdb.net/games/rise-of-insanity",
@@ -48423,6 +48449,19 @@
           "album_name": "Somniphobia (Original Game Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/4E9hAqSingIxNPjjG1Oh8R",
           "apple_music_url": "https://music.apple.com/us/album/somniphobia-original-game-soundtrack-ep/1773772673",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 296200,
+      "game_name": "Sonder",
+      "game_url": "https://ostdb.net/games/sonder",
+      "albums": [
+        {
+          "album_name": "Sonder (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/sonder-original-soundtrack/1444629603",
           "album_link_url": ""
         }
       ]
