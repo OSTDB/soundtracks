@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T05:16:59.680Z",
-  "total_missing": 252657,
+  "generated_at": "2026-12-29T05:27:13.953Z",
+  "total_missing": 252652,
   "games": [
     {
       "igdb_id": 191680,
@@ -49630,11 +49630,6 @@
       "igdb_id": 182787,
       "game_name": "Anchored",
       "file": "missing/A/182787-anchored.json"
-    },
-    {
-      "igdb_id": 291888,
-      "game_name": "Anchored Hearts: A Tale of Destiny",
-      "file": "missing/A/291888-anchored-hearts-a-tale-of-destiny.json"
     },
     {
       "igdb_id": 138147,
@@ -407462,11 +407457,6 @@
       "file": "missing/H/227447-habitat-rescue-lions-pride.json"
     },
     {
-      "igdb_id": 292242,
-      "game_name": "Habitatrix",
-      "file": "missing/H/292242-habitatrix.json"
-    },
-    {
       "igdb_id": 127585,
       "game_name": "Habitking RPG",
       "file": "missing/H/127585-habitking-rpg.json"
@@ -511865,11 +511855,6 @@
       "igdb_id": 121422,
       "game_name": "Kingdom Treasury Collection",
       "file": "missing/K/121422-kingdom-treasury-collection.json"
-    },
-    {
-      "igdb_id": 291949,
-      "game_name": "Kingdom Two Crowns: Call of Olympus",
-      "file": "missing/K/291949-kingdom-two-crowns-call-of-olympus.json"
     },
     {
       "igdb_id": 140696,
@@ -668630,11 +668615,6 @@
       "igdb_id": 54979,
       "game_name": "No Heroes Here",
       "file": "missing/N/54979-no-heroes-here.json"
-    },
-    {
-      "igdb_id": 292448,
-      "game_name": "No Heroes Here 2",
-      "file": "missing/N/292448-no-heroes-here-2.json"
     },
     {
       "igdb_id": 166827,
@@ -825520,11 +825500,6 @@
       "igdb_id": 312132,
       "game_name": "Rogue Titan",
       "file": "missing/R/312132-rogue-titan.json"
-    },
-    {
-      "igdb_id": 292227,
-      "game_name": "Rogue Trooper",
-      "file": "missing/R/292227-rogue-trooper.json"
     },
     {
       "igdb_id": 36881,
