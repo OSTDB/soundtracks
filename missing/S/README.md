@@ -2523,6 +2523,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scary Tales Vol. 1 | 125148 | [125148-scary-tales-vol-1.json](./125148-scary-tales-vol-1.json) |
 | Scary Tales: Horror School | 337122 | [337122-scary-tales-horror-school.json](./337122-scary-tales-horror-school.json) |
 | Scary Teacher 3D | 104228 | [104228-scary-teacher-3d.json](./104228-scary-teacher-3d.json) |
+| Scary Trucker | 439092 | [439092-scary-trucker.json](./439092-scary-trucker.json) |
 | Scary Turnaround | 231815 | [231815-scary-turnaround.json](./231815-scary-turnaround.json) |
 | Scary Wife HD | 195746 | [195746-scary-wife-hd.json](./195746-scary-wife-hd.json) |
 | Scary World | 328700 | [328700-scary-world.json](./328700-scary-world.json) |
@@ -8573,6 +8574,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shrines of Power | 278682 | [278682-shrines-of-power.json](./278682-shrines-of-power.json) |
 | Shrines of Sacred Essenсe | 110991 | [110991-shrines-of-sacred-essen-e.json](./110991-shrines-of-sacred-essen-e.json) |
 | ShrineSpark | 153770 | [153770-shrinespark.json](./153770-shrinespark.json) |
+| Shrinewake | 439081 | [439081-shrinewake.json](./439081-shrinewake.json) |
 | Shrink Rooms | 339971 | [339971-shrink-rooms.json](./339971-shrink-rooms.json) |
 | Shrinking Pains | 99624 | [99624-shrinking-pains.json](./99624-shrinking-pains.json) |
 | Shrinking Planet | 182932 | [182932-shrinking-planet.json](./182932-shrinking-planet.json) |
@@ -16341,6 +16343,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sort Them Flags | 439087 | [439087-sort-them-flags.json](./439087-sort-them-flags.json) |
 | Sort Them Frogs | 435711 | [435711-sort-them-frogs.json](./435711-sort-them-frogs.json) |
 | Sort Them Guns: Tidy Up | 439264 | [439264-sort-them-guns-tidy-up.json](./439264-sort-them-guns-tidy-up.json) |
+| Sort Them Otters | 439072 | [439072-sort-them-otters.json](./439072-sort-them-otters.json) |
 | Sort Them Pebbles | 437450 | [437450-sort-them-pebbles.json](./437450-sort-them-pebbles.json) |
 | Sort Them Sheep | 438167 | [438167-sort-them-sheep.json](./438167-sort-them-sheep.json) |
 | Sort Them Socks | 439265 | [439265-sort-them-socks.json](./439265-sort-them-socks.json) |
@@ -18740,6 +18743,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Speed Racer | 46833 | [46833-speed-racer.json](./46833-speed-racer.json) |
 | Speed Racer in My Most Dangerous Adventures | 42457 | [42457-speed-racer-in-my-most-dangerous-adventures.json](./42457-speed-racer-in-my-most-dangerous-adventures.json) |
 | Speed Racer in the Challenge of Racer X | 71087 | [71087-speed-racer-in-the-challenge-of-racer-x.json](./71087-speed-racer-in-the-challenge-of-racer-x.json) |
+| Speed Racer: The Great Plan | 439057 | [439057-speed-racer-the-great-plan.json](./439057-speed-racer-the-great-plan.json) |
 | Speed Racer: The Videogame | 5176 | [5176-speed-racer-the-videogame.json](./5176-speed-racer-the-videogame.json) |
 | Speed Rider Racing | 100166 | [100166-speed-rider-racing.json](./100166-speed-rider-racing.json) |
 | Speed Rumbler | 39407 | [39407-speed-rumbler.json](./39407-speed-rumbler.json) |
@@ -24561,6 +24565,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Strange girl beside | 95137 | [95137-strange-girl-beside.json](./95137-strange-girl-beside.json) |
 | Strange Gravity | 177188 | [177188-strange-gravity.json](./177188-strange-gravity.json) |
 | Strange Horticulture | 186597 | [186597-strange-horticulture.json](./186597-strange-horticulture.json) |
+| Strange Horticulture & Strange Antiquities Double Pack | 439083 | [439083-strange-horticulture-and-strange-antiquities-double-pack.json](./439083-strange-horticulture-and-strange-antiquities-double-pack.json) |
 | Strange House | 236241 | [236241-strange-house.json](./236241-strange-house.json) |
 | Strange Hunting Grounds | 287814 | [287814-strange-hunting-grounds.json](./287814-strange-hunting-grounds.json) |
 | Strange Investigations: Becoming | 187952 | [187952-strange-investigations-becoming.json](./187952-strange-investigations-becoming.json) |
@@ -26781,6 +26786,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sune och Hans Värld: Pussjakten | 129781 | [129781-sune-och-hans-varld-pussjakten.json](./129781-sune-och-hans-varld-pussjakten.json) |
 | Sunes Party | 308005 | [308005-sunes-party.json](./308005-sunes-party.json) |
 | Sunes Sportlov | 316081 | [316081-sunes-sportlov.json](./316081-sunes-sportlov.json) |
+| Sunfall | 438559 | [438559-sunfall.json](./438559-sunfall.json) |
 | Sunfall: Children of Adiona | 265632 | [265632-sunfall-children-of-adiona.json](./265632-sunfall-children-of-adiona.json) |
 | Sunfinity | 356642 | [356642-sunfinity.json](./356642-sunfinity.json) |
 | Sunflower | 120968 | [120968-sunflower.json](./120968-sunflower.json) |
@@ -26849,6 +26855,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SunnyLine - 7 In a Row | 101646 | [101646-sunnyline-7-in-a-row.json](./101646-sunnyline-7-in-a-row.json) |
 | SunnySide | 158994 | [158994-sunnyside.json](./158994-sunnyside.json) |
 | Sunnyside vs. the Eggies | 222797 | [222797-sunnyside-vs-the-eggies.json](./222797-sunnyside-vs-the-eggies.json) |
+| Suno Memo: Snowmelt Memory | 438599 | [438599-suno-memo-snowmelt-memory.json](./438599-suno-memo-snowmelt-memory.json) |
 | Sunpolis | 267330 | [267330-sunpolis.json](./267330-sunpolis.json) |
 | Sunrest Oasis | 356987 | [356987-sunrest-oasis.json](./356987-sunrest-oasis.json) |
 | Sunrider 4: The Captain's Return | 234352 | [234352-sunrider-4-the-captains-return.json](./234352-sunrider-4-the-captains-return.json) |
