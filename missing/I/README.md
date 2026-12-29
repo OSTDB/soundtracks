@@ -757,6 +757,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ice Queen Wedding Salon: Frost Bridal Game | 86832 | [86832-ice-queen-wedding-salon-frost-bridal-game.json](./86832-ice-queen-wedding-salon-frost-bridal-game.json) |
 | Ice Rage | 56929 | [56929-ice-rage.json](./56929-ice-rage.json) |
 | Ice Reverse | 240158 | [240158-ice-reverse.json](./240158-ice-reverse.json) |
+| Ice Scraper Inc. | 439155 | [439155-ice-scraper-inc.json](./439155-ice-scraper-inc.json) |
 | Ice Scream | 212573 | [212573-ice-scream.json](./212573-ice-scream.json) |
 | Ice Scream 2 | 273681 | [273681-ice-scream-2.json](./273681-ice-scream-2.json) |
 | Ice Scream 3 | 224040 | [224040-ice-scream-3.json](./224040-ice-scream-3.json) |
