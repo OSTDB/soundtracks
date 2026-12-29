@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T01:56:04.726Z",
-  "total_soundtracks": 5235,
+  "generated_at": "2026-12-29T02:05:58.735Z",
+  "total_soundtracks": 5237,
   "games": [
     {
       "igdb_id": 292844,
@@ -26683,6 +26683,19 @@
           "album_name": "Inscryption (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6wwwfIpHTlrQpp62VUDWv3",
           "apple_music_url": "https://music.apple.com/us/album/inscryption-original-soundtrack/1660502329",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 300763,
+      "game_name": "Insert Coin",
+      "game_url": "https://ostdb.net/games/insert-coin",
+      "albums": [
+        {
+          "album_name": "Insert Coin (OST)",
+          "spotify_url": "https://open.spotify.com/album/43Nnmf60vFbJgEvXxNJmzh",
+          "apple_music_url": "https://music.apple.com/us/album/insert-coin-ost/1544452780",
           "album_link_url": ""
         }
       ]
@@ -62089,6 +62102,19 @@
           "album_name": "WHAT THE BAT? (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/52LCenkn6RhHRBthhKcTB5",
           "apple_music_url": "https://music.apple.com/us/album/what-the-bat-original-video-game-soundtrack/6824397173",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 300793,
+      "game_name": "What the Fog",
+      "game_url": "https://ostdb.net/games/what-the-fog",
+      "albums": [
+        {
+          "album_name": "What the Fog (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5JLoM2pISIhL0GsnBnHI4w",
+          "apple_music_url": "https://music.apple.com/us/album/what-the-fog-official-soundtrack/1768294765",
           "album_link_url": ""
         }
       ]
