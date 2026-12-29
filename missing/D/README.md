@@ -2258,6 +2258,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | De griezelbus 2 | 78322 | [78322-de-griezelbus-2.json](./78322-de-griezelbus-2.json) |
 | De I Cide | 166589 | [166589-de-i-cide.json](./166589-de-i-cide.json) |
 | De Ja | 126122 | [126122-de-ja.json](./126122-de-ja.json) |
+| De Offectibus: Ritual | 439374 | [439374-de-offectibus-ritual.json](./439374-de-offectibus-ritual.json) |
 | De Pictura | 78823 | [78823-de-pictura.json](./78823-de-pictura.json) |
 | De Profundis | 114257 | [114257-de-profundis.json](./114257-de-profundis.json) |
 | De Zaak Van Sam | 77151 | [77151-de-zaak-van-sam.json](./77151-de-zaak-van-sam.json) |
@@ -5346,6 +5347,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Devoul: Curse of the Soulless | 157273 | [157273-devoul-curse-of-the-soulless.json](./157273-devoul-curse-of-the-soulless.json) |
 | Devour | 139708 | [139708-devour.json](./139708-devour.json) |
 | Devour | 181916 | [181916-devour.json](./181916-devour.json) |
+| Devour | 439394 | [439394-devour.json](./439394-devour.json) |
 | Devour the Heavens | 438252 | [438252-devour-the-heavens.json](./438252-devour-the-heavens.json) |
 | Devour Them All | 72510 | [72510-devour-them-all.json](./72510-devour-them-all.json) |
 | Devoured by Darkness | 216015 | [216015-devoured-by-darkness.json](./216015-devoured-by-darkness.json) |
@@ -10699,6 +10701,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drift Zone Arcade | 147746 | [147746-drift-zone-arcade.json](./147746-drift-zone-arcade.json) |
 | Drift: When Worlds Collide | 71505 | [71505-drift-when-worlds-collide.json](./71505-drift-when-worlds-collide.json) |
 | Drift.io | 327078 | [327078-drift-io.json](./327078-drift-io.json) |
+| Drift.Wav II | 439410 | [439410-drift-wav-ii.json](./439410-drift-wav-ii.json) |
 | Drift'n'Drive | 134446 | [134446-driftndrive.json](./134446-driftndrive.json) |
 | Drift'n'Drive | 200025 | [200025-driftndrive.json](./200025-driftndrive.json) |
 | Drift86 | 130636 | [130636-drift86.json](./130636-drift86.json) |
@@ -12284,6 +12287,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dying: Reborn Ultimate Bundle | 118723 | [118723-dying-reborn-ultimate-bundle.json](./118723-dying-reborn-ultimate-bundle.json) |
 | Dying: Reborn VR | 188144 | [188144-dying-reborn-vr.json](./188144-dying-reborn-vr.json) |
 | Dying: Sinner Escape | 63361 | [63361-dying-sinner-escape.json](./63361-dying-sinner-escape.json) |
+| Dykes on Hykes | 439390 | [439390-dykes-on-hykes.json](./439390-dykes-on-hykes.json) |
 | Dylan Dog: Gli Uccisori | 73160 | [73160-dylan-dog-gli-uccisori.json](./73160-dylan-dog-gli-uccisori.json) |
 | Dylan Dog: Horror Luna Park | 70970 | [70970-dylan-dog-horror-luna-park.json](./70970-dylan-dog-horror-luna-park.json) |
 | Dylan Dog: La Mummia | 14670 | [14670-dylan-dog-la-mummia.json](./14670-dylan-dog-la-mummia.json) |
