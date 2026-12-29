@@ -16450,7 +16450,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mythical Boom Party | 120463 | [120463-mythical-boom-party.json](./120463-mythical-boom-party.json) |
 | Mythical Hearts | 299027 | [299027-mythical-hearts.json](./299027-mythical-hearts.json) |
 | Mythical Love | 319018 | [319018-mythical-love.json](./319018-mythical-love.json) |
-| Mythical Party | 292747 | [292747-mythical-party.json](./292747-mythical-party.json) |
 | Mythical Warriors: Battle for Eastland | 210109 | [210109-mythical-warriors-battle-for-eastland.json](./210109-mythical-warriors-battle-for-eastland.json) |
 | Mythicard | 137785 | [137785-mythicard.json](./137785-mythicard.json) |
 | Mythix: Adventures in Lore | 61804 | [61804-mythix-adventures-in-lore.json](./61804-mythix-adventures-in-lore.json) |
