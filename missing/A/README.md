@@ -4128,6 +4128,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alawar Hidden Realms Bundle | 99790 | [99790-alawar-hidden-realms-bundle.json](./99790-alawar-hidden-realms-bundle.json) |
 | Alawishus Pixel | 66281 | [66281-alawishus-pixel.json](./66281-alawishus-pixel.json) |
 | Albacete Warrior | 152237 | [152237-albacete-warrior.json](./152237-albacete-warrior.json) |
+| AlbaRecomp | 439494 | [439494-albarecomp.json](./439494-albarecomp.json) |
 | Albatross | 86147 | [86147-albatross.json](./86147-albatross.json) |
 | Albatross II: Masters' History | 41664 | [41664-albatross-ii-masters-history.json](./41664-albatross-ii-masters-history.json) |
 | Albatross Koukairoku | 156033 | [156033-albatross-koukairoku.json](./156033-albatross-koukairoku.json) |
@@ -7853,6 +7854,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Aquaryouns World | 121117 | [121117-aquaryouns-world.json](./121117-aquaryouns-world.json) |
 | Aquascapes | 144353 | [144353-aquascapes.json](./144353-aquascapes.json) |
 | AquaSpace | 51095 | [51095-aquaspace.json](./51095-aquaspace.json) |
+| Aquatic Grave | 439480 | [439480-aquatic-grave.json](./439480-aquatic-grave.json) |
 | Aquatic life adventure | 112112 | [112112-aquatic-life-adventure.json](./112112-aquatic-life-adventure.json) |
 | Aquatic Rampage | 152348 | [152348-aquatic-rampage.json](./152348-aquatic-rampage.json) |
 | Aquatica | 115326 | [115326-aquatica.json](./115326-aquatica.json) |
@@ -8743,6 +8745,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arenix | 157282 | [157282-arenix.json](./157282-arenix.json) |
 | Arenus | 55388 | [55388-arenus.json](./55388-arenus.json) |
 | Ares | 93968 | [93968-ares.json](./93968-ares.json) |
+| Ares Beyond | 439482 | [439482-ares-beyond.json](./439482-ares-beyond.json) |
 | Ares Omega | 34382 | [34382-ares-omega.json](./34382-ares-omega.json) |
 | Ares Rising | 71697 | [71697-ares-rising.json](./71697-ares-rising.json) |
 | Ares Virus | 119288 | [119288-ares-virus.json](./119288-ares-virus.json) |
