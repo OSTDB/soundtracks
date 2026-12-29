@@ -1865,6 +1865,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | TankLab | 234217 | [234217-tanklab.json](./234217-tanklab.json) |
 | Tanklike | 163349 | [163349-tanklike.json](./163349-tanklike.json) |
 | Tankman | 121635 | [121635-tankman.json](./121635-tankman.json) |
+| Tankmas ADVENTure 2026 | 439208 | [439208-tankmas-adventure-2026.json](./439208-tankmas-adventure-2026.json) |
 | Tanknarok | 117826 | [117826-tanknarok.json](./117826-tanknarok.json) |
 | Tankocracy | 172286 | [172286-tankocracy.json](./172286-tankocracy.json) |
 | Tankomatron War Robots: Transform Tanks into Bots | 104634 | [104634-tankomatron-war-robots-transform-tanks-into-bots.json](./104634-tankomatron-war-robots-transform-tanks-into-bots.json) |
@@ -7231,6 +7232,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Dark Book 2 | 274489 | [274489-the-dark-book-2.json](./274489-the-dark-book-2.json) |
 | The Dark Climb | 253423 | [253423-the-dark-climb.json](./253423-the-dark-climb.json) |
 | The Dark Conjunction | 218617 | [218617-the-dark-conjunction.json](./218617-the-dark-conjunction.json) |
+| The Dark Connects: Lost Phone | 439207 | [439207-the-dark-connects-lost-phone.json](./439207-the-dark-connects-lost-phone.json) |
 | The Dark Convergence | 171839 | [171839-the-dark-convergence.json](./171839-the-dark-convergence.json) |
 | The Dark Convergence II | 171840 | [171840-the-dark-convergence-ii.json](./171840-the-dark-convergence-ii.json) |
 | The Dark Cowboy | 269189 | [269189-the-dark-cowboy.json](./269189-the-dark-cowboy.json) |
@@ -7822,6 +7824,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Duller | 102925 | [102925-the-duller.json](./102925-the-duller.json) |
 | The Dummy Experiment | 81825 | [81825-the-dummy-experiment.json](./81825-the-dummy-experiment.json) |
 | The Dungeon | 272892 | [272892-the-dungeon.json](./272892-the-dungeon.json) |
+| The Dungeon | 439206 | [439206-the-dungeon.json](./439206-the-dungeon.json) |
 | The Dungeon | 80016 | [80016-the-dungeon.json](./80016-the-dungeon.json) |
 | The Dungeon Beneath | 139354 | [139354-the-dungeon-beneath.json](./139354-the-dungeon-beneath.json) |
 | The Dungeon Experience | 113668 | [113668-the-dungeon-experience.json](./113668-the-dungeon-experience.json) |
@@ -17416,6 +17419,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Wisdom and/or Madness of Crowds | 102068 | [102068-the-wisdom-and-or-madness-of-crowds.json](./102068-the-wisdom-and-or-madness-of-crowds.json) |
 | The Wise-Woman's Dog | 439099 | [439099-the-wise-womans-dog.json](./439099-the-wise-womans-dog.json) |
 | The Wish | 181937 | [181937-the-wish.json](./181937-the-wish.json) |
+| The Wish Inside | 439196 | [439196-the-wish-inside.json](./439196-the-wish-inside.json) |
 | The Wishing Flower | 225761 | [225761-the-wishing-flower.json](./225761-the-wishing-flower.json) |
 | The Wishing Stone | 148901 | [148901-the-wishing-stone.json](./148901-the-wishing-stone.json) |
 | The Wit.nes | 79140 | [79140-the-wit-nes.json](./79140-the-wit-nes.json) |
@@ -17998,7 +18002,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | There's a Gun in the Office + Fig. bundle | 339071 | [339071-theres-a-gun-in-the-office-fig-bundle.json](./339071-theres-a-gun-in-the-office-fig-bundle.json) |
 | There's a Rikishi in my House | 199613 | [199613-theres-a-rikishi-in-my-house.json](./199613-theres-a-rikishi-in-my-house.json) |
 | There's Always a Madman: Bring the Thunder | 322680 | [322680-theres-always-a-madman-bring-the-thunder.json](./322680-theres-always-a-madman-bring-the-thunder.json) |
-| There's Always a Madman: Do Your Worst | 302764 | [302764-theres-always-a-madman-do-your-worst.json](./302764-theres-always-a-madman-do-your-worst.json) |
 | There's Always a Madman: Fight or Flight | 251710 | [251710-theres-always-a-madman-fight-or-flight.json](./251710-theres-always-a-madman-fight-or-flight.json) |
 | There's Always a Madman: The MacGuffin | 330968 | [330968-theres-always-a-madman-the-macguffin.json](./330968-theres-always-a-madman-the-macguffin.json) |
 | There's Always a Madman: V.I.C.T.O.R. | 330969 | [330969-theres-always-a-madman-v-i-c-t-o-r.json](./330969-theres-always-a-madman-v-i-c-t-o-r.json) |
