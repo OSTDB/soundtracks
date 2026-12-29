@@ -2677,7 +2677,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Favela Wars | 62612 | [62612-favela-wars.json](./62612-favela-wars.json) |
 | Favo! | 126124 | [126124-favo.json](./126124-favo.json) |
 | Favo!+ | 126527 | [126527-favo.json](./126527-favo.json) |
-| Favor | 301373 | [301373-favor.json](./301373-favor.json) |
 | Favor Chess | 117610 | [117610-favor-chess.json](./117610-favor-chess.json) |
 | Favorite Dear | 63532 | [63532-favorite-dear.json](./63532-favorite-dear.json) |
 | Favorite Dear: Enkan no Monogatari | 63530 | [63530-favorite-dear-enkan-no-monogatari.json](./63530-favorite-dear-enkan-no-monogatari.json) |
