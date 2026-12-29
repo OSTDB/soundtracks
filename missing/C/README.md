@@ -4672,6 +4672,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chichen Itza | 13486 | [13486-chichen-itza.json](./13486-chichen-itza.json) |
 | Chichen-Itza | 178052 | [178052-chichen-itza.json](./178052-chichen-itza.json) |
 | Chichens | 192102 | [192102-chichens.json](./192102-chichens.json) |
+| Chichi's Fuzzball | 439183 | [439183-chichis-fuzzball.json](./439183-chichis-fuzzball.json) |
 | Chick 'N Sword | 183592 | [183592-chick-n-sword.json](./183592-chick-n-sword.json) |
 | Chick Boy Adventures | 190149 | [190149-chick-boy-adventures.json](./190149-chick-boy-adventures.json) |
 | Chick Chaser | 70507 | [70507-chick-chaser.json](./70507-chick-chaser.json) |
@@ -5234,6 +5235,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chop Chop Runner | 91060 | [91060-chop-chop-runner.json](./91060-chop-chop-runner.json) |
 | Chop Chop Soccer | 212421 | [212421-chop-chop-soccer.json](./212421-chop-chop-soccer.json) |
 | Chop Chop Tennis | 174381 | [174381-chop-chop-tennis.json](./174381-chop-chop-tennis.json) |
+| Chop Chop! Juice Shop | 439151 | [439151-chop-chop-juice-shop.json](./439151-chop-chop-juice-shop.json) |
 | Chop is Dish | 112387 | [112387-chop-is-dish.json](./112387-chop-is-dish.json) |
 | Chop Shop Simulator | 214642 | [214642-chop-shop-simulator.json](./214642-chop-shop-simulator.json) |
 | Chop Suey | 234212 | [234212-chop-suey.json](./234212-chop-suey.json) |
@@ -6783,9 +6785,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clean Sweep | 18159 | [18159-clean-sweep.json](./18159-clean-sweep.json) |
 | Clean Sweep | 18784 | [18784-clean-sweep.json](./18784-clean-sweep.json) |
 | Clean Sweep | 301287 | [301287-clean-sweep.json](./301287-clean-sweep.json) |
+| Clean That Starship! | 439062 | [439062-clean-that-starship.json](./439062-clean-that-starship.json) |
 | Clean The Sea! | 284820 | [284820-clean-the-sea.json](./284820-clean-the-sea.json) |
 | Clean Those Carpets!: Carpet Cleaning Simulator | 439210 | [439210-clean-those-carpets-carpet-cleaning-simulator.json](./439210-clean-those-carpets-carpet-cleaning-simulator.json) |
 | Clean Up Kids | 103115 | [103115-clean-up-kids.json](./103115-clean-up-kids.json) |
+| Clean Up Your Space: Zero-G Tidy Up | 439170 | [439170-clean-up-your-space-zero-g-tidy-up.json](./439170-clean-up-your-space-zero-g-tidy-up.json) |
 | Clean'Em Up | 35709 | [35709-cleanem-up.json](./35709-cleanem-up.json) |
 | Cleaner | 119761 | [119761-cleaner.json](./119761-cleaner.json) |
 | Cleaning house | 176350 | [176350-cleaning-house.json](./176350-cleaning-house.json) |
@@ -9866,6 +9870,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Corpse Keeper | 217077 | [217077-corpse-keeper.json](./217077-corpse-keeper.json) |
 | Corpse Killer | 5372 | [5372-corpse-killer.json](./5372-corpse-killer.json) |
 | Corpse Killer: Graveyard Edition | 45492 | [45492-corpse-killer-graveyard-edition.json](./45492-corpse-killer-graveyard-edition.json) |
+| Corpse Light | 439152 | [439152-corpse-light.json](./439152-corpse-light.json) |
 | Corpse Mansion | 167353 | [167353-corpse-mansion.json](./167353-corpse-mansion.json) |
 | Corpse Master | 250805 | [250805-corpse-master.json](./250805-corpse-master.json) |
 | Corpse Mob | 101279 | [101279-corpse-mob.json](./101279-corpse-mob.json) |
