@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T03:55:57.344Z",
-  "total_soundtracks": 5282,
+  "generated_at": "2026-12-29T04:06:00.754Z",
+  "total_soundtracks": 5284,
   "games": [
     {
       "igdb_id": 292844,
@@ -50427,6 +50427,19 @@
       ]
     },
     {
+      "igdb_id": 295305,
+      "game_name": "Starforge",
+      "game_url": "https://ostdb.net/games/starforge",
+      "albums": [
+        {
+          "album_name": "Starforge (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6LnKbPpnMVGvhAu5SQvuFy",
+          "apple_music_url": "https://music.apple.com/us/album/starforge-original-soundtrack/1203177633",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 79624,
       "game_name": "StarHawk",
       "game_url": "https://ostdb.net/games/starhawk",
@@ -52461,6 +52474,19 @@
           "album_name": "Syder Arcade (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4q22XynfrraCKBOQYfF7ZU",
           "apple_music_url": "https://music.apple.com/us/album/syder-arcade-original-soundtrack/566417387",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 295522,
+      "game_name": "Syke",
+      "game_url": "https://ostdb.net/games/syke",
+      "albums": [
+        {
+          "album_name": "SYKE (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4KUxCiy9F10WAkummMJmh7",
+          "apple_music_url": "https://music.apple.com/us/album/syke-original-game-soundtrack/1851725155",
           "album_link_url": ""
         }
       ]
