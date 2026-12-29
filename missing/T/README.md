@@ -24560,7 +24560,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Touhou Danmaku Kagura: Phantasia Lost - Extra Song Pack 7 | 335563 | [335563-touhou-danmaku-kagura-phantasia-lost-extra-song-pack-7.json](./335563-touhou-danmaku-kagura-phantasia-lost-extra-song-pack-7.json) |
 | Touhou Danmaku Kagura: Phantasia Lost - Toby Fox & ZUN "U.N. Owen Was Hero?" | 289937 | [289937-touhou-danmaku-kagura-phantasia-lost-toby-fox-and-zun-u-n-owen-was-hero.json](./289937-touhou-danmaku-kagura-phantasia-lost-toby-fox-and-zun-u-n-owen-was-hero.json) |
 | Touhou Danmaku Kagura: Phantasia Lost - Touhou Mystia's Izakaya Collab "Beneath the Purple Cherry Blossoms Once Again" | 310004 | [310004-touhou-danmaku-kagura-phantasia-lost-touhou-mystias-izakaya-collab-beneath-the-purple-cherry-blossoms-once-again.json](./310004-touhou-danmaku-kagura-phantasia-lost-touhou-mystias-izakaya-collab-beneath-the-purple-cherry-blossoms-once-again.json) |
-| Touhou Danmaku Maze | 304050 | [304050-touhou-danmaku-maze.json](./304050-touhou-danmaku-maze.json) |
 | Touhou Danmaku Shunsatsu Gekijou: Shoken Koroshi ni Inochi wo Kakete | 339125 | [339125-touhou-danmaku-shunsatsu-gekijou-shoken-koroshi-ni-inochi-wo-kakete.json](./339125-touhou-danmaku-shunsatsu-gekijou-shoken-koroshi-ni-inochi-wo-kakete.json) |
 | Touhou Danmaku: Infinity | 233785 | [233785-touhou-danmaku-infinity.json](./233785-touhou-danmaku-infinity.json) |
 | Touhou Dark Echoes | 118003 | [118003-touhou-dark-echoes.json](./118003-touhou-dark-echoes.json) |
