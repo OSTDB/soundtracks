@@ -3478,7 +3478,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Red Pistol | 341829 | [341829-red-pistol.json](./341829-red-pistol.json) |
 | Red Pixel | 59925 | [59925-red-pixel.json](./59925-red-pixel.json) |
 | Red Planet Farming | 132428 | [132428-red-planet-farming.json](./132428-red-planet-farming.json) |
-| Red Planet Rampage | 291178 | [291178-red-planet-rampage.json](./291178-red-planet-rampage.json) |
 | Red Planet Rampart | 311205 | [311205-red-planet-rampart.json](./311205-red-planet-rampart.json) |
 | Red points | 111735 | [111735-red-points.json](./111735-red-points.json) |
 | Red Rage | 166416 | [166416-red-rage.json](./166416-red-rage.json) |
