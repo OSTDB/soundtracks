@@ -2956,6 +2956,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Heir of Love | 299422 | [299422-heir-of-love.json](./299422-heir-of-love.json) |
 | Heir of Zendor | 45469 | [45469-heir-of-zendor.json](./45469-heir-of-zendor.json) |
 | Heir of Zendor: The Legend and The Land | 66220 | [66220-heir-of-zendor-the-legend-and-the-land.json](./66220-heir-of-zendor-the-legend-and-the-land.json) |
+| Heiresis | 438568 | [438568-heiresis.json](./438568-heiresis.json) |
 | Heiress | 94827 | [94827-heiress.json](./94827-heiress.json) |
 | Heirloom | 239972 | [239972-heirloom.json](./239972-heirloom.json) |
 | Heirs of the Kings | 124313 | [124313-heirs-of-the-kings.json](./124313-heirs-of-the-kings.json) |
@@ -3242,6 +3243,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hellbanger | 116162 | [116162-hellbanger.json](./116162-hellbanger.json) |
 | Hellbender | 84176 | [84176-hellbender.json](./84176-hellbender.json) |
 | Hellbent | 13069 | [13069-hellbent.json](./13069-hellbent.json) |
+| Hellbit | 438594 | [438594-hellbit.json](./438594-hellbit.json) |
 | Hellblade: Senua's Sacrifice - VR Edition | 106107 | [106107-hellblade-senuas-sacrifice-vr-edition.json](./106107-hellblade-senuas-sacrifice-vr-edition.json) |
 | Hellblusser | 162410 | [162410-hellblusser.json](./162410-hellblusser.json) |
 | Hellborne | 148373 | [148373-hellborne.json](./148373-hellborne.json) |
@@ -7674,6 +7676,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hoshi Ori Yume Mirai: Perfect Edition | 150036 | [150036-hoshi-ori-yume-mirai-perfect-edition.json](./150036-hoshi-ori-yume-mirai-perfect-edition.json) |
 | Hoshi Saga | 100678 | [100678-hoshi-saga.json](./100678-hoshi-saga.json) |
 | Hoshi Saga 2 | 100679 | [100679-hoshi-saga-2.json](./100679-hoshi-saga-2.json) |
+| Hoshi Toki no Tenmon-bu: Maboroshi no Ryuuseigun | 438598 | [438598-hoshi-toki-no-tenmon-bu-maboroshi-no-ryuuseigun.json](./438598-hoshi-toki-no-tenmon-bu-maboroshi-no-ryuuseigun.json) |
 | Hoshi wo Miru Hito | 25016 | [25016-hoshi-wo-miru-hito.json](./25016-hoshi-wo-miru-hito.json) |
 | Hoshi wo Sagashite... | 46149 | [46149-hoshi-wo-sagashite.json](./46149-hoshi-wo-sagashite.json) |
 | Hoshigami: Ruining Blue Earth | 45223 | [45223-hoshigami-ruining-blue-earth.json](./45223-hoshigami-ruining-blue-earth.json) |
