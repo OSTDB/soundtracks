@@ -6480,7 +6480,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Digital Monster Ver. S: Digimon Tamers | 8613 | [8613-digital-monster-ver-s-digimon-tamers.json](./8613-digital-monster-ver-s-digimon-tamers.json) |
 | Digital Monster Ver. WonderSwan | 37519 | [37519-digital-monster-ver-wonderswan.json](./37519-digital-monster-ver-wonderswan.json) |
 | Digital Monster: D Project | 37550 | [37550-digital-monster-d-project.json](./37550-digital-monster-d-project.json) |
-| Digital Monster: Net Driver | 294204 | [294204-digital-monster-net-driver.json](./294204-digital-monster-net-driver.json) |
 | Digital Paint: Paintball 2 | 67950 | [67950-digital-paint-paintball-2.json](./67950-digital-paint-paintball-2.json) |
 | Digital Paintball Redux | 117785 | [117785-digital-paintball-redux.json](./117785-digital-paintball-redux.json) |
 | Digital Partner | 37515 | [37515-digital-partner.json](./37515-digital-partner.json) |
@@ -7625,7 +7624,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dissidia Final Fantasy NT: Samurai App. Set & 5th Weapon for Bartz Klauser | 224427 | [224427-dissidia-final-fantasy-nt-samurai-app-set-and-5th-weapon-for-bartz-klauser.json](./224427-dissidia-final-fantasy-nt-samurai-app-set-and-5th-weapon-for-bartz-klauser.json) |
 | Dissidia Final Fantasy NT: Songstress's Garb Appearance Set & 5th Weapon for Yuna | 224429 | [224429-dissidia-final-fantasy-nt-songstresss-garb-appearance-set-and-5th-weapon-for-yuna.json](./224429-dissidia-final-fantasy-nt-songstresss-garb-appearance-set-and-5th-weapon-for-yuna.json) |
 | Dissidia Final Fantasy NT: Steelbook Brawler Edition | 136333 | [136333-dissidia-final-fantasy-nt-steelbook-brawler-edition.json](./136333-dissidia-final-fantasy-nt-steelbook-brawler-edition.json) |
-| Dissimilar | 293516 | [293516-dissimilar.json](./293516-dissimilar.json) |
 | Dissimilated Land | 106533 | [106533-dissimilated-land.json](./106533-dissimilated-land.json) |
 | Dissimilation | 86234 | [86234-dissimilation.json](./86234-dissimilation.json) |
 | Dissociated Worth | 435159 | [435159-dissociated-worth.json](./435159-dissociated-worth.json) |
