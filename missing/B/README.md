@@ -7721,6 +7721,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blossom's Bloom Boutique | 214659 | [214659-blossoms-bloom-boutique.json](./214659-blossoms-bloom-boutique.json) |
 | Blossoming Yandere | 114115 | [114115-blossoming-yandere.json](./114115-blossoming-yandere.json) |
 | Blossoms Bloom Brightest | 28326 | [28326-blossoms-bloom-brightest.json](./28326-blossoms-bloom-brightest.json) |
+| Bloup | 438606 | [438606-bloup.json](./438606-bloup.json) |
 | Blow | 94834 | [94834-blow.json](./94834-blow.json) |
 | Blow & Fly | 189358 | [189358-blow-and-fly.json](./189358-blow-and-fly.json) |
 | Blow Everything Up | 204654 | [204654-blow-everything-up.json](./204654-blow-everything-up.json) |
