@@ -6786,6 +6786,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clean Sweep | 18784 | [18784-clean-sweep.json](./18784-clean-sweep.json) |
 | Clean Sweep | 301287 | [301287-clean-sweep.json](./301287-clean-sweep.json) |
 | Clean The Sea! | 284820 | [284820-clean-the-sea.json](./284820-clean-the-sea.json) |
+| Clean Those Carpets!: Carpet Cleaning Simulator | 439210 | [439210-clean-those-carpets-carpet-cleaning-simulator.json](./439210-clean-those-carpets-carpet-cleaning-simulator.json) |
 | Clean Up Kids | 103115 | [103115-clean-up-kids.json](./103115-clean-up-kids.json) |
 | Clean'Em Up | 35709 | [35709-cleanem-up.json](./35709-cleanem-up.json) |
 | Cleaner | 119761 | [119761-cleaner.json](./119761-cleaner.json) |
@@ -8062,6 +8063,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Color Lines - Classic Puzzle | 103142 | [103142-color-lines-classic-puzzle.json](./103142-color-lines-classic-puzzle.json) |
 | Color Match - Balance Ball | 90327 | [90327-color-match-balance-ball.json](./90327-color-match-balance-ball.json) |
 | Color Matching | 234168 | [234168-color-matching.json](./234168-color-matching.json) |
+| Color Matching Game | 439188 | [439188-color-matching-game.json](./439188-color-matching-game.json) |
 | Color Maze | 184114 | [184114-color-maze.json](./184114-color-maze.json) |
 | Color Me !!! for Mac | 99375 | [99375-color-me-for-mac.json](./99375-color-me-for-mac.json) |
 | Color Meme | 107057 | [107057-color-meme.json](./107057-color-meme.json) |
@@ -12186,7 +12188,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crunchy Lunch | 183235 | [183235-crunchy-lunch.json](./183235-crunchy-lunch.json) |
 | Crunchy Numbers Math Arcade | 205082 | [205082-crunchy-numbers-math-arcade.json](./205082-crunchy-numbers-math-arcade.json) |
 | Crunky | 204200 | [204200-crunky.json](./204200-crunky.json) |
-| Crunky's Fun Rager | 303441 | [303441-crunkys-fun-rager.json](./303441-crunkys-fun-rager.json) |
 | Crupt | 196989 | [196989-crupt.json](./196989-crupt.json) |
 | Crusade in Europe | 25922 | [25922-crusade-in-europe.json](./25922-crusade-in-europe.json) |
 | Crusade of Deitra | 173296 | [173296-crusade-of-deitra.json](./173296-crusade-of-deitra.json) |
@@ -13431,6 +13432,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cutouts! | 93454 | [93454-cutouts.json](./93454-cutouts.json) |
 | Cutsies | 434280 | [434280-cutsies.json](./434280-cutsies.json) |
 | Cutteridge Estate: Gracious Host Pack | 435417 | [435417-cutteridge-estate-gracious-host-pack.json](./435417-cutteridge-estate-gracious-host-pack.json) |
+| CutThePic | 439193 | [439193-cutthepic.json](./439193-cutthepic.json) |
 | Cutthroat | 80929 | [80929-cutthroat.json](./80929-cutthroat.json) |
 | Cutthroat Cove | 166901 | [166901-cutthroat-cove.json](./166901-cutthroat-cove.json) |
 | Cutthroat Gunboat | 51419 | [51419-cutthroat-gunboat.json](./51419-cutthroat-gunboat.json) |
