@@ -2549,6 +2549,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Battle of Cubes | 90173 | [90173-battle-of-cubes.json](./90173-battle-of-cubes.json) |
 | Battle of Decay: Survival | 217015 | [217015-battle-of-decay-survival.json](./217015-battle-of-decay-survival.json) |
 | Battle of Destiny | 78601 | [78601-battle-of-destiny.json](./78601-battle-of-destiny.json) |
+| Battle of Doragon | 434202 | [434202-battle-of-doragon.json](./434202-battle-of-doragon.json) |
 | Battle of Dry Lake 24 | 26910 | [26910-battle-of-dry-lake-24.json](./26910-battle-of-dry-lake-24.json) |
 | Battle of Elemental Burst | 222259 | [222259-battle-of-elemental-burst.json](./222259-battle-of-elemental-burst.json) |
 | Battle of Elemental Reboost | 97305 | [97305-battle-of-elemental-reboost.json](./97305-battle-of-elemental-reboost.json) |
@@ -2786,7 +2787,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BattleCakes | 133006 | [133006-battlecakes.json](./133006-battlecakes.json) |
 | Battlecars | 32366 | [32366-battlecars.json](./32366-battlecars.json) |
 | Battlecaster | 188670 | [188670-battlecaster.json](./188670-battlecaster.json) |
-| BattleClaws | 297784 | [297784-battleclaws.json](./297784-battleclaws.json) |
 | Battlecode | 59612 | [59612-battlecode.json](./59612-battlecode.json) |
 | BattleCommand! | 21903 | [21903-battlecommand.json](./21903-battlecommand.json) |
 | Battlecon: Online | 82721 | [82721-battlecon-online.json](./82721-battlecon-online.json) |
@@ -4347,7 +4347,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Besiedelte Welten: Das alte Ägypten | 91559 | [91559-besiedelte-welten-das-alte-agypten.json](./91559-besiedelte-welten-das-alte-agypten.json) |
 | Besiege | 9047 | [9047-besiege.json](./9047-besiege.json) |
 | Besiege Together | 434434 | [434434-besiege-together.json](./434434-besiege-together.json) |
-| Besotted | 297805 | [297805-besotted.json](./297805-besotted.json) |
 | Bessarabian Nightmares | 188690 | [188690-bessarabian-nightmares.json](./188690-bessarabian-nightmares.json) |
 | Best Bout Boxing | 38543 | [38543-best-bout-boxing.json](./38543-best-bout-boxing.json) |
 | Best Buds | 32464 | [32464-best-buds.json](./32464-best-buds.json) |
@@ -8673,7 +8672,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bonerunner | 436664 | [436664-bonerunner.json](./436664-bonerunner.json) |
 | Bones 'n' Bullets | 118303 | [118303-bones-n-bullets.json](./118303-bones-n-bullets.json) |
 | Bones and Magic | 197431 | [197431-bones-and-magic.json](./197431-bones-and-magic.json) |
-| Bones Beneath | 298073 | [298073-bones-beneath.json](./298073-bones-beneath.json) |
 | Bones for Soup | 435468 | [435468-bones-for-soup.json](./435468-bones-for-soup.json) |
 | Bones game online | 63726 | [63726-bones-game-online.json](./63726-bones-game-online.json) |
 | Bones of Halloween | 221096 | [221096-bones-of-halloween.json](./221096-bones-of-halloween.json) |
