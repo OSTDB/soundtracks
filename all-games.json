@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T03:26:24.338Z",
-  "total_soundtracks": 5271,
+  "generated_at": "2026-12-29T03:36:17.146Z",
+  "total_soundtracks": 5277,
   "games": [
     {
       "igdb_id": 292844,
@@ -3319,6 +3319,19 @@
         {
           "album_name": "Arthur And The Invisibles Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1wR8BA0bv5RjbDpIFgF7XX",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 296862,
+      "game_name": "Artificial Fashionista",
+      "game_url": "https://ostdb.net/games/artificial-fashionista",
+      "albums": [
+        {
+          "album_name": "Artificial Fashionista Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2HwaZSrrHRXvuVrdtaw2vZ",
           "apple_music_url": "",
           "album_link_url": ""
         }
@@ -12138,6 +12151,19 @@
           "album_name": "Dancing Pandas Ranger's Path (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1vMwWAZlZWq1ves4LaHnnp",
           "apple_music_url": "https://music.apple.com/us/album/dancing-pandas-rangers-path-original-game-soundtrack/1799620675",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 296666,
+      "game_name": "Dandara",
+      "game_url": "https://ostdb.net/games/dandara",
+      "albums": [
+        {
+          "album_name": "Dandara (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5QUOHJl0ntqISxym7rWIxW",
+          "apple_music_url": "https://music.apple.com/us/album/dandara-official-soundtrack/1344683522",
           "album_link_url": ""
         }
       ]
@@ -37315,6 +37341,19 @@
       ]
     },
     {
+      "igdb_id": 297172,
+      "game_name": "One Fenix Down",
+      "game_url": "https://ostdb.net/games/one-fenix-down",
+      "albums": [
+        {
+          "album_name": "One Fenix Down (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/26GW131OVieiIszuwqyaXO",
+          "apple_music_url": "https://music.apple.com/us/album/one-fenix-down-original-video-game-soundtrack/6832428203",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 103408,
       "game_name": "One Hand Clapping",
       "game_url": "https://ostdb.net/games/one-hand-clapping",
@@ -39070,6 +39109,19 @@
       ]
     },
     {
+      "igdb_id": 297182,
+      "game_name": "Pest Apocalypse",
+      "game_url": "https://ostdb.net/games/pest-apocalypse",
+      "albums": [
+        {
+          "album_name": "Pest Apocalypse (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0YE0kJvdf18YppHVayuhDi",
+          "apple_music_url": "https://music.apple.com/us/album/pest-apocalypse-original-game-soundtrack/1820844723",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 343758,
       "game_name": "Pest Control",
       "game_url": "https://ostdb.net/games/pest-control",
@@ -40516,6 +40568,19 @@
           "album_name": "Prey (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7dsFpra92ogATVcROcJyZ1",
           "apple_music_url": "https://music.apple.com/us/album/prey-original-game-soundtrack/1532363198",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 297186,
+      "game_name": "Prickle",
+      "game_url": "https://ostdb.net/games/prickle",
+      "albums": [
+        {
+          "album_name": "Prickle (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7LznAad3lzjvE26JvkfWAG",
+          "apple_music_url": "https://music.apple.com/us/album/prickle-original-video-game-soundtrack-ep/1785675188",
           "album_link_url": ""
         }
       ]
@@ -59171,6 +59236,19 @@
         {
           "album_name": "Trover Saves the Universe (Official Soundtrack) [Deluxe Edition]",
           "spotify_url": "https://open.spotify.com/album/6GJQ4mCR4OXIlWm0QDOcIO",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 297042,
+      "game_name": "True Love For Her",
+      "game_url": "https://ostdb.net/games/true-love-for-her",
+      "albums": [
+        {
+          "album_name": "True Love For Her (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4LicCLwNPNMW38RDowgXLl",
           "apple_music_url": "",
           "album_link_url": ""
         }
