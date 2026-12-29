@@ -2275,7 +2275,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kindergarten | 215760 | [215760-kindergarten.json](./215760-kindergarten.json) |
 | Kindergarten | 29526 | [29526-kindergarten.json](./29526-kindergarten.json) |
 | Kindergarten 2 | 118637 | [118637-kindergarten-2.json](./118637-kindergarten-2.json) |
-| Kindergarten 3 | 300328 | [300328-kindergarten-3.json](./300328-kindergarten-3.json) |
 | Kindergarten Secret | 234102 | [234102-kindergarten-secret.json](./234102-kindergarten-secret.json) |
 | Kindergarten: Buddy Edition | 232999 | [232999-kindergarten-buddy-edition.json](./232999-kindergarten-buddy-edition.json) |
 | KindFolx | 149255 | [149255-kindfolx.json](./149255-kindfolx.json) |
