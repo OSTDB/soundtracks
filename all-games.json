@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T06:16:02.334Z",
-  "total_soundtracks": 5336,
+  "generated_at": "2026-12-29T06:26:24.073Z",
+  "total_soundtracks": 5339,
   "games": [
     {
       "igdb_id": 292844,
@@ -40989,6 +40989,19 @@
       ]
     },
     {
+      "igdb_id": 290113,
+      "game_name": "Potion Problem",
+      "game_url": "https://ostdb.net/games/potion-problem",
+      "albums": [
+        {
+          "album_name": "Potion Problem (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/68dHBn7bLGPI6dMW2eto8B",
+          "apple_music_url": "https://music.apple.com/us/album/potion-problem-original-game-soundtrack-ep/1778816774",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 75994,
       "game_name": "Potionomics",
       "game_url": "https://ostdb.net/games/potionomics",
@@ -55791,6 +55804,19 @@
       ]
     },
     {
+      "igdb_id": 290008,
+      "game_name": "The Haunting of Joni Evers",
+      "game_url": "https://ostdb.net/games/the-haunting-of-joni-evers",
+      "albums": [
+        {
+          "album_name": "The Haunting of Joni Evers (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5bmqb33ulgmvLHJPWyq9uI",
+          "apple_music_url": "https://music.apple.com/us/album/the-haunting-of-joni-evers-original-game-soundtrack/1791249769",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 120710,
       "game_name": "The Henry Stickmin Collection",
       "game_url": "https://ostdb.net/games/the-henry-stickmin-collection",
@@ -56642,6 +56668,19 @@
           "album_name": "The Midnight Walk (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/137eY5Pe8DpnI9V3CRONM0",
           "apple_music_url": "https://music.apple.com/us/album/the-midnight-walk-original-game-soundtrack/1810443668",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 289983,
+      "game_name": "The Midnight Walkers",
+      "game_url": "https://ostdb.net/games/the-midnight-walkers",
+      "albums": [
+        {
+          "album_name": "The Midnight Walkers (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3JreMQ7lggFhlJ6N9xvkmE",
+          "apple_music_url": "https://music.apple.com/us/album/the-midnight-walkers-original-game-soundtrack-ep/1883662760",
           "album_link_url": ""
         }
       ]
