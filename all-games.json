@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T02:56:20.074Z",
-  "total_soundtracks": 5258,
+  "generated_at": "2026-12-29T03:06:20.693Z",
+  "total_soundtracks": 5261,
   "games": [
     {
       "igdb_id": 292844,
@@ -15226,6 +15226,19 @@
       ]
     },
     {
+      "igdb_id": 298282,
+      "game_name": "Dragon Ruins",
+      "game_url": "https://ostdb.net/games/dragon-ruins",
+      "albums": [
+        {
+          "album_name": "Dragon Ruins (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3vigqm1RffEw2B2AiK5uEi",
+          "apple_music_url": "https://music.apple.com/us/album/dragon-ruins-original-video-game-soundtrack/1742331342",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 328277,
       "game_name": "Dragon Ruins II",
       "game_url": "https://ostdb.net/games/dragon-ruins-ii",
@@ -26603,6 +26616,19 @@
           "album_name": "inFAMOUS: Second Son (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1wKJmUvPUZvjpTuiWgMilm",
           "apple_music_url": "https://music.apple.com/us/album/infamous-second-son-original-soundtrack/1553239113",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 298280,
+      "game_name": "Infinicrypt",
+      "game_url": "https://ostdb.net/games/infinicrypt",
+      "albums": [
+        {
+          "album_name": "Infinicrypt (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4KjDcjXR74LQCAErSZE8j4",
+          "apple_music_url": "https://music.apple.com/us/album/infinicrypt-original-game-soundtrack/1895272662",
           "album_link_url": ""
         }
       ]
@@ -47208,6 +47234,19 @@
           "album_name": "SIREN ORIGINAL SOUNDTRACK (2023 Remaster)",
           "spotify_url": "https://open.spotify.com/album/2gLdyc8Y3sFqqPdmo1GCvi",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 298272,
+      "game_name": "Sirocco",
+      "game_url": "https://ostdb.net/games/sirocco",
+      "albums": [
+        {
+          "album_name": "Sirocco (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3LTHoFqcBKcUZuRxVLMaki",
+          "apple_music_url": "https://music.apple.com/us/album/sirocco-original-video-game-soundtrack/1842705101",
           "album_link_url": ""
         }
       ]
