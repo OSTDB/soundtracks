@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T01:26:51.947Z",
-  "total_missing": 252622,
+  "generated_at": "2026-12-29T01:37:15.693Z",
+  "total_missing": 252632,
   "games": [
     {
       "igdb_id": 191680,
@@ -64332,11 +64332,6 @@
       "file": "missing/A/193977-aria-of-god-killing.json"
     },
     {
-      "igdb_id": 302312,
-      "game_name": "Aria Skies",
-      "file": "missing/A/302312-aria-skies.json"
-    },
-    {
       "igdb_id": 56291,
       "game_name": "Aria: Aqua Ritmo",
       "file": "missing/A/56291-aria-aqua-ritmo.json"
@@ -85775,6 +85770,11 @@
       "igdb_id": 438530,
       "game_name": "Balance: Number Puzzle",
       "file": "missing/B/438530-balance-number-puzzle.json"
+    },
+    {
+      "igdb_id": 439175,
+      "game_name": "Balance: Tilt & Stack",
+      "file": "missing/B/439175-balance-tilt-and-stack.json"
     },
     {
       "igdb_id": 180826,
@@ -167752,6 +167752,11 @@
       "file": "missing/C/192102-chichens.json"
     },
     {
+      "igdb_id": 439183,
+      "game_name": "Chichi's Fuzzball",
+      "file": "missing/C/439183-chichis-fuzzball.json"
+    },
+    {
       "igdb_id": 183592,
       "game_name": "Chick 'N Sword",
       "file": "missing/C/183592-chick-n-sword.json"
@@ -178325,6 +178330,11 @@
       "igdb_id": 103115,
       "game_name": "Clean Up Kids",
       "file": "missing/C/103115-clean-up-kids.json"
+    },
+    {
+      "igdb_id": 439170,
+      "game_name": "Clean Up Your Space: Zero-G Tidy Up",
+      "file": "missing/C/439170-clean-up-your-space-zero-g-tidy-up.json"
     },
     {
       "igdb_id": 35709,
@@ -222590,6 +222600,11 @@
       "igdb_id": 215436,
       "game_name": "Darts",
       "file": "missing/D/215436-darts.json"
+    },
+    {
+      "igdb_id": 439178,
+      "game_name": "Darts",
+      "file": "missing/D/439178-darts.json"
     },
     {
       "igdb_id": 69828,
@@ -371572,6 +371587,11 @@
       "file": "missing/G/255753-gas-station-inc.json"
     },
     {
+      "igdb_id": 439177,
+      "game_name": "Gas Station Isolation: The Late Visitor",
+      "file": "missing/G/439177-gas-station-isolation-the-late-visitor.json"
+    },
+    {
       "igdb_id": 122522,
       "game_name": "Gas Station Simulator",
       "file": "missing/G/122522-gas-station-simulator.json"
@@ -417947,6 +417967,11 @@
       "file": "missing/H/130922-haustoria.json"
     },
     {
+      "igdb_id": 439168,
+      "game_name": "Hautzendorferhof",
+      "file": "missing/H/439168-hautzendorferhof.json"
+    },
+    {
       "igdb_id": 193901,
       "game_name": "Havana Chronicle",
       "file": "missing/H/193901-havana-chronicle.json"
@@ -444155,6 +444180,11 @@
       "igdb_id": 55664,
       "game_name": "Horde Attack",
       "file": "missing/H/55664-horde-attack.json"
+    },
+    {
+      "igdb_id": 439173,
+      "game_name": "Horde Below",
+      "file": "missing/H/439173-horde-below.json"
     },
     {
       "igdb_id": 223199,
@@ -608322,11 +608352,6 @@
       "file": "missing/M/230661-minerador.json"
     },
     {
-      "igdb_id": 302438,
-      "game_name": "Mineral",
-      "file": "missing/M/302438-mineral.json"
-    },
-    {
       "igdb_id": 212003,
       "game_name": "Mineralis",
       "file": "missing/M/212003-mineralis.json"
@@ -770177,6 +770202,11 @@
       "file": "missing/P/433540-pupiils.json"
     },
     {
+      "igdb_id": 439172,
+      "game_name": "Puploo",
+      "file": "missing/P/439172-puploo.json"
+    },
+    {
       "igdb_id": 129428,
       "game_name": "Pupper Park",
       "file": "missing/P/129428-pupper-park.json"
@@ -776090,6 +776120,11 @@
       "igdb_id": 130889,
       "game_name": "Q&Q Answers",
       "file": "missing/Q/130889-q-and-q-answers.json"
+    },
+    {
+      "igdb_id": 439179,
+      "game_name": "q0re",
+      "file": "missing/Q/439179-q0re.json"
     },
     {
       "igdb_id": 170355,
@@ -812232,6 +812267,11 @@
       "file": "missing/R/84044-rickos-island.json"
     },
     {
+      "igdb_id": 439169,
+      "game_name": "Ricksha",
+      "file": "missing/R/439169-ricksha.json"
+    },
+    {
       "igdb_id": 223225,
       "game_name": "Rickstones",
       "file": "missing/R/223225-rickstones.json"
@@ -832975,6 +833015,11 @@
       "igdb_id": 133021,
       "game_name": "Rude Racers: 2D Combat Racing",
       "file": "missing/R/133021-rude-racers-2d-combat-racing.json"
+    },
+    {
+      "igdb_id": 439182,
+      "game_name": "Rudler",
+      "file": "missing/R/439182-rudler.json"
     },
     {
       "igdb_id": 66646,
@@ -912527,11 +912572,6 @@
       "file": "missing/S/52070-solmec-hollow-planet.json"
     },
     {
-      "igdb_id": 302321,
-      "game_name": "Solnox: Grimoire of Seasons",
-      "file": "missing/S/302321-solnox-grimoire-of-seasons.json"
-    },
-    {
       "igdb_id": 145987,
       "game_name": "Solo",
       "file": "missing/S/145987-solo.json"
@@ -920772,11 +920812,6 @@
       "file": "missing/S/192494-soul-in-the-chamber.json"
     },
     {
-      "igdb_id": 302382,
-      "game_name": "Soul Interface",
-      "file": "missing/S/302382-soul-interface.json"
-    },
-    {
       "igdb_id": 116743,
       "game_name": "Soul Island",
       "file": "missing/S/116743-soul-island.json"
@@ -924940,6 +924975,11 @@
       "igdb_id": 172531,
       "game_name": "Space Fighter",
       "file": "missing/S/172531-space-fighter.json"
+    },
+    {
+      "igdb_id": 439181,
+      "game_name": "Space Fighter",
+      "file": "missing/S/439181-space-fighter.json"
     },
     {
       "igdb_id": 55674,
@@ -1125242,6 +1125282,11 @@
       "file": "missing/T/360190-tower-of-ashes.json"
     },
     {
+      "igdb_id": 439220,
+      "game_name": "Tower of Awakening",
+      "file": "missing/T/439220-tower-of-awakening.json"
+    },
+    {
       "igdb_id": 362411,
       "game_name": "Tower of Ba*bel",
       "file": "missing/T/362411-tower-of-ba-bel.json"
@@ -1180625,6 +1180670,11 @@
       "igdb_id": 334483,
       "game_name": "Vermin Control",
       "file": "missing/V/334483-vermin-control.json"
+    },
+    {
+      "igdb_id": 439176,
+      "game_name": "Vermin Cull",
+      "file": "missing/V/439176-vermin-cull.json"
     },
     {
       "igdb_id": 235157,
