@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T05:16:00.041Z",
-  "total_soundtracks": 5312,
+  "generated_at": "2026-12-29T05:26:10.000Z",
+  "total_soundtracks": 5317,
   "games": [
     {
       "igdb_id": 292844,
@@ -2376,6 +2376,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/ancestors-the-humankind-odyssey-official-soundtrack/1527723283?uo=4",
           "album_link_url": "https://album.link/i/1527723283"
+        }
+      ]
+    },
+    {
+      "igdb_id": 291888,
+      "game_name": "Anchored Hearts: A Tale of Destiny",
+      "game_url": "https://ostdb.net/games/anchored-hearts-a-tale-of-destiny",
+      "albums": [
+        {
+          "album_name": "Anchored Hearts: A Tale of Destiny (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5FACqnO4MZ0NXcPxnTg23E",
+          "apple_music_url": "https://music.apple.com/us/album/anchored-hearts-a-tale-of-destiny-original-game-soundtrack/1758934167",
+          "album_link_url": ""
         }
       ]
     },
@@ -23655,6 +23668,19 @@
       ]
     },
     {
+      "igdb_id": 292242,
+      "game_name": "Habitatrix",
+      "game_url": "https://ostdb.net/games/habitatrix",
+      "albums": [
+        {
+          "album_name": "Habitatrix (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/55t6DAEhh88d1ycVZILdjn",
+          "apple_music_url": "https://music.apple.com/us/album/habitatrix-original-soundtrack/1750160537",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 344475,
       "game_name": "Hablet",
       "game_url": "https://ostdb.net/games/hablet",
@@ -28915,6 +28941,19 @@
           "album_name": "Kingdom Two Crowns (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4IZBzxRvq3dpatppks4YLO",
           "apple_music_url": "https://music.apple.com/us/album/kingdom-two-crowns-original-soundtrack/1445483511",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 291949,
+      "game_name": "Kingdom Two Crowns: Call of Olympus",
+      "game_url": "https://ostdb.net/games/kingdom-two-crowns-call-of-olympus",
+      "albums": [
+        {
+          "album_name": "Kingdom Two Crowns: Call of Olympus (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7aRh1ZB7T5EHX96UcS42lg",
+          "apple_music_url": "https://music.apple.com/us/album/kingdom-two-crowns-call-of-olympus-original-soundtrack/1772202853",
           "album_link_url": ""
         }
       ]
@@ -36644,6 +36683,19 @@
           "album_name": "NO HAPPY DAYS SOUNDTRACK",
           "spotify_url": "https://open.spotify.com/album/2xQq80BhZ0h6REefKTUktr",
           "apple_music_url": "https://music.apple.com/us/album/no-happy-days-soundtrack/1774198422",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 292448,
+      "game_name": "No Heroes Here 2",
+      "game_url": "https://ostdb.net/games/no-heroes-here-2",
+      "albums": [
+        {
+          "album_name": "No Heroes Here 2 (Official Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4Xo3jk1Kjio48qM2W1ZARX",
+          "apple_music_url": "https://music.apple.com/us/album/no-heroes-here-2-official-game-soundtrack-ep/1831437956",
           "album_link_url": ""
         }
       ]
@@ -44580,6 +44632,19 @@
           "album_name": "Rogue Quest (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3l0jgiXgguHXTmYyfmTTGB",
           "apple_music_url": "https://music.apple.com/us/album/rogue-quest-original-video-game-soundtrack/1497498424",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 292227,
+      "game_name": "Rogue Trooper",
+      "game_url": "https://ostdb.net/games/rogue-trooper",
+      "albums": [
+        {
+          "album_name": "Rogue Trooper (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4zgYUFJfMNUzy8q53GnxIu",
+          "apple_music_url": "https://music.apple.com/us/album/rogue-trooper-original-game-soundtrack/1656368982",
           "album_link_url": ""
         }
       ]
