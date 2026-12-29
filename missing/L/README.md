@@ -3362,7 +3362,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Life Combinations | 117479 | [117479-life-combinations.json](./117479-life-combinations.json) |
 | Life Crush Story | 205152 | [205152-life-crush-story.json](./205152-life-crush-story.json) |
 | Life Diviner | 184803 | [184803-life-diviner.json](./184803-life-diviner.json) |
-| Life Eater | 289431 | [289431-life-eater.json](./289431-life-eater.json) |
 | Life ed | 118596 | [118596-life-ed.json](./118596-life-ed.json) |
 | Life Eternal | 225235 | [225235-life-eternal.json](./225235-life-eternal.json) |
 | Life Finds A Way | 152622 | [152622-life-finds-a-way.json](./152622-life-finds-a-way.json) |
