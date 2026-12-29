@@ -10911,6 +10911,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Moirs | 169613 | [169613-moirs.json](./169613-moirs.json) |
 | Moji Bowling | 92115 | [92115-moji-bowling.json](./92115-moji-bowling.json) |
 | Moji Puzzle Kotoda Maru | 222483 | [222483-moji-puzzle-kotoda-maru.json](./222483-moji-puzzle-kotoda-maru.json) |
+| Moji Snake | 439049 | [439049-moji-snake.json](./439049-moji-snake.json) |
 | Mojib-Ribbon | 25097 | [25097-mojib-ribbon.json](./25097-mojib-ribbon.json) |
 | Mojica | 155916 | [155916-mojica.json](./155916-mojica.json) |
 | Mojika: Truth Rears Its Ugly Head | 314804 | [314804-mojika-truth-rears-its-ugly-head.json](./314804-mojika-truth-rears-its-ugly-head.json) |
@@ -14132,6 +14133,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Multiverse Loot Hunter: Three Kingdoms | 320820 | [320820-multiverse-loot-hunter-three-kingdoms.json](./320820-multiverse-loot-hunter-three-kingdoms.json) |
 | Multiverse Mercenaries | 220918 | [220918-multiverse-mercenaries.json](./220918-multiverse-mercenaries.json) |
 | Multiverse Racer | 185509 | [185509-multiverse-racer.json](./185509-multiverse-racer.json) |
+| Multiverse: Rise of Champions | 439158 | [439158-multiverse-rise-of-champions.json](./439158-multiverse-rise-of-champions.json) |
 | Multiversepool | 223745 | [223745-multiversepool.json](./223745-multiversepool.json) |
 | MultiVersus: Founder's Pack - Deluxe Edition | 212309 | [212309-multiversus-founders-pack-deluxe-edition.json](./212309-multiversus-founders-pack-deluxe-edition.json) |
 | MultiVersus: Founder's Pack - Premium Edition | 212308 | [212308-multiversus-founders-pack-premium-edition.json](./212308-multiversus-founders-pack-premium-edition.json) |
@@ -15811,6 +15813,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | My Western Horse 3D | 84708 | [84708-my-western-horse-3d.json](./84708-my-western-horse-3d.json) |
 | My Wet Leto Comic | 129118 | [129118-my-wet-leto-comic.json](./129118-my-wet-leto-comic.json) |
 | My Wife | 163577 | [163577-my-wife.json](./163577-my-wife.json) |
+| My Wife Doesn't Know About the Mountain | 439055 | [439055-my-wife-doesnt-know-about-the-mountain.json](./439055-my-wife-doesnt-know-about-the-mountain.json) |
 | My Wife is a Princess | 216992 | [216992-my-wife-is-a-princess.json](./216992-my-wife-is-a-princess.json) |
 | My Winter Album | 212412 | [212412-my-winter-album.json](./212412-my-winter-album.json) |
 | My Wolf Girlfriend | 206199 | [206199-my-wolf-girlfriend.json](./206199-my-wolf-girlfriend.json) |
