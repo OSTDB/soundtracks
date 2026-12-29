@@ -11807,7 +11807,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prince of Persia: The Lost Crown - Complete Upgrade Pack | 317691 | [317691-prince-of-persia-the-lost-crown-complete-upgrade-pack.json](./317691-prince-of-persia-the-lost-crown-complete-upgrade-pack.json) |
 | Prince of Persia: The Lost Crown - Dark Prince Skin | 317689 | [317689-prince-of-persia-the-lost-crown-dark-prince-skin.json](./317689-prince-of-persia-the-lost-crown-dark-prince-skin.json) |
 | Prince of Persia: The Lost Crown - Deluxe Edition | 252992 | [252992-prince-of-persia-the-lost-crown-deluxe-edition.json](./252992-prince-of-persia-the-lost-crown-deluxe-edition.json) |
-| Prince of Persia: The Lost Crown - Mask of Darkness | 305240 | [305240-prince-of-persia-the-lost-crown-mask-of-darkness.json](./305240-prince-of-persia-the-lost-crown-mask-of-darkness.json) |
 | Prince of Persia: The Lost Crown - Two Thrones Skin | 317690 | [317690-prince-of-persia-the-lost-crown-two-thrones-skin.json](./317690-prince-of-persia-the-lost-crown-two-thrones-skin.json) |
 | Prince of Persia: The Sands of Time | 142650 | [142650-prince-of-persia-the-sands-of-time.json](./142650-prince-of-persia-the-sands-of-time.json) |
 | Prince of Persia: The Sands of Time | 213051 | [213051-prince-of-persia-the-sands-of-time.json](./213051-prince-of-persia-the-sands-of-time.json) |
@@ -11854,7 +11853,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Princess Defender: Episode 1 | 195326 | [195326-princess-defender-episode-1.json](./195326-princess-defender-episode-1.json) |
 | Princess Doll Dress Up Games | 301199 | [301199-princess-doll-dress-up-games.json](./301199-princess-doll-dress-up-games.json) |
 | Princess Drawing! | 206504 | [206504-princess-drawing.json](./206504-princess-drawing.json) |
-| Princess Dress Up | 305586 | [305586-princess-dress-up.json](./305586-princess-dress-up.json) |
 | Princess Edge: Dragonstone | 26525 | [26525-princess-edge-dragonstone.json](./26525-princess-edge-dragonstone.json) |
 | Princess Erch | 165741 | [165741-princess-erch.json](./165741-princess-erch.json) |
 | Princess escape | 174119 | [174119-princess-escape.json](./174119-princess-escape.json) |
