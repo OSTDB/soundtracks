@@ -1969,7 +1969,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Majong Classic | 87991 | [87991-majong-classic.json](./87991-majong-classic.json) |
 | Majong Classic 2 - World of Travel Pro | 90038 | [90038-majong-classic-2-world-of-travel-pro.json](./90038-majong-classic-2-world-of-travel-pro.json) |
 | Major Blink: Berks 2 | 60525 | [60525-major-blink-berks-2.json](./60525-major-blink-berks-2.json) |
-| Major Bullet | 292630 | [292630-major-bullet.json](./292630-major-bullet.json) |
 | Major Bummer Dude: Lassi Quest RON | 71010 | [71010-major-bummer-dude-lassi-quest-ron.json](./71010-major-bummer-dude-lassi-quest-ron.json) |
 | Major Dream: Major Wii: Perfect Closer | 61412 | [61412-major-dream-major-wii-perfect-closer.json](./61412-major-dream-major-wii-perfect-closer.json) |
 | Major Dream: Major Wii! Nagero Gyroball!! | 61411 | [61411-major-dream-major-wii-nagero-gyroball.json](./61411-major-dream-major-wii-nagero-gyroball.json) |
