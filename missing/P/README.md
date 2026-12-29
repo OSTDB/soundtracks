@@ -3931,6 +3931,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Persona Q2: New Cinema Labyrinth - Showtime Premium Edition | 136347 | [136347-persona-q2-new-cinema-labyrinth-showtime-premium-edition.json](./136347-persona-q2-new-cinema-labyrinth-showtime-premium-edition.json) |
 | Persona5: The Phantom X | 242315 | [242315-persona5-the-phantom-x.json](./242315-persona5-the-phantom-x.json) |
 | Persona5: The Phantom X - Main Story Chapter 3: Unconditional Love Final Phase | 438947 | [438947-persona5-the-phantom-x-main-story-chapter-3-unconditional-love-final-phase.json](./438947-persona5-the-phantom-x-main-story-chapter-3-unconditional-love-final-phase.json) |
+| Persona5: The Phantom X - Main Story Chapter 4: The Masks We Wear Final Phase | 438570 | [438570-persona5-the-phantom-x-main-story-chapter-4-the-masks-we-wear-final-phase.json](./438570-persona5-the-phantom-x-main-story-chapter-4-the-masks-we-wear-final-phase.json) |
+| Persona5: The Phantom X - Main Story Chapter 5: Bring to Light | 438571 | [438571-persona5-the-phantom-x-main-story-chapter-5-bring-to-light.json](./438571-persona5-the-phantom-x-main-story-chapter-5-bring-to-light.json) |
 | Personal Arcade Volume One | 79947 | [79947-personal-arcade-volume-one.json](./79947-personal-arcade-volume-one.json) |
 | Personal Chef to the Stars | 218707 | [218707-personal-chef-to-the-stars.json](./218707-personal-chef-to-the-stars.json) |
 | Personal Finance Simulator | 292977 | [292977-personal-finance-simulator.json](./292977-personal-finance-simulator.json) |
@@ -10257,6 +10259,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Portal Brawlers | 310746 | [310746-portal-brawlers.json](./310746-portal-brawlers.json) |
 | Portal Defect | 155383 | [155383-portal-defect.json](./155383-portal-defect.json) |
 | Portal Defenders | 300449 | [300449-portal-defenders.json](./300449-portal-defenders.json) |
+| Portal Defenders: Fast Break! | 439214 | [439214-portal-defenders-fast-break.json](./439214-portal-defenders-fast-break.json) |
 | Portal Defense | 207516 | [207516-portal-defense.json](./207516-portal-defense.json) |
 | Portal Dogs | 130981 | [130981-portal-dogs.json](./130981-portal-dogs.json) |
 | Portal Dungeon | 201598 | [201598-portal-dungeon.json](./201598-portal-dungeon.json) |
@@ -11380,6 +11383,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Primal Legends | 57804 | [57804-primal-legends.json](./57804-primal-legends.json) |
 | Primal Light | 122794 | [122794-primal-light.json](./122794-primal-light.json) |
 | Primal Man Simulator | 149560 | [149560-primal-man-simulator.json](./149560-primal-man-simulator.json) |
+| Primal Nexus | 438574 | [438574-primal-nexus.json](./438574-primal-nexus.json) |
 | Primal Omen | 216950 | [216950-primal-omen.json](./216950-primal-omen.json) |
 | Primal Planet | 243924 | [243924-primal-planet.json](./243924-primal-planet.json) |
 | Primal Prey | 71345 | [71345-primal-prey.json](./71345-primal-prey.json) |
@@ -14012,6 +14016,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pupa | 310221 | [310221-pupa.json](./310221-pupa.json) |
 | PuPaiPo Space Deluxe | 126969 | [126969-pupaipo-space-deluxe.json](./126969-pupaipo-space-deluxe.json) |
 | Pupiils | 433540 | [433540-pupiils.json](./433540-pupiils.json) |
+| Puploo | 439172 | [439172-puploo.json](./439172-puploo.json) |
 | Pupper Park | 129428 | [129428-pupper-park.json](./129428-pupper-park.json) |
 | Pupper's Garden | 151954 | [151954-puppers-garden.json](./151954-puppers-garden.json) |
 | Pupperazzi | 119108 | [119108-pupperazzi.json](./119108-pupperazzi.json) |
