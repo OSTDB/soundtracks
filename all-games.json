@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T03:16:14.921Z",
-  "total_soundtracks": 5266,
+  "generated_at": "2026-12-29T03:26:24.338Z",
+  "total_soundtracks": 5271,
   "games": [
     {
       "igdb_id": 292844,
@@ -11471,6 +11471,19 @@
       ]
     },
     {
+      "igdb_id": 297103,
+      "game_name": "Crown Jewelz",
+      "game_url": "https://ostdb.net/games/crown-jewelz",
+      "albums": [
+        {
+          "album_name": "Crown Jewelz (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5vndkrzfJgnw1y0orIiKzJ",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 208416,
       "game_name": "Crown Wars: The Black Prince",
       "game_url": "https://ostdb.net/games/crown-wars-the-black-prince",
@@ -11531,6 +11544,19 @@
           "album_name": "Crusader Kings III: Khans of the Steppe (Original Deluxe Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1XQsZbSYA2rEwSbmmIa4NG",
           "apple_music_url": "https://music.apple.com/us/album/crusader-kings-iii-khans-of-the-steppe-original/1816185021",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 297104,
+      "game_name": "Crusader Kings III: Roads to Power",
+      "game_url": "https://ostdb.net/games/crusader-kings-iii-roads-to-power",
+      "albums": [
+        {
+          "album_name": "Crusader Kings III: Roads to Power (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4HdGzl1hoQHuZDFVyyq8do",
+          "apple_music_url": "https://music.apple.com/us/album/crusader-kings-iii-roads-to-power-original-game-soundtrack/1769479990",
           "album_link_url": ""
         }
       ]
@@ -19798,6 +19824,19 @@
       ]
     },
     {
+      "igdb_id": 297122,
+      "game_name": "Flora & Fauna",
+      "game_url": "https://ostdb.net/games/flora-and-fauna",
+      "albums": [
+        {
+          "album_name": "Flora & Fauna (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6X8JZtlCguck9ClXPsQixR",
+          "apple_music_url": "https://music.apple.com/us/album/flora-fauna-original-soundtrack/1643738806",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 34922,
       "game_name": "Florensia",
       "game_url": "https://ostdb.net/games/florensia",
@@ -20786,6 +20825,19 @@
           "album_name": "Fulcrum Defender (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3rF6fLmTs7993LFZJSu33L",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 297129,
+      "game_name": "Fun with Ragdolls Plus",
+      "game_url": "https://ostdb.net/games/fun-with-ragdolls-plus",
+      "albums": [
+        {
+          "album_name": "Fun with Ragdolls Plus (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1JQTxo2hgBf2DIOv6XM4sf",
+          "apple_music_url": "https://music.apple.com/us/album/fun-with-ragdolls-plus-original-video-game-soundtrack/6768769284",
           "album_link_url": ""
         }
       ]
@@ -42000,6 +42052,19 @@
           "album_name": "Reaper's Odyssey (The Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/360pMCaGlnQHUl25Dytqet",
           "apple_music_url": "https://music.apple.com/us/album/reapers-odyssey-the-official-soundtrack/1754484715",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 297561,
+      "game_name": "Reaper's Rite",
+      "game_url": "https://ostdb.net/games/reapers-rite",
+      "albums": [
+        {
+          "album_name": "Reaper's Rite (Official Short Visual Novel Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2BxpMJov6onK34MCVT3MbB",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
