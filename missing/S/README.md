@@ -10375,7 +10375,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sirius-1 | 92129 | [92129-sirius-1.json](./92129-sirius-1.json) |
 | Sirius-4 | 270918 | [270918-sirius-4.json](./270918-sirius-4.json) |
 | Sirius: Age of the Free Agents | 115075 | [115075-sirius-age-of-the-free-agents.json](./115075-sirius-age-of-the-free-agents.json) |
-| Sirocco | 298272 | [298272-sirocco.json](./298272-sirocco.json) |
 | SirVive | 334563 | [334563-sirvive.json](./334563-sirvive.json) |
 | Sirwood | 141708 | [141708-sirwood.json](./141708-sirwood.json) |
 | Sis and Bro The Cyborg Siblings | 292962 | [292962-sis-and-bro-the-cyborg-siblings.json](./292962-sis-and-bro-the-cyborg-siblings.json) |
