@@ -1731,6 +1731,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hatland Adventures | 35818 | [35818-hatland-adventures.json](./35818-hatland-adventures.json) |
 | Hatman | 427773 | [427773-hatman.json](./427773-hatman.json) |
 | Hatman | 57239 | [57239-hatman.json](./57239-hatman.json) |
+| Hato | 439458 | [439458-hato.json](./439458-hato.json) |
 | Hatoful Boyfriend | 8874 | [8874-hatoful-boyfriend.json](./8874-hatoful-boyfriend.json) |
 | Hatoful Boyfriend: Holiday Star | 14397 | [14397-hatoful-boyfriend-holiday-star.json](./14397-hatoful-boyfriend-holiday-star.json) |
 | Hatred | 7857 | [7857-hatred.json](./7857-hatred.json) |
