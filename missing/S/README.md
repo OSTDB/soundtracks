@@ -1436,6 +1436,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sandfall | 172923 | [172923-sandfall.json](./172923-sandfall.json) |
 | Sandhill Architectures | 106407 | [106407-sandhill-architectures.json](./106407-sandhill-architectures.json) |
 | Sandiego Inc. | 98120 | [98120-sandiego-inc.json](./98120-sandiego-inc.json) |
+| Sandjob | 439451 | [439451-sandjob.json](./439451-sandjob.json) |
 | Sandman | 216305 | [216305-sandman.json](./216305-sandman.json) |
 | Sandman Academy | 95691 | [95691-sandman-academy.json](./95691-sandman-academy.json) |
 | Sandmen | 117316 | [117316-sandmen.json](./117316-sandmen.json) |
@@ -6738,6 +6739,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sheepy | 300738 | [300738-sheepy.json](./300738-sheepy.json) |
 | Sheer Poison | 142884 | [142884-sheer-poison.json](./142884-sheer-poison.json) |
 | Sheesh Adventures | 58492 | [58492-sheesh-adventures.json](./58492-sheesh-adventures.json) |
+| Sheet Happens | 439455 | [439455-sheet-happens.json](./439455-sheet-happens.json) |
 | Sheldon Cooper Presents Fun with Flags | 180632 | [180632-sheldon-cooper-presents-fun-with-flags.json](./180632-sheldon-cooper-presents-fun-with-flags.json) |
 | Shelf | 278694 | [278694-shelf.json](./278694-shelf.json) |
 | Shelf Heroes | 336147 | [336147-shelf-heroes.json](./336147-shelf-heroes.json) |
@@ -12956,6 +12958,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Snakebird Complete | 239519 | [239519-snakebird-complete.json](./239519-snakebird-complete.json) |
 | SnakeBird NES | 228690 | [228690-snakebird-nes.json](./228690-snakebird-nes.json) |
 | Snakebird Primer | 115003 | [115003-snakebird-primer.json](./115003-snakebird-primer.json) |
+| Snakebyte | 439478 | [439478-snakebyte.json](./439478-snakebyte.json) |
 | SnakeByte | 193470 | [193470-snakebyte.json](./193470-snakebyte.json) |
 | Snakecremental | 341463 | [341463-snakecremental.json](./341463-snakecremental.json) |
 | SnakeGame | 193028 | [193028-snakegame.json](./193028-snakegame.json) |
@@ -16953,6 +16956,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Force | 336915 | [336915-space-force.json](./336915-space-force.json) |
 | Space Force | 72432 | [72432-space-force.json](./72432-space-force.json) |
 | Space Force Squadron | 155860 | [155860-space-force-squadron.json](./155860-space-force-squadron.json) |
+| Space Force Z | 439496 | [439496-space-force-z.json](./439496-space-force-z.json) |
 | Space Force: Rogue Universe | 10259 | [10259-space-force-rogue-universe.json](./10259-space-force-rogue-universe.json) |
 | Space Fortress | 66807 | [66807-space-fortress.json](./66807-space-fortress.json) |
 | Space Fox Kimi | 107843 | [107843-space-fox-kimi.json](./107843-space-fox-kimi.json) |
@@ -18843,6 +18847,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spider Tanks | 175785 | [175785-spider-tanks.json](./175785-spider-tanks.json) |
 | Spider Trouble | 199935 | [199935-spider-trouble.json](./199935-spider-trouble.json) |
 | Spider Ultimate | 100738 | [100738-spider-ultimate.json](./100738-spider-ultimate.json) |
+| Spider-880 | 439501 | [439501-spider-880.json](./439501-spider-880.json) |
 | Spider-Cube | 233312 | [233312-spider-cube.json](./233312-spider-cube.json) |
 | Spider-Guy: Trapped in the Cheese Place | 291773 | [291773-spider-guy-trapped-in-the-cheese-place.json](./291773-spider-guy-trapped-in-the-cheese-place.json) |
 | Spider-Man | 19114 | [19114-spider-man.json](./19114-spider-man.json) |
@@ -28823,6 +28828,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Smash T.V. | 218750 | [218750-super-smash-t-v.json](./218750-super-smash-t-v.json) |
 | Super Smash the Office | 174839 | [174839-super-smash-the-office.json](./174839-super-smash-the-office.json) |
 | Super Smash X | 435877 | [435877-super-smash-x.json](./435877-super-smash-x.json) |
+| Super Smoothie | 439461 | [439461-super-smoothie.json](./439461-super-smoothie.json) |
 | Super Snake | 71997 | [71997-super-snake.json](./71997-super-snake.json) |
 | Super Snake 3D | 134940 | [134940-super-snake-3d.json](./134940-super-snake-3d.json) |
 | Super Snake Block | 211307 | [211307-super-snake-block.json](./211307-super-snake-block.json) |
@@ -29490,6 +29496,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Supernova Shards | 274705 | [274705-supernova-shards.json](./274705-supernova-shards.json) |
 | Supernova Tactics | 211287 | [211287-supernova-tactics.json](./211287-supernova-tactics.json) |
 | Supernova TD | 158333 | [158333-supernova-td.json](./158333-supernova-td.json) |
+| SuperNova1 | 439483 | [439483-supernova1.json](./439483-supernova1.json) |
+| SuperNova2 | 439485 | [439485-supernova2.json](./439485-supernova2.json) |
 | SuperOffice | 216904 | [216904-superoffice.json](./216904-superoffice.json) |
 | Superola and the Lost Burgers | 87475 | [87475-superola-and-the-lost-burgers.json](./87475-superola-and-the-lost-burgers.json) |
 | Superola: Champion Edition | 199543 | [199543-superola-champion-edition.json](./199543-superola-champion-edition.json) |
