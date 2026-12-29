@@ -3047,6 +3047,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Orbitum | 230323 | [230323-orbitum.json](./230323-orbitum.json) |
 | Orbituous | 339908 | [339908-orbituous.json](./339908-orbituous.json) |
 | Orbius | 279499 | [279499-orbius.json](./279499-orbius.json) |
+| Orbivore | 439262 | [439262-orbivore.json](./439262-orbivore.json) |
 | Orbiz | 30115 | [30115-orbiz.json](./30115-orbiz.json) |
 | Orblitz | 75630 | [75630-orblitz.json](./75630-orblitz.json) |
 | Orbo's Exodus | 314907 | [314907-orbos-exodus.json](./314907-orbos-exodus.json) |
@@ -4009,6 +4010,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Out of Time | 122135 | [122135-out-of-time.json](./122135-out-of-time.json) |
 | Out of Touch! | 319856 | [319856-out-of-touch.json](./319856-out-of-touch.json) |
 | Out of Tune | 107054 | [107054-out-of-tune.json](./107054-out-of-tune.json) |
+| Out of Tune | 439271 | [439271-out-of-tune.json](./439271-out-of-tune.json) |
 | Out of Your Mind | 318319 | [318319-out-of-your-mind.json](./318319-out-of-your-mind.json) |
 | Out on a Liminal | 178940 | [178940-out-on-a-liminal.json](./178940-out-on-a-liminal.json) |
 | Out Racing: Arcade Memory | 294835 | [294835-out-racing-arcade-memory.json](./294835-out-racing-arcade-memory.json) |
