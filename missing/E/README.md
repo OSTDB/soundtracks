@@ -5318,7 +5318,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Exitium - Saviors of Vardonia | 38706 | [38706-exitium-saviors-of-vardonia.json](./38706-exitium-saviors-of-vardonia.json) |
 | ExitMan Deluxe | 233802 | [233802-exitman-deluxe.json](./233802-exitman-deluxe.json) |
 | Exitor | 230958 | [230958-exitor.json](./230958-exitor.json) |
-| Exitus | 290619 | [290619-exitus.json](./290619-exitus.json) |
 | Exive | 110551 | [110551-exive.json](./110551-exive.json) |
 | Exmortis | 196724 | [196724-exmortis.json](./196724-exmortis.json) |
 | Exmortis 2 | 242164 | [242164-exmortis-2.json](./242164-exmortis-2.json) |
