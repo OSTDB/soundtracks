@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T04:06:00.754Z",
-  "total_soundtracks": 5284,
+  "generated_at": "2026-12-29T04:16:05.631Z",
+  "total_soundtracks": 5287,
   "games": [
     {
       "igdb_id": 292844,
@@ -44325,6 +44325,19 @@
       ]
     },
     {
+      "igdb_id": 295403,
+      "game_name": "RollScape",
+      "game_url": "https://ostdb.net/games/rollscape",
+      "albums": [
+        {
+          "album_name": "RollScape (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/55dlwZdgLFzsDxOZ2IT7hm",
+          "apple_music_url": "https://music.apple.com/us/album/rollscape-original-game-soundtrack/1751678682",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 14509,
       "game_name": "Romance of the Three Kingdoms",
       "game_url": "https://ostdb.net/games/romance-of-the-three-kingdoms",
@@ -49485,6 +49498,19 @@
           "album_name": "Species: Unknown (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/78D1zAJeMj4AiKGIua1rve",
           "apple_music_url": "https://music.apple.com/us/album/species-unknown-original-video-game-soundtrack/1848843481",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 295463,
+      "game_name": "Spectral Synergy",
+      "game_url": "https://ostdb.net/games/spectral-synergy",
+      "albums": [
+        {
+          "album_name": "Spectral Synergy (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2xvuV9bPVUFFO6QuMnJ0wm",
+          "apple_music_url": "https://music.apple.com/us/album/spectral-synergy-original-game-soundtrack/1839170266",
           "album_link_url": ""
         }
       ]
@@ -55201,6 +55227,19 @@
           "album_name": "The Home County (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6k7ACYxlRT9gCDu1LbNUdI",
           "apple_music_url": "https://music.apple.com/us/album/the-home-county-original-game-soundtrack/1844443367",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 295380,
+      "game_name": "The Horror at Highrook",
+      "game_url": "https://ostdb.net/games/the-horror-at-highrook",
+      "albums": [
+        {
+          "album_name": "The Horror At Highrook (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4tP280663OmyDPlLgECKhF",
+          "apple_music_url": "https://music.apple.com/us/album/the-horror-at-highrook-original-game-soundtrack/1827360780",
           "album_link_url": ""
         }
       ]
