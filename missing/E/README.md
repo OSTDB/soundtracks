@@ -634,7 +634,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eclipse | 295243 | [295243-eclipse.json](./295243-eclipse.json) |
 | Eclipse | 347964 | [347964-eclipse.json](./347964-eclipse.json) |
 | Eclipse | 380302 | [380302-eclipse.json](./380302-eclipse.json) |
-| Eclipse Breaker | 292411 | [292411-eclipse-breaker.json](./292411-eclipse-breaker.json) |
 | Eclipse Horde | 151662 | [151662-eclipse-horde.json](./151662-eclipse-horde.json) |
 | Eclipse Isle | 125435 | [125435-eclipse-isle.json](./125435-eclipse-isle.json) |
 | Eclipse of Illusion | 68983 | [68983-eclipse-of-illusion.json](./68983-eclipse-of-illusion.json) |
