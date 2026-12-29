@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T02:37:11.090Z",
-  "total_missing": 252721,
+  "generated_at": "2026-12-29T02:47:29.801Z",
+  "total_missing": 252716,
   "games": [
     {
       "igdb_id": 191680,
@@ -31720,11 +31720,6 @@
       "igdb_id": 188632,
       "game_name": "After a Long Journey",
       "file": "missing/A/188632-after-a-long-journey.json"
-    },
-    {
-      "igdb_id": 298816,
-      "game_name": "After a While",
-      "file": "missing/A/298816-after-a-while.json"
     },
     {
       "igdb_id": 35385,
@@ -94335,6 +94330,11 @@
       "igdb_id": 78601,
       "game_name": "Battle of Destiny",
       "file": "missing/B/78601-battle-of-destiny.json"
+    },
+    {
+      "igdb_id": 434202,
+      "game_name": "Battle of Doragon",
+      "file": "missing/B/434202-battle-of-doragon.json"
     },
     {
       "igdb_id": 26910,
@@ -158890,11 +158890,6 @@
       "igdb_id": 57788,
       "game_name": "Catamancer",
       "file": "missing/C/57788-catamancer.json"
-    },
-    {
-      "igdb_id": 299087,
-      "game_name": "Catamyst",
-      "file": "missing/C/299087-catamyst.json"
     },
     {
       "igdb_id": 175914,
@@ -399080,11 +399075,6 @@
       "igdb_id": 75683,
       "game_name": "Grim Dawn: Crucible Mode DLC",
       "file": "missing/G/75683-grim-dawn-crucible-mode-dlc.json"
-    },
-    {
-      "igdb_id": 298931,
-      "game_name": "Grim Dawn: Fangs of Asterkarn",
-      "file": "missing/G/298931-grim-dawn-fangs-of-asterkarn.json"
     },
     {
       "igdb_id": 105041,
@@ -696467,11 +696457,6 @@
       "file": "missing/O/199126-out-of-sight.json"
     },
     {
-      "igdb_id": 298497,
-      "game_name": "Out of Sight",
-      "file": "missing/O/298497-out-of-sight.json"
-    },
-    {
       "igdb_id": 312565,
       "game_name": "Out of Sight",
       "file": "missing/O/312565-out-of-sight.json"
@@ -848020,11 +848005,6 @@
       "igdb_id": 94933,
       "game_name": "Satan",
       "file": "missing/S/94933-satan.json"
-    },
-    {
-      "igdb_id": 298729,
-      "game_name": "Satan is an Astronaut",
-      "file": "missing/S/298729-satan-is-an-astronaut.json"
     },
     {
       "igdb_id": 134776,
@@ -1218940,11 +1218920,6 @@
       "igdb_id": 17902,
       "game_name": "Windward",
       "file": "missing/W/17902-windward.json"
-    },
-    {
-      "igdb_id": 298621,
-      "game_name": "Windward Horizon",
-      "file": "missing/W/298621-windward-horizon.json"
     },
     {
       "igdb_id": 176560,
