@@ -2689,7 +2689,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Infiniball | 129737 | [129737-infiniball.json](./129737-infiniball.json) |
 | Infiniboss | 134008 | [134008-infiniboss.json](./134008-infiniboss.json) |
 | Infinicity | 295262 | [295262-infinicity.json](./295262-infinicity.json) |
-| Infinicrypt | 298280 | [298280-infinicrypt.json](./298280-infinicrypt.json) |
 | Infinikin | 297823 | [297823-infinikin.json](./297823-infinikin.json) |
 | InfiniMath - Endless Math Puzzle | 37425 | [37425-infinimath-endless-math-puzzle.json](./37425-infinimath-endless-math-puzzle.json) |
 | Infinimine | 218882 | [218882-infinimine.json](./218882-infinimine.json) |
