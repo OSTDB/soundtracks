@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T03:46:04.636Z",
-  "total_soundtracks": 5280,
+  "generated_at": "2026-12-29T03:55:57.344Z",
+  "total_soundtracks": 5282,
   "games": [
     {
       "igdb_id": 292844,
@@ -8845,6 +8845,19 @@
           "album_name": "Cardaire: Eternal Aces (Original Videogame Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6jbVUqwX2IW3FyHH7uk7Tn",
           "apple_music_url": "https://music.apple.com/us/album/cardaire-eternal-aces-original-videogame-soundtrack/6810173897",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 296029,
+      "game_name": "Cards of Heart",
+      "game_url": "https://ostdb.net/games/cards-of-heart",
+      "albums": [
+        {
+          "album_name": "Cards of Heart (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1lHS77EbIvGu6jhZ91SK1a",
+          "apple_music_url": "https://music.apple.com/us/album/cards-of-heart-original-game-soundtrack/1745096028",
           "album_link_url": ""
         }
       ]
@@ -64678,6 +64691,19 @@
           "album_name": "Original Soundtrack Ys - The Oath in Felghana -",
           "spotify_url": "https://open.spotify.com/album/2dGabxne4MenKxR22c5C0I",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 295930,
+      "game_name": "Yummy Drink Factory",
+      "game_url": "https://ostdb.net/games/yummy-drink-factory",
+      "albums": [
+        {
+          "album_name": "Yummy Drink Factory (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0DIGxJ3NCLQ7xkFBQyq2oj",
+          "apple_music_url": "https://music.apple.com/us/album/yummy-drink-factory-original-game-soundtrack-ep/1571709898",
           "album_link_url": ""
         }
       ]
