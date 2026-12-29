@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-28T08:16:28.914Z",
-  "total_soundtracks": 5186,
+  "generated_at": "2026-12-29T00:06:24.956Z",
+  "total_soundtracks": 5191,
   "games": [
     {
       "igdb_id": 292844,
@@ -11146,6 +11146,19 @@
       ]
     },
     {
+      "igdb_id": 305969,
+      "game_name": "Crimson Capes",
+      "game_url": "https://ostdb.net/games/crimson-capes",
+      "albums": [
+        {
+          "album_name": "Crimson Capes (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3fiZCv5xooP6BYDCTFojlf",
+          "apple_music_url": "https://music.apple.com/us/album/crimson-capes-original-game-soundtrack/6774588502",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 125633,
       "game_name": "Crimson Desert",
       "game_url": "https://ostdb.net/games/crimson-desert",
@@ -20299,6 +20312,19 @@
           "album_name": "Frost Loop Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/5LPiJzs7P7WoguwumrFosA",
           "apple_music_url": "https://music.apple.com/us/album/frost-loop-original-soundtrack-ep/1888776379",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 305675,
+      "game_name": "Frostflame",
+      "game_url": "https://ostdb.net/games/frostflame",
+      "albums": [
+        {
+          "album_name": "Frostflame (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0I7GRt97k7oozzmlsP0mNO",
+          "apple_music_url": "https://music.apple.com/us/album/frostflame-original-game-soundtrack/6784925389",
           "album_link_url": ""
         }
       ]
@@ -34417,6 +34443,19 @@
           "album_name": "Myst V: End of Ages (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/13GPxpmYQf1a1jfKGscyv2",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 305683,
+      "game_name": "Mystopia",
+      "game_url": "https://ostdb.net/games/mystopia",
+      "albums": [
+        {
+          "album_name": "Mystopia (Original Demo Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3meIamSeDOcjsjncnXObdz",
+          "apple_music_url": "https://music.apple.com/us/album/mystopia-original-demo-soundtrack-ep/1760106181",
           "album_link_url": ""
         }
       ]
@@ -50284,7 +50323,7 @@
         {
           "album_name": "Streets Of Red: Devil's Dare Deluxe (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4sg7sb7NBq4QkT2mDDtGmg",
-          "apple_music_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/streets-of-red-devils-dare-deluxe-original-soundtrack/1537930989",
           "album_link_url": ""
         }
       ]
@@ -51850,6 +51889,19 @@
           "album_name": "TALES OF XILLIA Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2ELrHq6HrVN6jgSyC0XhBn",
           "apple_music_url": "https://music.apple.com/us/album/tales-of-xillia-original-soundtrack/1664355159",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 305702,
+      "game_name": "Tamer: King of Dinosaurs",
+      "game_url": "https://ostdb.net/games/tamer-king-of-dinosaurs",
+      "albums": [
+        {
+          "album_name": "Tamer: King of Dinosaurs (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5I0PEArE0uzPmp8GyqXty7",
+          "apple_music_url": "https://music.apple.com/us/album/tamer-king-of-dinosaurs-original-game-soundtrack/6771402589",
           "album_link_url": ""
         }
       ]
@@ -63612,6 +63664,19 @@
           "album_name": "Život Není Krásný: Poslední Exekuce (Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/35u2Nt1wPWojdYfSFHv0l8",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 306038,
+      "game_name": "Znake",
+      "game_url": "https://ostdb.net/games/znake",
+      "albums": [
+        {
+          "album_name": "Znake : The Game (Original Video Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/znake-the-game-original-video-game-soundtrack/1373291617",
           "album_link_url": ""
         }
       ]
