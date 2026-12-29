@@ -18606,7 +18606,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spectral Souls: Resurrection of the Ethereal Empires | 44519 | [44519-spectral-souls-resurrection-of-the-ethereal-empires.json](./44519-spectral-souls-resurrection-of-the-ethereal-empires.json) |
 | Spectral Surplus | 433841 | [433841-spectral-surplus.json](./433841-spectral-surplus.json) |
 | Spectral Survivor | 307581 | [307581-spectral-survivor.json](./307581-spectral-survivor.json) |
-| Spectral Synergy | 295463 | [295463-spectral-synergy.json](./295463-spectral-synergy.json) |
 | Spectral Tower | 281680 | [281680-spectral-tower.json](./281680-spectral-tower.json) |
 | Spectral vs. Generation | 39702 | [39702-spectral-vs-generation.json](./39702-spectral-vs-generation.json) |
 | SpectralClimb | 271281 | [271281-spectralclimb.json](./271281-spectralclimb.json) |
