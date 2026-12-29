@@ -496,6 +496,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Saihate Hospital | 204496 | [204496-saihate-hospital.json](./204496-saihate-hospital.json) |
 | Saihate no Ima | 62736 | [62736-saihate-no-ima.json](./62736-saihate-no-ima.json) |
 | Saihate Station | 301102 | [301102-saihate-station.json](./301102-saihate-station.json) |
+| Saihate Station: Twilight Edition | 439414 | [439414-saihate-station-twilight-edition.json](./439414-saihate-station-twilight-edition.json) |
 | Saihate Station: Twilight Railway | 337103 | [337103-saihate-station-twilight-railway.json](./337103-saihate-station-twilight-railway.json) |
 | Saihate wo Mezasu | 350916 | [350916-saihate-wo-mezasu.json](./350916-saihate-wo-mezasu.json) |
 | Saiin Dutch Wife: Inran Spray de Teishuku na Hitozuma-tachi o Kyousei Hatsujou! Itsudemo Dokodemo Namadashi Ahe Haramase Houdai! | 59026 | [59026-saiin-dutch-wife-inran-spray-de-teishuku-na-hitozuma-tachi-o-kyousei-hatsujou-itsudemo-dokodemo-namadashi-ahe-haramase-houdai.json](./59026-saiin-dutch-wife-inran-spray-de-teishuku-na-hitozuma-tachi-o-kyousei-hatsujou-itsudemo-dokodemo-namadashi-ahe-haramase-houdai.json) |
@@ -20667,6 +20668,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stand O'Food City: Virtual Frenzy | 88628 | [88628-stand-ofood-city-virtual-frenzy.json](./88628-stand-ofood-city-virtual-frenzy.json) |
 | Stand of Arms | 159527 | [159527-stand-of-arms.json](./159527-stand-of-arms.json) |
 | Stand Out: VR Battle Royale | 115729 | [115729-stand-out-vr-battle-royale.json](./115729-stand-out-vr-battle-royale.json) |
+| Stand Up | 439391 | [439391-stand-up.json](./439391-stand-up.json) |
 | Stand Your Ground | 266971 | [266971-stand-your-ground.json](./266971-stand-your-ground.json) |
 | Stand: Survive, Team-up, And Never Die | 322445 | [322445-stand-survive-team-up-and-never-die.json](./322445-stand-survive-team-up-and-never-die.json) |
 | Standalone: Synergy | 274324 | [274324-standalone-synergy.json](./274324-standalone-synergy.json) |
