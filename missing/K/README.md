@@ -2474,7 +2474,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King of the Hat | 54974 | [54974-king-of-the-hat.json](./54974-king-of-the-hat.json) |
 | King of the Hill | 72285 | [72285-king-of-the-hill.json](./72285-king-of-the-hill.json) |
 | King of the Hill Classic | 256234 | [256234-king-of-the-hill-classic.json](./256234-king-of-the-hill-classic.json) |
-| King of The Jesters | 291345 | [291345-king-of-the-jesters.json](./291345-king-of-the-jesters.json) |
 | King of the Monsters | 6800 | [6800-king-of-the-monsters.json](./6800-king-of-the-monsters.json) |
 | King of the Monsters 2 | 39466 | [39466-king-of-the-monsters-2.json](./39466-king-of-the-monsters-2.json) |
 | King of the Mountain | 41474 | [41474-king-of-the-mountain.json](./41474-king-of-the-mountain.json) |
