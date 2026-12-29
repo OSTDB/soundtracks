@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T00:36:37.608Z",
-  "total_soundtracks": 5204,
+  "generated_at": "2026-12-29T00:46:00.603Z",
+  "total_soundtracks": 5206,
   "games": [
     {
       "igdb_id": 292844,
@@ -9079,6 +9079,19 @@
           "album_name": "Cataclysm: Even Angels Sin (Overture) [Original Game Soundtrack]",
           "spotify_url": "https://open.spotify.com/album/5SYVpRyRBAhQVM2RkgIclS",
           "apple_music_url": "https://music.apple.com/us/album/cataclysm-even-angels-sin-overture-original-game-soundtrack/1797715186",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 304149,
+      "game_name": "Catastrophe Crow",
+      "game_url": "https://ostdb.net/games/catastrophe-crow",
+      "albums": [
+        {
+          "album_name": "Catastrophe Crow (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7hq8vwKuibEN9naqCSouLa",
+          "apple_music_url": "https://music.apple.com/us/album/catastrophe-crow-original-soundtrack-ep/1854277489",
           "album_link_url": ""
         }
       ]
@@ -37076,6 +37089,19 @@
           "album_name": "OPUS: Rocket of Whispers (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5I0p3fQ7ZKDZbCUte8CNV0",
           "apple_music_url": "https://music.apple.com/us/album/opus-rocket-of-whispers-original-game-soundtrack/1477040616",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 304382,
+      "game_name": "Oracle of Meles",
+      "game_url": "https://ostdb.net/games/oracle-of-meles",
+      "albums": [
+        {
+          "album_name": "Oracle of Meles (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2UJ483AR2n0OhPiaVQJT2R",
+          "apple_music_url": "https://music.apple.com/us/album/oracle-of-meles-original-video-game-soundtrack-ep/1792051196",
           "album_link_url": ""
         }
       ]
