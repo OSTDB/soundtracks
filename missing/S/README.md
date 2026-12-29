@@ -6142,7 +6142,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shadowforge Chronicles | 332341 | [332341-shadowforge-chronicles.json](./332341-shadowforge-chronicles.json) |
 | Shadowgate | 8697 | [8697-shadowgate.json](./8697-shadowgate.json) |
 | Shadowgate | 8866 | [8866-shadowgate.json](./8866-shadowgate.json) |
-| Shadowgate 2 | 291480 | [291480-shadowgate-2.json](./291480-shadowgate-2.json) |
 | Shadowgate 64: Trials of the Four Towers | 3600 | [3600-shadowgate-64-trials-of-the-four-towers.json](./3600-shadowgate-64-trials-of-the-four-towers.json) |
 | Shadowgate Classic | 8699 | [8699-shadowgate-classic.json](./8699-shadowgate-classic.json) |
 | Shadowgate PD | 272467 | [272467-shadowgate-pd.json](./272467-shadowgate-pd.json) |
