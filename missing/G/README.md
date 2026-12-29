@@ -4198,6 +4198,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | God why am I awake | 184015 | [184015-god-why-am-i-awake.json](./184015-god-why-am-i-awake.json) |
 | God-Machine: Shogun CyberMetal Arena | 205859 | [205859-god-machine-shogun-cybermetal-arena.json](./205859-god-machine-shogun-cybermetal-arena.json) |
 | God, I Hate Wasps | 135080 | [135080-god-i-hate-wasps.json](./135080-god-i-hate-wasps.json) |
+| God, I Want to Be Deep | 439405 | [439405-god-i-want-to-be-deep.json](./439405-god-i-want-to-be-deep.json) |
 | God'n Spy Add-on: Power & Revolution 2023 Edition | 256989 | [256989-godn-spy-add-on-power-and-revolution-2023-edition.json](./256989-godn-spy-add-on-power-and-revolution-2023-edition.json) |
 | God's Basement | 87965 | [87965-gods-basement.json](./87965-gods-basement.json) |
 | God's Challenge | 128080 | [128080-gods-challenge.json](./128080-gods-challenge.json) |
@@ -6759,6 +6760,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Grizzly Valley | 33048 | [33048-grizzly-valley.json](./33048-grizzly-valley.json) |
 | Groaning Steel | 170541 | [170541-groaning-steel.json](./170541-groaning-steel.json) |
 | Grobda | 21687 | [21687-grobda.json](./21687-grobda.json) |
+| Groblin Survivors | 439404 | [439404-groblin-survivors.json](./439404-groblin-survivors.json) |
 | Groceries and JumpScares | 253730 | [253730-groceries-and-jumpscares.json](./253730-groceries-and-jumpscares.json) |
 | Grocery Grab | 253937 | [253937-grocery-grab.json](./253937-grocery-grab.json) |
 | Grocery Quest mini | 178504 | [178504-grocery-quest-mini.json](./178504-grocery-quest-mini.json) |
