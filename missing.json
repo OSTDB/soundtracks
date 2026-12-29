@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T04:06:58.168Z",
-  "total_missing": 252685,
+  "generated_at": "2026-12-29T04:17:09.051Z",
+  "total_missing": 252682,
   "games": [
     {
       "igdb_id": 191680,
@@ -827417,11 +827417,6 @@
       "file": "missing/R/202151-rollovski.json"
     },
     {
-      "igdb_id": 295403,
-      "game_name": "RollScape",
-      "file": "missing/R/295403-rollscape.json"
-    },
-    {
       "igdb_id": 292483,
       "game_name": "RollTale",
       "file": "missing/R/292483-rolltale.json"
@@ -931500,11 +931495,6 @@
       "igdb_id": 307581,
       "game_name": "Spectral Survivor",
       "file": "missing/S/307581-spectral-survivor.json"
-    },
-    {
-      "igdb_id": 295463,
-      "game_name": "Spectral Synergy",
-      "file": "missing/S/295463-spectral-synergy.json"
     },
     {
       "igdb_id": 281680,
@@ -1049045,11 +1049035,6 @@
       "igdb_id": 66794,
       "game_name": "The Horrible Vikings",
       "file": "missing/T/66794-the-horrible-vikings.json"
-    },
-    {
-      "igdb_id": 295380,
-      "game_name": "The Horror at Highrook",
-      "file": "missing/T/295380-the-horror-at-highrook.json"
     },
     {
       "igdb_id": 116580,
