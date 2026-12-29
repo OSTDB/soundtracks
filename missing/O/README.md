@@ -1762,7 +1762,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | One False Move | 276629 | [276629-one-false-move.json](./276629-one-false-move.json) |
 | One Fantasy Shooter | 121840 | [121840-one-fantasy-shooter.json](./121840-one-fantasy-shooter.json) |
 | One Fateful Night | 171875 | [171875-one-fateful-night.json](./171875-one-fateful-night.json) |
-| One Fenix Down | 297172 | [297172-one-fenix-down.json](./297172-one-fenix-down.json) |
 | One Final Breath | 11644 | [11644-one-final-breath.json](./11644-one-final-breath.json) |
 | One Final Chaos | 34286 | [34286-one-final-chaos.json](./34286-one-final-chaos.json) |
 | One Fine Day | 183482 | [183482-one-fine-day.json](./183482-one-fine-day.json) |
