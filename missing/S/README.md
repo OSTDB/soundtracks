@@ -23250,7 +23250,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | SteamTopia | 217162 | [217162-steamtopia.json](./217162-steamtopia.json) |
 | SteamWorld Build & Dig Bundle | 279037 | [279037-steamworld-build-and-dig-bundle.json](./279037-steamworld-build-and-dig-bundle.json) |
 | SteamWorld Build: Deluxe Edition | 295643 | [295643-steamworld-build-deluxe-edition.json](./295643-steamworld-build-deluxe-edition.json) |
-| SteamWorld Build: Mechanized | 294897 | [294897-steamworld-build-mechanized.json](./294897-steamworld-build-mechanized.json) |
 | SteamWorld Collection | 24421 | [24421-steamworld-collection.json](./24421-steamworld-collection.json) |
 | SteamWorld Dig | 5772 | [5772-steamworld-dig.json](./5772-steamworld-dig.json) |
 | SteamWorld Dig 2 | 27433 | [27433-steamworld-dig-2.json](./27433-steamworld-dig-2.json) |
