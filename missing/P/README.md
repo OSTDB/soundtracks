@@ -13382,7 +13382,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prší | 99579 | [99579-prsi.json](./99579-prsi.json) |
 | PRTs | 176277 | [176277-prts.json](./176277-prts.json) |
 | Pru the Pigeon | 277758 | [277758-pru-the-pigeon.json](./277758-pru-the-pigeon.json) |
-| Prune & Milo | 294134 | [294134-prune-and-milo.json](./294134-prune-and-milo.json) |
 | Prussia's Glory | 77384 | [77384-prussias-glory.json](./77384-prussias-glory.json) |
 | PRV: Poultry Red-fox Viper | 297196 | [297196-prv-poultry-red-fox-viper.json](./297196-prv-poultry-red-fox-viper.json) |
 | Prvá Akcia | 93224 | [93224-prva-akcia.json](./93224-prva-akcia.json) |
