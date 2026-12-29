@@ -2768,7 +2768,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Kingdom Tales 2 | 10487 | [10487-kingdom-tales-2.json](./10487-kingdom-tales-2.json) |
 | Kingdom Traveler | 189080 | [189080-kingdom-traveler.json](./189080-kingdom-traveler.json) |
 | Kingdom Treasury Collection | 121422 | [121422-kingdom-treasury-collection.json](./121422-kingdom-treasury-collection.json) |
-| Kingdom Two Crowns: Call of Olympus | 291949 | [291949-kingdom-two-crowns-call-of-olympus.json](./291949-kingdom-two-crowns-call-of-olympus.json) |
 | Kingdom Two Crowns: Dead Lands | 140696 | [140696-kingdom-two-crowns-dead-lands.json](./140696-kingdom-two-crowns-dead-lands.json) |
 | Kingdom Two Crowns: Jarl Edition | 186896 | [186896-kingdom-two-crowns-jarl-edition.json](./186896-kingdom-two-crowns-jarl-edition.json) |
 | Kingdom Two Crowns: Norse Lands Edition | 186529 | [186529-kingdom-two-crowns-norse-lands-edition.json](./186529-kingdom-two-crowns-norse-lands-edition.json) |
