@@ -2890,7 +2890,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Catalyst Black | 133661 | [133661-catalyst-black.json](./133661-catalyst-black.json) |
 | Catalyst: Blind Faith | 221217 | [221217-catalyst-blind-faith.json](./221217-catalyst-blind-faith.json) |
 | Catamancer | 57788 | [57788-catamancer.json](./57788-catamancer.json) |
-| Catamyst | 299087 | [299087-catamyst.json](./299087-catamyst.json) |
 | Catan | 175914 | [175914-catan.json](./175914-catan.json) |
 | Catan | 19435 | [19435-catan.json](./19435-catan.json) |
 | Catan | 196701 | [196701-catan.json](./196701-catan.json) |
