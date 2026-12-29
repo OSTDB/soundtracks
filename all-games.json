@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T01:45:54.057Z",
-  "total_soundtracks": 5232,
+  "generated_at": "2026-12-29T01:56:04.726Z",
+  "total_soundtracks": 5235,
   "games": [
     {
       "igdb_id": 292844,
@@ -2492,6 +2492,19 @@
           "album_name": "Angry Birds Stella (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2LMKSNkJy0EbB53oWDiMfM",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 301121,
+      "game_name": "Angry King",
+      "game_url": "https://ostdb.net/games/angry-king",
+      "albums": [
+        {
+          "album_name": "Angry King (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2kDczysHmuKMRfBkgNyuP1",
+          "apple_music_url": "https://music.apple.com/us/album/angry-king-original-video-game-soundtrack-ep/1695107037",
           "album_link_url": ""
         }
       ]
@@ -18363,6 +18376,19 @@
           "album_name": "Father's Day (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6cIAEeG3kyYWZLc33PG2NX",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 301373,
+      "game_name": "Favor",
+      "game_url": "https://ostdb.net/games/favor",
+      "albums": [
+        {
+          "album_name": "Favor Vol I (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/favor-vol-i-original-game-soundtrack/1748710967",
           "album_link_url": ""
         }
       ]
@@ -46617,6 +46643,19 @@
           "album_name": "Signs of the Sojourner (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6iDIzZ4Z3rPL9A28sLRC7b",
           "apple_music_url": "https://music.apple.com/us/album/signs-of-the-sojourner-original-video-game-soundtrack/1512606154",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 301340,
+      "game_name": "Signy & Mino: Against All Gods",
+      "game_url": "https://ostdb.net/games/signy-and-mino-against-all-gods",
+      "albums": [
+        {
+          "album_name": "Signy & Mino: Against All Gods Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0Gkti8Kj3h96zSPy68YhOx",
+          "apple_music_url": "https://music.apple.com/us/album/signy-mino-against-all-gods-original-soundtrack/6790572405",
           "album_link_url": ""
         }
       ]
