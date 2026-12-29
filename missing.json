@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T01:46:53.670Z",
-  "total_missing": 252632,
+  "generated_at": "2026-12-29T01:57:07.887Z",
+  "total_missing": 252629,
   "games": [
     {
       "igdb_id": 191680,
@@ -51890,11 +51890,6 @@
       "igdb_id": 111220,
       "game_name": "Angry King",
       "file": "missing/A/111220-angry-king.json"
-    },
-    {
-      "igdb_id": 301121,
-      "game_name": "Angry King",
-      "file": "missing/A/301121-angry-king.json"
     },
     {
       "igdb_id": 183440,
@@ -325075,11 +325070,6 @@
       "igdb_id": 126527,
       "game_name": "Favo!+",
       "file": "missing/F/126527-favo.json"
-    },
-    {
-      "igdb_id": 301373,
-      "game_name": "Favor",
-      "file": "missing/F/301373-favor.json"
     },
     {
       "igdb_id": 117610,
@@ -884075,11 +884065,6 @@
       "igdb_id": 70464,
       "game_name": "Signus: The Artifact Wars",
       "file": "missing/S/70464-signus-the-artifact-wars.json"
-    },
-    {
-      "igdb_id": 301340,
-      "game_name": "Signy & Mino: Against All Gods",
-      "file": "missing/S/301340-signy-and-mino-against-all-gods.json"
     },
     {
       "igdb_id": 161625,
