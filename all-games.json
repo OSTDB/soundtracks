@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T00:46:00.603Z",
-  "total_soundtracks": 5206,
+  "generated_at": "2026-12-29T00:56:27.777Z",
+  "total_soundtracks": 5213,
   "games": [
     {
       "igdb_id": 292844,
@@ -31015,6 +31015,19 @@
       ]
     },
     {
+      "igdb_id": 304238,
+      "game_name": "Maid With Perfection",
+      "game_url": "https://ostdb.net/games/maid-with-perfection",
+      "albums": [
+        {
+          "album_name": "Maid With Perfection (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5ZkE32dnrjSoOuSjdoqBOL",
+          "apple_music_url": "https://music.apple.com/us/album/maid-with-perfection-original-soundtrack-ep/1356250486",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 104679,
       "game_name": "Maiden & Spell",
       "game_url": "https://ostdb.net/games/maiden-and-spell",
@@ -34274,6 +34287,19 @@
           "album_name": "MultiVersus (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2JaZuErh6TNmVRi23827pS",
           "apple_music_url": "https://music.apple.com/us/album/multiversus-original-video-game-soundtrack/1644462456",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 304300,
+      "game_name": "Munch",
+      "game_url": "https://ostdb.net/games/munch",
+      "albums": [
+        {
+          "album_name": "Munch (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/munch-original-game-soundtrack/1777764415",
           "album_link_url": ""
         }
       ]
@@ -39043,6 +39069,19 @@
       ]
     },
     {
+      "igdb_id": 304233,
+      "game_name": "Pizz'Amore",
+      "game_url": "https://ostdb.net/games/pizzamore",
+      "albums": [
+        {
+          "album_name": "Pizz'amore (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/02JtsTxgrJ5X0p1aKEOboL",
+          "apple_music_url": "https://music.apple.com/us/album/pizzamore-original-soundtrack-ep/1356576899",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2065,
       "game_name": "Plague Inc.",
       "game_url": "https://ostdb.net/games/plague-inc",
@@ -41558,6 +41597,19 @@
           "album_name": "Rebel Inc. (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0F0hprsJcZpUVCbPT9MoKL",
           "apple_music_url": "https://music.apple.com/us/album/rebel-inc-original-soundtrack/1715319044",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 303934,
+      "game_name": "Reclaim Earth",
+      "game_url": "https://ostdb.net/games/reclaim-earth",
+      "albums": [
+        {
+          "album_name": "Reclaim Earth (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0zofOBEfUS9lHfu7IN7B1p",
+          "apple_music_url": "https://music.apple.com/us/album/reclaim-earth-original-soundtrack-ep/1564399958",
           "album_link_url": ""
         }
       ]
@@ -44586,6 +44638,19 @@
           "album_name": "Saturday Morning RPG Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7Bngl4kbdxnmrWiXgEGz5n",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 303914,
+      "game_name": "Sayo",
+      "game_url": "https://ostdb.net/games/sayo",
+      "albums": [
+        {
+          "album_name": "Sayo (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/sayo-original-soundtrack/1610367270",
           "album_link_url": ""
         }
       ]
@@ -48627,6 +48692,19 @@
           "album_name": "Sparkle 2 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7944nNXzllsacOyNGQM2v9",
           "apple_music_url": "https://music.apple.com/us/album/sparkle-2-original-soundtrack/1742137032",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 303993,
+      "game_name": "Sparky: Hills of Death",
+      "game_url": "https://ostdb.net/games/sparky-hills-of-death",
+      "albums": [
+        {
+          "album_name": "Sparky: Hills of Death (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7ssSTf33xgVU5Pb4R4snds",
+          "apple_music_url": "https://music.apple.com/us/album/sparky-hills-of-death-original-video-game-soundtrack/1768230550",
           "album_link_url": ""
         }
       ]
@@ -57770,6 +57848,19 @@
           "album_name": "Touhou Chouhatsuyou ~ Burgeoning Tresses of Longevity (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4llugAdXeRul1T1z7A0FrB",
           "apple_music_url": "https://music.apple.com/us/album/touhou-chouhatsuyou-burgeoning-tresses-of-longevity/6771883357",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 304050,
+      "game_name": "Touhou Danmaku Maze",
+      "game_url": "https://ostdb.net/games/touhou-danmaku-maze",
+      "albums": [
+        {
+          "album_name": "Touhou Danmaku Maze (Official Game Soundtrack, Side A)",
+          "spotify_url": "https://open.spotify.com/album/6dU7iLlxfF1FYi3uYAHr2F",
+          "apple_music_url": "https://music.apple.com/us/album/touhou-danmaku-maze-official-game-soundtrack-side-a/1815947228",
           "album_link_url": ""
         }
       ]
