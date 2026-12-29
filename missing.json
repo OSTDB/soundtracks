@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T05:27:13.953Z",
-  "total_missing": 252652,
+  "generated_at": "2026-12-29T05:37:07.983Z",
+  "total_missing": 252649,
   "games": [
     {
       "igdb_id": 191680,
@@ -743002,11 +743002,6 @@
       "file": "missing/P/94584-pogo-sticker.json"
     },
     {
-      "igdb_id": 291784,
-      "game_name": "Pogo-Gogo",
-      "file": "missing/P/291784-pogo-gogo.json"
-    },
-    {
       "igdb_id": 154030,
       "game_name": "Pogo-Rocket",
       "file": "missing/P/154030-pogo-rocket.json"
@@ -869035,11 +869030,6 @@
       "igdb_id": 8866,
       "game_name": "Shadowgate",
       "file": "missing/S/8866-shadowgate.json"
-    },
-    {
-      "igdb_id": 291480,
-      "game_name": "Shadowgate 2",
-      "file": "missing/S/291480-shadowgate-2.json"
     },
     {
       "igdb_id": 3600,
@@ -1107290,11 +1107280,6 @@
       "igdb_id": 12968,
       "game_name": "Time Tunnel",
       "file": "missing/T/12968-time-tunnel.json"
-    },
-    {
-      "igdb_id": 291469,
-      "game_name": "Time Turned",
-      "file": "missing/T/291469-time-turned.json"
     },
     {
       "igdb_id": 133029,
