@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T01:17:24.707Z",
-  "total_missing": 252626,
+  "generated_at": "2026-12-29T01:26:51.947Z",
+  "total_missing": 252622,
   "games": [
     {
       "igdb_id": 191680,
@@ -152755,11 +152755,6 @@
       "igdb_id": 144435,
       "game_name": "Carcavas",
       "file": "missing/C/144435-carcavas.json"
-    },
-    {
-      "igdb_id": 302562,
-      "game_name": "Carceri",
-      "file": "missing/C/302562-carceri.json"
     },
     {
       "igdb_id": 408562,
@@ -460345,11 +460340,6 @@
       "igdb_id": 256567,
       "game_name": "Idle Obelisk Miner",
       "file": "missing/I/256567-idle-obelisk-miner.json"
-    },
-    {
-      "igdb_id": 302674,
-      "game_name": "Idle Outpost",
-      "file": "missing/I/302674-idle-outpost.json"
     },
     {
       "igdb_id": 192181,
@@ -951847,11 +951837,6 @@
       "file": "missing/S/13208-stars-beyond-reach.json"
     },
     {
-      "igdb_id": 302672,
-      "game_name": "Stars Collapse",
-      "file": "missing/S/302672-stars-collapse.json"
-    },
-    {
       "igdb_id": 311532,
       "game_name": "Stars Commander",
       "file": "missing/S/311532-stars-commander.json"
@@ -1089875,11 +1089860,6 @@
       "igdb_id": 322680,
       "game_name": "There's Always a Madman: Bring the Thunder",
       "file": "missing/T/322680-theres-always-a-madman-bring-the-thunder.json"
-    },
-    {
-      "igdb_id": 302764,
-      "game_name": "There's Always a Madman: Do Your Worst",
-      "file": "missing/T/302764-theres-always-a-madman-do-your-worst.json"
     },
     {
       "igdb_id": 251710,
