@@ -6964,6 +6964,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Words Can Kill | 178151 | [178151-words-can-kill.json](./178151-words-can-kill.json) |
 | Words cannot convey | 105709 | [105709-words-cannot-convey.json](./105709-words-cannot-convey.json) |
 | Words Collide | 254165 | [254165-words-collide.json](./254165-words-collide.json) |
+| Words Collide | 438550 | [438550-words-collide.json](./438550-words-collide.json) |
 | Words for a bird | 134692 | [134692-words-for-a-bird.json](./134692-words-for-a-bird.json) |
 | Words Guesser | 314664 | [314664-words-guesser.json](./314664-words-guesser.json) |
 | Words in Pics - Drawing Puzzle | 106948 | [106948-words-in-pics-drawing-puzzle.json](./106948-words-in-pics-drawing-puzzle.json) |
