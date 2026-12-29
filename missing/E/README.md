@@ -1173,6 +1173,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eldrian Legacy | 109524 | [109524-eldrian-legacy.json](./109524-eldrian-legacy.json) |
 | Eldritch | 8070 | [8070-eldritch.json](./8070-eldritch.json) |
 | Eldritch Academy | 115404 | [115404-eldritch-academy.json](./115404-eldritch-academy.json) |
+| Eldritch Arena | 439401 | [439401-eldritch-arena.json](./439401-eldritch-arena.json) |
 | Eldritch Eclipse | 185564 | [185564-eldritch-eclipse.json](./185564-eldritch-eclipse.json) |
 | Eldritch Lands: The Witch Queen's Eternal War | 190899 | [190899-eldritch-lands-the-witch-queens-eternal-war.json](./190899-eldritch-lands-the-witch-queens-eternal-war.json) |
 | Eldritch Mob | 436743 | [436743-eldritch-mob.json](./436743-eldritch-mob.json) |
@@ -2613,6 +2614,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enslaved: Odyssey to the West | 2538 | [2538-enslaved-odyssey-to-the-west.json](./2538-enslaved-odyssey-to-the-west.json) |
 | Enslaved: Odyssey to the West - Pigsy's Perfect 10 | 17468 | [17468-enslaved-odyssey-to-the-west-pigsys-perfect-10.json](./17468-enslaved-odyssey-to-the-west-pigsys-perfect-10.json) |
 | Enslaved: Odyssey to the West Premium Edition | 24192 | [24192-enslaved-odyssey-to-the-west-premium-edition.json](./24192-enslaved-odyssey-to-the-west-premium-edition.json) |
+| Ensnared Bloom | 439369 | [439369-ensnared-bloom.json](./439369-ensnared-bloom.json) |
 | Ensora | 214237 | [214237-ensora.json](./214237-ensora.json) |
 | Ensorak Riddle | 174533 | [174533-ensorak-riddle.json](./174533-ensorak-riddle.json) |
 | Ensou | 141212 | [141212-ensou.json](./141212-ensou.json) |
