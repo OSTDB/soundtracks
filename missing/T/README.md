@@ -1601,7 +1601,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tamer Tactics | 437321 | [437321-tamer-tactics.json](./437321-tamer-tactics.json) |
 | Tamer Town | 355839 | [355839-tamer-town.json](./355839-tamer-town.json) |
 | Tamer Vale | 253840 | [253840-tamer-vale.json](./253840-tamer-vale.json) |
-| Tamer: King of Dinosaurs | 305702 | [305702-tamer-king-of-dinosaurs.json](./305702-tamer-king-of-dinosaurs.json) |
 | Tamerlane | 233633 | [233633-tamerlane.json](./233633-tamerlane.json) |
 | Tameshi | 197497 | [197497-tameshi.json](./197497-tameshi.json) |
 | Tamestorm's Virus | 146465 | [146465-tamestorms-virus.json](./146465-tamestorms-virus.json) |
