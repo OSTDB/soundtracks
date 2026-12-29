@@ -4059,6 +4059,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mastodonte | 189062 | [189062-mastodonte.json](./189062-mastodonte.json) |
 | Masumon Kids | 97407 | [97407-masumon-kids.json](./97407-masumon-kids.json) |
 | Masuzoe Youichi: Asa made Famicom | 48784 | [48784-masuzoe-youichi-asa-made-famicom.json](./48784-masuzoe-youichi-asa-made-famicom.json) |
+| Masyanya: Eurotour | 422025 | [422025-masyanya-eurotour.json](./422025-masyanya-eurotour.json) |
 | Masyu by Nikoli | 85275 | [85275-masyu-by-nikoli.json](./85275-masyu-by-nikoli.json) |
 | Mat Hoffman's Pro BMX | 3994 | [3994-mat-hoffmans-pro-bmx.json](./3994-mat-hoffmans-pro-bmx.json) |
 | Mat Hoffman's Pro BMX 2 | 210429 | [210429-mat-hoffmans-pro-bmx-2.json](./210429-mat-hoffmans-pro-bmx-2.json) |
@@ -10136,7 +10137,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mission on Thunderhead | 28714 | [28714-mission-on-thunderhead.json](./28714-mission-on-thunderhead.json) |
 | Mission R.I.S.K. | 237702 | [237702-mission-r-i-s-k.json](./237702-mission-r-i-s-k.json) |
 | Mission Ring Possible | 141901 | [141901-mission-ring-possible.json](./141901-mission-ring-possible.json) |
-| Mission Rovee | 297845 | [297845-mission-rovee.json](./297845-mission-rovee.json) |
 | Mission Runway | 15795 | [15795-mission-runway.json](./15795-mission-runway.json) |
 | Mission Sigma | 236693 | [236693-mission-sigma.json](./236693-mission-sigma.json) |
 | Mission Sunlight | 172405 | [172405-mission-sunlight.json](./172405-mission-sunlight.json) |
