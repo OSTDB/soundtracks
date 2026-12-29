@@ -688,6 +688,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fall Dudes 3D | 136946 | [136946-fall-dudes-3d.json](./136946-fall-dudes-3d.json) |
 | Fall Fear Fly Redemption | 55396 | [55396-fall-fear-fly-redemption.json](./55396-fall-fear-fly-redemption.json) |
 | Fall for Greed | 145255 | [145255-fall-for-greed.json](./145255-fall-for-greed.json) |
+| Fall for Me! | 438585 | [438585-fall-for-me.json](./438585-fall-for-me.json) |
 | Fall For You | 190760 | [190760-fall-for-you.json](./190760-fall-for-you.json) |
 | Fall from Space | 251967 | [251967-fall-from-space.json](./251967-fall-from-space.json) |
 | Fall Girls | 194929 | [194929-fall-girls.json](./194929-fall-girls.json) |
@@ -1787,6 +1788,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Far Cry Insanity Bundle | 164798 | [164798-far-cry-insanity-bundle.json](./164798-far-cry-insanity-bundle.json) |
 | Far Cry Instincts | 5831 | [5831-far-cry-instincts.json](./5831-far-cry-instincts.json) |
 | Far Cry Instincts: Evolution | 22584 | [22584-far-cry-instincts-evolution.json](./22584-far-cry-instincts-evolution.json) |
+| Far Cry Instincts: Predator - XEX Recomp | 438560 | [438560-far-cry-instincts-predator-xex-recomp.json](./438560-far-cry-instincts-predator-xex-recomp.json) |
 | Far Cry New Dawn: Complete Edition | 121159 | [121159-far-cry-new-dawn-complete-edition.json](./121159-far-cry-new-dawn-complete-edition.json) |
 | Far Cry New Dawn: Ultimate Edition | 121160 | [121160-far-cry-new-dawn-ultimate-edition.json](./121160-far-cry-new-dawn-ultimate-edition.json) |
 | Far Cry Primal: Apex Edition | 54033 | [54033-far-cry-primal-apex-edition.json](./54033-far-cry-primal-apex-edition.json) |
@@ -5720,6 +5722,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flatwaters | 86741 | [86741-flatwaters.json](./86741-flatwaters.json) |
 | Flatwoods | 185212 | [185212-flatwoods.json](./185212-flatwoods.json) |
 | Flatworld | 169650 | [169650-flatworld.json](./169650-flatworld.json) |
+| Flavor on the Wind | 438553 | [438553-flavor-on-the-wind.json](./438553-flavor-on-the-wind.json) |
 | FlavorSpace | 189222 | [189222-flavorspace.json](./189222-flavorspace.json) |
 | Flavortown | 169555 | [169555-flavortown.json](./169555-flavortown.json) |
 | Flavortown:VR | 118142 | [118142-flavortown-vr.json](./118142-flavortown-vr.json) |
