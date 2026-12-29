@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T05:37:07.983Z",
-  "total_missing": 252649,
+  "generated_at": "2026-12-29T05:47:39.243Z",
+  "total_missing": 252640,
   "games": [
     {
       "igdb_id": 191680,
@@ -127322,11 +127322,6 @@
       "file": "missing/B/188782-boss-beek-beekeeping-simulator.json"
     },
     {
-      "igdb_id": 291348,
-      "game_name": "Boss Breaker",
-      "file": "missing/B/291348-boss-breaker.json"
-    },
-    {
       "igdb_id": 39924,
       "game_name": "Boss Defiance",
       "file": "missing/B/39924-boss-defiance.json"
@@ -128145,11 +128140,6 @@
       "igdb_id": 211464,
       "game_name": "Bounce Classic",
       "file": "missing/B/211464-bounce-classic.json"
-    },
-    {
-      "igdb_id": 291375,
-      "game_name": "Bounce Gun",
-      "file": "missing/B/291375-bounce-gun.json"
     },
     {
       "igdb_id": 363033,
@@ -330867,11 +330857,6 @@
       "file": "missing/F/79508-final-earth.json"
     },
     {
-      "igdb_id": 291412,
-      "game_name": "Final Eden",
-      "file": "missing/F/291412-final-eden.json"
-    },
-    {
       "igdb_id": 109151,
       "game_name": "Final Equinox: The Arrival",
       "file": "missing/F/109151-final-equinox-the-arrival.json"
@@ -402072,11 +402057,6 @@
       "file": "missing/G/22835-guardians-crusade.json"
     },
     {
-      "igdb_id": 291181,
-      "game_name": "Guardian's Guide",
-      "file": "missing/G/291181-guardians-guide.json"
-    },
-    {
       "igdb_id": 31202,
       "game_name": "Guardian's Oath",
       "file": "missing/G/31202-guardians-oath.json"
@@ -412300,11 +412280,6 @@
       "igdb_id": 81824,
       "game_name": "Hangover",
       "file": "missing/H/81824-hangover.json"
-    },
-    {
-      "igdb_id": 291440,
-      "game_name": "Hangry",
-      "file": "missing/H/291440-hangry.json"
     },
     {
       "igdb_id": 275853,
@@ -510385,11 +510360,6 @@
       "igdb_id": 256234,
       "game_name": "King of the Hill Classic",
       "file": "missing/K/256234-king-of-the-hill-classic.json"
-    },
-    {
-      "igdb_id": 291345,
-      "game_name": "King of The Jesters",
-      "file": "missing/K/291345-king-of-the-jesters.json"
     },
     {
       "igdb_id": 6800,
@@ -798902,11 +798872,6 @@
       "file": "missing/R/132428-red-planet-farming.json"
     },
     {
-      "igdb_id": 291178,
-      "game_name": "Red Planet Rampage",
-      "file": "missing/R/291178-red-planet-rampage.json"
-    },
-    {
       "igdb_id": 311205,
       "game_name": "Red Planet Rampart",
       "file": "missing/R/311205-red-planet-rampart.json"
@@ -956420,11 +956385,6 @@
       "igdb_id": 54528,
       "game_name": "Stellaris: Synthetic Dawn",
       "file": "missing/S/54528-stellaris-synthetic-dawn.json"
-    },
-    {
-      "igdb_id": 291611,
-      "game_name": "Stellaris: The Machine Age",
-      "file": "missing/S/291611-stellaris-the-machine-age.json"
     },
     {
       "igdb_id": 218170,
@@ -1177450,11 +1177410,6 @@
       "igdb_id": 18472,
       "game_name": "Vanguard",
       "file": "missing/V/18472-vanguard.json"
-    },
-    {
-      "igdb_id": 291349,
-      "game_name": "Vanguard",
-      "file": "missing/V/291349-vanguard.json"
     },
     {
       "igdb_id": 39330,
