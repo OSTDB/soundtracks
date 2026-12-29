@@ -9155,7 +9155,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | RollOver | 72302 | [72302-rollover.json](./72302-rollover.json) |
 | Rolloverture | 40914 | [40914-rolloverture.json](./40914-rolloverture.json) |
 | Rollovski | 202151 | [202151-rollovski.json](./202151-rollovski.json) |
-| RollScape | 295403 | [295403-rollscape.json](./295403-rollscape.json) |
 | RollTale | 292483 | [292483-rolltale.json](./292483-rolltale.json) |
 | RollTheEarth | 103437 | [103437-rolltheearth.json](./103437-rolltheearth.json) |
 | Rolly | 181266 | [181266-rolly.json](./181266-rolly.json) |
