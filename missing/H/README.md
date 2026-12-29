@@ -2171,6 +2171,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hausmeister | 207313 | [207313-hausmeister.json](./207313-hausmeister.json) |
 | Haustor's Abbey | 278467 | [278467-haustors-abbey.json](./278467-haustors-abbey.json) |
 | Haustoria | 130922 | [130922-haustoria.json](./130922-haustoria.json) |
+| Hautzendorferhof | 439168 | [439168-hautzendorferhof.json](./439168-hautzendorferhof.json) |
 | Havana Chronicle | 193901 | [193901-havana-chronicle.json](./193901-havana-chronicle.json) |
 | Havana Piano Tiles | 95895 | [95895-havana-piano-tiles.json](./95895-havana-piano-tiles.json) |
 | Have a Blast | 122079 | [122079-have-a-blast.json](./122079-have-a-blast.json) |
@@ -6521,6 +6522,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hold-Up | 240779 | [240779-hold-up.json](./240779-hold-up.json) |
 | Hold-Up | 74016 | [74016-hold-up.json](./74016-hold-up.json) |
 | Hold'em Back | 436031 | [436031-holdem-back.json](./436031-holdem-back.json) |
+| Holdfast | 439222 | [439222-holdfast.json](./439222-holdfast.json) |
 | Holdfast: Frontlines WW1 | 193625 | [193625-holdfast-frontlines-ww1.json](./193625-holdfast-frontlines-ww1.json) |
 | Holdfast: Nations At War | 28164 | [28164-holdfast-nations-at-war.json](./28164-holdfast-nations-at-war.json) |
 | Holding Keys | 255839 | [255839-holding-keys.json](./255839-holding-keys.json) |
@@ -6667,6 +6669,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hollywood Animal | 275792 | [275792-hollywood-animal.json](./275792-hollywood-animal.json) |
 | Hollywood Escape | 70912 | [70912-hollywood-escape.json](./70912-hollywood-escape.json) |
 | Hollywood Fame: Hidden Object Adventure | 84517 | [84517-hollywood-fame-hidden-object-adventure.json](./84517-hollywood-fame-hidden-object-adventure.json) |
+| Hollywood Hacker | 439165 | [439165-hollywood-hacker.json](./439165-hollywood-hacker.json) |
 | Hollywood Hero | 161701 | [161701-hollywood-hero.json](./161701-hollywood-hero.json) |
 | Hollywood Hero: Comeback | 142576 | [142576-hollywood-hero-comeback.json](./142576-hollywood-hero-comeback.json) |
 | Hollywood Hijinx | 12144 | [12144-hollywood-hijinx.json](./12144-hollywood-hijinx.json) |
@@ -7413,6 +7416,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Horde | 220379 | [220379-horde.json](./220379-horde.json) |
 | Horde | 429393 | [429393-horde.json](./429393-horde.json) |
 | Horde Attack | 55664 | [55664-horde-attack.json](./55664-horde-attack.json) |
+| Horde Below | 439173 | [439173-horde-below.json](./439173-horde-below.json) |
 | Horde Hunters | 223199 | [223199-horde-hunters.json](./223199-horde-hunters.json) |
 | Horde Mode -Trial of the Dark Lord | 143493 | [143493-horde-mode-trial-of-the-dark-lord.json](./143493-horde-mode-trial-of-the-dark-lord.json) |
 | Horde of Directors | 178090 | [178090-horde-of-directors.json](./178090-horde-of-directors.json) |
