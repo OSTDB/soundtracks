@@ -2558,6 +2558,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tazz | 293321 | [293321-tazz.json](./293321-tazz.json) |
 | Tazz-Mania | 39892 | [39892-tazz-mania.json](./39892-tazz-mania.json) |
 | TBH: Task Bar Hero | 372510 | [372510-tbh-task-bar-hero.json](./372510-tbh-task-bar-hero.json) |
+| Tbilisi City | 439462 | [439462-tbilisi-city.json](./439462-tbilisi-city.json) |
 | TC Strikers 1 | 169805 | [169805-tc-strikers-1.json](./169805-tc-strikers-1.json) |
 | TC Strikers 2 | 153499 | [153499-tc-strikers-2.json](./153499-tc-strikers-2.json) |
 | TC Strikers 3 | 169782 | [169782-tc-strikers-3.json](./169782-tc-strikers-3.json) |
@@ -4346,6 +4347,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tether | 272709 | [272709-tether.json](./272709-tether.json) |
 | Tether | 333088 | [333088-tether.json](./333088-tether.json) |
 | Tether Brawl | 266583 | [266583-tether-brawl.json](./266583-tether-brawl.json) |
+| Tether Toads | 439453 | [439453-tether-toads.json](./439453-tether-toads.json) |
 | Tethered | 25336 | [25336-tethered.json](./25336-tethered.json) |
 | Tethered Dread: The Blind Spot | 433574 | [433574-tethered-dread-the-blind-spot.json](./433574-tethered-dread-the-blind-spot.json) |
 | Tethered: Deluxe Edition | 53715 | [53715-tethered-deluxe-edition.json](./53715-tethered-deluxe-edition.json) |
@@ -7857,6 +7859,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Elder Scrolls: Legends - Heroes of Skyrim | 37033 | [37033-the-elder-scrolls-legends-heroes-of-skyrim.json](./37033-the-elder-scrolls-legends-heroes-of-skyrim.json) |
 | The Elder Scrolls: Legends - Houses of Morrowind | 113955 | [113955-the-elder-scrolls-legends-houses-of-morrowind.json](./113955-the-elder-scrolls-legends-houses-of-morrowind.json) |
 | The Elder Scrolls: Legends - Isle of Madness | 113956 | [113956-the-elder-scrolls-legends-isle-of-madness.json](./113956-the-elder-scrolls-legends-isle-of-madness.json) |
+| The Elder Scrolls: Legends - Jaws of Oblivion | 439456 | [439456-the-elder-scrolls-legends-jaws-of-oblivion.json](./439456-the-elder-scrolls-legends-jaws-of-oblivion.json) |
 | The Elder Scrolls: Legends - Return to Clockwork City | 76423 | [76423-the-elder-scrolls-legends-return-to-clockwork-city.json](./76423-the-elder-scrolls-legends-return-to-clockwork-city.json) |
 | The Elder Trolls V: Pierim | 135462 | [135462-the-elder-trolls-v-pierim.json](./135462-the-elder-trolls-v-pierim.json) |
 | The Eldritch Monarch | 324692 | [324692-the-eldritch-monarch.json](./324692-the-eldritch-monarch.json) |
@@ -10915,6 +10918,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Secret | 199656 | [199656-the-last-secret.json](./199656-the-last-secret.json) |
 | The Last Shape | 199798 | [199798-the-last-shape.json](./199798-the-last-shape.json) |
 | The Last Shift | 186461 | [186461-the-last-shift.json](./186461-the-last-shift.json) |
+| The Last Shining Star | 439506 | [439506-the-last-shining-star.json](./439506-the-last-shining-star.json) |
 | The Last Shot | 143860 | [143860-the-last-shot.json](./143860-the-last-shot.json) |
 | The Last Shot: Arcades | 351723 | [351723-the-last-shot-arcades.json](./351723-the-last-shot-arcades.json) |
 | The Last Show of Mr. Chardish: Act I | 170386 | [170386-the-last-show-of-mr-chardish-act-i.json](./170386-the-last-show-of-mr-chardish-act-i.json) |
@@ -15888,6 +15892,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Toho Datsui Hanafuda | 95157 | [95157-the-toho-datsui-hanafuda.json](./95157-the-toho-datsui-hanafuda.json) |
 | The Tomatoes are OK | 184993 | [184993-the-tomatoes-are-ok.json](./184993-the-tomatoes-are-ok.json) |
 | The Tomb | 85905 | [85905-the-tomb.json](./85905-the-tomb.json) |
+| The Tomb of Azathoth | 439507 | [439507-the-tomb-of-azathoth.json](./439507-the-tomb-of-azathoth.json) |
 | The Tomb of Chak Toh Ich`ak | 271962 | [271962-the-tomb-of-chak-toh-ich-ak.json](./271962-the-tomb-of-chak-toh-ich-ak.json) |
 | The Tomb of Corruption | 289954 | [289954-the-tomb-of-corruption.json](./289954-the-tomb-of-corruption.json) |
 | The Tomb of Dracula | 232752 | [232752-the-tomb-of-dracula.json](./232752-the-tomb-of-dracula.json) |
@@ -16852,6 +16857,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Watcher | 238515 | [238515-the-watcher.json](./238515-the-watcher.json) |
 | The Watchers | 122139 | [122139-the-watchers.json](./122139-the-watchers.json) |
 | The Watchmaker | 82091 | [82091-the-watchmaker.json](./82091-the-watchmaker.json) |
+| The Watchtower | 439476 | [439476-the-watchtower.json](./439476-the-watchtower.json) |
 | The Water Ghost | 179557 | [179557-the-water-ghost.json](./179557-the-water-ghost.json) |
 | The Water Horse: Legend of the Deep | 27629 | [27629-the-water-horse-legend-of-the-deep.json](./27629-the-water-horse-legend-of-the-deep.json) |
 | The Water Horse: Legend of the Deep | 43258 | [43258-the-water-horse-legend-of-the-deep.json](./43258-the-water-horse-legend-of-the-deep.json) |
@@ -21123,6 +21129,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Timeout Bistro | 279534 | [279534-timeout-bistro.json](./279534-timeout-bistro.json) |
 | TimeOver | 115247 | [115247-timeover.json](./115247-timeover.json) |
 | Timepiece Ensemble | 216242 | [216242-timepiece-ensemble.json](./216242-timepiece-ensemble.json) |
+| Timepiece II | 439500 | [439500-timepiece-ii.json](./439500-timepiece-ii.json) |
 | Timepunk | 220697 | [220697-timepunk.json](./220697-timepunk.json) |
 | TimeQuake | 251370 | [251370-timequake.json](./251370-timequake.json) |
 | Timequest | 2224 | [2224-timequest.json](./2224-timequest.json) |
@@ -22705,6 +22712,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tom's Adventure | 202668 | [202668-toms-adventure.json](./202668-toms-adventure.json) |
 | Tom's Cruise | 28348 | [28348-toms-cruise.json](./28348-toms-cruise.json) |
 | Tom's Mansion | 76322 | [76322-toms-mansion.json](./76322-toms-mansion.json) |
+| Tomadinha Adventure | 439479 | [439479-tomadinha-adventure.json](./439479-tomadinha-adventure.json) |
 | Tomahawk | 26474 | [26474-tomahawk.json](./26474-tomahawk.json) |
 | Tomahawk Missile | 277897 | [277897-tomahawk-missile.json](./277897-tomahawk-missile.json) |
 | Tomai | 156793 | [156793-tomai.json](./156793-tomai.json) |
@@ -30528,6 +30536,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Two Identical | 207406 | [207406-two-identical.json](./207406-two-identical.json) |
 | Two Inns at Miller's Hollow | 100417 | [100417-two-inns-at-millers-hollow.json](./100417-two-inns-at-millers-hollow.json) |
 | Two Interviewees | 176187 | [176187-two-interviewees.json](./176187-two-interviewees.json) |
+| Two Kinds of Timeless | 439505 | [439505-two-kinds-of-timeless.json](./439505-two-kinds-of-timeless.json) |
 | Two Kingdoms | 122585 | [122585-two-kingdoms.json](./122585-two-kingdoms.json) |
 | Two Lane | 270776 | [270776-two-lane.json](./270776-two-lane.json) |
 | Two Legs | 151368 | [151368-two-legs.json](./151368-two-legs.json) |
