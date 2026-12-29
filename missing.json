@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T06:36:31.098Z",
-  "total_missing": 248993,
+  "generated_at": "2026-12-29T06:46:53.355Z",
+  "total_missing": 248989,
   "games": [
     {
       "igdb_id": 191680,
@@ -178737,11 +178737,6 @@
       "file": "missing/C/201371-cold-land.json"
     },
     {
-      "igdb_id": 289276,
-      "game_name": "Cold Lazarus",
-      "file": "missing/C/289276-cold-lazarus.json"
-    },
-    {
       "igdb_id": 220585,
       "game_name": "Cold Massacre",
       "file": "missing/C/220585-cold-massacre.json"
@@ -200185,11 +200180,6 @@
       "igdb_id": 243857,
       "game_name": "Crusader Kings III: Legacy of Persia",
       "file": "missing/C/243857-crusader-kings-iii-legacy-of-persia.json"
-    },
-    {
-      "igdb_id": 289167,
-      "game_name": "Crusader Kings III: Legends of the Dead",
-      "file": "missing/C/289167-crusader-kings-iii-legends-of-the-dead.json"
     },
     {
       "igdb_id": 164510,
@@ -525512,11 +525502,6 @@
       "file": "missing/L/184803-life-diviner.json"
     },
     {
-      "igdb_id": 289431,
-      "game_name": "Life Eater",
-      "file": "missing/L/289431-life-eater.json"
-    },
-    {
       "igdb_id": 118596,
       "game_name": "Life ed",
       "file": "missing/L/118596-life-ed.json"
@@ -687715,11 +687700,6 @@
       "igdb_id": 277278,
       "game_name": "Panicore",
       "file": "missing/P/277278-panicore.json"
-    },
-    {
-      "igdb_id": 289300,
-      "game_name": "Panik",
-      "file": "missing/P/289300-panik.json"
     },
     {
       "igdb_id": 159068,
