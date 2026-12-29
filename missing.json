@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T06:06:59.787Z",
-  "total_missing": 252636,
+  "generated_at": "2026-12-29T06:16:29.051Z",
+  "total_missing": 252633,
   "games": [
     {
       "igdb_id": 191680,
@@ -308800,11 +308800,6 @@
       "igdb_id": 230958,
       "game_name": "Exitor",
       "file": "missing/E/230958-exitor.json"
-    },
-    {
-      "igdb_id": 290619,
-      "game_name": "Exitus",
-      "file": "missing/E/290619-exitus.json"
     },
     {
       "igdb_id": 110551,
@@ -655797,11 +655792,6 @@
       "file": "missing/N/145696-neophyte-the-spirit-master.json"
     },
     {
-      "igdb_id": 290545,
-      "game_name": "Neoproxima",
-      "file": "missing/N/290545-neoproxima.json"
-    },
-    {
       "igdb_id": 224684,
       "game_name": "Neopunk",
       "file": "missing/N/224684-neopunk.json"
@@ -673605,11 +673595,6 @@
       "igdb_id": 181090,
       "game_name": "Nott Longa",
       "file": "missing/N/181090-nott-longa.json"
-    },
-    {
-      "igdb_id": 290648,
-      "game_name": "Nottolot",
-      "file": "missing/N/290648-nottolot.json"
     },
     {
       "igdb_id": 57352,
