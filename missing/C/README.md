@@ -1673,7 +1673,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Carcassonne: The Official Board Game - Traders & Builders | 227359 | [227359-carcassonne-the-official-board-game-traders-and-builders.json](./227359-carcassonne-the-official-board-game-traders-and-builders.json) |
 | Carcassonne: The Official Board Game - Winter and Gingerbread Man | 171017 | [171017-carcassonne-the-official-board-game-winter-and-gingerbread-man.json](./171017-carcassonne-the-official-board-game-winter-and-gingerbread-man.json) |
 | Carcavas | 144435 | [144435-carcavas.json](./144435-carcavas.json) |
-| Carceri | 302562 | [302562-carceri.json](./302562-carceri.json) |
 | Carceri | 408562 | [408562-carceri.json](./408562-carceri.json) |
 | Carcharodon: White Sharks | 12501 | [12501-carcharodon-white-sharks.json](./12501-carcharodon-white-sharks.json) |
 | CarCollector | 76252 | [76252-carcollector.json](./76252-carcollector.json) |
