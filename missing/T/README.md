@@ -29439,7 +29439,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Trolls vs. Vikings: Reborn | 331285 | [331285-trolls-vs-vikings-reborn.json](./331285-trolls-vs-vikings-reborn.json) |
 | Trollz: Hair Affair! | 49375 | [49375-trollz-hair-affair.json](./49375-trollz-hair-affair.json) |
 | Trololo: The Game | 256199 | [256199-trololo-the-game.json](./256199-trololo-the-game.json) |
-| Trom | 288316 | [288316-trom.json](./288316-trom.json) |
 | Tromaball | 93143 | [93143-tromaball.json](./93143-tromaball.json) |
 | Trombone Champ | 149821 | [149821-trombone-champ.json](./149821-trombone-champ.json) |
 | Trombone Champ: Unflattened! | 313775 | [313775-trombone-champ-unflattened.json](./313775-trombone-champ-unflattened.json) |
