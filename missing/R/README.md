@@ -3058,6 +3058,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rebuild: Gangs of Deadsville | 65024 | [65024-rebuild-gangs-of-deadsville.json](./65024-rebuild-gangs-of-deadsville.json) |
 | Rebuilding Civilization | 355227 | [355227-rebuilding-civilization.json](./355227-rebuilding-civilization.json) |
 | ReBullet | 313979 | [313979-rebullet.json](./313979-rebullet.json) |
+| ReBuriki | 438561 | [438561-reburiki.json](./438561-reburiki.json) |
 | Reburning Meteorite | 320806 | [320806-reburning-meteorite.json](./320806-reburning-meteorite.json) |
 | Rec Room | 32617 | [32617-rec-room.json](./32617-rec-room.json) |
 | Rec Room Games | 84360 | [84360-rec-room-games.json](./84360-rec-room-games.json) |
@@ -4913,6 +4914,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resident Evil: Confidential Report | 251364 | [251364-resident-evil-confidential-report.json](./251364-resident-evil-confidential-report.json) |
 | Resident Evil: Containment | 269801 | [269801-resident-evil-containment.json](./269801-resident-evil-containment.json) |
 | Resident Evil: Dead Aim | 971 | [971-resident-evil-dead-aim.json](./971-resident-evil-dead-aim.json) |
+| Resident Evil: Dead Aim PC Port | 439070 | [439070-resident-evil-dead-aim-pc-port.json](./439070-resident-evil-dead-aim-pc-port.json) |
 | Resident Evil: Deadly Silence | 20456 | [20456-resident-evil-deadly-silence.json](./20456-resident-evil-deadly-silence.json) |
 | Resident Evil: Deep Freeze | 356555 | [356555-resident-evil-deep-freeze.json](./356555-resident-evil-deep-freeze.json) |
 | Resident Evil: Degeneration | 25817 | [25817-resident-evil-degeneration.json](./25817-resident-evil-degeneration.json) |
@@ -6158,6 +6160,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rick Shaw's Radical Rickshaw | 180685 | [180685-rick-shaws-radical-rickshaw.json](./180685-rick-shaws-radical-rickshaw.json) |
 | Rickety Trip | 437043 | [437043-rickety-trip.json](./437043-rickety-trip.json) |
 | Ricko's Island | 84044 | [84044-rickos-island.json](./84044-rickos-island.json) |
+| Ricksha | 439169 | [439169-ricksha.json](./439169-ricksha.json) |
 | Rickstones | 223225 | [223225-rickstones.json](./223225-rickstones.json) |
 | Ricky Did Nothing Wrong | 155965 | [155965-ricky-did-nothing-wrong.json](./155965-ricky-did-nothing-wrong.json) |
 | Ricky Ponting International Cricket 2005 | 47360 | [47360-ricky-ponting-international-cricket-2005.json](./47360-ricky-ponting-international-cricket-2005.json) |
@@ -9417,6 +9420,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rookie Hero | 182045 | [182045-rookie-hero.json](./182045-rookie-hero.json) |
 | Rookie Math Pro | 102205 | [102205-rookie-math-pro.json](./102205-rookie-math-pro.json) |
 | Rookie Tank | 116357 | [116357-rookie-tank.json](./116357-rookie-tank.json) |
+| Rooklite | 439200 | [439200-rooklite.json](./439200-rooklite.json) |
 | Rooky Moves | 208264 | [208264-rooky-moves.json](./208264-rooky-moves.json) |
 | Room | 276984 | [276984-room.json](./276984-room.json) |
 | Room | 291092 | [291092-room.json](./291092-room.json) |
@@ -10306,6 +10310,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rude Breaker | 190046 | [190046-rude-breaker.json](./190046-rude-breaker.json) |
 | Rude Chess | 290351 | [290351-rude-chess.json](./290351-rude-chess.json) |
 | Rude Racers: 2D Combat Racing | 133021 | [133021-rude-racers-2d-combat-racing.json](./133021-rude-racers-2d-combat-racing.json) |
+| Rudler | 439182 | [439182-rudler.json](./439182-rudler.json) |
 | Rudo Resurrection | 66646 | [66646-rudo-resurrection.json](./66646-rudo-resurrection.json) |
 | Rudolph the Red-Nosed Reindeer | 228305 | [228305-rudolph-the-red-nosed-reindeer.json](./228305-rudolph-the-red-nosed-reindeer.json) |
 | Rudolph the Red-Nosed Reindeer | 50717 | [50717-rudolph-the-red-nosed-reindeer.json](./50717-rudolph-the-red-nosed-reindeer.json) |
@@ -10752,6 +10757,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Runaway from Vampire | 83403 | [83403-runaway-from-vampire.json](./83403-runaway-from-vampire.json) |
 | Runaway Girl: Picked up a Girl | 298724 | [298724-runaway-girl-picked-up-a-girl.json](./298724-runaway-girl-picked-up-a-girl.json) |
 | Runaway Mole | 357131 | [357131-runaway-mole.json](./357131-runaway-mole.json) |
+| Runaway Rabbit | 439217 | [439217-runaway-rabbit.json](./439217-runaway-rabbit.json) |
 | Runaway Robot | 203107 | [203107-runaway-robot.json](./203107-runaway-robot.json) |
 | Runaway Star | 316522 | [316522-runaway-star.json](./316522-runaway-star.json) |
 | Runaway Toad | 200068 | [200068-runaway-toad.json](./200068-runaway-toad.json) |
