@@ -3104,7 +3104,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reckon | 74074 | [74074-reckon.json](./74074-reckon.json) |
 | Reckpunk | 32262 | [32262-reckpunk.json](./32262-reckpunk.json) |
 | Reclaim Earth | 177730 | [177730-reclaim-earth.json](./177730-reclaim-earth.json) |
-| Reclaim Earth | 303934 | [303934-reclaim-earth.json](./303934-reclaim-earth.json) |
 | Reclaim The Living | 293576 | [293576-reclaim-the-living.json](./293576-reclaim-the-living.json) |
 | Reclaim the Sea | 216954 | [216954-reclaim-the-sea.json](./216954-reclaim-the-sea.json) |
 | Reclaimers | 339706 | [339706-reclaimers.json](./339706-reclaimers.json) |
