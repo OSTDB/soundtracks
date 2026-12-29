@@ -3214,7 +3214,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Utopia 9: A Volatile Vacation | 20360 | [20360-utopia-9-a-volatile-vacation.json](./20360-utopia-9-a-volatile-vacation.json) |
 | Utopia City | 36659 | [36659-utopia-city.json](./36659-utopia-city.json) |
 | Utopia Colony | 131680 | [131680-utopia-colony.json](./131680-utopia-colony.json) |
-| Utopia Must Fall | 301870 | [301870-utopia-must-fall.json](./301870-utopia-must-fall.json) |
 | Utopia Process | 153390 | [153390-utopia-process.json](./153390-utopia-process.json) |
 | Utopia Syndrome | 110738 | [110738-utopia-syndrome.json](./110738-utopia-syndrome.json) |
 | Utopia, an Essay | 139554 | [139554-utopia-an-essay.json](./139554-utopia-an-essay.json) |
