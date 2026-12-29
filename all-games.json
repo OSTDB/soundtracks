@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T02:25:59.026Z",
-  "total_soundtracks": 5242,
+  "generated_at": "2026-12-29T02:36:02.506Z",
+  "total_soundtracks": 5245,
   "games": [
     {
       "igdb_id": 292844,
@@ -1959,6 +1959,19 @@
           "album_name": "All those dungeons in Alva's head (Original game soundtrack)",
           "spotify_url": "https://open.spotify.com/album/25SMXRCKVwjNcEeL9GjtGg",
           "apple_music_url": "https://music.apple.com/us/album/all-those-dungeons-in-alvas-head-original-game-soundtrack/6829461776",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 299592,
+      "game_name": "All You Need is Help",
+      "game_url": "https://ostdb.net/games/all-you-need-is-help",
+      "albums": [
+        {
+          "album_name": "All You Need Is Help Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7B2rd1fOiF7XKRjJlq7z0z",
+          "apple_music_url": "https://music.apple.com/us/album/all-you-need-is-help-soundtrack/1769168346",
           "album_link_url": ""
         }
       ]
@@ -25726,6 +25739,19 @@
       ]
     },
     {
+      "igdb_id": 299171,
+      "game_name": "Hydrangea",
+      "game_url": "https://ostdb.net/games/hydrangea",
+      "albums": [
+        {
+          "album_name": "Hydrangea (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4W7wdnAqZnKPI3iTPmuJux",
+          "apple_music_url": "https://music.apple.com/us/album/hydrangea-original-game-soundtrack-ep/1739800618",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 339994,
       "game_name": "Hyke: Northern Light(s)",
       "game_url": "https://ostdb.net/games/hyke-northern-light-s",
@@ -34326,6 +34352,19 @@
           "album_name": "Mortal Kombat 4 (Soundtrack from the Arcade Game) [2021 Remaster]",
           "spotify_url": "https://open.spotify.com/album/00XgQ6LdIjos0omSgqfE3Q",
           "apple_music_url": "https://music.apple.com/us/album/mortal-kombat-4-soundtrack-from-the-arcade-game-2021/1559306369",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 299167,
+      "game_name": "Mortal Kombat II",
+      "game_url": "https://ostdb.net/games/mortal-kombat-ii",
+      "albums": [
+        {
+          "album_name": "Mortal Kombat II (Soundtrack from the Arcade Game) [2021 Remaster]",
+          "spotify_url": "https://open.spotify.com/album/1U6jxhrx8qG9rvt9n0St6V",
+          "apple_music_url": "https://music.apple.com/us/album/mortal-kombat-ii-soundtrack-from-the-arcade-game-2021/1559632535",
           "album_link_url": ""
         }
       ]
