@@ -4867,7 +4867,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Childhood Friends | 150423 | [150423-childhood-friends.json](./150423-childhood-friends.json) |
 | Childhood Gone: Shadowed Wand | 157536 | [157536-childhood-gone-shadowed-wand.json](./157536-childhood-gone-shadowed-wand.json) |
 | Childhood Grocery | 56627 | [56627-childhood-grocery.json](./56627-childhood-grocery.json) |
-| Childhood's Rush | 293541 | [293541-childhoods-rush.json](./293541-childhoods-rush.json) |
 | Childlike | 191171 | [191171-childlike.json](./191171-childlike.json) |
 | Children of a Dead Earth | 25221 | [25221-children-of-a-dead-earth.json](./25221-children-of-a-dead-earth.json) |
 | Children of Apollo | 55526 | [55526-children-of-apollo.json](./55526-children-of-apollo.json) |
@@ -11619,7 +11618,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crimson Grace | 433498 | [433498-crimson-grace.json](./433498-crimson-grace.json) |
 | Crimson Gray | 43141 | [43141-crimson-gray.json](./43141-crimson-gray.json) |
 | Crimson Gray: Dusk and Dawn | 105368 | [105368-crimson-gray-dusk-and-dawn.json](./105368-crimson-gray-dusk-and-dawn.json) |
-| Crimson Hell | 293512 | [293512-crimson-hell.json](./293512-crimson-hell.json) |
 | Crimson Hills | 29067 | [29067-crimson-hills.json](./29067-crimson-hills.json) |
 | Crimson Hotel | 121645 | [121645-crimson-hotel.json](./121645-crimson-hotel.json) |
 | Crimson Keep | 22002 | [22002-crimson-keep.json](./22002-crimson-keep.json) |
