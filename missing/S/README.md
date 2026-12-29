@@ -22297,7 +22297,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | StarForce: 2193 | 34475 | [34475-starforce-2193.json](./34475-starforce-2193.json) |
 | Starforge | 172038 | [172038-starforge.json](./172038-starforge.json) |
 | Starforge | 2649 | [2649-starforge.json](./2649-starforge.json) |
-| Starforge | 295305 | [295305-starforge.json](./295305-starforge.json) |
 | Starfox | 54519 | [54519-starfox.json](./54519-starfox.json) |
 | StarFringe: Adversus | 33148 | [33148-starfringe-adversus.json](./33148-starfringe-adversus.json) |
 | Stargate | 10162 | [10162-stargate.json](./10162-stargate.json) |
@@ -31891,7 +31890,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sydney Hunter Collection | 251715 | [251715-sydney-hunter-collection.json](./251715-sydney-hunter-collection.json) |
 | Sydney Shark | 275486 | [275486-sydney-shark.json](./275486-sydney-shark.json) |
 | Sydney Treads the Catwalk | 71687 | [71687-sydney-treads-the-catwalk.json](./71687-sydney-treads-the-catwalk.json) |
-| Syke | 295522 | [295522-syke.json](./295522-syke.json) |
 | Syko Swinger | 97235 | [97235-syko-swinger.json](./97235-syko-swinger.json) |
 | SyLestia | 125957 | [125957-sylestia.json](./125957-sylestia.json) |
 | Sylia | 10893 | [10893-sylia.json](./10893-sylia.json) |
