@@ -732,7 +732,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vangers | 8830 | [8830-vangers.json](./8830-vangers.json) |
 | Vanguard | 139137 | [139137-vanguard.json](./139137-vanguard.json) |
 | Vanguard | 18472 | [18472-vanguard.json](./18472-vanguard.json) |
-| Vanguard | 291349 | [291349-vanguard.json](./291349-vanguard.json) |
 | Vanguard 2 | 39330 | [39330-vanguard-2.json](./39330-vanguard-2.json) |
 | Vanguard Ace: Vertical Madness | 70916 | [70916-vanguard-ace-vertical-madness.json](./70916-vanguard-ace-vertical-madness.json) |
 | Vanguard Bandits | 43914 | [43914-vanguard-bandits.json](./43914-vanguard-bandits.json) |
