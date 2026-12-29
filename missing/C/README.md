@@ -6736,7 +6736,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Clawberta | 192191 | [192191-clawberta.json](./192191-clawberta.json) |
 | Clawface | 89670 | [89670-clawface.json](./89670-clawface.json) |
 | Clawfish | 152190 | [152190-clawfish.json](./152190-clawfish.json) |
-| Clawpunk | 302833 | [302833-clawpunk.json](./302833-clawpunk.json) |
 | Claws & Chaos | 261674 | [261674-claws-and-chaos.json](./261674-claws-and-chaos.json) |
 | Claws & Feathers 2 | 30159 | [30159-claws-and-feathers-2.json](./30159-claws-and-feathers-2.json) |
 | Claws & Feathers III | 52803 | [52803-claws-and-feathers-iii.json](./52803-claws-and-feathers-iii.json) |
