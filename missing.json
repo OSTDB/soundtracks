@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T04:36:42.929Z",
-  "total_missing": 252673,
+  "generated_at": "2026-12-29T04:46:56.181Z",
+  "total_missing": 252667,
   "games": [
     {
       "igdb_id": 191680,
@@ -65200,11 +65200,6 @@
       "igdb_id": 168912,
       "game_name": "Arma 3: Creator DLC - CSLA Iron Curtain",
       "file": "missing/A/168912-arma-3-creator-dlc-csla-iron-curtain.json"
-    },
-    {
-      "igdb_id": 293467,
-      "game_name": "Arma 3: Creator DLC - Reaction Forces",
-      "file": "missing/A/293467-arma-3-creator-dlc-reaction-forces.json"
     },
     {
       "igdb_id": 259281,
@@ -168747,11 +168742,6 @@
       "file": "missing/C/56627-childhood-grocery.json"
     },
     {
-      "igdb_id": 293541,
-      "game_name": "Childhood's Rush",
-      "file": "missing/C/293541-childhoods-rush.json"
-    },
-    {
       "igdb_id": 191171,
       "game_name": "Childlike",
       "file": "missing/C/191171-childlike.json"
@@ -202510,11 +202500,6 @@
       "igdb_id": 105368,
       "game_name": "Crimson Gray: Dusk and Dawn",
       "file": "missing/C/105368-crimson-gray-dusk-and-dawn.json"
-    },
-    {
-      "igdb_id": 293512,
-      "game_name": "Crimson Hell",
-      "file": "missing/C/293512-crimson-hell.json"
     },
     {
       "igdb_id": 29067,
@@ -246442,11 +246427,6 @@
       "file": "missing/D/37550-digital-monster-d-project.json"
     },
     {
-      "igdb_id": 294204,
-      "game_name": "Digital Monster: Net Driver",
-      "file": "missing/D/294204-digital-monster-net-driver.json"
-    },
-    {
       "igdb_id": 67950,
       "game_name": "Digital Paint: Paintball 2",
       "file": "missing/D/67950-digital-paint-paintball-2.json"
@@ -252165,11 +252145,6 @@
       "igdb_id": 136333,
       "game_name": "Dissidia Final Fantasy NT: Steelbook Brawler Edition",
       "file": "missing/D/136333-dissidia-final-fantasy-nt-steelbook-brawler-edition.json"
-    },
-    {
-      "igdb_id": 293516,
-      "game_name": "Dissimilar",
-      "file": "missing/D/293516-dissimilar.json"
     },
     {
       "igdb_id": 106533,
@@ -715980,11 +715955,6 @@
       "igdb_id": 37655,
       "game_name": "Peachboy Legend II",
       "file": "missing/P/37655-peachboy-legend-ii.json"
-    },
-    {
-      "igdb_id": 293852,
-      "game_name": "Peaches and Dreams",
-      "file": "missing/P/293852-peaches-and-dreams.json"
     },
     {
       "igdb_id": 140683,
