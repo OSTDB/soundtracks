@@ -4119,7 +4119,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Herman 2 | 117803 | [117803-herman-2.json](./117803-herman-2.json) |
 | Herman and the Falling Rocks | 63925 | [63925-herman-and-the-falling-rocks.json](./63925-herman-and-the-falling-rocks.json) |
 | Herman Electro | 137471 | [137471-herman-electro.json](./137471-herman-electro.json) |
-| Hermano | 299857 | [299857-hermano.json](./299857-hermano.json) |
 | Hermea | 207453 | [207453-hermea.json](./207453-hermea.json) |
 | Hermelin Race | 439184 | [439184-hermelin-race.json](./439184-hermelin-race.json) |
 | Hermes | 94255 | [94255-hermes.json](./94255-hermes.json) |
