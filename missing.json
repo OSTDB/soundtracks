@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T02:47:29.801Z",
-  "total_missing": 252716,
+  "generated_at": "2026-12-29T02:57:32.857Z",
+  "total_missing": 252710,
   "games": [
     {
       "igdb_id": 191680,
@@ -149347,6 +149347,11 @@
       "file": "missing/C/88018-canek-quest-for-corn.json"
     },
     {
+      "igdb_id": 428363,
+      "game_name": "Caneta Azul vs. Lula Analfabeto",
+      "file": "missing/C/428363-caneta-azul-vs-lula-analfabeto.json"
+    },
+    {
       "igdb_id": 83476,
       "game_name": "Canfield",
       "file": "missing/C/83476-canfield.json"
@@ -252237,11 +252242,6 @@
       "file": "missing/D/435159-dissociated-worth.json"
     },
     {
-      "igdb_id": 298350,
-      "game_name": "Dissociative",
-      "file": "missing/D/298350-dissociative.json"
-    },
-    {
       "igdb_id": 107785,
       "game_name": "Dissolution",
       "file": "missing/D/107785-dissolution.json"
@@ -304665,11 +304665,6 @@
       "igdb_id": 52995,
       "game_name": "Europa Universalis IV: Wealth of Nations Collection",
       "file": "missing/E/52995-europa-universalis-iv-wealth-of-nations-collection.json"
-    },
-    {
-      "igdb_id": 298306,
-      "game_name": "Europa Universalis IV: Winds of Change",
-      "file": "missing/E/298306-europa-universalis-iv-winds-of-change.json"
     },
     {
       "igdb_id": 24092,
@@ -493222,11 +493217,6 @@
       "file": "missing/J/37699-judgement-silversword-rebirth-edition.json"
     },
     {
-      "igdb_id": 298230,
-      "game_name": "JudgeSim",
-      "file": "missing/J/298230-judgesim.json"
-    },
-    {
       "igdb_id": 109274,
       "game_name": "Judgment",
       "file": "missing/J/109274-judgment.json"
@@ -582020,11 +582010,6 @@
       "igdb_id": 235519,
       "game_name": "Master of Chess",
       "file": "missing/M/235519-master-of-chess.json"
-    },
-    {
-      "igdb_id": 298178,
-      "game_name": "Master of Command",
-      "file": "missing/M/298178-master-of-command.json"
     },
     {
       "igdb_id": 64729,
@@ -956642,11 +956627,6 @@
       "file": "missing/S/53670-stellaris-galaxy-edition.json"
     },
     {
-      "igdb_id": 298125,
-      "game_name": "Stellaris: Grand Archive",
-      "file": "missing/S/298125-stellaris-grand-archive.json"
-    },
-    {
       "igdb_id": 124856,
       "game_name": "Stellaris: Horizon Signal",
       "file": "missing/S/124856-stellaris-horizon-signal.json"
@@ -1172097,11 +1172077,6 @@
       "file": "missing/U/340936-upstream.json"
     },
     {
-      "igdb_id": 298324,
-      "game_name": "Upstream Ante",
-      "file": "missing/U/298324-upstream-ante.json"
-    },
-    {
       "igdb_id": 81127,
       "game_name": "Uptasia",
       "file": "missing/U/81127-uptasia.json"
@@ -1245675,11 +1245650,6 @@
       "igdb_id": 237962,
       "game_name": "Yorkshire's Great Race",
       "file": "missing/Y/237962-yorkshires-great-race.json"
-    },
-    {
-      "igdb_id": 298383,
-      "game_name": "Yoru ga Kuru!: Square of the Moon - Remastered",
-      "file": "missing/Y/298383-yoru-ga-kuru-square-of-the-moon-remastered.json"
     },
     {
       "igdb_id": 307530,
