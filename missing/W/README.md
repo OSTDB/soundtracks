@@ -3324,6 +3324,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | What I left behind | 184054 | [184054-what-i-left-behind.json](./184054-what-i-left-behind.json) |
 | What if Adventure Time was a 3D Anime | 234038 | [234038-what-if-adventure-time-was-a-3d-anime.json](./234038-what-if-adventure-time-was-a-3d-anime.json) |
 | What If George Washington Was a Girl? | 212581 | [212581-what-if-george-washington-was-a-girl.json](./212581-what-if-george-washington-was-a-girl.json) |
+| What if I'm the Train | 439386 | [439386-what-if-im-the-train.json](./439386-what-if-im-the-train.json) |
 | What If Your Girl Was a Frog 2 | 292772 | [292772-what-if-your-girl-was-a-frog-2.json](./292772-what-if-your-girl-was-a-frog-2.json) |
 | What if Your Girl Was a Frog? | 202553 | [202553-what-if-your-girl-was-a-frog.json](./202553-what-if-your-girl-was-a-frog.json) |
 | What in Hell is Bad? | 230624 | [230624-what-in-hell-is-bad.json](./230624-what-in-hell-is-bad.json) |
@@ -5573,6 +5574,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Witch Stories | 329681 | [329681-witch-stories.json](./329681-witch-stories.json) |
 | Witch Story | 215653 | [215653-witch-story.json](./215653-witch-story.json) |
 | Witch Sword | 81963 | [81963-witch-sword.json](./81963-witch-sword.json) |
+| Witch Tea? | 439377 | [439377-witch-tea.json](./439377-witch-tea.json) |
 | Witch Thief | 55464 | [55464-witch-thief.json](./55464-witch-thief.json) |
 | Witch Trainer | 251384 | [251384-witch-trainer.json](./251384-witch-trainer.json) |
 | Witch Trials | 76874 | [76874-witch-trials.json](./76874-witch-trials.json) |
