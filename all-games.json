@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T05:36:05.825Z",
-  "total_soundtracks": 5320,
+  "generated_at": "2026-12-29T05:46:30.350Z",
+  "total_soundtracks": 5329,
   "games": [
     {
       "igdb_id": 292844,
@@ -7655,6 +7655,19 @@
       ]
     },
     {
+      "igdb_id": 291348,
+      "game_name": "Boss Breaker",
+      "game_url": "https://ostdb.net/games/boss-breaker",
+      "albums": [
+        {
+          "album_name": "Boss Breaker Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1VvcAQmNM7x58CM2ZNM0Mo",
+          "apple_music_url": "https://music.apple.com/us/album/boss-breaker-original-soundtrack/1777642956",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 86527,
       "game_name": "Boss Crushers",
       "game_url": "https://ostdb.net/games/boss-crushers",
@@ -7702,6 +7715,19 @@
           "album_name": "Botany Manor (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5TNGdBpRPSFUeVyrX7HGH5",
           "apple_music_url": "https://music.apple.com/us/album/botany-manor-original-game-soundtrack/1761743087",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 291375,
+      "game_name": "Bounce Gun",
+      "game_url": "https://ostdb.net/games/bounce-gun",
+      "albums": [
+        {
+          "album_name": "Bounce Gun (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0z5v4K0Z9bdTSS1IwctJlQ",
+          "apple_music_url": "https://music.apple.com/us/album/bounce-gun-original-game-soundtrack/1766442084",
           "album_link_url": ""
         }
       ]
@@ -19005,6 +19031,19 @@
       ]
     },
     {
+      "igdb_id": 291412,
+      "game_name": "Final Eden",
+      "game_url": "https://ostdb.net/games/final-eden",
+      "albums": [
+        {
+          "album_name": "Final Eden Original Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/4ZorYMfDeljW2JgP6BqTG8",
+          "apple_music_url": "https://music.apple.com/us/album/final-eden-original-soundtrack-ep/582220001",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 380632,
       "game_name": "Final Fantasy",
       "game_url": "https://ostdb.net/games/final-fantasy",
@@ -23333,6 +23372,19 @@
       ]
     },
     {
+      "igdb_id": 291181,
+      "game_name": "Guardian's Guide",
+      "game_url": "https://ostdb.net/games/guardians-guide",
+      "albums": [
+        {
+          "album_name": "Guardian's Guide Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3PBi2W4N5U9PBcdsLzX3JV",
+          "apple_music_url": "https://music.apple.com/us/album/guardians-guide-original-soundtrack/1790088999",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1183,
       "game_name": "Guild Wars 2",
       "game_url": "https://ostdb.net/games/guild-wars-2",
@@ -24295,6 +24347,19 @@
           "album_name": "HANGIN' OFF ! (Video game original soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4VksG4hNM05q8HXu4iFw7f",
           "apple_music_url": "https://music.apple.com/us/album/hangin-off-video-game-original-soundtrack/6781954106",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 291440,
+      "game_name": "Hangry",
+      "game_url": "https://ostdb.net/games/hangry",
+      "albums": [
+        {
+          "album_name": "Hangry (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1PUp00dA2NVlmWKgySio3n",
+          "apple_music_url": "https://music.apple.com/us/album/hangry-original-soundtrack/1737492622",
           "album_link_url": ""
         }
       ]
@@ -28773,6 +28838,19 @@
           "album_name": "King of the Castle Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6796OlYP9WDhwRmXd7ZsDN",
           "apple_music_url": "https://music.apple.com/us/album/king-of-the-castle-original-soundtrack/1700978481",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 291345,
+      "game_name": "King of The Jesters",
+      "game_url": "https://ostdb.net/games/king-of-the-jesters",
+      "albums": [
+        {
+          "album_name": "King of the Jesters (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0eduOHnTlHGOf1JGhSuLvR",
+          "apple_music_url": "https://music.apple.com/us/album/king-of-the-jesters-original-game-soundtrack/1789848738",
           "album_link_url": ""
         }
       ]
@@ -42661,6 +42739,19 @@
       ]
     },
     {
+      "igdb_id": 291178,
+      "game_name": "Red Planet Rampage",
+      "game_url": "https://ostdb.net/games/red-planet-rampage",
+      "albums": [
+        {
+          "album_name": "Red Planet Rampage (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5h5NfHBfWByL9y9sSAogDf",
+          "apple_music_url": "https://music.apple.com/us/album/red-planet-rampage-original-game-soundtrack/1762046899",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 317759,
       "game_name": "Red Rocket Defencism",
       "game_url": "https://ostdb.net/games/red-rocket-defencism",
@@ -51234,6 +51325,19 @@
           "album_name": "Stellaris: Shadows of the Shroud (Original Game Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/1vHN8YD0N6Jyhvgsd8TOAc",
           "apple_music_url": "https://music.apple.com/us/album/stellaris-shadows-of-the-shroud-original-game/1837255739",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 291611,
+      "game_name": "Stellaris: The Machine Age",
+      "game_url": "https://ostdb.net/games/stellaris-the-machine-age",
+      "albums": [
+        {
+          "album_name": "Stellaris: The Machine Age (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2IEQSkMH5O2dpU7deAK1xg",
+          "apple_music_url": "https://music.apple.com/us/album/stellaris-the-machine-age-original-game-soundtrack/1758864091",
           "album_link_url": ""
         }
       ]
@@ -61265,6 +61369,19 @@
           "album_name": "Vampyr",
           "spotify_url": "https://open.spotify.com/album/1cJ14OJ8a9MZvuPAi5anhd",
           "apple_music_url": "https://music.apple.com/us/album/vampyr/1391522101",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 291349,
+      "game_name": "Vanguard",
+      "game_url": "https://ostdb.net/games/vanguard",
+      "albums": [
+        {
+          "album_name": "Vanguard (Original Video Game Soundtrack) - Single",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/vanguard-original-video-game-soundtrack-single/1547173349",
           "album_link_url": ""
         }
       ]
