@@ -5669,6 +5669,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alphabet Park Adventure | 100121 | [100121-alphabet-park-adventure.json](./100121-alphabet-park-adventure.json) |
 | Alphabet Solitaire Z | 89859 | [89859-alphabet-solitaire-z.json](./89859-alphabet-solitaire-z.json) |
 | Alphabet Solitaire Z: Russian | 101576 | [101576-alphabet-solitaire-z-russian.json](./101576-alphabet-solitaire-z-russian.json) |
+| Alphabet Soup | 438601 | [438601-alphabet-soup.json](./438601-alphabet-soup.json) |
 | Alphabet Zoo | 12291 | [12291-alphabet-zoo.json](./12291-alphabet-zoo.json) |
 | Alphabet: Play with the ABCs | 206109 | [206109-alphabet-play-with-the-abcs.json](./206109-alphabet-play-with-the-abcs.json) |
 | Alphabetic | 80269 | [80269-alphabetic.json](./80269-alphabetic.json) |
@@ -9287,6 +9288,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Architects of Shangri-La | 167839 | [167839-architects-of-shangri-la.json](./167839-architects-of-shangri-la.json) |
 | Architectural Adventure | 106464 | [106464-architectural-adventure.json](./106464-architectural-adventure.json) |
 | Architectus | 160270 | [160270-architectus.json](./160270-architectus.json) |
+| Archivist Lyanelle | 438604 | [438604-archivist-lyanelle.json](./438604-archivist-lyanelle.json) |
 | Archlion Saga | 96367 | [96367-archlion-saga.json](./96367-archlion-saga.json) |
 | ArchLord | 20598 | [20598-archlord.json](./20598-archlord.json) |
 | Archlord 2 | 23615 | [23615-archlord-2.json](./23615-archlord-2.json) |
@@ -12003,6 +12005,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Attraction Force | 198320 | [198320-attraction-force.json](./198320-attraction-force.json) |
 | Attractorache | 109904 | [109904-attractorache.json](./109904-attractorache.json) |
 | Attrition | 194369 | [194369-attrition.json](./194369-attrition.json) |
+| Attrition | 438577 | [438577-attrition.json](./438577-attrition.json) |
 | Attrition Nuclear Domination | 11645 | [11645-attrition-nuclear-domination.json](./11645-attrition-nuclear-domination.json) |
 | Atuel | 213274 | [213274-atuel.json](./213274-atuel.json) |
 | Atulos Online | 33343 | [33343-atulos-online.json](./33343-atulos-online.json) |
