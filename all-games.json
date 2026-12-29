@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T05:26:10.000Z",
-  "total_soundtracks": 5317,
+  "generated_at": "2026-12-29T05:36:05.825Z",
+  "total_soundtracks": 5320,
   "games": [
     {
       "igdb_id": 292844,
@@ -40369,6 +40369,19 @@
       ]
     },
     {
+      "igdb_id": 291784,
+      "game_name": "Pogo-Gogo",
+      "game_url": "https://ostdb.net/games/pogo-gogo",
+      "albums": [
+        {
+          "album_name": "Pogo-Gogo (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4tSXK7Dwr64dAnnB93GurW",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 204454,
       "game_name": "Poinpy",
       "game_url": "https://ostdb.net/games/poinpy",
@@ -46644,6 +46657,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/shadow-warrior-3-original-soundtrack/1745065037?uo=4",
           "album_link_url": "https://album.link/i/1745065037"
+        }
+      ]
+    },
+    {
+      "igdb_id": 291480,
+      "game_name": "Shadowgate 2",
+      "game_url": "https://ostdb.net/games/shadowgate-2",
+      "albums": [
+        {
+          "album_name": "Shadowgate 2 (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6kLbcOaAYQgi6RuUjZxuGh",
+          "apple_music_url": "https://music.apple.com/us/album/shadowgate-2-original-video-game-soundtrack/1797061989",
+          "album_link_url": ""
         }
       ]
     },
@@ -58180,6 +58206,19 @@
           "album_name": "Time Transit VR (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4c8ByOxZ5F1kKhQkFDhLq7",
           "apple_music_url": "https://music.apple.com/us/album/time-transit-vr-original-game-soundtrack/1486955649",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 291469,
+      "game_name": "Time Turned",
+      "game_url": "https://ostdb.net/games/time-turned",
+      "albums": [
+        {
+          "album_name": "Time Turned (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2Qy1oXPpvuq79utxWDyX8W",
+          "apple_music_url": "https://music.apple.com/us/album/time-turned-original-soundtrack/1766592584",
           "album_link_url": ""
         }
       ]
