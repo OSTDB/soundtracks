@@ -2023,7 +2023,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Farm Tidy Up | 437799 | [437799-farm-tidy-up.json](./437799-farm-tidy-up.json) |
 | Farm Tiles | 101772 | [101772-farm-tiles.json](./101772-farm-tiles.json) |
 | Farm Together | 86737 | [86737-farm-together.json](./86737-farm-together.json) |
-| Farm Together 2 | 295197 | [295197-farm-together-2.json](./295197-farm-together-2.json) |
 | Farm Together: Candy Pack | 223573 | [223573-farm-together-candy-pack.json](./223573-farm-together-candy-pack.json) |
 | Farm Together: Celery Pack | 224272 | [224272-farm-together-celery-pack.json](./224272-farm-together-celery-pack.json) |
 | Farm Together: Chickpea Pack | 224271 | [224271-farm-together-chickpea-pack.json](./224271-farm-together-chickpea-pack.json) |
