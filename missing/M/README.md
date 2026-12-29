@@ -9183,7 +9183,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Miner's Hell | 158619 | [158619-miners-hell.json](./158619-miners-hell.json) |
 | Miner's Mettle | 130454 | [130454-miners-mettle.json](./130454-miners-mettle.json) |
 | Minerador | 230661 | [230661-minerador.json](./230661-minerador.json) |
-| Mineral | 302438 | [302438-mineral.json](./302438-mineral.json) |
 | Mineralis | 212003 | [212003-mineralis.json](./212003-mineralis.json) |
 | Minerest | 184883 | [184883-minerest.json](./184883-minerest.json) |
 | Miners and Machines | 211120 | [211120-miners-and-machines.json](./211120-miners-and-machines.json) |
@@ -9400,6 +9399,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mini Ranger | 255127 | [255127-mini-ranger.json](./255127-mini-ranger.json) |
 | Mini RC Rally | 84634 | [84634-mini-rc-rally.json](./84634-mini-rc-rally.json) |
 | Mini Rogue | 144376 | [144376-mini-rogue.json](./144376-mini-rogue.json) |
+| Mini Rogues | 439212 | [439212-mini-rogues.json](./439212-mini-rogues.json) |
 | Mini Rollers | 36518 | [36518-mini-rollers.json](./36518-mini-rollers.json) |
 | Mini Royale | 201020 | [201020-mini-royale.json](./201020-mini-royale.json) |
 | Mini Royale: Nations | 126094 | [126094-mini-royale-nations.json](./126094-mini-royale-nations.json) |
