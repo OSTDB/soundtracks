@@ -9207,7 +9207,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hydra | 316565 | [316565-hydra.json](./316565-hydra.json) |
 | Hydra Castle Labyrinth | 65135 | [65135-hydra-castle-labyrinth.json](./65135-hydra-castle-labyrinth.json) |
 | Hydra Slayer | 33776 | [33776-hydra-slayer.json](./33776-hydra-slayer.json) |
-| Hydrangea | 299171 | [299171-hydrangea.json](./299171-hydrangea.json) |
 | Hydrate | 314911 | [314911-hydrate.json](./314911-hydrate.json) |
 | Hydro Electric Worker | 66521 | [66521-hydro-electric-worker.json](./66521-hydro-electric-worker.json) |
 | Hydro Storm 2 | 180487 | [180487-hydro-storm-2.json](./180487-hydro-storm-2.json) |
