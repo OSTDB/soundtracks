@@ -343,6 +343,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mad Skills Motocross 2 | 103626 | [103626-mad-skills-motocross-2.json](./103626-mad-skills-motocross-2.json) |
 | Mad Smartphone Tycoon | 297832 | [297832-mad-smartphone-tycoon.json](./297832-mad-smartphone-tycoon.json) |
 | Mad Snowboarding | 34515 | [34515-mad-snowboarding.json](./34515-mad-snowboarding.json) |
+| Mad Squares | 439402 | [439402-mad-squares.json](./439402-mad-squares.json) |
 | Mad Stalker: Full Metal Force | 41408 | [41408-mad-stalker-full-metal-force.json](./41408-mad-stalker-full-metal-force.json) |
 | Mad Tanks | 179464 | [179464-mad-tanks.json](./179464-mad-tanks.json) |
 | Mad Tanks | 58678 | [58678-mad-tanks.json](./58678-mad-tanks.json) |
@@ -876,6 +877,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Magic Johnson's Basketball | 12835 | [12835-magic-johnsons-basketball.json](./12835-magic-johnsons-basketball.json) |
 | Magic Johnson's Basketball | 198808 | [198808-magic-johnsons-basketball.json](./198808-magic-johnsons-basketball.json) |
 | Magic Johnson's Fast Break | 48180 | [48180-magic-johnsons-fast-break.json](./48180-magic-johnsons-fast-break.json) |
+| Magic Jump | 439368 | [439368-magic-jump.json](./439368-magic-jump.json) |
 | Magic Jungle Escape | 315561 | [315561-magic-jungle-escape.json](./315561-magic-jungle-escape.json) |
 | Magic Jungle Escape 2 | 315562 | [315562-magic-jungle-escape-2.json](./315562-magic-jungle-escape-2.json) |
 | Magic Kaleidoscope | 257459 | [257459-magic-kaleidoscope.json](./257459-magic-kaleidoscope.json) |
@@ -5582,6 +5584,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Melpool Land | 213276 | [213276-melpool-land.json](./213276-melpool-land.json) |
 | Melrose Café | 149481 | [149481-melrose-cafe.json](./149481-melrose-cafe.json) |
 | Melt the Belt | 438789 | [438789-melt-the-belt.json](./438789-melt-the-belt.json) |
+| Melt.exe | 439415 | [439415-melt-exe.json](./439415-melt-exe.json) |
 | Meltdown | 282763 | [282763-meltdown.json](./282763-meltdown.json) |
 | Meltdown | 415681 | [415681-meltdown.json](./415681-meltdown.json) |
 | Meltdown | 80511 | [80511-meltdown.json](./80511-meltdown.json) |
