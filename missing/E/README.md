@@ -3441,7 +3441,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Erzurum | 143289 | [143289-erzurum.json](./143289-erzurum.json) |
 | Es | 131273 | [131273-es.json](./131273-es.json) |
 | eSail Yacht Sailing Simulator | 131236 | [131236-esail-yacht-sailing-simulator.json](./131236-esail-yacht-sailing-simulator.json) |
-| Esau's World | 294150 | [294150-esaus-world.json](./294150-esaus-world.json) |
 | Esc | 177419 | [177419-esc.json](./177419-esc.json) |
 | ESC | 127884 | [127884-esc.json](./127884-esc.json) |
 | ESC Ape | 185557 | [185557-esc-ape.json](./185557-esc-ape.json) |
