@@ -357,6 +357,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 10 Days Under the Sea | 205800 | [205800-10-days-under-the-sea.json](./205800-10-days-under-the-sea.json) |
 | 10 Days with My Devil | 229848 | [229848-10-days-with-my-devil.json](./229848-10-days-with-my-devil.json) |
 | 10 Dead Doves | 216772 | [216772-10-dead-doves.json](./216772-10-dead-doves.json) |
+| 10 Finger Challenge | 439085 | [439085-10-finger-challenge.json](./439085-10-finger-challenge.json) |
 | 10 Flights of Ballooning | 195018 | [195018-10-flights-of-ballooning.json](./195018-10-flights-of-ballooning.json) |
 | 10 Frame Bowling | 64247 | [64247-10-frame-bowling.json](./64247-10-frame-bowling.json) |
 | 10 Games | 319563 | [319563-10-games.json](./319563-10-games.json) |
@@ -1356,6 +1357,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 1v1 Arcade Soccer | 58469 | [58469-1v1-arcade-soccer.json](./58469-1v1-arcade-soccer.json) |
 | 1v1 Battle | 188080 | [188080-1v1-battle.json](./188080-1v1-battle.json) |
 | 1v1 Cube Game | 135143 | [135143-1v1-cube-game.json](./135143-1v1-cube-game.json) |
+| 1V1 Euchre | 439076 | [439076-1v1-euchre.json](./439076-1v1-euchre.json) |
+| 1V1 Spades | 439075 | [439075-1v1-spades.json](./439075-1v1-spades.json) |
 | 1v1.LOL | 130457 | [130457-1v1-lol.json](./130457-1v1-lol.json) |
 | 1vs1: Battle Royale for the throne | 116226 | [116226-1vs1-battle-royale-for-the-throne.json](./116226-1vs1-battle-royale-for-the-throne.json) |
 | 1Week | 235880 | [235880-1week.json](./235880-1week.json) |
@@ -1679,6 +1682,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 21 Emon: Mezase! Hotel-Ou | 57442 | [57442-21-emon-mezase-hotel-ou.json](./57442-21-emon-mezase-hotel-ou.json) |
 | 21 Gewinnt | 98932 | [98932-21-gewinnt.json](./98932-21-gewinnt.json) |
 | 21 Mayble Drive | 298202 | [298202-21-mayble-drive.json](./298202-21-mayble-drive.json) |
+| 21 Questions | 439148 | [439148-21-questions.json](./439148-21-questions.json) |
 | 21 Steps to Soul | 27115 | [27115-21-steps-to-soul.json](./27115-21-steps-to-soul.json) |
 | 21-Emon | 38070 | [38070-21-emon.json](./38070-21-emon.json) |
 | 21-en | 85744 | [85744-21-en.json](./85744-21-en.json) |
@@ -2831,7 +2835,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 6120 | 117257 | [117257-6120.json](./117257-6120.json) |
 | 6180 The Moon | 11435 | [11435-6180-the-moon.json](./11435-6180-the-moon.json) |
 | 625 Sandwich Stacker | 133765 | [133765-625-sandwich-stacker.json](./133765-625-sandwich-stacker.json) |
-| 63 Days | 296541 | [296541-63-days.json](./296541-63-days.json) |
 | 63 Days: The Home Army Edition | 323899 | [323899-63-days-the-home-army-edition.json](./323899-63-days-the-home-army-edition.json) |
 | 64 GB: Not 2048 | 232493 | [232493-64-gb-not-2048.json](./232493-64-gb-not-2048.json) |
 | 64 Hanafuda: Tenshi no Yakusoku | 47682 | [47682-64-hanafuda-tenshi-no-yakusoku.json](./47682-64-hanafuda-tenshi-no-yakusoku.json) |
