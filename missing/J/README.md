@@ -1660,7 +1660,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jim the Spy | 207179 | [207179-jim-the-spy.json](./207179-jim-the-spy.json) |
 | Jim's Adventure | 198070 | [198070-jims-adventure.json](./198070-jims-adventure.json) |
 | Jim's Gym | 241056 | [241056-jims-gym.json](./241056-jims-gym.json) |
-| Jim's Nightmare: Chapter 1 | 290735 | [290735-jims-nightmare-chapter-1.json](./290735-jims-nightmare-chapter-1.json) |
 | Jimbob and the Magic Chain | 199073 | [199073-jimbob-and-the-magic-chain.json](./199073-jimbob-and-the-magic-chain.json) |
 | Jimi-Kare: My Quiet Boyfriend | 54982 | [54982-jimi-kare-my-quiet-boyfriend.json](./54982-jimi-kare-my-quiet-boyfriend.json) |
 | Jimmie Johnson's Anything with an Engine | 7023 | [7023-jimmie-johnsons-anything-with-an-engine.json](./7023-jimmie-johnsons-anything-with-an-engine.json) |
