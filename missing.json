@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T06:46:53.355Z",
-  "total_missing": 248989,
+  "generated_at": "2026-12-29T06:56:39.213Z",
+  "total_missing": 248986,
   "games": [
     {
       "igdb_id": 191680,
@@ -271130,11 +271130,6 @@
       "igdb_id": 118749,
       "game_name": "Dungeon Service",
       "file": "missing/D/118749-dungeon-service.json"
-    },
-    {
-      "igdb_id": 288782,
-      "game_name": "Dungeon Settlers",
-      "file": "missing/D/288782-dungeon-settlers.json"
     },
     {
       "igdb_id": 104715,
@@ -564972,11 +564967,6 @@
       "file": "missing/M/135068-mass-warfare.json"
     },
     {
-      "igdb_id": 288987,
-      "game_name": "Massacre at the Mirage",
-      "file": "missing/M/288987-massacre-at-the-mirage.json"
-    },
-    {
       "igdb_id": 161359,
       "game_name": "Massacre Tower",
       "file": "missing/M/161359-massacre-tower.json"
@@ -759835,11 +759825,6 @@
       "igdb_id": 216944,
       "game_name": "Quantum Vision Board",
       "file": "missing/Q/216944-quantum-vision-board.json"
-    },
-    {
-      "igdb_id": 288758,
-      "game_name": "Quantum Void",
-      "file": "missing/Q/288758-quantum-void.json"
     },
     {
       "igdb_id": 266024,
