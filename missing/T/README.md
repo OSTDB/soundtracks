@@ -9611,7 +9611,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Haunting Eyes | 328696 | [328696-the-haunting-eyes.json](./328696-the-haunting-eyes.json) |
 | The Haunting of Billy | 33471 | [33471-the-haunting-of-billy.json](./33471-the-haunting-of-billy.json) |
 | The Haunting of Braidwood Manor | 313813 | [313813-the-haunting-of-braidwood-manor.json](./313813-the-haunting-of-braidwood-manor.json) |
-| The Haunting of Joni Evers | 290008 | [290008-the-haunting-of-joni-evers.json](./290008-the-haunting-of-joni-evers.json) |
 | The Haunting of Ptolemy | 341459 | [341459-the-haunting-of-ptolemy.json](./341459-the-haunting-of-ptolemy.json) |
 | The Haunting Of Stabbey Road | 336514 | [336514-the-haunting-of-stabbey-road.json](./336514-the-haunting-of-stabbey-road.json) |
 | The Hauntings | 164988 | [164988-the-hauntings.json](./164988-the-hauntings.json) |
@@ -12587,7 +12586,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Midnight Station | 60856 | [60856-the-midnight-station.json](./60856-the-midnight-station.json) |
 | The Midnight Town Stories: Matt's Nightmare | 336580 | [336580-the-midnight-town-stories-matts-nightmare.json](./336580-the-midnight-town-stories-matts-nightmare.json) |
 | The Midnight Train to Nowhere | 133688 | [133688-the-midnight-train-to-nowhere.json](./133688-the-midnight-train-to-nowhere.json) |
-| The Midnight Walkers | 289983 | [289983-the-midnight-walkers.json](./289983-the-midnight-walkers.json) |
 | The Midnight Wind | 189350 | [189350-the-midnight-wind.json](./189350-the-midnight-wind.json) |
 | The Midsummer Night's Sabbat | 82656 | [82656-the-midsummer-nights-sabbat.json](./82656-the-midsummer-nights-sabbat.json) |
 | The Mighty Claw | 249810 | [249810-the-mighty-claw.json](./249810-the-mighty-claw.json) |
