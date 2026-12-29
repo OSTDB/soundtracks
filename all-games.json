@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T00:56:27.777Z",
-  "total_soundtracks": 5213,
+  "generated_at": "2026-12-29T01:06:08.910Z",
+  "total_soundtracks": 5217,
   "games": [
     {
       "igdb_id": 292844,
@@ -11341,6 +11341,19 @@
       ]
     },
     {
+      "igdb_id": 303441,
+      "game_name": "Crunky's Fun Rager",
+      "game_url": "https://ostdb.net/games/crunkys-fun-rager",
+      "albums": [
+        {
+          "album_name": "Crunky's Fun Rager Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/60Z6dH6K1ZWzSFwBleaLKf",
+          "apple_music_url": "https://music.apple.com/us/album/crunkys-fun-rager-original-soundtrack/1771421471",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 124954,
       "game_name": "Crusader Kings III",
       "game_url": "https://ostdb.net/games/crusader-kings-iii",
@@ -14105,6 +14118,19 @@
           "album_name": "dirtbag MAHJONG Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4YDtiXycxg4HJ4mUajmhTi",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 303302,
+      "game_name": "Dirty Crown Scandal",
+      "game_url": "https://ostdb.net/games/dirty-crown-scandal",
+      "albums": [
+        {
+          "album_name": "Dirty Crown Scandal (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/26qrCFMYvx7lNrgGcWpNSo",
+          "apple_music_url": "https://music.apple.com/us/album/dirty-crown-scandal-original-game-soundtrack/1798128538",
           "album_link_url": ""
         }
       ]
@@ -25708,6 +25734,19 @@
           "album_name": "Hypergalactic Psychic Table Tennis 3000 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3wumU2p7SAxw5J8oDORwBq",
           "apple_music_url": "https://music.apple.com/us/album/hypergalactic-psychic-table-tennis-3000-original-game/1500321735",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 303556,
+      "game_name": "Hyperslice",
+      "game_url": "https://ostdb.net/games/hyperslice",
+      "albums": [
+        {
+          "album_name": "Hyperslice (Official Game Soundtrack) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/hyperslice-official-game-soundtrack-ep/1871115911",
           "album_link_url": ""
         }
       ]
@@ -45772,6 +45811,19 @@
           "album_name": "Shantae and the Seven Sirens (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2mwCmhrwmzayrQ4M2ilXql",
           "apple_music_url": "https://music.apple.com/us/album/shantae-and-the-seven-sirens-original-video/1515807366",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 303478,
+      "game_name": "Shaolin Bao",
+      "game_url": "https://ostdb.net/games/shaolin-bao",
+      "albums": [
+        {
+          "album_name": "Shaolin Bao (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3etP4Mzshnbgd3JHonfkOc",
+          "apple_music_url": "https://music.apple.com/us/album/shaolin-bao-original-game-soundtrack/1801621222",
           "album_link_url": ""
         }
       ]
