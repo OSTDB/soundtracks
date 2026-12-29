@@ -3142,7 +3142,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Peach's Puzzle | 231654 | [231654-peachs-puzzle.json](./231654-peachs-puzzle.json) |
 | Peachboy Legend | 78941 | [78941-peachboy-legend.json](./78941-peachboy-legend.json) |
 | Peachboy Legend II | 37655 | [37655-peachboy-legend-ii.json](./37655-peachboy-legend-ii.json) |
-| Peaches and Dreams | 293852 | [293852-peaches-and-dreams.json](./293852-peaches-and-dreams.json) |
 | Peachleaf Pirates | 140683 | [140683-peachleaf-pirates.json](./140683-peachleaf-pirates.json) |
 | Peachleaf Valley: Seeds of Love | 152935 | [152935-peachleaf-valley-seeds-of-love.json](./152935-peachleaf-valley-seeds-of-love.json) |
 | Peachy | 92284 | [92284-peachy.json](./92284-peachy.json) |
