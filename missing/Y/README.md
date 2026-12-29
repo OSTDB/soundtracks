@@ -1045,6 +1045,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You vs. Wild: Out Cold | 256855 | [256855-you-vs-wild-out-cold.json](./256855-you-vs-wild-out-cold.json) |
 | You Were Hallucinating the Whole Time | 128817 | [128817-you-were-hallucinating-the-whole-time.json](./128817-you-were-hallucinating-the-whole-time.json) |
 | You Were Made for Loneliness | 139387 | [139387-you-were-made-for-loneliness.json](./139387-you-were-made-for-loneliness.json) |
+| You Will Be Erazed | 439464 | [439464-you-will-be-erazed.json](./439464-you-will-be-erazed.json) |
 | You Will Die | 66639 | [66639-you-will-die.json](./66639-you-will-die.json) |
 | You Will Die a Lot Buddy, Trust Me! | 197103 | [197103-you-will-die-a-lot-buddy-trust-me.json](./197103-you-will-die-a-lot-buddy-trust-me.json) |
 | You Will Die Here Tonight | 157359 | [157359-you-will-die-here-tonight.json](./157359-you-will-die-here-tonight.json) |
