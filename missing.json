@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T01:07:13.688Z",
-  "total_missing": 252630,
+  "generated_at": "2026-12-29T01:17:24.707Z",
+  "total_missing": 252626,
   "games": [
     {
       "igdb_id": 191680,
@@ -6055,11 +6055,6 @@
       "igdb_id": 288950,
       "game_name": "18titans",
       "file": "missing/0-9/288950-18titans.json"
-    },
-    {
-      "igdb_id": 302999,
-      "game_name": "18Trip",
-      "file": "missing/0-9/302999-18trip.json"
     },
     {
       "igdb_id": 140088,
@@ -32190,6 +32185,11 @@
       "igdb_id": 33564,
       "game_name": "Afterbeat",
       "file": "missing/A/33564-afterbeat.json"
+    },
+    {
+      "igdb_id": 439218,
+      "game_name": "Afterbell",
+      "file": "missing/A/439218-afterbell.json"
     },
     {
       "igdb_id": 123814,
@@ -122177,6 +122177,11 @@
       "file": "missing/B/125801-bobber-bop.json"
     },
     {
+      "igdb_id": 439219,
+      "game_name": "Bobber Run",
+      "file": "missing/B/439219-bobber-run.json"
+    },
+    {
       "igdb_id": 200574,
       "game_name": "Bobbi Adventure",
       "file": "missing/B/200574-bobbi-adventure.json"
@@ -178070,11 +178075,6 @@
       "igdb_id": 152190,
       "game_name": "Clawfish",
       "file": "missing/C/152190-clawfish.json"
-    },
-    {
-      "igdb_id": 302833,
-      "game_name": "Clawpunk",
-      "file": "missing/C/302833-clawpunk.json"
     },
     {
       "igdb_id": 261674,
@@ -260935,11 +260935,6 @@
       "igdb_id": 7677,
       "game_name": "Doorways: The Underworld",
       "file": "missing/D/7677-doorways-the-underworld.json"
-    },
-    {
-      "igdb_id": 302882,
-      "game_name": "Doot-Type",
-      "file": "missing/D/302882-doot-type.json"
     },
     {
       "igdb_id": 220217,
@@ -865097,11 +865092,6 @@
       "file": "missing/S/124991-set-sail-caribbean.json"
     },
     {
-      "igdb_id": 302897,
-      "game_name": "Set Sail! Arena",
-      "file": "missing/S/302897-set-sail-arena.json"
-    },
-    {
       "igdb_id": 319614,
       "game_name": "Set with Friends",
       "file": "missing/S/319614-set-with-friends.json"
@@ -919765,11 +919755,6 @@
       "igdb_id": 230279,
       "game_name": "Soreike! Anpanman: Yukai nao Tanjoue",
       "file": "missing/S/230279-soreike-anpanman-yukai-nao-tanjoue.json"
-    },
-    {
-      "igdb_id": 302802,
-      "game_name": "Sorelle",
-      "file": "missing/S/302802-sorelle.json"
     },
     {
       "igdb_id": 274230,
@@ -1213285,11 +1213270,6 @@
       "igdb_id": 331171,
       "game_name": "Whispers of the Dead",
       "file": "missing/W/331171-whispers-of-the-dead.json"
-    },
-    {
-      "igdb_id": 302844,
-      "game_name": "Whispers of the Eyeless",
-      "file": "missing/W/302844-whispers-of-the-eyeless.json"
     },
     {
       "igdb_id": 251778,
