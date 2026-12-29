@@ -5365,7 +5365,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Set Off Fireworks Together | 268242 | [268242-set-off-fireworks-together.json](./268242-set-off-fireworks-together.json) |
 | Set Sail | 192458 | [192458-set-sail.json](./192458-set-sail.json) |
 | Set Sail: Caribbean | 124991 | [124991-set-sail-caribbean.json](./124991-set-sail-caribbean.json) |
-| Set Sail! Arena | 302897 | [302897-set-sail-arena.json](./302897-set-sail-arena.json) |
 | Set with Friends | 319614 | [319614-set-with-friends.json](./319614-set-with-friends.json) |
 | Setan! Survive the Demonic Horde | 435060 | [435060-setan-survive-the-demonic-horde.json](./435060-setan-survive-the-demonic-horde.json) |
 | Setback | 198558 | [198558-setback.json](./198558-setback.json) |
@@ -16298,7 +16297,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soreike! Anpanman: Waku-waku Suizokukan 1 - Suizokukan de Ikou | 293946 | [293946-soreike-anpanman-waku-waku-suizokukan-1-suizokukan-de-ikou.json](./293946-soreike-anpanman-waku-waku-suizokukan-1-suizokukan-de-ikou.json) |
 | Soreike! Anpanman: Waku-waku Suizokukan 2 - Anpanman Gou Umi no Tanken | 293947 | [293947-soreike-anpanman-waku-waku-suizokukan-2-anpanman-gou-umi-no-tanken.json](./293947-soreike-anpanman-waku-waku-suizokukan-2-anpanman-gou-umi-no-tanken.json) |
 | Soreike! Anpanman: Yukai nao Tanjoue | 230279 | [230279-soreike-anpanman-yukai-nao-tanjoue.json](./230279-soreike-anpanman-yukai-nao-tanjoue.json) |
-| Sorelle | 302802 | [302802-sorelle.json](./302802-sorelle.json) |
 | Soren Game | 274230 | [274230-soren-game.json](./274230-soren-game.json) |
 | Soreyori no Prologue | 60674 | [60674-soreyori-no-prologue.json](./60674-soreyori-no-prologue.json) |
 | Soreyuke Burunyan-Man Portable - Torimodose Ai to Seigi to Kibou no Tsunyakan | 42744 | [42744-soreyuke-burunyan-man-portable-torimodose-ai-to-seigi-to-kibou-no-tsunyakan.json](./42744-soreyuke-burunyan-man-portable-torimodose-ai-to-seigi-to-kibou-no-tsunyakan.json) |
