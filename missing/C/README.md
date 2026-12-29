@@ -5657,6 +5657,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chrono Sword | 122280 | [122280-chrono-sword.json](./122280-chrono-sword.json) |
 | Chrono Trigger | 206320 | [206320-chrono-trigger.json](./206320-chrono-trigger.json) |
 | Chrono Trigger | 263447 | [263447-chrono-trigger.json](./263447-chrono-trigger.json) |
+| Chrono Trigger Decompilation | 439261 | [439261-chrono-trigger-decompilation.json](./439261-chrono-trigger-decompilation.json) |
 | Chrono Trigger: Character Library | 79447 | [79447-chrono-trigger-character-library.json](./79447-chrono-trigger-character-library.json) |
 | Chrono Trigger: Crimson Echoes | 38266 | [38266-chrono-trigger-crimson-echoes.json](./38266-chrono-trigger-crimson-echoes.json) |
 | Chrono Trigger: Flames of Eternity | 42332 | [42332-chrono-trigger-flames-of-eternity.json](./42332-chrono-trigger-flames-of-eternity.json) |
@@ -10027,6 +10028,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cosmic Dawn | 141183 | [141183-cosmic-dawn.json](./141183-cosmic-dawn.json) |
 | Cosmic Defenders | 117935 | [117935-cosmic-defenders.json](./117935-cosmic-defenders.json) |
 | Cosmic Disco | 150883 | [150883-cosmic-disco.json](./150883-cosmic-disco.json) |
+| Cosmic disOrder | 439280 | [439280-cosmic-disorder.json](./439280-cosmic-disorder.json) |
 | Cosmic Dream | 229429 | [229429-cosmic-dream.json](./229429-cosmic-dream.json) |
 | Cosmic Dust & Rust | 32635 | [32635-cosmic-dust-and-rust.json](./32635-cosmic-dust-and-rust.json) |
 | Cosmic Epsilon | 48689 | [48689-cosmic-epsilon.json](./48689-cosmic-epsilon.json) |
@@ -11620,6 +11622,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crimson Metal: Episode II | 174168 | [174168-crimson-metal-episode-ii.json](./174168-crimson-metal-episode-ii.json) |
 | Crimson Metal: Episode III | 174163 | [174163-crimson-metal-episode-iii.json](./174163-crimson-metal-episode-iii.json) |
 | Crimson Moon | 245796 | [245796-crimson-moon.json](./245796-crimson-moon.json) |
+| Crimson Moon Tower | 439298 | [439298-crimson-moon-tower.json](./439298-crimson-moon-tower.json) |
 | Crimson Nights | 31005 | [31005-crimson-nights.json](./31005-crimson-nights.json) |
 | Crimson Oathfall | 435950 | [435950-crimson-oathfall.json](./435950-crimson-oathfall.json) |
 | Crimson Phoenix Rise | 219231 | [219231-crimson-phoenix-rise.json](./219231-crimson-phoenix-rise.json) |
