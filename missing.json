@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T02:19:15.037Z",
-  "total_missing": 252727,
+  "generated_at": "2026-12-29T02:22:17.566Z",
+  "total_missing": 252723,
   "games": [
     {
       "igdb_id": 191680,
@@ -208382,11 +208382,6 @@
       "file": "missing/C/120996-cubed.json"
     },
     {
-      "igdb_id": 300586,
-      "game_name": "Cubed and Dangerous",
-      "file": "missing/C/300586-cubed-and-dangerous.json"
-    },
-    {
       "igdb_id": 238291,
       "game_name": "Cubed Rally Redline",
       "file": "missing/C/238291-cubed-rally-redline.json"
@@ -290985,11 +290980,6 @@
       "igdb_id": 111546,
       "game_name": "Elli",
       "file": "missing/E/111546-elli.json"
-    },
-    {
-      "igdb_id": 300242,
-      "game_name": "Ellia",
-      "file": "missing/E/300242-ellia.json"
     },
     {
       "igdb_id": 113681,
@@ -427890,11 +427880,6 @@
       "igdb_id": 137471,
       "game_name": "Herman Electro",
       "file": "missing/H/137471-herman-electro.json"
-    },
-    {
-      "igdb_id": 299857,
-      "game_name": "Hermano",
-      "file": "missing/H/299857-hermano.json"
     },
     {
       "igdb_id": 207453,
@@ -1234075,11 +1234060,6 @@
       "igdb_id": 23586,
       "game_name": "Wreck-It Ralph",
       "file": "missing/W/23586-wreck-it-ralph.json"
-    },
-    {
-      "igdb_id": 299871,
-      "game_name": "Wreck-It Ralph",
-      "file": "missing/W/299871-wreck-it-ralph.json"
     },
     {
       "igdb_id": 51655,
