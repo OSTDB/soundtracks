@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T04:26:17.928Z",
-  "total_soundtracks": 5293,
+  "generated_at": "2026-12-29T04:36:06.597Z",
+  "total_soundtracks": 5296,
   "games": [
     {
       "igdb_id": 292844,
@@ -17335,6 +17335,19 @@
           "album_name": "Eridani Survivors (Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0Ego8QiDdNSgOssnjbOEha",
           "apple_music_url": "https://music.apple.com/us/album/eridani-survivors-game-soundtrack/1829941251",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 294150,
+      "game_name": "Esau's World",
+      "game_url": "https://ostdb.net/games/esaus-world",
+      "albums": [
+        {
+          "album_name": "Esau's World (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2YA3CDJUApjkzt3mmovl6u",
+          "apple_music_url": "https://music.apple.com/us/album/esaus-world-original-game-soundtrack/1815766573",
           "album_link_url": ""
         }
       ]
@@ -41028,6 +41041,19 @@
       ]
     },
     {
+      "igdb_id": 294134,
+      "game_name": "Prune & Milo",
+      "game_url": "https://ostdb.net/games/prune-and-milo",
+      "albums": [
+        {
+          "album_name": "Prune & Milo (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/39FMpzsPtA3s8IwtD6sX3z",
+          "apple_music_url": "https://music.apple.com/us/album/prune-milo-original-soundtrack/1764817482",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 34856,
       "game_name": "Psycho Starship Rampage",
       "game_url": "https://ostdb.net/games/psycho-starship-rampage",
@@ -42772,6 +42798,19 @@
           "album_name": "Remember Remember (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/06pfhjHuIHC3QPiuRLfmFM",
           "apple_music_url": "https://music.apple.com/us/album/remember-remember-official-soundtrack/1234458278",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 294369,
+      "game_name": "Reminiscence in the Rain",
+      "game_url": "https://ostdb.net/games/reminiscence-in-the-rain",
+      "albums": [
+        {
+          "album_name": "Reminiscence in the Rain -Original Soundtrack-",
+          "spotify_url": "https://open.spotify.com/album/4xAhft7NMWLBLINZaT7Q8G",
+          "apple_music_url": "https://music.apple.com/us/album/reminiscence-in-the-rain-original-soundtrack/1755104535",
           "album_link_url": ""
         }
       ]
