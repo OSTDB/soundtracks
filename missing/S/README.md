@@ -10298,7 +10298,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sio and Mysterious Forest | 122214 | [122214-sio-and-mysterious-forest.json](./122214-sio-and-mysterious-forest.json) |
 | Sion II | 267765 | [267765-sion-ii.json](./267765-sion-ii.json) |
 | Sionan | 230260 | [230260-sionan.json](./230260-sionan.json) |
-| Sipher Odyssey | 293255 | [293255-sipher-odyssey.json](./293255-sipher-odyssey.json) |
 | Sipho | 90850 | [90850-sipho.json](./90850-sipho.json) |
 | Siphonogore | 291237 | [291237-siphonogore.json](./291237-siphonogore.json) |
 | Siphonophore | 156761 | [156761-siphonophore.json](./156761-siphonophore.json) |
