@@ -981,6 +981,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Candyz | 206703 | [206703-candyz.json](./206703-candyz.json) |
 | CandyZoo 2 Electric Boogaloo | 133976 | [133976-candyzoo-2-electric-boogaloo.json](./133976-candyzoo-2-electric-boogaloo.json) |
 | Canek: Quest for Corn | 88018 | [88018-canek-quest-for-corn.json](./88018-canek-quest-for-corn.json) |
+| Caneta Azul vs. Lula Analfabeto | 428363 | [428363-caneta-azul-vs-lula-analfabeto.json](./428363-caneta-azul-vs-lula-analfabeto.json) |
 | Canfield | 83476 | [83476-canfield.json](./83476-canfield.json) |
 | Canfield Solitaire Collection | 211769 | [211769-canfield-solitaire-collection.json](./211769-canfield-solitaire-collection.json) |
 | Cang Loong City | 127572 | [127572-cang-loong-city.json](./127572-cang-loong-city.json) |
@@ -12072,7 +12073,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crown Dungeon | 179627 | [179627-crown-dungeon.json](./179627-crown-dungeon.json) |
 | Crown Four Kingdoms | 124506 | [124506-crown-four-kingdoms.json](./124506-crown-four-kingdoms.json) |
 | Crown Gambit | 258015 | [258015-crown-gambit.json](./258015-crown-gambit.json) |
-| Crown Jewelz | 297103 | [297103-crown-jewelz.json](./297103-crown-jewelz.json) |
 | Crown Land | 159844 | [159844-crown-land.json](./159844-crown-land.json) |
 | Crown Me Again | 438080 | [438080-crown-me-again.json](./438080-crown-me-again.json) |
 | Crown of Arthain | 129812 | [129812-crown-of-arthain.json](./129812-crown-of-arthain.json) |
@@ -12233,7 +12233,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crusader Kings III: Legacy of Persia | 243857 | [243857-crusader-kings-iii-legacy-of-persia.json](./243857-crusader-kings-iii-legacy-of-persia.json) |
 | Crusader Kings III: Legends of the Dead | 289167 | [289167-crusader-kings-iii-legends-of-the-dead.json](./289167-crusader-kings-iii-legends-of-the-dead.json) |
 | Crusader Kings III: Northern Lords | 164510 | [164510-crusader-kings-iii-northern-lords.json](./164510-crusader-kings-iii-northern-lords.json) |
-| Crusader Kings III: Roads to Power | 297104 | [297104-crusader-kings-iii-roads-to-power.json](./297104-crusader-kings-iii-roads-to-power.json) |
 | Crusader Kings III: Royal Court | 184511 | [184511-crusader-kings-iii-royal-court.json](./184511-crusader-kings-iii-royal-court.json) |
 | Crusader Kings III: Royal Edition | 188022 | [188022-crusader-kings-iii-royal-edition.json](./188022-crusader-kings-iii-royal-edition.json) |
 | Crusader Kings III: Silk and Silver | 433121 | [433121-crusader-kings-iii-silk-and-silver.json](./433121-crusader-kings-iii-silk-and-silver.json) |
