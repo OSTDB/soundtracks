@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T06:06:00.487Z",
-  "total_soundtracks": 5333,
+  "generated_at": "2026-12-29T06:16:02.334Z",
+  "total_soundtracks": 5336,
   "games": [
     {
       "igdb_id": 292844,
@@ -18075,6 +18075,19 @@
           "album_name": "Exit the Gungeon (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0RSkluAv54939uDX8WnfkB",
           "apple_music_url": "https://music.apple.com/us/album/exit-the-gungeon-original-soundtrack/1503423967",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 290619,
+      "game_name": "Exitus",
+      "game_url": "https://ostdb.net/games/exitus",
+      "albums": [
+        {
+          "album_name": "Exitus Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0miohWN5lYJmf4qAEc5rS1",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -36164,6 +36177,19 @@
       ]
     },
     {
+      "igdb_id": 290545,
+      "game_name": "Neoproxima",
+      "game_url": "https://ostdb.net/games/neoproxima",
+      "albums": [
+        {
+          "album_name": "Neoproxima (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0P7pba8c4EanAvJjsW09zH",
+          "apple_music_url": "https://music.apple.com/us/album/neoproxima-original-game-soundtrack/1878721599",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 341365,
       "game_name": "Nephilim",
       "game_url": "https://ostdb.net/games/nephilim",
@@ -37104,6 +37130,19 @@
           "album_name": "Northward (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6rq7oJ0XHgxVnbidTWD8E0",
           "apple_music_url": "https://music.apple.com/us/album/northward-original-soundtrack-ep/1541061710",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 290648,
+      "game_name": "Nottolot",
+      "game_url": "https://ostdb.net/games/nottolot",
+      "albums": [
+        {
+          "album_name": "NOTTOLOT Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1SD60r8rKc4lbyEY2JJMdf",
+          "apple_music_url": "https://music.apple.com/us/album/nottolot-original-soundtrack/1825565545",
           "album_link_url": ""
         }
       ]
