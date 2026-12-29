@@ -8575,7 +8575,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fraulein Lolita First Date With You | 157955 | [157955-fraulein-lolita-first-date-with-you.json](./157955-fraulein-lolita-first-date-with-you.json) |
 | Fraxinus Decay | 188373 | [188373-fraxinus-decay.json](./188373-fraxinus-decay.json) |
 | Fraxy | 124574 | [124574-fraxy.json](./124574-fraxy.json) |
-| Fray | 305518 | [305518-fray.json](./305518-fray.json) |
 | Fray | 381038 | [381038-fray.json](./381038-fray.json) |
 | Fray | 94118 | [94118-fray.json](./94118-fray.json) |
 | Fray Fight | 202523 | [202523-fray-fight.json](./202523-fray-fight.json) |
