@@ -1033,7 +1033,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | HangOutGame | 166755 | [166755-hangoutgame.json](./166755-hangoutgame.json) |
 | Hangover | 204237 | [204237-hangover.json](./204237-hangover.json) |
 | Hangover | 81824 | [81824-hangover.json](./81824-hangover.json) |
-| Hangry | 291440 | [291440-hangry.json](./291440-hangry.json) |
 | Hangry Bear | 275853 | [275853-hangry-bear.json](./275853-hangry-bear.json) |
 | Hangry Bunnies From Mars | 54698 | [54698-hangry-bunnies-from-mars.json](./54698-hangry-bunnies-from-mars.json) |
 | Hangsim | 71668 | [71668-hangsim.json](./71668-hangsim.json) |
