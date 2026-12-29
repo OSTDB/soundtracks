@@ -9154,7 +9154,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Signum Malum | 342095 | [342095-signum-malum.json](./342095-signum-malum.json) |
 | Signum Perfectum | 190213 | [190213-signum-perfectum.json](./190213-signum-perfectum.json) |
 | Signus: The Artifact Wars | 70464 | [70464-signus-the-artifact-wars.json](./70464-signus-the-artifact-wars.json) |
-| Signy & Mino: Against All Gods | 301340 | [301340-signy-and-mino-against-all-gods.json](./301340-signy-and-mino-against-all-gods.json) |
 | Sigurat | 161625 | [161625-sigurat.json](./161625-sigurat.json) |
 | Sigurdr's Havoc | 123240 | [123240-sigurdrs-havoc.json](./123240-sigurdrs-havoc.json) |
 | Sigurður | 164608 | [164608-sigur-ur.json](./164608-sigur-ur.json) |
