@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T02:05:58.735Z",
-  "total_soundtracks": 5237,
+  "generated_at": "2026-12-29T02:21:07.160Z",
+  "total_soundtracks": 5241,
   "games": [
     {
       "igdb_id": 292844,
@@ -11640,6 +11640,19 @@
       ]
     },
     {
+      "igdb_id": 300586,
+      "game_name": "Cubed and Dangerous",
+      "game_url": "https://ostdb.net/games/cubed-and-dangerous",
+      "albums": [
+        {
+          "album_name": "Cubed and Dangerous, Vol. 1 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7GKZV339DNJ2IxA3dE549F",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 339352,
       "game_name": "Cubey Quarry",
       "game_url": "https://ostdb.net/games/cubey-quarry",
@@ -16549,6 +16562,19 @@
           "album_name": "Eliza (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2pU2QtVoCj3P1vha0xZvZF",
           "apple_music_url": "https://music.apple.com/us/album/eliza-original-soundtrack/1477880488",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 300242,
+      "game_name": "Ellia",
+      "game_url": "https://ostdb.net/games/ellia",
+      "albums": [
+        {
+          "album_name": "ELLIA Original Soundtrack, Vol. 1",
+          "spotify_url": "https://open.spotify.com/album/3xMzV4d6WzW3TlDDEnTZoz",
+          "apple_music_url": "https://music.apple.com/us/album/ellia-original-soundtrack-vol-1/1662425205",
           "album_link_url": ""
         }
       ]
@@ -24599,6 +24625,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/herdling-single/1830995667?uo=4",
           "album_link_url": "https://album.link/i/1830995667"
+        }
+      ]
+    },
+    {
+      "igdb_id": 299857,
+      "game_name": "Hermano",
+      "game_url": "https://ostdb.net/games/hermano",
+      "albums": [
+        {
+          "album_name": "Hermano (Original Game Soundtrack) [8Bit Mix]",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/hermano-original-game-soundtrack-8bit-mix/1714283483",
+          "album_link_url": ""
         }
       ]
     },
@@ -63281,6 +63320,19 @@
           "album_name": "Wrangle Ranch (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5CXvPGEY7KuvOpw9a2mR4B",
           "apple_music_url": "https://music.apple.com/us/album/wrangle-ranch-original-game-soundtrack/1871422742",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 299871,
+      "game_name": "Wreck-It Ralph",
+      "game_url": "https://ostdb.net/games/wreck-it-ralph",
+      "albums": [
+        {
+          "album_name": "Wreck-It Ralph (Original Score)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/wreck-it-ralph-original-score/1440624696",
           "album_link_url": ""
         }
       ]
