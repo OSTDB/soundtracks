@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T02:07:00.487Z",
-  "total_missing": 252677,
+  "generated_at": "2026-12-29T02:19:15.037Z",
+  "total_missing": 252727,
   "games": [
     {
       "igdb_id": 191680,
@@ -44817,6 +44817,11 @@
       "file": "missing/A/101576-alphabet-solitaire-z-russian.json"
     },
     {
+      "igdb_id": 438601,
+      "game_name": "Alphabet Soup",
+      "file": "missing/A/438601-alphabet-soup.json"
+    },
+    {
       "igdb_id": 12291,
       "game_name": "Alphabet Zoo",
       "file": "missing/A/12291-alphabet-zoo.json"
@@ -62937,6 +62942,11 @@
       "file": "missing/A/160270-architectus.json"
     },
     {
+      "igdb_id": 438604,
+      "game_name": "Archivist Lyanelle",
+      "file": "missing/A/438604-archivist-lyanelle.json"
+    },
+    {
       "igdb_id": 96367,
       "game_name": "Archlion Saga",
       "file": "missing/A/96367-archlion-saga.json"
@@ -76525,6 +76535,11 @@
       "igdb_id": 194369,
       "game_name": "Attrition",
       "file": "missing/A/194369-attrition.json"
+    },
+    {
+      "igdb_id": 438577,
+      "game_name": "Attrition",
+      "file": "missing/A/438577-attrition.json"
     },
     {
       "igdb_id": 11645,
@@ -120185,6 +120200,11 @@
       "igdb_id": 28326,
       "game_name": "Blossoms Bloom Brightest",
       "file": "missing/B/28326-blossoms-bloom-brightest.json"
+    },
+    {
+      "igdb_id": 438606,
+      "game_name": "Bloup",
+      "file": "missing/B/438606-bloup.json"
     },
     {
       "igdb_id": 94834,
@@ -168187,6 +168207,11 @@
       "file": "missing/C/200074-chicken-pox-scrambled-eggs.json"
     },
     {
+      "igdb_id": 438605,
+      "game_name": "Chicken Problem",
+      "file": "missing/C/438605-chicken-problem.json"
+    },
+    {
       "igdb_id": 150813,
       "game_name": "Chicken Ranch",
       "file": "missing/C/150813-chicken-ranch.json"
@@ -171705,6 +171730,11 @@
       "igdb_id": 81904,
       "game_name": "Christmas Santa Troubles",
       "file": "missing/C/81904-christmas-santa-troubles.json"
+    },
+    {
+      "igdb_id": 438584,
+      "game_name": "Christmas Shift: Sorting Santa's Sacks",
+      "file": "missing/C/438584-christmas-shift-sorting-santas-sacks.json"
     },
     {
       "igdb_id": 213309,
@@ -187522,6 +187552,11 @@
       "file": "missing/C/63093-command-ops-highway-to-the-reich.json"
     },
     {
+      "igdb_id": 438569,
+      "game_name": "Command Zero",
+      "file": "missing/C/438569-command-zero.json"
+    },
+    {
       "igdb_id": 72276,
       "game_name": "Command: Aces of the Deep",
       "file": "missing/C/72276-command-aces-of-the-deep.json"
@@ -192747,6 +192782,11 @@
       "file": "missing/C/179850-cooldog-teaches-typing.json"
     },
     {
+      "igdb_id": 438575,
+      "game_name": "Cooldown MMO",
+      "file": "missing/C/438575-cooldown-mmo.json"
+    },
+    {
       "igdb_id": 234707,
       "game_name": "Coolmath Games: The Game",
       "file": "missing/C/234707-coolmath-games-the-game.json"
@@ -193550,6 +193590,11 @@
       "igdb_id": 103914,
       "game_name": "Corona Cannon",
       "file": "missing/C/103914-corona-cannon.json"
+    },
+    {
+      "igdb_id": 438567,
+      "game_name": "Corona de Plomo",
+      "file": "missing/C/438567-corona-de-plomo.json"
     },
     {
       "igdb_id": 150419,
@@ -205257,6 +205302,11 @@
       "file": "missing/C/99137-cruise-tycoon-hd.json"
     },
     {
+      "igdb_id": 438582,
+      "game_name": "Cruises Ahoy!",
+      "file": "missing/C/438582-cruises-ahoy.json"
+    },
+    {
       "igdb_id": 14020,
       "game_name": "Cruising on Broadway",
       "file": "missing/C/14020-cruising-on-broadway.json"
@@ -205660,6 +205710,11 @@
       "igdb_id": 61380,
       "game_name": "Crusaders of Solaria",
       "file": "missing/C/61380-crusaders-of-solaria.json"
+    },
+    {
+      "igdb_id": 438583,
+      "game_name": "Crusaders of the Blessed League",
+      "file": "missing/C/438583-crusaders-of-the-blessed-league.json"
     },
     {
       "igdb_id": 24560,
@@ -210775,6 +210830,11 @@
       "igdb_id": 435516,
       "game_name": "Curve Ball",
       "file": "missing/C/435516-curve-ball.json"
+    },
+    {
+      "igdb_id": 438572,
+      "game_name": "Curve Chaos",
+      "file": "missing/C/438572-curve-chaos.json"
     },
     {
       "igdb_id": 99807,
@@ -291417,6 +291477,11 @@
       "file": "missing/E/43276-elvandia-story.json"
     },
     {
+      "igdb_id": 438578,
+      "game_name": "Elven Age",
+      "file": "missing/E/438578-elven-age.json"
+    },
+    {
       "igdb_id": 31997,
       "game_name": "Elven Assassin",
       "file": "missing/E/31997-elven-assassin.json"
@@ -315207,6 +315272,11 @@
       "file": "missing/F/145255-fall-for-greed.json"
     },
     {
+      "igdb_id": 438585,
+      "game_name": "Fall for Me!",
+      "file": "missing/F/438585-fall-for-me.json"
+    },
+    {
       "igdb_id": 190760,
       "game_name": "Fall For You",
       "file": "missing/F/190760-fall-for-you.json"
@@ -320700,6 +320770,11 @@
       "igdb_id": 22584,
       "game_name": "Far Cry Instincts: Evolution",
       "file": "missing/F/22584-far-cry-instincts-evolution.json"
+    },
+    {
+      "igdb_id": 438560,
+      "game_name": "Far Cry Instincts: Predator - XEX Recomp",
+      "file": "missing/F/438560-far-cry-instincts-predator-xex-recomp.json"
     },
     {
       "igdb_id": 121159,
@@ -340365,6 +340440,11 @@
       "igdb_id": 169650,
       "game_name": "Flatworld",
       "file": "missing/F/169650-flatworld.json"
+    },
+    {
+      "igdb_id": 438553,
+      "game_name": "Flavor on the Wind",
+      "file": "missing/F/438553-flavor-on-the-wind.json"
     },
     {
       "igdb_id": 189222,
@@ -396352,6 +396432,11 @@
       "file": "missing/G/12529-gravity-rush-remastered.json"
     },
     {
+      "igdb_id": 438552,
+      "game_name": "Gravity Rush Remastered Native PC Port",
+      "file": "missing/G/438552-gravity-rush-remastered-native-pc-port.json"
+    },
+    {
       "igdb_id": 205265,
       "game_name": "Gravity Rush Remastered: Collector's Edition",
       "file": "missing/G/205265-gravity-rush-remastered-collectors-edition.json"
@@ -421992,6 +422077,11 @@
       "file": "missing/H/66220-heir-of-zendor-the-legend-and-the-land.json"
     },
     {
+      "igdb_id": 438568,
+      "game_name": "Heiresis",
+      "file": "missing/H/438568-heiresis.json"
+    },
+    {
       "igdb_id": 94827,
       "game_name": "Heiress",
       "file": "missing/H/94827-heiress.json"
@@ -423420,6 +423510,11 @@
       "igdb_id": 13069,
       "game_name": "Hellbent",
       "file": "missing/H/13069-hellbent.json"
+    },
+    {
+      "igdb_id": 438594,
+      "game_name": "Hellbit",
+      "file": "missing/H/438594-hellbit.json"
     },
     {
       "igdb_id": 106107,
@@ -445580,6 +445675,11 @@
       "igdb_id": 100679,
       "game_name": "Hoshi Saga 2",
       "file": "missing/H/100679-hoshi-saga-2.json"
+    },
+    {
+      "igdb_id": 438598,
+      "game_name": "Hoshi Toki no Tenmon-bu: Maboroshi no Ryuuseigun",
+      "file": "missing/H/438598-hoshi-toki-no-tenmon-bu-maboroshi-no-ryuuseigun.json"
     },
     {
       "igdb_id": 25016,
@@ -506012,6 +506112,11 @@
       "file": "missing/K/217375-keyfall.json"
     },
     {
+      "igdb_id": 438576,
+      "game_name": "Keyfish",
+      "file": "missing/K/438576-keyfish.json"
+    },
+    {
       "igdb_id": 108385,
       "game_name": "Keyg",
       "file": "missing/K/108385-keyg.json"
@@ -517580,6 +517685,11 @@
       "igdb_id": 275845,
       "game_name": "Koco",
       "file": "missing/K/275845-koco.json"
+    },
+    {
+      "igdb_id": 438600,
+      "game_name": "Kod: Kalkan",
+      "file": "missing/K/438600-kod-kalkan.json"
     },
     {
       "igdb_id": 123675,
@@ -554757,6 +554867,11 @@
       "file": "missing/L/156519-lost-gems.json"
     },
     {
+      "igdb_id": 438603,
+      "game_name": "Lost Gifts",
+      "file": "missing/L/438603-lost-gifts.json"
+    },
+    {
       "igdb_id": 184900,
       "game_name": "Lost Girl",
       "file": "missing/L/184900-lost-girl.json"
@@ -556430,6 +556545,11 @@
       "igdb_id": 12671,
       "game_name": "Lotus Esprit Turbo Challenge",
       "file": "missing/L/12671-lotus-esprit-turbo-challenge.json"
+    },
+    {
+      "igdb_id": 438554,
+      "game_name": "Lotus Fall",
+      "file": "missing/L/438554-lotus-fall.json"
     },
     {
       "igdb_id": 46272,
@@ -587347,6 +587467,11 @@
       "file": "missing/M/274661-meadow-zebra-and-hyena-skin-pack.json"
     },
     {
+      "igdb_id": 438580,
+      "game_name": "MeadowBound",
+      "file": "missing/M/438580-meadowbound.json"
+    },
+    {
       "igdb_id": 40358,
       "game_name": "Meadows Lanes",
       "file": "missing/M/40358-meadows-lanes.json"
@@ -595545,6 +595670,11 @@
       "igdb_id": 191862,
       "game_name": "MerFight",
       "file": "missing/M/191862-merfight.json"
+    },
+    {
+      "igdb_id": 438573,
+      "game_name": "Mergan",
+      "file": "missing/M/438573-mergan.json"
     },
     {
       "igdb_id": 121544,
@@ -605555,6 +605685,11 @@
       "igdb_id": 243708,
       "game_name": "Milk Farm Tycoon",
       "file": "missing/M/243708-milk-farm-tycoon.json"
+    },
+    {
+      "igdb_id": 438587,
+      "game_name": "Milk Frog Kunkun Battles Aliens (Don’t Overthink the Game, I Don’t Even Know What I Want to Express Myself)",
+      "file": "missing/M/438587-milk-frog-kunkun-battles-aliens-don-t-overthink-the-game-i-don-t-even-know-what-i-want-to-express-myself.json"
     },
     {
       "igdb_id": 212194,
@@ -629540,6 +629675,11 @@
       "igdb_id": 81989,
       "game_name": "Mountain Troll",
       "file": "missing/M/81989-mountain-troll.json"
+    },
+    {
+      "igdb_id": 438586,
+      "game_name": "Mountain Tycoon",
+      "file": "missing/M/438586-mountain-tycoon.json"
     },
     {
       "igdb_id": 184162,
@@ -719942,6 +720082,16 @@
       "file": "missing/P/438947-persona5-the-phantom-x-main-story-chapter-3-unconditional-love-final-phase.json"
     },
     {
+      "igdb_id": 438570,
+      "game_name": "Persona5: The Phantom X - Main Story Chapter 4: The Masks We Wear Final Phase",
+      "file": "missing/P/438570-persona5-the-phantom-x-main-story-chapter-4-the-masks-we-wear-final-phase.json"
+    },
+    {
+      "igdb_id": 438571,
+      "game_name": "Persona5: The Phantom X - Main Story Chapter 5: Bring to Light",
+      "file": "missing/P/438571-persona5-the-phantom-x-main-story-chapter-5-bring-to-light.json"
+    },
+    {
       "igdb_id": 79947,
       "game_name": "Personal Arcade Volume One",
       "file": "missing/P/79947-personal-arcade-volume-one.json"
@@ -757190,6 +757340,11 @@
       "igdb_id": 149560,
       "game_name": "Primal Man Simulator",
       "file": "missing/P/149560-primal-man-simulator.json"
+    },
+    {
+      "igdb_id": 438574,
+      "game_name": "Primal Nexus",
+      "file": "missing/P/438574-primal-nexus.json"
     },
     {
       "igdb_id": 216950,
@@ -796915,6 +797070,11 @@
       "igdb_id": 313979,
       "game_name": "ReBullet",
       "file": "missing/R/313979-rebullet.json"
+    },
+    {
+      "igdb_id": 438561,
+      "game_name": "ReBuriki",
+      "file": "missing/R/438561-reburiki.json"
     },
     {
       "igdb_id": 320806,
@@ -972402,6 +972562,11 @@
       "file": "missing/S/316081-sunes-sportlov.json"
     },
     {
+      "igdb_id": 438559,
+      "game_name": "Sunfall",
+      "file": "missing/S/438559-sunfall.json"
+    },
+    {
       "igdb_id": 265632,
       "game_name": "Sunfall: Children of Adiona",
       "file": "missing/S/265632-sunfall-children-of-adiona.json"
@@ -972740,6 +972905,11 @@
       "igdb_id": 222797,
       "game_name": "Sunnyside vs. the Eggies",
       "file": "missing/S/222797-sunnyside-vs-the-eggies.json"
+    },
+    {
+      "igdb_id": 438599,
+      "game_name": "Suno Memo: Snowmelt Memory",
+      "file": "missing/S/438599-suno-memo-snowmelt-memory.json"
     },
     {
       "igdb_id": 267330,
@@ -1004377,6 +1004547,11 @@
       "file": "missing/T/137735-taken-away.json"
     },
     {
+      "igdb_id": 438566,
+      "game_name": "Taken Ground",
+      "file": "missing/T/438566-taken-ground.json"
+    },
+    {
       "igdb_id": 273400,
       "game_name": "Taken Soul",
       "file": "missing/T/273400-taken-soul.json"
@@ -1012792,6 +1012967,31 @@
       "file": "missing/T/215898-taxi-life-a-city-driving-simulator.json"
     },
     {
+      "igdb_id": 438588,
+      "game_name": "Taxi Life: A City Driving Simulator - Black Cab",
+      "file": "missing/T/438588-taxi-life-a-city-driving-simulator-black-cab.json"
+    },
+    {
+      "igdb_id": 438592,
+      "game_name": "Taxi Life: A City Driving Simulator - Christmas Cosmetic Pack",
+      "file": "missing/T/438592-taxi-life-a-city-driving-simulator-christmas-cosmetic-pack.json"
+    },
+    {
+      "igdb_id": 438590,
+      "game_name": "Taxi Life: A City Driving Simulator - Delivery Driver",
+      "file": "missing/T/438590-taxi-life-a-city-driving-simulator-delivery-driver.json"
+    },
+    {
+      "igdb_id": 438591,
+      "game_name": "Taxi Life: A City Driving Simulator - Halloween Cosmetic Pack",
+      "file": "missing/T/438591-taxi-life-a-city-driving-simulator-halloween-cosmetic-pack.json"
+    },
+    {
+      "igdb_id": 438589,
+      "game_name": "Taxi Life: A City Driving Simulator - Summer Cosmetic Pack",
+      "file": "missing/T/438589-taxi-life-a-city-driving-simulator-summer-cosmetic-pack.json"
+    },
+    {
       "igdb_id": 290110,
       "game_name": "Taxi Life: A City Driving Simulator - Supporter Edition",
       "file": "missing/T/290110-taxi-life-a-city-driving-simulator-supporter-edition.json"
@@ -1020505,6 +1020705,11 @@
       "igdb_id": 121411,
       "game_name": "Terra Randoma",
       "file": "missing/T/121411-terra-randoma.json"
+    },
+    {
+      "igdb_id": 438593,
+      "game_name": "Terra Rara Teryons",
+      "file": "missing/T/438593-terra-rara-teryons.json"
     },
     {
       "igdb_id": 311901,
@@ -1036400,6 +1036605,11 @@
       "igdb_id": 64769,
       "game_name": "The Dark Knight Rises",
       "file": "missing/T/64769-the-dark-knight-rises.json"
+    },
+    {
+      "igdb_id": 438555,
+      "game_name": "The Dark Lord's Heroes",
+      "file": "missing/T/438555-the-dark-lords-heroes.json"
     },
     {
       "igdb_id": 23920,
@@ -1055250,6 +1055460,11 @@
       "igdb_id": 224973,
       "game_name": "The Last Lover",
       "file": "missing/T/224973-the-last-lover.json"
+    },
+    {
+      "igdb_id": 438581,
+      "game_name": "The Last Majority",
+      "file": "missing/T/438581-the-last-majority.json"
     },
     {
       "igdb_id": 201220,
@@ -1084442,6 +1084657,11 @@
       "file": "missing/T/202738-the-unseen-fears-stories-untold-collectors-edition.json"
     },
     {
+      "igdb_id": 438565,
+      "game_name": "The Unseen War",
+      "file": "missing/T/438565-the-unseen-war.json"
+    },
+    {
       "igdb_id": 199665,
       "game_name": "The Unsettled",
       "file": "missing/T/199665-the-unsettled.json"
@@ -1109102,6 +1109322,11 @@
       "file": "missing/T/26670-tiny-heist.json"
     },
     {
+      "igdb_id": 438595,
+      "game_name": "Tiny Hell",
+      "file": "missing/T/438595-tiny-hell.json"
+    },
+    {
       "igdb_id": 330140,
       "game_name": "Tiny Hero Courier",
       "file": "missing/T/330140-tiny-hero-courier.json"
@@ -1109245,6 +1109470,11 @@
       "igdb_id": 180481,
       "game_name": "Tiny Knights",
       "file": "missing/T/180481-tiny-knights.json"
+    },
+    {
+      "igdb_id": 438607,
+      "game_name": "Tiny Knit",
+      "file": "missing/T/438607-tiny-knit.json"
     },
     {
       "igdb_id": 213996,
@@ -1117925,6 +1118155,11 @@
       "igdb_id": 120694,
       "game_name": "Too Loud",
       "file": "missing/T/120694-too-loud.json"
+    },
+    {
+      "igdb_id": 438557,
+      "game_name": "Too Many Batteries!",
+      "file": "missing/T/438557-too-many-batteries.json"
     },
     {
       "igdb_id": 250700,
@@ -1149647,6 +1149882,11 @@
       "file": "missing/T/108114-truth-of-mind-kokoro-no-yami-ni-hisomu-akuma-to-tenshi.json"
     },
     {
+      "igdb_id": 438562,
+      "game_name": "Truth or Dare",
+      "file": "missing/T/438562-truth-or-dare.json"
+    },
+    {
       "igdb_id": 91133,
       "game_name": "Truth or Dare",
       "file": "missing/T/91133-truth-or-dare.json"
@@ -1156970,6 +1157210,11 @@
       "igdb_id": 177971,
       "game_name": "Type to Continue",
       "file": "missing/T/177971-type-to-continue.json"
+    },
+    {
+      "igdb_id": 438551,
+      "game_name": "Type to Destroy",
+      "file": "missing/T/438551-type-to-destroy.json"
     },
     {
       "igdb_id": 186073,
@@ -1227990,6 +1228235,11 @@
       "igdb_id": 254165,
       "game_name": "Words Collide",
       "file": "missing/W/254165-words-collide.json"
+    },
+    {
+      "igdb_id": 438550,
+      "game_name": "Words Collide",
+      "file": "missing/W/438550-words-collide.json"
     },
     {
       "igdb_id": 134692,
