@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-29T00:25:59.791Z",
-  "total_soundtracks": 5198,
+  "generated_at": "2026-12-29T00:36:37.608Z",
+  "total_soundtracks": 5204,
   "games": [
     {
       "igdb_id": 292844,
@@ -3398,6 +3398,19 @@
           "album_name": "Ashen (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6on5VDqh0Fpp5yFWlyo8kk",
           "apple_music_url": "https://music.apple.com/us/album/ashen-original-soundtrack/1450541556",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 305124,
+      "game_name": "Ashes: Hard Reset",
+      "game_url": "https://ostdb.net/games/ashes-hard-reset",
+      "albums": [
+        {
+          "album_name": "Ashes: Hard Reset (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1UHzT7zRWb4qocy1lvzeIL",
+          "apple_music_url": "https://music.apple.com/us/album/ashes-hard-reset-original-game-soundtrack/1750626961",
           "album_link_url": ""
         }
       ]
@@ -10875,6 +10888,19 @@
           "album_name": "Cozy Game Restoration (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3iqUbPOgHdJ5GIJ9A8ikxJ",
           "apple_music_url": "https://music.apple.com/us/album/cozy-game-restoration-original-video-game-soundtrack/6829356743",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 305032,
+      "game_name": "Cozy Grove: Camp Spirit",
+      "game_url": "https://ostdb.net/games/cozy-grove-camp-spirit",
+      "albums": [
+        {
+          "album_name": "Cozy Grove: Camp Spirit (Soundtrack from the Netflix Game)",
+          "spotify_url": "https://open.spotify.com/album/63rGnVSTJ7EK78owR6o561",
+          "apple_music_url": "https://music.apple.com/us/album/cozy-grove-camp-spirit-soundtrack-from-the-netflix-game/1759047847",
           "album_link_url": ""
         }
       ]
@@ -22791,6 +22817,19 @@
       ]
     },
     {
+      "igdb_id": 304360,
+      "game_name": "Guild Wars 2: Janthir Wilds",
+      "game_url": "https://ostdb.net/games/guild-wars-2-janthir-wilds",
+      "albums": [
+        {
+          "album_name": "Guild Wars 2: Janthir Wilds (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7iVNw3HeGgN1XyFYXXPUol",
+          "apple_music_url": "https://music.apple.com/us/album/guild-wars-2-janthir-wilds-original-game-soundtrack/6813355737",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 53387,
       "game_name": "Guild Wars 2: Path of Fire",
       "game_url": "https://ostdb.net/games/guild-wars-2-path-of-fire",
@@ -26668,6 +26707,19 @@
       ]
     },
     {
+      "igdb_id": 304610,
+      "game_name": "Into the Wild",
+      "game_url": "https://ostdb.net/games/into-the-wild",
+      "albums": [
+        {
+          "album_name": "Into the Wild (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3WoQfuhmZLWZGeQxkVYhCA",
+          "apple_music_url": "https://music.apple.com/us/album/into-the-wild-original-game-soundtrack/6801179062",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 144379,
       "game_name": "Intravenous",
       "game_url": "https://ostdb.net/games/intravenous",
@@ -28629,6 +28681,19 @@
           "album_name": "LANESPLITTERZ (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0x2sO40kOi8twSU21PJS36",
           "apple_music_url": "https://music.apple.com/us/album/lanesplitterz-original-game-soundtrack/1784974244",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 304714,
+      "game_name": "Laniakea",
+      "game_url": "https://ostdb.net/games/laniakea",
+      "albums": [
+        {
+          "album_name": "Laniakea (Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6OSfcbZ1A6JjLXjQVmHNe7",
+          "apple_music_url": "https://music.apple.com/us/album/laniakea-video-game-soundtrack/6789020273",
           "album_link_url": ""
         }
       ]
@@ -51590,6 +51655,19 @@
           "album_name": "Synthetic Quorum (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2JE4nD7zU6cYWVrSRX5FYh",
           "apple_music_url": "https://music.apple.com/us/album/synthetic-quorum-original-game-soundtrack/6832175404",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 304649,
+      "game_name": "Synthroute 82",
+      "game_url": "https://ostdb.net/games/synthroute-82",
+      "albums": [
+        {
+          "album_name": "Synthroute 82 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4xB9SAOkiAJDN0av4ZU57H",
+          "apple_music_url": "https://music.apple.com/us/album/synthroute-82-original-game-soundtrack/1569504404",
           "album_link_url": ""
         }
       ]
