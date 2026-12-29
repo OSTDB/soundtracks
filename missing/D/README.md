@@ -692,7 +692,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DanCop - Daniela on Duty | 118112 | [118112-dancop-daniela-on-duty.json](./118112-dancop-daniela-on-duty.json) |
 | Dàndàn Zhǎngmén Rìzhì | 148260 | [148260-dandan-zhangmen-rizhi.json](./148260-dandan-zhangmen-rizhi.json) |
 | Dandara | 27435 | [27435-dandara.json](./27435-dandara.json) |
-| Dandara | 296666 | [296666-dandara.json](./296666-dandara.json) |
 | Dandara: Trials of Fear - Enhanced Edition | 155057 | [155057-dandara-trials-of-fear-enhanced-edition.json](./155057-dandara-trials-of-fear-enhanced-edition.json) |
 | Dandelion | 181343 | [181343-dandelion.json](./181343-dandelion.json) |
 | Dandelion | 199731 | [199731-dandelion.json](./199731-dandelion.json) |
