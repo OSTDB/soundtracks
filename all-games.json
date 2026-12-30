@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T00:56:06.233Z",
-  "total_soundtracks": 5365,
+  "generated_at": "2026-12-30T01:06:18.602Z",
+  "total_soundtracks": 5369,
   "games": [
     {
       "igdb_id": 292844,
@@ -15967,6 +15967,19 @@
       ]
     },
     {
+      "igdb_id": 285941,
+      "game_name": "Drone Perspective",
+      "game_url": "https://ostdb.net/games/drone-perspective",
+      "albums": [
+        {
+          "album_name": "Drone Perspective (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4XlFSyl8V8IhdBNAId4V1i",
+          "apple_music_url": "https://music.apple.com/us/album/drone-perspective-original-game-soundtrack/1805039148",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 56357,
       "game_name": "Drone Swarm",
       "game_url": "https://ostdb.net/games/drone-swarm",
@@ -19780,6 +19793,19 @@
           "album_name": "Finding Paradise (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2PRl4SmPZdkMdF3iUA8O16",
           "apple_music_url": "https://music.apple.com/us/album/finding-paradise-original-game-soundtrack/1510014377",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 285980,
+      "game_name": "Fine Work Act I",
+      "game_url": "https://ostdb.net/games/fine-work-act-i",
+      "albums": [
+        {
+          "album_name": "Fine Work: Act I (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0L70GKGgbo10NLYxkKfzUI",
+          "apple_music_url": "https://music.apple.com/us/album/fine-work-act-i-original-soundtrack/1858197191",
           "album_link_url": ""
         }
       ]
@@ -33895,6 +33921,19 @@
       ]
     },
     {
+      "igdb_id": 286103,
+      "game_name": "Mimic",
+      "game_url": "https://ostdb.net/games/mimic",
+      "albums": [
+        {
+          "album_name": "Mimic (Original Soundtrack) - Single",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/mimic-original-soundtrack-single/1442648364",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 33785,
       "game_name": "Mimic Arena",
       "game_url": "https://ostdb.net/games/mimic-arena",
@@ -41478,6 +41517,19 @@
           "album_name": "Project DeepWeb: Eternal Nightmare (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/721YanDrfHa7Ay5S03aNoo",
           "apple_music_url": "https://music.apple.com/us/album/project-deepweb-eternal-nightmare-original-soundtrack/6836006298",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 286057,
+      "game_name": "Project Ictos",
+      "game_url": "https://ostdb.net/games/project-ictos",
+      "albums": [
+        {
+          "album_name": "Project Ictos Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7Hw1ye0JNec9dnqKCWFhlm",
+          "apple_music_url": "https://music.apple.com/us/album/project-ictos-soundtrack/6771144806",
           "album_link_url": ""
         }
       ]
