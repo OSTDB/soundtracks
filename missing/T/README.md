@@ -5457,7 +5457,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Attraction to All Things Uncertain | 273729 | [273729-the-attraction-to-all-things-uncertain.json](./273729-the-attraction-to-all-things-uncertain.json) |
 | The Auction Game | 337199 | [337199-the-auction-game.json](./337199-the-auction-game.json) |
 | The Augury House | 188471 | [188471-the-augury-house.json](./188471-the-augury-house.json) |
-| The August Before | 287801 | [287801-the-august-before.json](./287801-the-august-before.json) |
 | The Aurora Wager | 11747 | [11747-the-aurora-wager.json](./11747-the-aurora-wager.json) |
 | The Aurora World | 218274 | [218274-the-aurora-world.json](./218274-the-aurora-world.json) |
 | The Austrian Painter | 179484 | [179484-the-austrian-painter.json](./179484-the-austrian-painter.json) |
@@ -7903,6 +7902,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Elysian Field | 153976 | [153976-the-elysian-field.json](./153976-the-elysian-field.json) |
 | The Elysian Fields and Other Greek Myths | 122985 | [122985-the-elysian-fields-and-other-greek-myths.json](./122985-the-elysian-fields-and-other-greek-myths.json) |
 | The Elysium Enigma | 60125 | [60125-the-elysium-enigma.json](./60125-the-elysium-enigma.json) |
+| The Ember Crown | 438519 | [438519-the-ember-crown.json](./438519-the-ember-crown.json) |
 | The Ember Oath | 436081 | [436081-the-ember-oath.json](./436081-the-ember-oath.json) |
 | The Ember Saga: A New Fire | 129959 | [129959-the-ember-saga-a-new-fire.json](./129959-the-ember-saga-a-new-fire.json) |
 | The Emerald Maiden: Symphony of Dreams | 20363 | [20363-the-emerald-maiden-symphony-of-dreams.json](./20363-the-emerald-maiden-symphony-of-dreams.json) |
@@ -9581,6 +9581,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Holiday Express: Runaway Elf | 231000 | [231000-the-holiday-express-runaway-elf.json](./231000-the-holiday-express-runaway-elf.json) |
 | The Holiday Mod | 393143 | [393143-the-holiday-mod.json](./393143-the-holiday-mod.json) |
 | The Hollow | 14116 | [14116-the-hollow.json](./14116-the-hollow.json) |
+| The Hollow King | 438737 | [438737-the-hollow-king.json](./438737-the-hollow-king.json) |
 | The Hollow Line | 335122 | [335122-the-hollow-line.json](./335122-the-hollow-line.json) |
 | The Hollowmarch | 439303 | [439303-the-hollowmarch.json](./439303-the-hollowmarch.json) |
 | The Holoween collection | 206123 | [206123-the-holoween-collection.json](./206123-the-holoween-collection.json) |
@@ -23843,6 +23844,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Totally Normal Journey: The Interactive Musical | 157021 | [157021-totally-normal-journey-the-interactive-musical.json](./157021-totally-normal-journey-the-interactive-musical.json) |
 | Totally Not Infected | 436460 | [436460-totally-not-infected.json](./436460-totally-not-infected.json) |
 | Totally planet | 178195 | [178195-totally-planet.json](./178195-totally-planet.json) |
+| Totally Qualified | 438747 | [438747-totally-qualified.json](./438747-totally-qualified.json) |
 | Totally Rad Metal Detector League | 220714 | [220714-totally-rad-metal-detector-league.json](./220714-totally-rad-metal-detector-league.json) |
 | Totally Ratical Adventures | 211913 | [211913-totally-ratical-adventures.json](./211913-totally-ratical-adventures.json) |
 | Totally Realistic Sledding VR | 76035 | [76035-totally-realistic-sledding-vr.json](./76035-totally-realistic-sledding-vr.json) |
