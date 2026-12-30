@@ -36,7 +36,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yabba Dabba Doo! | 26344 | [26344-yabba-dabba-doo.json](./26344-yabba-dabba-doo.json) |
 | Yabgits: Haunted Cemetery | 151341 | [151341-yabgits-haunted-cemetery.json](./151341-yabgits-haunted-cemetery.json) |
 | Yachoukitan | 321818 | [321818-yachoukitan.json](./321818-yachoukitan.json) |
-| Yacht | 201986 | [201986-yacht.json](./201986-yacht.json) |
 | Yacht | 436811 | [436811-yacht.json](./436811-yacht.json) |
 | Yacht Dice | 173341 | [173341-yacht-dice.json](./173341-yacht-dice.json) |
 | Yacht Dice Family | 360497 | [360497-yacht-dice-family.json](./360497-yacht-dice-family.json) |
@@ -72,7 +71,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yahtzee Adventures | 62048 | [62048-yahtzee-adventures.json](./62048-yahtzee-adventures.json) |
 | Yahtzee Electronic | 293736 | [293736-yahtzee-electronic.json](./293736-yahtzee-electronic.json) |
 | Yahtzee Girl | 272877 | [272877-yahtzee-girl.json](./272877-yahtzee-girl.json) |
-| Yahtzee Party | 205809 | [205809-yahtzee-party.json](./205809-yahtzee-party.json) |
 | Yahtzee With Buddies | 88777 | [88777-yahtzee-with-buddies.json](./88777-yahtzee-with-buddies.json) |
 | Yahtzee, Parcheesi & Aggravation Collection | 92836 | [92836-yahtzee-parcheesi-and-aggravation-collection.json](./92836-yahtzee-parcheesi-and-aggravation-collection.json) |
 | Yahtzee: Roll the Bones | 67758 | [67758-yahtzee-roll-the-bones.json](./67758-yahtzee-roll-the-bones.json) |
@@ -87,7 +85,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yakata: Kannou Kitan | 77893 | [77893-yakata-kannou-kitan.json](./77893-yakata-kannou-kitan.json) |
 | Yaken Rodem | 333543 | [333543-yaken-rodem.json](./333543-yaken-rodem.json) |
 | Yakiniku Bugyou | 65769 | [65769-yakiniku-bugyou.json](./65769-yakiniku-bugyou.json) |
-| Yakiniku Simulatior | 203886 | [203886-yakiniku-simulatior.json](./203886-yakiniku-simulatior.json) |
 | Yakitate!! Japan | 124154 | [124154-yakitate-japan.json](./124154-yakitate-japan.json) |
 | Yakouchuu | 37761 | [37761-yakouchuu.json](./37761-yakouchuu.json) |
 | Yakouchuu II: Satsujin Kouro | 64868 | [64868-yakouchuu-ii-satsujin-kouro.json](./64868-yakouchuu-ii-satsujin-kouro.json) |
@@ -133,7 +130,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yakuza: Like a Dragon - Legendary Hero Edition | 136493 | [136493-yakuza-like-a-dragon-legendary-hero-edition.json](./136493-yakuza-like-a-dragon-legendary-hero-edition.json) |
 | Yakuza: Like a Dragon - Legends Costume Set | 318035 | [318035-yakuza-like-a-dragon-legends-costume-set.json](./318035-yakuza-like-a-dragon-legends-costume-set.json) |
 | Yakuza: Like a Dragon - Ultimate Costume Set | 164572 | [164572-yakuza-like-a-dragon-ultimate-costume-set.json](./164572-yakuza-like-a-dragon-ultimate-costume-set.json) |
-| Yakyosho | 201679 | [201679-yakyosho.json](./201679-yakyosho.json) |
 | Yakyuu Dou: The Way to Gloria | 66197 | [66197-yakyuu-dou-the-way-to-gloria.json](./66197-yakyuu-dou-the-way-to-gloria.json) |
 | Yakyuudou II | 91653 | [91653-yakyuudou-ii.json](./91653-yakyuudou-ii.json) |
 | Yakyuukyou | 67390 | [67390-yakyuukyou.json](./67390-yakyuukyou.json) |
@@ -153,7 +149,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yamamura Misa Suspense: Kyoto Kurama Sansou Satsujin Jiken | 268531 | [268531-yamamura-misa-suspense-kyoto-kurama-sansou-satsujin-jiken.json](./268531-yamamura-misa-suspense-kyoto-kurama-sansou-satsujin-jiken.json) |
 | Yamamura Misa Suspense: Kyoto Ryuu no Tera Satsujin Jiken | 65474 | [65474-yamamura-misa-suspense-kyoto-ryuu-no-tera-satsujin-jiken.json](./65474-yamamura-misa-suspense-kyoto-ryuu-no-tera-satsujin-jiken.json) |
 | Yamamura Misa Suspense: Kyoto Zaiteku Satsujin Jiken | 48869 | [48869-yamamura-misa-suspense-kyoto-zaiteku-satsujin-jiken.json](./48869-yamamura-misa-suspense-kyoto-zaiteku-satsujin-jiken.json) |
-| Yamao-den | 201205 | [201205-yamao-den.json](./201205-yamao-den.json) |
 | Yamasa Digi Guide: Faust | 361388 | [361388-yamasa-digi-guide-faust.json](./361388-yamasa-digi-guide-faust.json) |
 | Yamasa Digi Guide: Hyper Rush | 357102 | [357102-yamasa-digi-guide-hyper-rush.json](./357102-yamasa-digi-guide-hyper-rush.json) |
 | Yamasa Digi Guide: M-771 | 357103 | [357103-yamasa-digi-guide-m-771.json](./357103-yamasa-digi-guide-m-771.json) |
@@ -184,8 +179,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yami no Koe | 275312 | [275312-yami-no-koe.json](./275312-yami-no-koe.json) |
 | Yami no Koe II | 308248 | [308248-yami-no-koe-ii.json](./308248-yami-no-koe-ii.json) |
 | Yami no Koe Zero | 433411 | [433411-yami-no-koe-zero.json](./433411-yami-no-koe-zero.json) |
-| Yami no Rumia | 205171 | [205171-yami-no-rumia.json](./205171-yami-no-rumia.json) |
-| Yami no Ryuuou Hadesu no Monshou | 202322 | [202322-yami-no-ryuuou-hadesu-no-monshou.json](./202322-yami-no-ryuuou-hadesu-no-monshou.json) |
 | Yami Protocol | 340635 | [340635-yami-protocol.json](./340635-yami-protocol.json) |
 | Yami-iro no Maju | 242070 | [242070-yami-iro-no-maju.json](./242070-yami-iro-no-maju.json) |
 | Yamikko Troublemaker | 332752 | [332752-yamikko-troublemaker.json](./332752-yamikko-troublemaker.json) |
@@ -294,7 +287,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yasuda Fire & Marine: Safety Rally | 48863 | [48863-yasuda-fire-and-marine-safety-rally.json](./48863-yasuda-fire-and-marine-safety-rally.json) |
 | Yasuhati | 142349 | [142349-yasuhati.json](./142349-yasuhati.json) |
 | Yasuke Simulator | 333626 | [333626-yasuke-simulator.json](./333626-yasuke-simulator.json) |
-| Yasumeru | 202344 | [202344-yasumeru.json](./202344-yasumeru.json) |
 | Yatagarasu | 80617 | [80617-yatagarasu.json](./80617-yatagarasu.json) |
 | Yatagarasu: Attack on Cataclysm | 17763 | [17763-yatagarasu-attack-on-cataclysm.json](./17763-yatagarasu-attack-on-cataclysm.json) |
 | Yatai Talee | 437500 | [437500-yatai-talee.json](./437500-yatai-talee.json) |
@@ -339,7 +331,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YBit | 65790 | [65790-ybit.json](./65790-ybit.json) |
 | Ycom | 279517 | [279517-ycom.json](./279517-ycom.json) |
 | Ye Fenny: Revenge of the Evil Good Shepherd | 81783 | [81783-ye-fenny-revenge-of-the-evil-good-shepherd.json](./81783-ye-fenny-revenge-of-the-evil-good-shepherd.json) |
-| Ye Olde Cribbage Club: A Later Daters Game | 203695 | [203695-ye-olde-cribbage-club-a-later-daters-game.json](./203695-ye-olde-cribbage-club-a-later-daters-game.json) |
 | Ye Olde Gunslinger | 182680 | [182680-ye-olde-gunslinger.json](./182680-ye-olde-gunslinger.json) |
 | Ye Olde Meme Game 2 | 326516 | [326516-ye-olde-meme-game-2.json](./326516-ye-olde-meme-game-2.json) |
 | Ye Olde Smudge | 268624 | [268624-ye-olde-smudge.json](./268624-ye-olde-smudge.json) |
@@ -358,7 +349,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Year of the Ladybug: Season 1 | 337765 | [337765-year-of-the-ladybug-season-1.json](./337765-year-of-the-ladybug-season-1.json) |
 | Year Walk | 21893 | [21893-year-walk.json](./21893-year-walk.json) |
 | Year Walk | 6171 | [6171-year-walk.json](./6171-year-walk.json) |
-| Yeardle | 200664 | [200664-yeardle.json](./200664-yeardle.json) |
 | Yearly | 176735 | [176735-yearly.json](./176735-yearly.json) |
 | Yearn 2 Learn | 93385 | [93385-yearn-2-learn.json](./93385-yearn-2-learn.json) |
 | Yearn Tyrant's Conquest | 96211 | [96211-yearn-tyrants-conquest.json](./96211-yearn-tyrants-conquest.json) |
@@ -417,10 +407,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yerah | 72445 | [72445-yerah.json](./72445-yerah.json) |
 | Yerba Buena | 249016 | [249016-yerba-buena.json](./249016-yerba-buena.json) |
 | Yerba Mate Tycoon | 153755 | [153755-yerba-mate-tycoon.json](./153755-yerba-mate-tycoon.json) |
-| Yerr Out | 201401 | [201401-yerr-out.json](./201401-yerr-out.json) |
 | Yes Brother | 163813 | [163813-yes-brother.json](./163813-yes-brother.json) |
 | Yes Comrade | 329176 | [329176-yes-comrade.json](./329176-yes-comrade.json) |
-| Yes My Lord | 199090 | [199090-yes-my-lord.json](./199090-yes-my-lord.json) |
 | Yes Prime Minister: The Computer Game | 2392 | [2392-yes-prime-minister-the-computer-game.json](./2392-yes-prime-minister-the-computer-game.json) |
 | Yes, And So Our Hollow Hearts Called For Love | 352835 | [352835-yes-and-so-our-hollow-hearts-called-for-love.json](./352835-yes-and-so-our-hollow-hearts-called-for-love.json) |
 | Yes, Drill Sergeant! | 22083 | [22083-yes-drill-sergeant.json](./22083-yes-drill-sergeant.json) |
@@ -439,7 +427,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yesterday | 81188 | [81188-yesterday.json](./81188-yesterday.json) |
 | Yesterday the D-Gate | 165497 | [165497-yesterday-the-d-gate.json](./165497-yesterday-the-d-gate.json) |
 | Yesterday, the World Ended | 184052 | [184052-yesterday-the-world-ended.json](./184052-yesterday-the-world-ended.json) |
-| Yesterday! | 200231 | [200231-yesterday.json](./200231-yesterday.json) |
 | Yesterday's Nightmare | 274225 | [274225-yesterdays-nightmare.json](./274225-yesterdays-nightmare.json) |
 | YesterSol | 236885 | [236885-yestersol.json](./236885-yestersol.json) |
 | Yet Another Climbing Game | 323422 | [323422-yet-another-climbing-game.json](./323422-yet-another-climbing-game.json) |
@@ -467,7 +454,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yet Another Zombie Defense HD | 55468 | [55468-yet-another-zombie-defense-hd.json](./55468-yet-another-zombie-defense-hd.json) |
 | Yet Another Zombie Survivors | 224692 | [224692-yet-another-zombie-survivors.json](./224692-yet-another-zombie-survivors.json) |
 | Yet, I Despise Him | 140543 | [140543-yet-i-despise-him.json](./140543-yet-i-despise-him.json) |
-| Yeth | 201832 | [201832-yeth.json](./201832-yeth.json) |
 | Yeth 2 | 326498 | [326498-yeth-2.json](./326498-yeth-2.json) |
 | Yeti | 68350 | [68350-yeti.json](./68350-yeti.json) |
 | Yeti Legend: Mystery of the Forest | 294470 | [294470-yeti-legend-mystery-of-the-forest.json](./294470-yeti-legend-mystery-of-the-forest.json) |
@@ -477,7 +463,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | YetiFree | 269998 | [269998-yetifree.json](./269998-yetifree.json) |
 | YetiParty | 350704 | [350704-yetiparty.json](./350704-yetiparty.json) |
 | Yetisports | 11835 | [11835-yetisports.json](./11835-yetisports.json) |
-| YetiSports | 202185 | [202185-yetisports.json](./202185-yetisports.json) |
 | Yetisports Arctic Adventure | 43239 | [43239-yetisports-arctic-adventure.json](./43239-yetisports-arctic-adventure.json) |
 | Yetisports Deluxe | 44774 | [44774-yetisports-deluxe.json](./44774-yetisports-deluxe.json) |
 | Yetisports: Penguin Party Island | 50932 | [50932-yetisports-penguin-party-island.json](./50932-yetisports-penguin-party-island.json) |
@@ -485,7 +470,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yewdow | 289586 | [289586-yewdow.json](./289586-yewdow.json) |
 | Yèxuě Bīngjiāo | 87944 | [87944-yexue-bingjiao.json](./87944-yexue-bingjiao.json) |
 | Yez: The Dark Amulet | 295499 | [295499-yez-the-dark-amulet.json](./295499-yez-the-dark-amulet.json) |
-| Ygeia | 201477 | [201477-ygeia.json](./201477-ygeia.json) |
 | Yggdra Union | 99972 | [99972-yggdra-union.json](./99972-yggdra-union.json) |
 | Yggdra Union: We'll Never Fight Alone | 26075 | [26075-yggdra-union-well-never-fight-alone.json](./26075-yggdra-union-well-never-fight-alone.json) |
 | Yggdra Union: We'll Never Fight Alone | 6693 | [6693-yggdra-union-well-never-fight-alone.json](./6693-yggdra-union-well-never-fight-alone.json) |
@@ -496,7 +480,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yggdrasill | 251851 | [251851-yggdrasill.json](./251851-yggdrasill.json) |
 | YGO Omega | 139411 | [139411-ygo-omega.json](./139411-ygo-omega.json) |
 | Yī Jiàn Zhǎn Xiān | 165724 | [165724-yi-jian-zhan-xian.json](./165724-yi-jian-zhan-xian.json) |
-| Yi Xian: The Cultivation Card Game | 205717 | [205717-yi-xian-the-cultivation-card-game.json](./205717-yi-xian-the-cultivation-card-game.json) |
 | Yìcháng Qíngxù Huíshōuzǔ | 435853 | [435853-yichang-qingxu-huishouzu.json](./435853-yichang-qingxu-huishouzu.json) |
 | Yie Ar Kung-Fu | 18170 | [18170-yie-ar-kung-fu.json](./18170-yie-ar-kung-fu.json) |
 | Yie Ar Kung-Fu | 239171 | [239171-yie-ar-kung-fu.json](./239171-yie-ar-kung-fu.json) |
@@ -543,7 +526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yo to the Yo! | 56791 | [56791-yo-to-the-yo.json](./56791-yo-to-the-yo.json) |
 | Yo-Ho Kablammo | 67690 | [67690-yo-ho-kablammo.json](./67690-yo-ho-kablammo.json) |
 | Yo-Jin-Bo: The Bodyguards | 72679 | [72679-yo-jin-bo-the-bodyguards.json](./72679-yo-jin-bo-the-bodyguards.json) |
-| Yo-Jin-Bo: Unmei no Freude | 200010 | [200010-yo-jin-bo-unmei-no-freude.json](./200010-yo-jin-bo-unmei-no-freude.json) |
 | Yo-Kai Dictionary | 57026 | [57026-yo-kai-dictionary.json](./57026-yo-kai-dictionary.json) |
 | Yo-kai Sangokushi | 60405 | [60405-yo-kai-sangokushi.json](./60405-yo-kai-sangokushi.json) |
 | Yo-kai Sangokushi: Kunitori Wars | 77356 | [77356-yo-kai-sangokushi-kunitori-wars.json](./77356-yo-kai-sangokushi-kunitori-wars.json) |
@@ -569,7 +551,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yo-Kai Watch Wibble Wobble | 79191 | [79191-yo-kai-watch-wibble-wobble.json](./79191-yo-kai-watch-wibble-wobble.json) |
 | Yo-kai Watch World | 104254 | [104254-yo-kai-watch-world.json](./104254-yo-kai-watch-world.json) |
 | Yo-kai Watch: Medal Wars | 109272 | [109272-yo-kai-watch-medal-wars.json](./109272-yo-kai-watch-medal-wars.json) |
-| Yo-Kai Watch: Puni-Puni | 199971 | [199971-yo-kai-watch-puni-puni.json](./199971-yo-kai-watch-puni-puni.json) |
 | Yo-Yo Shuriken | 134280 | [134280-yo-yo-shuriken.json](./134280-yo-yo-shuriken.json) |
 | Yo! Joe! Beat the Ghosts | 12630 | [12630-yo-joe-beat-the-ghosts.json](./12630-yo-joe-beat-the-ghosts.json) |
 | Yo! Ninjia | 234321 | [234321-yo-ninjia.json](./234321-yo-ninjia.json) |
@@ -580,7 +561,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yo! Noid Was Ahead of its Time | 177171 | [177171-yo-noid-was-ahead-of-its-time.json](./177171-yo-noid-was-ahead-of-its-time.json) |
 | Yo! Walk the Line | 96324 | [96324-yo-walk-the-line.json](./96324-yo-walk-the-line.json) |
 | Yo' Bro | 42023 | [42023-yo-bro.json](./42023-yo-bro.json) |
-| Yoake | 201201 | [201201-yoake.json](./201201-yoake.json) |
 | Yoake Mae yori Ruri Iro na | 60801 | [60801-yoake-mae-yori-ruri-iro-na.json](./60801-yoake-mae-yori-ruri-iro-na.json) |
 | Yoake Mae yori Ruri-iro na: Brighter than Dawning Blue | 165844 | [165844-yoake-mae-yori-ruri-iro-na-brighter-than-dawning-blue.json](./165844-yoake-mae-yori-ruri-iro-na-brighter-than-dawning-blue.json) |
 | Yoake no Mariko | 65455 | [65455-yoake-no-mariko.json](./65455-yoake-no-mariko.json) |
@@ -651,10 +631,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yohane the Parhelion: Numazu in the Mirage - Costume "Trendy Schoolgirl" | 315498 | [315498-yohane-the-parhelion-numazu-in-the-mirage-costume-trendy-schoolgirl.json](./315498-yohane-the-parhelion-numazu-in-the-mirage-costume-trendy-schoolgirl.json) |
 | Yohjo Simulator | 34201 | [34201-yohjo-simulator.json](./34201-yohjo-simulator.json) |
 | YoHoHo.io | 322511 | [322511-yohoho-io.json](./322511-yohoho-io.json) |
-| Yoiks! | 202173 | [202173-yoiks.json](./202173-yoiks.json) |
 | Yoiyami Biscuit | 307308 | [307308-yoiyami-biscuit.json](./307308-yoiyami-biscuit.json) |
 | Yoiyami Dancers | 100556 | [100556-yoiyami-dancers.json](./100556-yoiyami-dancers.json) |
-| Yoiyami Densetsu: The Legend of Twilight | 203077 | [203077-yoiyami-densetsu-the-legend-of-twilight.json](./203077-yoiyami-densetsu-the-legend-of-twilight.json) |
 | Yoiyami Dreamer: Voice of the Dreambringer | 69353 | [69353-yoiyami-dreamer-voice-of-the-dreambringer.json](./69353-yoiyami-dreamer-voice-of-the-dreambringer.json) |
 | Yoiyo Mori no Hime | 293326 | [293326-yoiyo-mori-no-hime.json](./293326-yoiyo-mori-no-hime.json) |
 | Yojigen no Ie: 4 Dimension House | 67420 | [67420-yojigen-no-ie-4-dimension-house.json](./67420-yojigen-no-ie-4-dimension-house.json) |
@@ -716,8 +694,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yoltrund | 81818 | [81818-yoltrund.json](./81818-yoltrund.json) |
 | Yomaia | 238768 | [238768-yomaia.json](./238768-yomaia.json) |
 | YomaJAM | 336463 | [336463-yomajam.json](./336463-yomajam.json) |
-| Yomawari: Lost in the Dark | 203885 | [203885-yomawari-lost-in-the-dark.json](./203885-yomawari-lost-in-the-dark.json) |
-| Yomawari: Lost in the Dark - Deluxe Edition | 203095 | [203095-yomawari-lost-in-the-dark-deluxe-edition.json](./203095-yomawari-lost-in-the-dark-deluxe-edition.json) |
 | Yomawari: Midnight Shadows | 28289 | [28289-yomawari-midnight-shadows.json](./28289-yomawari-midnight-shadows.json) |
 | Yomawari: Midnight Shadows - Limited Edition | 167050 | [167050-yomawari-midnight-shadows-limited-edition.json](./167050-yomawari-midnight-shadows-limited-edition.json) |
 | Yomawari: Night Alone | 11589 | [11589-yomawari-night-alone.json](./11589-yomawari-night-alone.json) |
@@ -735,14 +711,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yomp for Zhi | 312506 | [312506-yomp-for-zhi.json](./312506-yomp-for-zhi.json) |
 | Yon-nin Mahjong | 55857 | [55857-yon-nin-mahjong.json](./55857-yon-nin-mahjong.json) |
 | Yona Yona | 314822 | [314822-yona-yona.json](./314822-yona-yona.json) |
-| YonDelver | 201484 | [201484-yondelver.json](./201484-yondelver.json) |
 | Yonder World: Interview with the Void | 190067 | [190067-yonder-world-interview-with-the-void.json](./190067-yonder-world-interview-with-the-void.json) |
 | Yonder: The Cloud Catcher Chronicles | 27732 | [27732-yonder-the-cloud-catcher-chronicles.json](./27732-yonder-the-cloud-catcher-chronicles.json) |
 | Yonder: The Cloud Catcher Chronicles - Enhanced Edition | 171288 | [171288-yonder-the-cloud-catcher-chronicles-enhanced-edition.json](./171288-yonder-the-cloud-catcher-chronicles-enhanced-edition.json) |
 | Yonder: The Cloud Catcher Chronicles - Signature Edition | 146145 | [146145-yonder-the-cloud-catcher-chronicles-signature-edition.json](./146145-yonder-the-cloud-catcher-chronicles-signature-edition.json) |
 | Yondu's Journey | 241260 | [241260-yondus-journey.json](./241260-yondus-journey.json) |
 | Yonenaga Kunio no Shogi Seminar | 54942 | [54942-yonenaga-kunio-no-shogi-seminar.json](./54942-yonenaga-kunio-no-shogi-seminar.json) |
-| Yonesawara Hospital | 203887 | [203887-yonesawara-hospital.json](./203887-yonesawara-hospital.json) |
 | Yōngbīng Zhàngē | 127232 | [127232-yongbing-zhange.json](./127232-yongbing-zhange.json) |
 | Yǒngshì Chōng Chōng Chōng | 93675 | [93675-yongshi-chong-chong-chong.json](./93675-yongshi-chong-chong-chong.json) |
 | Yǒngzhě de Shí Rì Rénshēng | 161573 | [161573-yongzhe-de-shi-ri-rensheng.json](./161573-yongzhe-de-shi-ri-rensheng.json) |
@@ -782,14 +756,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yorumorukimiri: Hajimari no Shoujo | 325374 | [325374-yorumorukimiri-hajimari-no-shoujo.json](./325374-yorumorukimiri-hajimari-no-shoujo.json) |
 | Yorumorukimiri: Shippo-tachi no Kizuna | 147337 | [147337-yorumorukimiri-shippo-tachi-no-kizuna.json](./147337-yorumorukimiri-shippo-tachi-no-kizuna.json) |
 | Yosaku | 123667 | [123667-yosaku.json](./123667-yosaku.json) |
-| Yosemite Forest Ranger | 201126 | [201126-yosemite-forest-ranger.json](./201126-yosemite-forest-ranger.json) |
 | Yoshi | 86264 | [86264-yoshi.json](./86264-yoshi.json) |
 | Yoshi and the Mysterious Book | 366883 | [366883-yoshi-and-the-mysterious-book.json](./366883-yoshi-and-the-mysterious-book.json) |
 | Yoshi Click and Go | 318934 | [318934-yoshi-click-and-go.json](./318934-yoshi-click-and-go.json) |
 | Yoshi Commits Tax Fraud 64 | 294710 | [294710-yoshi-commits-tax-fraud-64.json](./294710-yoshi-commits-tax-fraud-64.json) |
 | Yoshi Demo | 163095 | [163095-yoshi-demo.json](./163095-yoshi-demo.json) |
 | Yoshi Gone MFGG | 307660 | [307660-yoshi-gone-mfgg.json](./307660-yoshi-gone-mfgg.json) |
-| Yoshi Heardle | 203823 | [203823-yoshi-heardle.json](./203823-yoshi-heardle.json) |
 | Yoshi in Sonic the Hedgehog 2 | 136418 | [136418-yoshi-in-sonic-the-hedgehog-2.json](./136418-yoshi-in-sonic-the-hedgehog-2.json) |
 | Yoshi no Cookie: Kuruppon Oven de Cookie | 37755 | [37755-yoshi-no-cookie-kuruppon-oven-de-cookie.json](./37755-yoshi-no-cookie-kuruppon-oven-de-cookie.json) |
 | Yoshi Racing | 175959 | [175959-yoshi-racing.json](./175959-yoshi-racing.json) |
@@ -827,7 +799,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yoshida Koumuten | 265650 | [265650-yoshida-koumuten.json](./265650-yoshida-koumuten.json) |
 | Yoshima: Hentai Simulator | 326304 | [326304-yoshima-hentai-simulator.json](./326304-yoshima-hentai-simulator.json) |
 | Yoshima: Hentai Simulator - Horny Summer DLC | 360297 | [360297-yoshima-hentai-simulator-horny-summer-dlc.json](./360297-yoshima-hentai-simulator-horny-summer-dlc.json) |
-| Yoshimi Yahtzee | 202039 | [202039-yoshimi-yahtzee.json](./202039-yoshimi-yahtzee.json) |
 | Yoshimi-kun wa Game Bakkari | 356152 | [356152-yoshimi-kun-wa-game-bakkari.json](./356152-yoshimi-kun-wa-game-bakkari.json) |
 | Yoshimitsu Hatsumi | 159999 | [159999-yoshimitsu-hatsumi.json](./159999-yoshimitsu-hatsumi.json) |
 | Yoshinoya | 43426 | [43426-yoshinoya.json](./43426-yoshinoya.json) |
@@ -837,7 +808,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yoshiwara Higanbana: Kuon no Chigiri | 110335 | [110335-yoshiwara-higanbana-kuon-no-chigiri.json](./110335-yoshiwara-higanbana-kuon-no-chigiri.json) |
 | Yosou Shin Karon | 37462 | [37462-yosou-shin-karon.json](./37462-yosou-shin-karon.json) |
 | Yosuga no Sora | 329518 | [329518-yosuga-no-sora.json](./329518-yosuga-no-sora.json) |
-| Yotsume God | 202709 | [202709-yotsume-god.json](./202709-yotsume-god.json) |
 | Yotsume God: Reunion | 193025 | [193025-yotsume-god-reunion.json](./193025-yotsume-god-reunion.json) |
 | Yotsunoha ~A Journey of Sincerity~ | 140528 | [140528-yotsunoha-a-journey-of-sincerity.json](./140528-yotsunoha-a-journey-of-sincerity.json) |
 | You | 321681 | [321681-you.json](./321681-you.json) |
@@ -845,7 +815,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Alone Can Defeat Evil | 335795 | [335795-you-alone-can-defeat-evil.json](./335795-you-alone-can-defeat-evil.json) |
 | You And I | 359163 | [359163-you-and-i.json](./359163-you-and-i.json) |
 | You and I and the Long, Long Drive | 173427 | [173427-you-and-i-and-the-long-long-drive.json](./173427-you-and-i-and-the-long-long-drive.json) |
-| You and Me | 200348 | [200348-you-and-me.json](./200348-you-and-me.json) |
 | You and Me and Her: A Love Story | 133256 | [133256-you-and-me-and-her-a-love-story.json](./133256-you-and-me-and-her-a-love-story.json) |
 | You and Not You | 134281 | [134281-you-and-not-you.json](./134281-you-and-not-you.json) |
 | You and the Night | 233344 | [233344-you-and-the-night.json](./233344-you-and-the-night.json) |
@@ -923,33 +892,25 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Can't Scare Me | 316908 | [316908-you-cant-scare-me.json](./316908-you-cant-scare-me.json) |
 | You Can't See Ghosts! | 318089 | [318089-you-cant-see-ghosts.json](./318089-you-cant-see-ghosts.json) |
 | You Can't Win This Game | 361263 | [361263-you-cant-win-this-game.json](./361263-you-cant-win-this-game.json) |
-| You Cannot Go Back! | 201990 | [201990-you-cannot-go-back.json](./201990-you-cannot-go-back.json) |
 | You Cans Do It! | 183680 | [183680-you-cans-do-it.json](./183680-you-cans-do-it.json) |
 | You Complete Me | 123466 | [123466-you-complete-me.json](./123466-you-complete-me.json) |
 | You Contain Multitudes | 184674 | [184674-you-contain-multitudes.json](./184674-you-contain-multitudes.json) |
-| You Deserve a Seat at the Table | 199241 | [199241-you-deserve-a-seat-at-the-table.json](./199241-you-deserve-a-seat-at-the-table.json) |
 | You Did It Faster Before | 177186 | [177186-you-did-it-faster-before.json](./177186-you-did-it-faster-before.json) |
 | You Die Today | 332378 | [332378-you-die-today.json](./332378-you-die-today.json) |
 | You Died but a Necromancer Revived You | 116041 | [116041-you-died-but-a-necromancer-revived-you.json](./116041-you-died-but-a-necromancer-revived-you.json) |
-| You Do Jump | 202012 | [202012-you-do-jump.json](./202012-you-do-jump.json) |
 | You Do Voodoo | 294751 | [294751-you-do-voodoo.json](./294751-you-do-voodoo.json) |
 | You Doesn't Exist | 65826 | [65826-you-doesnt-exist.json](./65826-you-doesnt-exist.json) |
 | You Don't Know Jack | 100072 | [100072-you-dont-know-jack.json](./100072-you-dont-know-jack.json) |
 | You Don't Know Jack | 144785 | [144785-you-dont-know-jack.json](./144785-you-dont-know-jack.json) |
-| You Don't Know Jack | 198993 | [198993-you-dont-know-jack.json](./198993-you-dont-know-jack.json) |
 | You Don't Know Jack | 5304 | [5304-you-dont-know-jack.json](./5304-you-dont-know-jack.json) |
 | You Don't Know Jack Sports | 16786 | [16786-you-dont-know-jack-sports.json](./16786-you-dont-know-jack-sports.json) |
 | You Don't Know Jack Vol. 4: The Ride | 16784 | [16784-you-dont-know-jack-vol-4-the-ride.json](./16784-you-dont-know-jack-vol-4-the-ride.json) |
 | You Don't Know Jack: 5th Dementia | 73383 | [73383-you-dont-know-jack-5th-dementia.json](./73383-you-dont-know-jack-5th-dementia.json) |
-| You Don't Know Jack: Censored | 200609 | [200609-you-dont-know-jack-censored.json](./200609-you-dont-know-jack-censored.json) |
-| You Don't Know Jack: Jumbo | 205804 | [205804-you-dont-know-jack-jumbo.json](./205804-you-dont-know-jack-jumbo.json) |
 | You Don't Know Jack: Louder! Faster! Funnier! | 73213 | [73213-you-dont-know-jack-louder-faster-funnier.json](./73213-you-dont-know-jack-louder-faster-funnier.json) |
 | You Don't Know Jack: Mock 2 | 77326 | [77326-you-dont-know-jack-mock-2.json](./77326-you-dont-know-jack-mock-2.json) |
-| You Don't Know Jack: Movies Expansion | 198994 | [198994-you-dont-know-jack-movies-expansion.json](./198994-you-dont-know-jack-movies-expansion.json) |
 | You Don't Know Jack: Offline | 77791 | [77791-you-dont-know-jack-offline.json](./77791-you-dont-know-jack-offline.json) |
 | You Don't Know Jack: Question Pack | 144792 | [144792-you-dont-know-jack-question-pack.json](./144792-you-dont-know-jack-question-pack.json) |
 | You Don't Know Jack: The In-Your-Face (Book) Trivia Game | 297611 | [297611-you-dont-know-jack-the-in-your-face-book-trivia-game.json](./297611-you-dont-know-jack-the-in-your-face-book-trivia-game.json) |
-| You Don't Know Jack: The Irreverent Collection | 205803 | [205803-you-dont-know-jack-the-irreverent-collection.json](./205803-you-dont-know-jack-the-irreverent-collection.json) |
 | You Don't Know Richard | 73253 | [73253-you-dont-know-richard.json](./73253-you-dont-know-richard.json) |
 | You Don't Know the Half of It: Fins of the Father | 180506 | [180506-you-dont-know-the-half-of-it-fins-of-the-father.json](./180506-you-dont-know-the-half-of-it-fins-of-the-father.json) |
 | You Draw, I Guess | 278498 | [278498-you-draw-i-guess.json](./278498-you-draw-i-guess.json) |
@@ -1012,7 +973,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You Struck Gold | 312492 | [312492-you-struck-gold.json](./312492-you-struck-gold.json) |
 | You Suck and I Hate You | 362413 | [362413-you-suck-and-i-hate-you.json](./362413-you-suck-and-i-hate-you.json) |
 | You Suck at Football | 363571 | [363571-you-suck-at-football.json](./363571-you-suck-at-football.json) |
-| You Understand Kawaii | 202993 | [202993-you-understand-kawaii.json](./202993-you-understand-kawaii.json) |
 | You Used to be Someone | 134714 | [134714-you-used-to-be-someone.json](./134714-you-used-to-be-someone.json) |
 | You Versus 27 Elves | 116074 | [116074-you-versus-27-elves.json](./116074-you-versus-27-elves.json) |
 | You VS Drugs: Education & Prevention | 311316 | [311316-you-vs-drugs-education-and-prevention.json](./311316-you-vs-drugs-education-and-prevention.json) |
@@ -1045,10 +1005,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | You're Doomed | 112154 | [112154-youre-doomed.json](./112154-youre-doomed.json) |
 | You're Fired | 99082 | [99082-youre-fired.json](./99082-youre-fired.json) |
 | You're Fired! Revenge! | 231582 | [231582-youre-fired-revenge.json](./231582-youre-fired-revenge.json) |
-| You're Full of It | 202180 | [202180-youre-full-of-it.json](./202180-youre-full-of-it.json) |
 | You're Going to Make a Great Mother One Day | 177490 | [177490-youre-going-to-make-a-great-mother-one-day.json](./177490-youre-going-to-make-a-great-mother-one-day.json) |
 | You're Gonna Die 1000 Times (Or So) | 321474 | [321474-youre-gonna-die-1000-times-or-so.json](./321474-youre-gonna-die-1000-times-or-so.json) |
-| You're Gonna Die: Pocket Edition | 202043 | [202043-youre-gonna-die-pocket-edition.json](./202043-youre-gonna-die-pocket-edition.json) |
 | You're Gonna Miss the Bus! | 271385 | [271385-youre-gonna-miss-the-bus.json](./271385-youre-gonna-miss-the-bus.json) |
 | You're Gonna Miss the Bus! | 271683 | [271683-youre-gonna-miss-the-bus.json](./271683-youre-gonna-miss-the-bus.json) |
 | You're Grounded! | 322355 | [322355-youre-grounded.json](./322355-youre-grounded.json) |
@@ -1090,7 +1048,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Youhou no Salete | 360861 | [360861-youhou-no-salete.json](./360861-youhou-no-salete.json) |
 | Youjuu Kikou-hei WerDragon | 268900 | [268900-youjuu-kikou-hei-werdragon.json](./268900-youjuu-kikou-hei-werdragon.json) |
 | Youkai Club | 48598 | [48598-youkai-club.json](./48598-youkai-club.json) |
-| Youkai Douchuuki | 205698 | [205698-youkai-douchuuki.json](./205698-youkai-douchuuki.json) |
 | Youkai Douchuuki | 48597 | [48597-youkai-douchuuki.json](./48597-youkai-douchuuki.json) |
 | Youkai Hana Asobi | 273748 | [273748-youkai-hana-asobi.json](./273748-youkai-hana-asobi.json) |
 | Youkai Kori Kassen | 291029 | [291029-youkai-kori-kassen.json](./291029-youkai-kori-kassen.json) |
@@ -1100,7 +1057,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Youkoso Jitsuryoku Shijoushugi no Kyoushitu he: Merge Puzzle Tokubetsu Shiken | 332680 | [332680-youkoso-jitsuryoku-shijoushugi-no-kyoushitu-he-merge-puzzle-tokubetsu-shiken.json](./332680-youkoso-jitsuryoku-shijoushugi-no-kyoushitu-he-merge-puzzle-tokubetsu-shiken.json) |
 | Youlogic | 267784 | [267784-youlogic.json](./267784-youlogic.json) |
 | Youmais | 64341 | [64341-youmais.json](./64341-youmais.json) |
-| Youmandriver | 205174 | [205174-youmandriver.json](./205174-youmandriver.json) |
 | Youmenkiden | 275408 | [275408-youmenkiden.json](./275408-youmenkiden.json) |
 | Youmu is a zombie! | 134861 | [134861-youmu-is-a-zombie.json](./134861-youmu-is-a-zombie.json) |
 | Youmu Konpaku & Dungeon of Lewd Creatures | 155460 | [155460-youmu-konpaku-and-dungeon-of-lewd-creatures.json](./155460-youmu-konpaku-and-dungeon-of-lewd-creatures.json) |
@@ -1131,7 +1087,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Young Wife Elf's Netorase RPG: Irena | 134643 | [134643-young-wife-elfs-netorase-rpg-irena.json](./134643-young-wife-elfs-netorase-rpg-irena.json) |
 | Young Wife Souffle | 82667 | [82667-young-wife-souffle.json](./82667-young-wife-souffle.json) |
 | Young Wife Yuka's Good Day to Cheat | 98404 | [98404-young-wife-yukas-good-day-to-cheat.json](./98404-young-wife-yukas-good-day-to-cheat.json) |
-| Youngblood: Search and Destroy | 202395 | [202395-youngblood-search-and-destroy.json](./202395-youngblood-search-and-destroy.json) |
 | Youngsin Fleshdynamics | 439305 | [439305-youngsin-fleshdynamics.json](./439305-youngsin-fleshdynamics.json) |
 | Your Adventure | 174036 | [174036-your-adventure.json](./174036-your-adventure.json) |
 | Your Amazing T-Gotchi! | 140429 | [140429-your-amazing-t-gotchi.json](./140429-your-amazing-t-gotchi.json) |
@@ -1153,7 +1108,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Choice | 181277 | [181277-your-choice.json](./181277-your-choice.json) |
 | Your Chronicle | 168716 | [168716-your-chronicle.json](./168716-your-chronicle.json) |
 | Your City in 3D | 158662 | [158662-your-city-in-3d.json](./158662-your-city-in-3d.json) |
-| Your Computer Might Be at Risk | 200034 | [200034-your-computer-might-be-at-risk.json](./200034-your-computer-might-be-at-risk.json) |
 | Your courier is on their way! | 192845 | [192845-your-courier-is-on-their-way.json](./192845-your-courier-is-on-their-way.json) |
 | Your Crown Is Mine | 332580 | [332580-your-crown-is-mine.json](./332580-your-crown-is-mine.json) |
 | Your Dead Majesty | 149021 | [149021-your-dead-majesty.json](./149021-your-dead-majesty.json) |
@@ -1195,7 +1149,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Papa Simulator | 438309 | [438309-your-papa-simulator.json](./438309-your-papa-simulator.json) |
 | Your Path of Destruction | 195863 | [195863-your-path-of-destruction.json](./195863-your-path-of-destruction.json) |
 | Your PC Will Explode in 2 Minutes | 433787 | [433787-your-pc-will-explode-in-2-minutes.json](./433787-your-pc-will-explode-in-2-minutes.json) |
-| Your Personal Chill Apartment | 199365 | [199365-your-personal-chill-apartment.json](./199365-your-personal-chill-apartment.json) |
 | Your Phone Dies in 20 Seconds | 181278 | [181278-your-phone-dies-in-20-seconds.json](./181278-your-phone-dies-in-20-seconds.json) |
 | Your Pixel Dungeon | 313947 | [313947-your-pixel-dungeon.json](./313947-your-pixel-dungeon.json) |
 | Your planet in 60 seconds | 157965 | [157965-your-planet-in-60-seconds.json](./157965-your-planet-in-60-seconds.json) |
@@ -1223,7 +1176,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Study Mate | 325061 | [325061-your-study-mate.json](./325061-your-study-mate.json) |
 | Your Sword Is So Big | 174120 | [174120-your-sword-is-so-big.json](./174120-your-sword-is-so-big.json) |
 | Your Time Is Mine | 82945 | [82945-your-time-is-mine.json](./82945-your-time-is-mine.json) |
-| Your Time to Shine: Island Existence | 205610 | [205610-your-time-to-shine-island-existence.json](./205610-your-time-to-shine-island-existence.json) |
 | Your Train | 233369 | [233369-your-train.json](./233369-your-train.json) |
 | Your Train 2 | 267085 | [267085-your-train-2.json](./267085-your-train-2.json) |
 | Your Turn To Die: Chapter 1, Part One | 359313 | [359313-your-turn-to-die-chapter-1-part-one.json](./359313-your-turn-to-die-chapter-1-part-one.json) |
@@ -1247,7 +1199,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yourcraft | 361322 | [361322-yourcraft.json](./361322-yourcraft.json) |
 | YouRiding: Surfing and Bodyboarding Game | 170362 | [170362-youriding-surfing-and-bodyboarding-game.json](./170362-youriding-surfing-and-bodyboarding-game.json) |
 | Youropa | 89479 | [89479-youropa.json](./89479-youropa.json) |
-| Yours Truly | 199134 | [199134-yours-truly.json](./199134-yours-truly.json) |
 | Yourself!Fitness | 5029 | [5029-yourself-fitness.json](./5029-yourself-fitness.json) |
 | yourSudoku | 94797 | [94797-yoursudoku.json](./94797-yoursudoku.json) |
 | Yousai Sensen | 433440 | [433440-yousai-sensen.json](./433440-yousai-sensen.json) |
@@ -1289,7 +1240,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yrkkey's Paradise | 279712 | [279712-yrkkeys-paradise.json](./279712-yrkkeys-paradise.json) |
 | Yrminsul | 24038 | [24038-yrminsul.json](./24038-yrminsul.json) |
 | Yrsa Major | 178752 | [178752-yrsa-major.json](./178752-yrsa-major.json) |
-| Ys | 206128 | [206128-ys.json](./206128-ys.json) |
 | Ys 2 Special | 146536 | [146536-ys-2-special.json](./146536-ys-2-special.json) |
 | Ys Altago | 111847 | [111847-ys-altago.json](./111847-ys-altago.json) |
 | Ys Chronicles 1 | 96317 | [96317-ys-chronicles-1.json](./96317-ys-chronicles-1.json) |
@@ -1308,7 +1258,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ys II DS | 112196 | [112196-ys-ii-ds.json](./112196-ys-ii-ds.json) |
 | Ys II Eternal | 124502 | [124502-ys-ii-eternal.json](./124502-ys-ii-eternal.json) |
 | Ys II: Ancient Ys Vanished - The Final Chapter | 15449 | [15449-ys-ii-ancient-ys-vanished-the-final-chapter.json](./15449-ys-ii-ancient-ys-vanished-the-final-chapter.json) |
-| Ys III: Wanderers from Ys | 201313 | [201313-ys-iii-wanderers-from-ys.json](./201313-ys-iii-wanderers-from-ys.json) |
 | Ys III: Wanderers from Ys | 206524 | [206524-ys-iii-wanderers-from-ys.json](./206524-ys-iii-wanderers-from-ys.json) |
 | Ys IV: Mask of the Sun | 15451 | [15451-ys-iv-mask-of-the-sun.json](./15451-ys-iv-mask-of-the-sun.json) |
 | Ys IV: Mask of the Sun - A New Theory | 65102 | [65102-ys-iv-mask-of-the-sun-a-new-theory.json](./65102-ys-iv-mask-of-the-sun-a-new-theory.json) |
@@ -1329,7 +1278,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ys V Expert | 42316 | [42316-ys-v-expert.json](./42316-ys-v-expert.json) |
 | Ys V: Lost Kefin, Kingdom of Sand | 168535 | [168535-ys-v-lost-kefin-kingdom-of-sand.json](./168535-ys-v-lost-kefin-kingdom-of-sand.json) |
 | Ys V: Ushinawareta Suna no Miyako Kefin | 15453 | [15453-ys-v-ushinawareta-suna-no-miyako-kefin.json](./15453-ys-v-ushinawareta-suna-no-miyako-kefin.json) |
-| Ys VI: The Ark of Napishtim | 200897 | [200897-ys-vi-the-ark-of-napishtim.json](./200897-ys-vi-the-ark-of-napishtim.json) |
 | Ys VIII & IX Super Price Set | 183660 | [183660-ys-viii-and-ix-super-price-set.json](./183660-ys-viii-and-ix-super-price-set.json) |
 | YS VIII Mobile | 139223 | [139223-ys-viii-mobile.json](./139223-ys-viii-mobile.json) |
 | Ys VIII: Lacrimosa of Dana | 27304 | [27304-ys-viii-lacrimosa-of-dana.json](./27304-ys-viii-lacrimosa-of-dana.json) |
@@ -1368,7 +1316,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ys: Memories of Celceta | 15457 | [15457-ys-memories-of-celceta.json](./15457-ys-memories-of-celceta.json) |
 | Ys: Memories of Celceta - 25th Anniversary Edition | 89868 | [89868-ys-memories-of-celceta-25th-anniversary-edition.json](./89868-ys-memories-of-celceta-25th-anniversary-edition.json) |
 | Ys: Memories of Celceta - Silver Anniversary Edition | 42679 | [42679-ys-memories-of-celceta-silver-anniversary-edition.json](./42679-ys-memories-of-celceta-silver-anniversary-edition.json) |
-| Ys: Memories of Celceta - Timeless Adventurer Edition | 200610 | [200610-ys-memories-of-celceta-timeless-adventurer-edition.json](./200610-ys-memories-of-celceta-timeless-adventurer-edition.json) |
 | Ys: The Oath in Felghana - Premium Edition | 42690 | [42690-ys-the-oath-in-felghana-premium-edition.json](./42690-ys-the-oath-in-felghana-premium-edition.json) |
 | Ys: The Vanished Omens | 206129 | [206129-ys-the-vanished-omens.json](./206129-ys-the-vanished-omens.json) |
 | Ys: Wanderers from Ys | 15450 | [15450-ys-wanderers-from-ys.json](./15450-ys-wanderers-from-ys.json) |
@@ -1471,10 +1418,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yu-Gi-Oh! World Championship Tournament 2004 | 6698 | [6698-yu-gi-oh-world-championship-tournament-2004.json](./6698-yu-gi-oh-world-championship-tournament-2004.json) |
 | Yu-Gi-Oh! Worldwide Edition: Stairway to the Destined Duel | 6699 | [6699-yu-gi-oh-worldwide-edition-stairway-to-the-destined-duel.json](./6699-yu-gi-oh-worldwide-edition-stairway-to-the-destined-duel.json) |
 | Yu-Gi-Oh! Zexal World Duel Carnival | 47665 | [47665-yu-gi-oh-zexal-world-duel-carnival.json](./47665-yu-gi-oh-zexal-world-duel-carnival.json) |
-| Yu-Gi-Oh!: Duelingbook | 202358 | [202358-yu-gi-oh-duelingbook.json](./202358-yu-gi-oh-duelingbook.json) |
 | Yu-Nama: The Puzzle | 63364 | [63364-yu-nama-the-puzzle.json](./63364-yu-nama-the-puzzle.json) |
 | Yu-No: A Girl Who Chants Love at the Bound of this World | 11816 | [11816-yu-no-a-girl-who-chants-love-at-the-bound-of-this-world.json](./11816-yu-no-a-girl-who-chants-love-at-the-bound-of-this-world.json) |
-| YU-NO: A Girl Who Chants Love at the Bound of This World | 201228 | [201228-yu-no-a-girl-who-chants-love-at-the-bound-of-this-world.json](./201228-yu-no-a-girl-who-chants-love-at-the-bound-of-this-world.json) |
 | YU-NO: A Girl Who Chants Love at the Bound of this World - Day One Edition | 136220 | [136220-yu-no-a-girl-who-chants-love-at-the-bound-of-this-world-day-one-edition.json](./136220-yu-no-a-girl-who-chants-love-at-the-bound-of-this-world-day-one-edition.json) |
 | Yu'N'Mi | 175745 | [175745-yunmi.json](./175745-yunmi.json) |
 | Yua's Yuri Office | 273774 | [273774-yuas-yuri-office.json](./273774-yuas-yuri-office.json) |
@@ -1504,7 +1449,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yukawa Motosenmu no Otakara Sagashi | 72475 | [72475-yukawa-motosenmu-no-otakara-sagashi.json](./72475-yukawa-motosenmu-no-otakara-sagashi.json) |
 | Yuke Yuke Aku no Monmusu Gundan! Kaijin Musume ni Shibori Torareru Ecchi de Kakoku na Sekai Seifuku Daisakusen | 77867 | [77867-yuke-yuke-aku-no-monmusu-gundan-kaijin-musume-ni-shibori-torareru-ecchi-de-kakoku-na-sekai-seifuku-daisakusen.json](./77867-yuke-yuke-aku-no-monmusu-gundan-kaijin-musume-ni-shibori-torareru-ecchi-de-kakoku-na-sekai-seifuku-daisakusen.json) |
 | Yuki | 315187 | [315187-yuki.json](./315187-yuki.json) |
-| Yuki and Rina Football | 204276 | [204276-yuki-and-rina-football.json](./204276-yuki-and-rina-football.json) |
 | Yuki Hotaru | 94515 | [94515-yuki-hotaru.json](./94515-yuki-hotaru.json) |
 | Yuki Koi Melt | 335976 | [335976-yuki-koi-melt.json](./335976-yuki-koi-melt.json) |
 | Yuki Nime | 229730 | [229730-yuki-nime.json](./229730-yuki-nime.json) |
@@ -1548,7 +1492,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yum Collector | 192287 | [192287-yum-collector.json](./192287-yum-collector.json) |
 | Yum Yum Cookstar | 218884 | [218884-yum-yum-cookstar.json](./218884-yum-yum-cookstar.json) |
 | Yum Yum Line | 147266 | [147266-yum-yum-line.json](./147266-yum-yum-line.json) |
-| Yum Yum! Dating Show | 204456 | [204456-yum-yum-dating-show.json](./204456-yum-yum-dating-show.json) |
 | Yum Yummy Superlicious | 96736 | [96736-yum-yummy-superlicious.json](./96736-yum-yummy-superlicious.json) |
 | Yum, Yum, Panda Fun | 95757 | [95757-yum-yum-panda-fun.json](./95757-yum-yum-panda-fun.json) |
 | Yuma | 236603 | [236603-yuma.json](./236603-yuma.json) |
@@ -1561,13 +1504,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yume 4 | 269185 | [269185-yume-4.json](./269185-yume-4.json) |
 | Yume 5 | 337381 | [337381-yume-5.json](./337381-yume-5.json) |
 | Yume Aruki | 166464 | [166464-yume-aruki.json](./166464-yume-aruki.json) |
-| Yume Doodle | 201843 | [201843-yume-doodle.json](./201843-yume-doodle.json) |
-| Yume Dreamer | 201778 | [201778-yume-dreamer.json](./201778-yume-dreamer.json) |
-| Yume Fumi | 201847 | [201847-yume-fumi.json](./201847-yume-fumi.json) |
 | Yume Graffiti | 145036 | [145036-yume-graffiti.json](./145036-yume-graffiti.json) |
 | Yume Henrī | 300975 | [300975-yume-henri.json](./300975-yume-henri.json) |
 | Yume Inu | 229680 | [229680-yume-inu.json](./229680-yume-inu.json) |
-| Yume Iro | 202348 | [202348-yume-iro.json](./202348-yume-iro.json) |
 | Yume Kakigori | 319019 | [319019-yume-kakigori.json](./319019-yume-kakigori.json) |
 | Yume Kayoi | 166471 | [166471-yume-kayoi.json](./166471-yume-kayoi.json) |
 | Yume Maboroshi no Gotoku | 37753 | [37753-yume-maboroshi-no-gotoku.json](./37753-yume-maboroshi-no-gotoku.json) |
@@ -1575,7 +1514,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yume Memochou | 229407 | [229407-yume-memochou.json](./229407-yume-memochou.json) |
 | Yume Memory | 253616 | [253616-yume-memory.json](./253616-yume-memory.json) |
 | Yume Metsuki | 229683 | [229683-yume-metsuki.json](./229683-yume-metsuki.json) |
-| Yume Mitai | 201152 | [201152-yume-mitai.json](./201152-yume-mitai.json) |
 | Yume Neko DS | 122528 | [122528-yume-neko-ds.json](./122528-yume-neko-ds.json) |
 | Yume Nichiroku | 166360 | [166360-yume-nichiroku.json](./166360-yume-nichiroku.json) |
 | Yume Nikki | 18689 | [18689-yume-nikki.json](./18689-yume-nikki.json) |
@@ -1586,27 +1524,20 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yume Nikki Nijisousaku STG | 229405 | [229405-yume-nikki-nijisousaku-stg.json](./229405-yume-nikki-nijisousaku-stg.json) |
 | Yume Nikki Rythm | 229600 | [229600-yume-nikki-rythm.json](./229600-yume-nikki-rythm.json) |
 | Yume Nikki Space | 307052 | [307052-yume-nikki-space.json](./307052-yume-nikki-space.json) |
-| Yume Nikki Ver. 1.00 | 202368 | [202368-yume-nikki-ver-1-00.json](./202368-yume-nikki-ver-1-00.json) |
 | Yume Nikki Ware | 307091 | [307091-yume-nikki-ware.json](./307091-yume-nikki-ware.json) |
 | Yume Nikki: Atari 2600 | 229681 | [229681-yume-nikki-atari-2600.json](./229681-yume-nikki-atari-2600.json) |
 | Yume Nikki: Date Poniko! | 229567 | [229567-yume-nikki-date-poniko.json](./229567-yume-nikki-date-poniko.json) |
 | Yume Nikki: Dream Diary | 81350 | [81350-yume-nikki-dream-diary.json](./81350-yume-nikki-dream-diary.json) |
 | Yume Nikki: Mod(ified) Project | 229682 | [229682-yume-nikki-mod-ified-project.json](./229682-yume-nikki-mod-ified-project.json) |
-| Yume Nikki: Solitude | 202349 | [202349-yume-nikki-solitude.json](./202349-yume-nikki-solitude.json) |
 | Yume Nisshi | 145033 | [145033-yume-nisshi.json](./145033-yume-nisshi.json) |
 | Yume no Mata Yume | 166438 | [166438-yume-no-mata-yume.json](./166438-yume-no-mata-yume.json) |
 | Yume no Office | 255546 | [255546-yume-no-office.json](./255546-yume-no-office.json) |
 | Yume no Oto | 229406 | [229406-yume-no-oto.json](./229406-yume-no-oto.json) |
 | Yume no Pro Yakyuu | 141425 | [141425-yume-no-pro-yakyuu.json](./141425-yume-no-pro-yakyuu.json) |
 | Yume no Tsubasa | 166390 | [166390-yume-no-tsubasa.json](./166390-yume-no-tsubasa.json) |
-| Yume no Tsuzuki. | 201190 | [201190-yume-no-tsuzuki.json](./201190-yume-no-tsuzuki.json) |
 | Yume Noroi | 166426 | [166426-yume-noroi.json](./166426-yume-noroi.json) |
-| Yume Nyaki | 201639 | [201639-yume-nyaki.json](./201639-yume-nyaki.json) |
-| Yume Otoshi | 205964 | [205964-yume-otoshi.json](./205964-yume-otoshi.json) |
 | Yume Oukoku to Nemureru 100-nin no Ouji-sama | 109062 | [109062-yume-oukoku-to-nemureru-100-nin-no-ouji-sama.json](./109062-yume-oukoku-to-nemureru-100-nin-no-ouji-sama.json) |
 | Yume Penguin Monogatari | 48596 | [48596-yume-penguin-monogatari.json](./48596-yume-penguin-monogatari.json) |
-| Yume Shikki | 201848 | [201848-yume-shikki.json](./201848-yume-shikki.json) |
-| Yume Shoko | 202351 | [202351-yume-shoko.json](./202351-yume-shoko.json) |
 | Yume Smashi | 229662 | [229662-yume-smashi.json](./229662-yume-smashi.json) |
 | Yume Tagai | 166580 | [166580-yume-tagai.json](./166580-yume-tagai.json) |
 | Yume Tenshi | 364030 | [364030-yume-tenshi.json](./364030-yume-tenshi.json) |
@@ -1624,11 +1555,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yumeiro Cast | 57271 | [57271-yumeiro-cast.json](./57271-yumeiro-cast.json) |
 | Yumeiro Cast: Take a Curtain Call | 315365 | [315365-yumeiro-cast-take-a-curtain-call.json](./315365-yumeiro-cast-take-a-curtain-call.json) |
 | Yumemidori Nostalgia | 147272 | [147272-yumemidori-nostalgia.json](./147272-yumemidori-nostalgia.json) |
-| Yumemiru Pyon-pyon Land | 206442 | [206442-yumemiru-pyon-pyon-land.json](./206442-yumemiru-pyon-pyon-land.json) |
 | Yumemonogatari Origin | 107978 | [107978-yumemonogatari-origin.json](./107978-yumemonogatari-origin.json) |
 | Yumemori | 238561 | [238561-yumemori.json](./238561-yumemori.json) |
 | Yumeria | 63934 | [63934-yumeria.json](./63934-yumeria.json) |
-| YumeSD | 202345 | [202345-yumesd.json](./202345-yumesd.json) |
 | Yumetoiro: Our Times Are Made of Dreams and Colors | 436501 | [436501-yumetoiro-our-times-are-made-of-dreams-and-colors.json](./436501-yumetoiro-our-times-are-made-of-dreams-and-colors.json) |
 | Yumeutsutsu Re:After | 132943 | [132943-yumeutsutsu-re-after.json](./132943-yumeutsutsu-re-after.json) |
 | Yumeutsutsu Re:Idol | 132939 | [132939-yumeutsutsu-re-idol.json](./132939-yumeutsutsu-re-idol.json) |
@@ -1643,12 +1572,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yummy Chicken Dragon | 433516 | [433516-yummy-chicken-dragon.json](./433516-yummy-chicken-dragon.json) |
 | Yummy Girl | 147537 | [147537-yummy-girl.json](./147537-yummy-girl.json) |
 | Yummy Girl 2 | 195243 | [195243-yummy-girl-2.json](./195243-yummy-girl-2.json) |
-| Yummy Girls | 203631 | [203631-yummy-girls.json](./203631-yummy-girls.json) |
 | Yummy Girls 2 | 236762 | [236762-yummy-girls-2.json](./236762-yummy-girls-2.json) |
 | Yummy Mahjong | 164216 | [164216-yummy-mahjong.json](./164216-yummy-mahjong.json) |
 | Yummy Nuts | 150580 | [150580-yummy-nuts.json](./150580-yummy-nuts.json) |
 | Yummy Pancake Factory | 238287 | [238287-yummy-pancake-factory.json](./238287-yummy-pancake-factory.json) |
-| Yummy Tales 2 | 205023 | [205023-yummy-tales-2.json](./205023-yummy-tales-2.json) |
 | Yummy Yummy Cooking Jam | 69279 | [69279-yummy-yummy-cooking-jam.json](./69279-yummy-yummy-cooking-jam.json) |
 | Yumori Forest | 107426 | [107426-yumori-forest.json](./107426-yumori-forest.json) |
 | Yump 2 | 336492 | [336492-yump-2.json](./336492-yump-2.json) |
@@ -1669,13 +1596,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yunoha na Spring!: Cherishing Time | 135855 | [135855-yunoha-na-spring-cherishing-time.json](./135855-yunoha-na-spring-cherishing-time.json) |
 | Yunoha na Spring!: Mellow Times for Nintendo Switch | 136836 | [136836-yunoha-na-spring-mellow-times-for-nintendo-switch.json](./136836-yunoha-na-spring-mellow-times-for-nintendo-switch.json) |
 | Yunoha na Spring!: Welcome to Fukujuro | 13019 | [13019-yunoha-na-spring-welcome-to-fukujuro.json](./13019-yunoha-na-spring-welcome-to-fukujuro.json) |
-| Yuonger Adventure | 203624 | [203624-yuonger-adventure.json](./203624-yuonger-adventure.json) |
 | Yuoni | 146806 | [146806-yuoni.json](./146806-yuoni.json) |
 | Yuoni: Rises | 117334 | [117334-yuoni-rises.json](./117334-yuoni-rises.json) |
 | Yuoni: Sunset Edition | 171858 | [171858-yuoni-sunset-edition.json](./171858-yuoni-sunset-edition.json) |
 | Yupi | 153394 | [153394-yupi.json](./153394-yupi.json) |
 | Yupitergrad | 142438 | [142438-yupitergrad.json](./142438-yupitergrad.json) |
-| Yupitergrad 2: The Lost Station | 202106 | [202106-yupitergrad-2-the-lost-station.json](./202106-yupitergrad-2-the-lost-station.json) |
 | Yupitergrad: Sneaki Peaki | 166892 | [166892-yupitergrad-sneaki-peaki.json](./166892-yupitergrad-sneaki-peaki.json) |
 | Yuppi's Revenge | 72394 | [72394-yuppis-revenge.json](./72394-yuppis-revenge.json) |
 | Yuppie Psycho: Collector's Edition | 198132 | [198132-yuppie-psycho-collectors-edition.json](./198132-yuppie-psycho-collectors-edition.json) |
@@ -1697,10 +1622,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuri Sword Saga | 291062 | [291062-yuri-sword-saga.json](./291062-yuri-sword-saga.json) |
 | Yurikago | 150898 | [150898-yurikago.json](./150898-yurikago.json) |
 | Yurius's house of spooks | 28339 | [28339-yuriuss-house-of-spooks.json](./28339-yuriuss-house-of-spooks.json) |
-| Yurivania 0: Soul Night Prelude | 206157 | [206157-yurivania-0-soul-night-prelude.json](./206157-yurivania-0-soul-night-prelude.json) |
 | Yurivania 1: Uhaul of the Night | 176931 | [176931-yurivania-1-uhaul-of-the-night.json](./176931-yurivania-1-uhaul-of-the-night.json) |
-| Yurivania 2: Josette's Quest | 206158 | [206158-yurivania-2-josettes-quest.json](./206158-yurivania-2-josettes-quest.json) |
-| Yurivania: Uhaul of the Night | 206156 | [206156-yurivania-uhaul-of-the-night.json](./206156-yurivania-uhaul-of-the-night.json) |
 | Yuro's Fantasy Adventure | 161621 | [161621-yuros-fantasy-adventure.json](./161621-yuros-fantasy-adventure.json) |
 | Yuru-yuru Gekijou: Gekijou-ban - Kanketsu-hen: Sanbu-sak | 256272 | [256272-yuru-yuru-gekijou-gekijou-ban-kanketsu-hen-sanbu-sak.json](./256272-yuru-yuru-gekijou-gekijou-ban-kanketsu-hen-sanbu-sak.json) |
 | Yurukill: The Calumniation Games - Deluxe Edition | 175976 | [175976-yurukill-the-calumniation-games-deluxe-edition.json](./175976-yurukill-the-calumniation-games-deluxe-edition.json) |
@@ -1758,7 +1680,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuuto Ichika's One Time Wonder | 108783 | [108783-yuuto-ichikas-one-time-wonder.json](./108783-yuuto-ichikas-one-time-wonder.json) |
 | Yuuwaku | 232828 | [232828-yuuwaku.json](./232828-yuuwaku.json) |
 | Yuuwaku no Toiki | 232829 | [232829-yuuwaku-no-toiki.json](./232829-yuuwaku-no-toiki.json) |
-| Yuuwaku Office Ren'ai-ka | 203166 | [203166-yuuwaku-office-renai-ka.json](./203166-yuuwaku-office-renai-ka.json) |
 | Yuuyami Doori Tankentai | 9688 | [9688-yuuyami-doori-tankentai.json](./9688-yuuyami-doori-tankentai.json) |
 | Yuuyu no Quiz de Go! Go! | 37750 | [37750-yuuyu-no-quiz-de-go-go.json](./37750-yuuyu-no-quiz-de-go-go.json) |
 | YuuYuu Jiteki no Yuukarin | 166626 | [166626-yuuyuu-jiteki-no-yuukarin.json](./166626-yuuyuu-jiteki-no-yuukarin.json) |
@@ -1790,5 +1711,4 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuzi Lims: anime runner | 81961 | [81961-yuzi-lims-anime-runner.json](./81961-yuzi-lims-anime-runner.json) |
 | Yuzi Lims: Hentai | 111109 | [111109-yuzi-lims-hentai.json](./111109-yuzi-lims-hentai.json) |
 | Yuzi Lims: Puzzle | 173862 | [173862-yuzi-lims-puzzle.json](./173862-yuzi-lims-puzzle.json) |
-| Yuzusoft Collection | 203689 | [203689-yuzusoft-collection.json](./203689-yuzusoft-collection.json) |
 | Yves: Crazy Student | 327967 | [327967-yves-crazy-student.json](./327967-yves-crazy-student.json) |
