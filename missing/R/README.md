@@ -472,6 +472,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Radar Rat Race | 18798 | [18798-radar-rat-race.json](./18798-radar-rat-race.json) |
 | Radar Scope | 39391 | [39391-radar-scope.json](./39391-radar-scope.json) |
 | Radar Simulation | 25487 | [25487-radar-simulation.json](./25487-radar-simulation.json) |
+| Radar Sonar Whatevar | 439685 | [439685-radar-sonar-whatevar.json](./439685-radar-sonar-whatevar.json) |
 | Radar Warfare | 74131 | [74131-radar-warfare.json](./74131-radar-warfare.json) |
 | Radarjam | 132758 | [132758-radarjam.json](./132758-radarjam.json) |
 | Radballs | 64633 | [64633-radballs.json](./64633-radballs.json) |
@@ -3888,6 +3889,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Remembrance | 181889 | [181889-remembrance.json](./181889-remembrance.json) |
 | Remembrance | 187175 | [187175-remembrance.json](./187175-remembrance.json) |
 | Remembrance | 82917 | [82917-remembrance.json](./82917-remembrance.json) |
+| Rememoir | 439716 | [439716-rememoir.json](./439716-rememoir.json) |
 | Rememoried | 35284 | [35284-rememoried.json](./35284-rememoried.json) |
 | Rememory | 126380 | [126380-rememory.json](./126380-rememory.json) |
 | Rememory | 205102 | [205102-rememory.json](./205102-rememory.json) |
