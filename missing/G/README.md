@@ -2902,7 +2902,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | GigaSword | 177317 | [177317-gigasword.json](./177317-gigasword.json) |
 | Gigawing Generations | 43477 | [43477-gigawing-generations.json](./43477-gigawing-generations.json) |
 | Gigglebug | 175094 | [175094-gigglebug.json](./175094-gigglebug.json) |
-| Giggly's Park | 285083 | [285083-gigglys-park.json](./285083-gigglys-park.json) |
 | Gigi Murin's World of Whimsy | 436771 | [436771-gigi-murins-world-of-whimsy.json](./436771-gigi-murins-world-of-whimsy.json) |
 | Gigolo | 40777 | [40777-gigolo.json](./40777-gigolo.json) |
 | Gigycube | 165203 | [165203-gigycube.json](./165203-gigycube.json) |
