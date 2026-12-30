@@ -1249,7 +1249,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Raising Archangel | 256133 | [256133-raising-archangel.json](./256133-raising-archangel.json) |
 | Raising Dead | 116960 | [116960-raising-dead.json](./116960-raising-dead.json) |
 | Raising the Bar: Redux | 193385 | [193385-raising-the-bar-redux.json](./193385-raising-the-bar-redux.json) |
-| Raising the Bar: Salvation | 281376 | [281376-raising-the-bar-salvation.json](./281376-raising-the-bar-salvation.json) |
 | Raising the Flag on Mount Yo Momma | 78402 | [78402-raising-the-flag-on-mount-yo-momma.json](./78402-raising-the-flag-on-mount-yo-momma.json) |
 | Raising Torolith | 152885 | [152885-raising-torolith.json](./152885-raising-torolith.json) |
 | Raivo | 161514 | [161514-raivo.json](./161514-raivo.json) |
