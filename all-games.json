@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T02:16:00.901Z",
-  "total_soundtracks": 5383,
+  "generated_at": "2026-12-30T02:26:04.081Z",
+  "total_soundtracks": 5386,
   "games": [
     {
       "igdb_id": 292844,
@@ -99,6 +99,19 @@
           "album_name": "10:16 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6mAG8YZd9YHoPfvzlbQRC6",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 283033,
+      "game_name": "100 lil jumps",
+      "game_url": "https://ostdb.net/games/100-lil-jumps",
+      "albums": [
+        {
+          "album_name": "100 lil jumps (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3vqie1ROQRiI44ImgDtGvJ",
+          "apple_music_url": "https://music.apple.com/us/album/100-lil-jumps-original-game-soundtrack/1792113213",
           "album_link_url": ""
         }
       ]
@@ -2115,6 +2128,19 @@
           "album_name": "ALTER EGO ORIGINAL SOUNDTRACK",
           "spotify_url": "https://open.spotify.com/album/6IbhdleKYtOSH3Sl6A92gJ",
           "apple_music_url": "https://music.apple.com/us/album/alter-ego-original-soundtrack-ep/1450669513",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 283006,
+      "game_name": "Alter: Between Two Worlds",
+      "game_url": "https://ostdb.net/games/alter-between-two-worlds",
+      "albums": [
+        {
+          "album_name": "Alter: Between Two Worlds (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2I6jKkV7JUnXjUp2gwnclt",
+          "apple_music_url": "https://music.apple.com/us/album/alter-between-two-worlds-original-game-soundtrack/1515376227",
           "album_link_url": ""
         }
       ]
@@ -35444,6 +35470,19 @@
           "album_name": "Mosaic (Official Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3QNtQNAcKrlmV7IMlfB0MU",
           "apple_music_url": "https://music.apple.com/us/album/mosaic-official-game-soundtrack/1490303079",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 283084,
+      "game_name": "Moses & Plato: Last Train to Clawville",
+      "game_url": "https://ostdb.net/games/moses-and-plato-last-train-to-clawville",
+      "albums": [
+        {
+          "album_name": "Moses & Plato: Last Train to Clawville (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/02LxMkVfLd4s7tau1rpZ2o",
+          "apple_music_url": "https://music.apple.com/us/album/moses-plato-last-train-to-clawville-original-soundtrack/1895100075",
           "album_link_url": ""
         }
       ]
