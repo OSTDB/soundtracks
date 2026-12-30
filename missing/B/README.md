@@ -10650,7 +10650,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bump Set Spike! | 13453 | [13453-bump-set-spike.json](./13453-bump-set-spike.json) |
 | Bump Set Spike!: Doubles Volleyball | 83355 | [83355-bump-set-spike-doubles-volleyball.json](./83355-bump-set-spike-doubles-volleyball.json) |
 | Bump! | 128738 | [128738-bump.json](./128738-bump.json) |
-| BUMP! Superbrawl | 286906 | [286906-bump-superbrawl.json](./286906-bump-superbrawl.json) |
 | Bump.io: Arena of Bumper | 106960 | [106960-bump-io-arena-of-bumper.json](./106960-bump-io-arena-of-bumper.json) |
 | Bump+Smack | 38762 | [38762-bump-smack.json](./38762-bump-smack.json) |
 | Bumparound | 181673 | [181673-bumparound.json](./181673-bumparound.json) |
