@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T06:35:54.370Z",
-  "total_soundtracks": 5462,
+  "generated_at": "2026-12-30T06:46:03.259Z",
+  "total_soundtracks": 5465,
   "games": [
     {
       "igdb_id": 292844,
@@ -19291,6 +19291,19 @@
       ]
     },
     {
+      "igdb_id": 273495,
+      "game_name": "Fat Goblins",
+      "game_url": "https://ostdb.net/games/fat-goblins",
+      "albums": [
+        {
+          "album_name": "Fat Goblins (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2odhV1pL0pEJROq28xyWm4",
+          "apple_music_url": "https://music.apple.com/us/album/fat-goblins-original-soundtrack/6828289865",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 5106,
       "game_name": "Fatal Frame",
       "game_url": "https://ostdb.net/games/fatal-frame",
@@ -31590,6 +31603,19 @@
           "album_name": "Little Rocket Lab (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5XoQ99QdLICjuCDvNvUV1R",
           "apple_music_url": "https://music.apple.com/us/album/little-rocket-lab-original-video-game-soundtrack/6836206805",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 273654,
+      "game_name": "Little-Known Galaxy",
+      "game_url": "https://ostdb.net/games/little-known-galaxy",
+      "albums": [
+        {
+          "album_name": "Little - Known Galaxy (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/50UCdlHF0cCYHJe1vjtq7P",
+          "apple_music_url": "https://music.apple.com/us/album/little-known-galaxy-original-game-soundtrack/1743276556",
           "album_link_url": ""
         }
       ]
@@ -48307,6 +48333,19 @@
           "album_name": "Sheepy: A Short Adventure (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2YuUHRiH13qY2ZcFdbYkbp",
           "apple_music_url": "https://music.apple.com/us/album/sheepy-a-short-adventure-original-soundtrack/1722657556",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 273798,
+      "game_name": "Shell Runner",
+      "game_url": "https://ostdb.net/games/shell-runner",
+      "albums": [
+        {
+          "album_name": "Shell Runner (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2DFF97NFCm2pYYDPgLpFA1",
+          "apple_music_url": "https://music.apple.com/us/album/shell-runner-original-videogame-soundtrack/1807975770",
           "album_link_url": ""
         }
       ]
