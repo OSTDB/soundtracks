@@ -7434,7 +7434,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Robot Clash Run | 233113 | [233113-robot-clash-run.json](./233113-robot-clash-run.json) |
 | Robot Combat | 434412 | [434412-robot-combat.json](./434412-robot-combat.json) |
 | Robot Daycare | 136019 | [136019-robot-daycare.json](./136019-robot-daycare.json) |
-| Robot Detour | 274337 | [274337-robot-detour.json](./274337-robot-detour.json) |
 | Robot Dir | 249768 | [249768-robot-dir.json](./249768-robot-dir.json) |
 | Robot Exploration Squad | 34709 | [34709-robot-exploration-squad.json](./34709-robot-exploration-squad.json) |
 | Robot Farm | 111857 | [111857-robot-farm.json](./111857-robot-farm.json) |
