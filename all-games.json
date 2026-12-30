@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T03:46:13.063Z",
-  "total_soundtracks": 5408,
+  "generated_at": "2026-12-30T03:56:13.612Z",
+  "total_soundtracks": 5414,
   "games": [
     {
       "igdb_id": 292844,
@@ -19954,6 +19954,19 @@
       ]
     },
     {
+      "igdb_id": 280351,
+      "game_name": "Final Paradox",
+      "game_url": "https://ostdb.net/games/final-paradox",
+      "albums": [
+        {
+          "album_name": "Final Paradox (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4cWYOcrS0QzM2EKLGY1dop",
+          "apple_music_url": "https://music.apple.com/us/album/final-paradox-original-game-soundtrack/1867912878",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 191756,
       "game_name": "Final Vendetta",
       "game_url": "https://ostdb.net/games/final-vendetta",
@@ -24460,6 +24473,19 @@
       ]
     },
     {
+      "igdb_id": 280421,
+      "game_name": "Hallways",
+      "game_url": "https://ostdb.net/games/hallways",
+      "albums": [
+        {
+          "album_name": "Hallways (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2ljyBVFOInIoaSIyG9Dcl6",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 986,
       "game_name": "Halo 2",
       "game_url": "https://ostdb.net/games/halo-2",
@@ -28221,6 +28247,19 @@
       ]
     },
     {
+      "igdb_id": 280401,
+      "game_name": "It's Grim Up North",
+      "game_url": "https://ostdb.net/games/its-grim-up-north",
+      "albums": [
+        {
+          "album_name": "It's Grim Up North (Complete Chapter 1 Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6FkT0oaH8Stritv8JiKls7",
+          "apple_music_url": "https://music.apple.com/us/album/its-grim-up-north-complete-chapter-1-original-video/1792919632",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 417961,
       "game_name": "Iterum",
       "game_url": "https://ostdb.net/games/iterum",
@@ -29552,6 +29591,19 @@
           "album_name": "Kingdom: New Lands (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3Afh3Tx5SdfuhwAYfkYhh4",
           "apple_music_url": "https://music.apple.com/us/album/kingdom-new-lands-original-soundtrack/1388843611",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 280095,
+      "game_name": "Kingdom's Deck",
+      "game_url": "https://ostdb.net/games/kingdoms-deck",
+      "albums": [
+        {
+          "album_name": "Kingdom's Deck (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0bkxp7VsxMpL9sQ4Rfoivb",
+          "apple_music_url": "https://music.apple.com/us/album/kingdoms-deck-original-soundtrack/1810792182",
           "album_link_url": ""
         }
       ]
@@ -62120,6 +62172,19 @@
       ]
     },
     {
+      "igdb_id": 280437,
+      "game_name": "Valkyrie Saga",
+      "game_url": "https://ostdb.net/games/valkyrie-saga",
+      "albums": [
+        {
+          "album_name": "Valkyrie Saga (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0GX1Qces9WA2vB36zpWRKx",
+          "apple_music_url": "https://music.apple.com/us/album/valkyrie-saga-original-soundtrack/1875786089",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 126459,
       "game_name": "Valorant",
       "game_url": "https://ostdb.net/games/valorant",
@@ -65361,6 +65426,19 @@
           "album_name": "Worldless (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/74U8xYNMDvniz5IcaD2qNb",
           "apple_music_url": "https://music.apple.com/us/album/worldless-original-game-soundtrack/1706361838",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 280099,
+      "game_name": "WorldShaper Idle",
+      "game_url": "https://ostdb.net/games/worldshaper-idle",
+      "albums": [
+        {
+          "album_name": "WorldShaper Idle (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3OUfFwNPxdjvt0GxSvKbiy",
+          "apple_music_url": "https://music.apple.com/us/album/worldshaper-idle-original-game-soundtrack-ep/6773486020",
           "album_link_url": ""
         }
       ]
