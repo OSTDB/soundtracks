@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T01:27:01.907Z",
-  "total_missing": 232758,
+  "generated_at": "2026-12-30T01:37:27.362Z",
+  "total_missing": 232754,
   "games": [
     {
       "igdb_id": 191680,
@@ -134077,11 +134077,6 @@
       "file": "missing/C/189335-camelot-wrath-of-the-green-knight.json"
     },
     {
-      "igdb_id": 284560,
-      "game_name": "Cameo: CCTV Detective",
-      "file": "missing/C/284560-cameo-cctv-detective.json"
-    },
-    {
       "igdb_id": 148055,
       "game_name": "Camera Cafe': Il gioco",
       "file": "missing/C/148055-camera-cafe-il-gioco.json"
@@ -144720,11 +144715,6 @@
       "igdb_id": 200235,
       "game_name": "Cauldron",
       "file": "missing/C/200235-cauldron.json"
-    },
-    {
-      "igdb_id": 284802,
-      "game_name": "Cauldron",
-      "file": "missing/C/284802-cauldron.json"
     },
     {
       "igdb_id": 126012,
@@ -273202,11 +273192,6 @@
       "file": "missing/E/155309-europa-universalis-iv-ultimate-unit-pack.json"
     },
     {
-      "igdb_id": 285108,
-      "game_name": "Europa Universalis IV: Utopia Holy Roman Empire Music Pack",
-      "file": "missing/E/285108-europa-universalis-iv-utopia-holy-roman-empire-music-pack.json"
-    },
-    {
       "igdb_id": 10284,
       "game_name": "Europa Universalis IV: Wealth of Nations",
       "file": "missing/E/10284-europa-universalis-iv-wealth-of-nations.json"
@@ -339195,11 +339180,6 @@
       "igdb_id": 175094,
       "game_name": "Gigglebug",
       "file": "missing/G/175094-gigglebug.json"
-    },
-    {
-      "igdb_id": 285083,
-      "game_name": "Giggly's Park",
-      "file": "missing/G/285083-gigglys-park.json"
     },
     {
       "igdb_id": 436771,
