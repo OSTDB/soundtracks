@@ -2206,6 +2206,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Enduro | 68156 | [68156-enduro.json](./68156-enduro.json) |
 | Enduro Racer | 37159 | [37159-enduro-racer.json](./37159-enduro-racer.json) |
 | Enduro Racer | 6666 | [6666-enduro-racer.json](./6666-enduro-racer.json) |
+| Enduromun | 439677 | [439677-enduromun.json](./439677-enduromun.json) |
 | Endustry | 190764 | [190764-endustry.json](./190764-endustry.json) |
 | EndZ Village | 119630 | [119630-endz-village.json](./119630-endz-village.json) |
 | Endzeit | 115145 | [115145-endzeit.json](./115145-endzeit.json) |
@@ -3266,6 +3267,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Espagnol avec Rayman | 193348 | [193348-espagnol-avec-rayman.json](./193348-espagnol-avec-rayman.json) |
 | Espana 1936 | 129582 | [129582-espana-1936.json](./129582-espana-1936.json) |
 | Esparks: Ijikuu kara no Raihousha | 44436 | [44436-esparks-ijikuu-kara-no-raihousha.json](./44436-esparks-ijikuu-kara-no-raihousha.json) |
+| Espectro City | 439706 | [439706-espectro-city.json](./439706-espectro-city.json) |
 | Espen I Asmo | 91881 | [91881-espen-i-asmo.json](./91881-espen-i-asmo.json) |
 | Esper | 23893 | [23893-esper.json](./23893-esper.json) |
 | Esper Boukentai | 48506 | [48506-esper-boukentai.json](./48506-esper-boukentai.json) |
