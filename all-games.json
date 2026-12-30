@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T02:26:04.081Z",
-  "total_soundtracks": 5386,
+  "generated_at": "2026-12-30T02:45:54.407Z",
+  "total_soundtracks": 5387,
   "games": [
     {
       "igdb_id": 292844,
@@ -35509,6 +35509,19 @@
           "album_name": "Moss: The Forgotten Relic (Original Game Soundtrack) [Expanded & Remastered]",
           "spotify_url": "https://open.spotify.com/album/0OxASfUudbEhS6bFGQ19EX",
           "apple_music_url": "https://music.apple.com/us/album/moss-the-forgotten-relic-original-game-soundtrack/6813229200",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 282909,
+      "game_name": "Mouse Curser",
+      "game_url": "https://ostdb.net/games/mouse-curser",
+      "albums": [
+        {
+          "album_name": "Mouse Curser (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3krw0zmyrOFHlUZU83Y5fx",
+          "apple_music_url": "https://music.apple.com/us/album/mouse-curser-original-game-soundtrack/1735689762",
           "album_link_url": ""
         }
       ]
