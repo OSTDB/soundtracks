@@ -11,7 +11,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | V | 47165 | [47165-v.json](./47165-v.json) |
 | V - The Visitors | 39141 | [39141-v-the-visitors.json](./39141-v-the-visitors.json) |
 | V Bomb | 318753 | [318753-v-bomb.json](./318753-v-bomb.json) |
-| V Burster | 202259 | [202259-v-burster.json](./202259-v-burster.json) |
 | V for Vampire | 69443 | [69443-v-for-vampire.json](./69443-v-for-vampire.json) |
 | V for Victory: D-Day Utah Beach | 50102 | [50102-v-for-victory-d-day-utah-beach.json](./50102-v-for-victory-d-day-utah-beach.json) |
 | V for Victory: Gold-Juno-Sword | 69234 | [69234-v-for-victory-gold-juno-sword.json](./69234-v-for-victory-gold-juno-sword.json) |
@@ -59,7 +58,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | V: The Computer Game | 63425 | [63425-v-the-computer-game.json](./63425-v-the-computer-game.json) |
 | V: The Video Game | 45313 | [45313-v-the-video-game.json](./45313-v-the-video-game.json) |
 | V! Yuusha no Kuse ni Namaikida R | 167140 | [167140-v-yuusha-no-kuse-ni-namaikida-r.json](./167140-v-yuusha-no-kuse-ni-namaikida-r.json) |
-| V.D.O | 201774 | [201774-v-d-o.json](./201774-v-d-o.json) |
 | V.G. Re-birth | 180273 | [180273-v-g-re-birth.json](./180273-v-g-re-birth.json) |
 | V.G.: Variable Geo | 98254 | [98254-v-g-variable-geo.json](./98254-v-g-variable-geo.json) |
 | V.H.S : Video.Horror.Story | 133042 | [133042-v-h-s-video-horror-story.json](./133042-v-h-s-video-horror-story.json) |
@@ -92,7 +90,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vacation Adventures: Cruise Director 3 | 193219 | [193219-vacation-adventures-cruise-director-3.json](./193219-vacation-adventures-cruise-director-3.json) |
 | Vacation Adventures: Cruise Director 4 | 193220 | [193220-vacation-adventures-cruise-director-4.json](./193220-vacation-adventures-cruise-director-4.json) |
 | Vacation Adventures: Cruise Director 5 | 180009 | [180009-vacation-adventures-cruise-director-5.json](./180009-vacation-adventures-cruise-director-5.json) |
-| Vacation Adventures: Cruise Director 6 | 201597 | [201597-vacation-adventures-cruise-director-6.json](./201597-vacation-adventures-cruise-director-6.json) |
 | Vacation Adventures: Park Ranger | 85464 | [85464-vacation-adventures-park-ranger.json](./85464-vacation-adventures-park-ranger.json) |
 | Vacation Adventures: Park Ranger 10 | 169119 | [169119-vacation-adventures-park-ranger-10.json](./169119-vacation-adventures-park-ranger-10.json) |
 | Vacation Adventures: Park Ranger 11 | 147421 | [147421-vacation-adventures-park-ranger-11.json](./147421-vacation-adventures-park-ranger-11.json) |
@@ -112,7 +109,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vacation Cafe Simulator | 326325 | [326325-vacation-cafe-simulator.json](./326325-vacation-cafe-simulator.json) |
 | Vacation Cove | 273221 | [273221-vacation-cove.json](./273221-vacation-cove.json) |
 | Vacation Gone Awry | 74019 | [74019-vacation-gone-awry.json](./74019-vacation-gone-awry.json) |
-| Vacation Island | 204236 | [204236-vacation-island.json](./204236-vacation-island.json) |
 | Vacation Isle Beach Party | 50601 | [50601-vacation-isle-beach-party.json](./50601-vacation-isle-beach-party.json) |
 | Vacation Paradise: Alaska - Collector's Edition | 336988 | [336988-vacation-paradise-alaska-collectors-edition.json](./336988-vacation-paradise-alaska-collectors-edition.json) |
 | Vacation Paradise: California - Collector's Edition | 192473 | [192473-vacation-paradise-california-collectors-edition.json](./192473-vacation-paradise-california-collectors-edition.json) |
@@ -134,7 +130,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vaccine Rebirth | 236842 | [236842-vaccine-rebirth.json](./236842-vaccine-rebirth.json) |
 | Vaccine War | 33231 | [33231-vaccine-war.json](./33231-vaccine-war.json) |
 | Vaccine19 | 149626 | [149626-vaccine19.json](./149626-vaccine19.json) |
-| Vactics | 202067 | [202067-vactics.json](./202067-vactics.json) |
 | Vacuous Sugar Quest | 350707 | [350707-vacuous-sugar-quest.json](./350707-vacuous-sugar-quest.json) |
 | Vacuulus | 155753 | [155753-vacuulus.json](./155753-vacuulus.json) |
 | Vacuum | 195824 | [195824-vacuum.json](./195824-vacuum.json) |
@@ -142,7 +137,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vacuum Ball | 192820 | [192820-vacuum-ball.json](./192820-vacuum-ball.json) |
 | Vacuum Everything! | 435585 | [435585-vacuum-everything.json](./435585-vacuum-everything.json) |
 | Vacuum Pilot | 160254 | [160254-vacuum-pilot.json](./160254-vacuum-pilot.json) |
-| Vacuum Story | 204537 | [204537-vacuum-story.json](./204537-vacuum-story.json) |
 | Vacuum Warrior | 238829 | [238829-vacuum-warrior.json](./238829-vacuum-warrior.json) |
 | Vacuumania | 94334 | [94334-vacuumania.json](./94334-vacuumania.json) |
 | VAD | 100453 | [100453-vad.json](./100453-vad.json) |
@@ -183,7 +177,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vagrus: The Riven Realms - Old Acquaintances | 298116 | [298116-vagrus-the-riven-realms-old-acquaintances.json](./298116-vagrus-the-riven-realms-old-acquaintances.json) |
 | Vagrus: The Riven Realms - Praetor Edition | 338031 | [338031-vagrus-the-riven-realms-praetor-edition.json](./338031-vagrus-the-riven-realms-praetor-edition.json) |
 | Vagrus: The Riven Realms - Sunfire and Moonshadow | 249803 | [249803-vagrus-the-riven-realms-sunfire-and-moonshadow.json](./249803-vagrus-the-riven-realms-sunfire-and-moonshadow.json) |
-| Vagrus: The Riven Realms - Vorax | 200435 | [200435-vagrus-the-riven-realms-vorax.json](./200435-vagrus-the-riven-realms-vorax.json) |
 | Vagrus: The Riven Realms Season Pass | 276283 | [276283-vagrus-the-riven-realms-season-pass.json](./276283-vagrus-the-riven-realms-season-pass.json) |
 | Vague | 274809 | [274809-vague.json](./274809-vague.json) |
 | Vague Lizards | 310779 | [310779-vague-lizards.json](./310779-vague-lizards.json) |
@@ -207,7 +200,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Val and Rick | 50411 | [50411-val-and-rick.json](./50411-val-and-rick.json) |
 | Val d'Isère Ski Park Manager | 64920 | [64920-val-disere-ski-park-manager.json](./64920-val-disere-ski-park-manager.json) |
 | Val d'Isère Ski Park Manager: Edition 2003 | 64919 | [64919-val-disere-ski-park-manager-edition-2003.json](./64919-val-disere-ski-park-manager-edition-2003.json) |
-| Val d'Isère Ski Park Manager: Gold Edition | 206042 | [206042-val-disere-ski-park-manager-gold-edition.json](./206042-val-disere-ski-park-manager-gold-edition.json) |
 | Val d'Isère Skiing and Snowboarding | 175892 | [175892-val-disere-skiing-and-snowboarding.json](./175892-val-disere-skiing-and-snowboarding.json) |
 | Valakas Story | 122824 | [122824-valakas-story.json](./122824-valakas-story.json) |
 | Valakas: Immortal | 154393 | [154393-valakas-immortal.json](./154393-valakas-immortal.json) |
@@ -229,7 +221,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valentine Disaster | 184893 | [184893-valentine-disaster.json](./184893-valentine-disaster.json) |
 | Valentine Revolution | 339057 | [339057-valentine-revolution.json](./339057-valentine-revolution.json) |
 | Valentine's Day Griddlers | 181073 | [181073-valentines-day-griddlers.json](./181073-valentines-day-griddlers.json) |
-| Valentine's Day Griddlers 2 | 199333 | [199333-valentines-day-griddlers-2.json](./199333-valentines-day-griddlers-2.json) |
 | Valentine's Rain | 178715 | [178715-valentines-rain.json](./178715-valentines-rain.json) |
 | Valentine's Venture: True Love Odyssey | 333742 | [333742-valentines-venture-true-love-odyssey.json](./333742-valentines-venture-true-love-odyssey.json) |
 | Valentines Cafe | 114977 | [114977-valentines-cafe.json](./114977-valentines-cafe.json) |
@@ -241,7 +232,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valentino Rossi: The Game - Real Events: 2015 MotoGP Season | 168360 | [168360-valentino-rossi-the-game-real-events-2015-motogp-season.json](./168360-valentino-rossi-the-game-real-events-2015-motogp-season.json) |
 | Valentino Rossi: The Game - Special Edition | 118940 | [118940-valentino-rossi-the-game-special-edition.json](./118940-valentino-rossi-the-game-special-edition.json) |
 | Valentyne Stories Necromancy | 177902 | [177902-valentyne-stories-necromancy.json](./177902-valentyne-stories-necromancy.json) |
-| Valera: The Drunken Lobster | 199551 | [199551-valera-the-drunken-lobster.json](./199551-valera-the-drunken-lobster.json) |
 | Valerian Tales | 104038 | [104038-valerian-tales.json](./104038-valerian-tales.json) |
 | Valerie | 337109 | [337109-valerie.json](./337109-valerie.json) |
 | Valerie Porter and the Scarlet Scandal | 27881 | [27881-valerie-porter-and-the-scarlet-scandal.json](./27881-valerie-porter-and-the-scarlet-scandal.json) |
@@ -392,7 +382,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valkyria Revolution: Limited Edition | 138813 | [138813-valkyria-revolution-limited-edition.json](./138813-valkyria-revolution-limited-edition.json) |
 | Valkyria Revolution: Scenario Pack - The Circle of Five | 138816 | [138816-valkyria-revolution-scenario-pack-the-circle-of-five.json](./138816-valkyria-revolution-scenario-pack-the-circle-of-five.json) |
 | Valkyria Revolution: Vanargand Edition | 132180 | [132180-valkyria-revolution-vanargand-edition.json](./132180-valkyria-revolution-vanargand-edition.json) |
-| Valkyria Soul | 200145 | [200145-valkyria-soul.json](./200145-valkyria-soul.json) |
 | Valkyrie | 94342 | [94342-valkyrie.json](./94342-valkyrie.json) |
 | Valkyrie 17 | 28438 | [28438-valkyrie-17.json](./28438-valkyrie-17.json) |
 | Valkyrie Anatomia: The Origin | 24479 | [24479-valkyrie-anatomia-the-origin.json](./24479-valkyrie-anatomia-the-origin.json) |
@@ -406,7 +395,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Valkyrie Galaxy | 120340 | [120340-valkyrie-galaxy.json](./120340-valkyrie-galaxy.json) |
 | Valkyrie Iteration: Mecha Pilot Raising Pocket Simulator | 361061 | [361061-valkyrie-iteration-mecha-pilot-raising-pocket-simulator.json](./361061-valkyrie-iteration-mecha-pilot-raising-pocket-simulator.json) |
 | Valkyrie Nemesis | 195622 | [195622-valkyrie-nemesis.json](./195622-valkyrie-nemesis.json) |
-| Valkyrie no Bouken: Toki no Kagi Densetsu | 205710 | [205710-valkyrie-no-bouken-toki-no-kagi-densetsu.json](./205710-valkyrie-no-bouken-toki-no-kagi-densetsu.json) |
 | Valkyrie no Bouken: Toki no Kagi Densetsu | 48592 | [48592-valkyrie-no-bouken-toki-no-kagi-densetsu.json](./48592-valkyrie-no-bouken-toki-no-kagi-densetsu.json) |
 | Valkyrie no Densetsu Gaiden: Rosa no Bouken | 63477 | [63477-valkyrie-no-densetsu-gaiden-rosa-no-bouken.json](./63477-valkyrie-no-densetsu-gaiden-rosa-no-bouken.json) |
 | Valkyrie of Phantasm | 119265 | [119265-valkyrie-of-phantasm.json](./119265-valkyrie-of-phantasm.json) |
@@ -487,7 +475,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vamp Night | 148918 | [148918-vamp-night.json](./148918-vamp-night.json) |
 | Vamp: Lord of Blood | 174759 | [174759-vamp-lord-of-blood.json](./174759-vamp-lord-of-blood.json) |
 | Vampachi | 295948 | [295948-vampachi.json](./295948-vampachi.json) |
-| Vampir Kyuuketsuki Densetsu | 201080 | [201080-vampir-kyuuketsuki-densetsu.json](./201080-vampir-kyuuketsuki-densetsu.json) |
 | Vampir Nymph | 362720 | [362720-vampir-nymph.json](./362720-vampir-nymph.json) |
 | Vampirdzhija Vjedogonia | 130309 | [130309-vampirdzhija-vjedogonia.json](./130309-vampirdzhija-vjedogonia.json) |
 | Vampire Ascent | 238770 | [238770-vampire-ascent.json](./238770-vampire-ascent.json) |
@@ -567,7 +554,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampire Survivors: The Darkasso | 316619 | [316619-vampire-survivors-the-darkasso.json](./316619-vampire-survivors-the-darkasso.json) |
 | Vampire Survivors: Whiteout | 272828 | [272828-vampire-survivors-whiteout.json](./272828-vampire-survivors-whiteout.json) |
 | Vampire Survivors+ | 357404 | [357404-vampire-survivors.json](./357404-vampire-survivors.json) |
-| Vampire Sweetie | 203779 | [203779-vampire-sweetie.json](./203779-vampire-sweetie.json) |
 | Vampire the Masquerade: We Eat Blood | 27424 | [27424-vampire-the-masquerade-we-eat-blood.json](./27424-vampire-the-masquerade-we-eat-blood.json) |
 | Vampire Therapist | 288502 | [288502-vampire-therapist.json](./288502-vampire-therapist.json) |
 | Vampire Tourist | 230199 | [230199-vampire-tourist.json](./230199-vampire-tourist.json) |
@@ -587,7 +573,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampire: The Masquerade - Bloodlines 2 Unsanctioned Edition | 117152 | [117152-vampire-the-masquerade-bloodlines-2-unsanctioned-edition.json](./117152-vampire-the-masquerade-bloodlines-2-unsanctioned-edition.json) |
 | Vampire: The Masquerade - Coteries of New York | 119225 | [119225-vampire-the-masquerade-coteries-of-new-york.json](./119225-vampire-the-masquerade-coteries-of-new-york.json) |
 | Vampire: The Masquerade - Coteries of New York & Shadows of New York | 146128 | [146128-vampire-the-masquerade-coteries-of-new-york-and-shadows-of-new-york.json](./146128-vampire-the-masquerade-coteries-of-new-york-and-shadows-of-new-york.json) |
-| Vampire: The Masquerade - Coteries of New York & Shadows of New York: Collector's Edition | 201063 | [201063-vampire-the-masquerade-coteries-of-new-york-and-shadows-of-new-york-collectors-edition.json](./201063-vampire-the-masquerade-coteries-of-new-york-and-shadows-of-new-york-collectors-edition.json) |
 | Vampire: The Masquerade - Coteries of New York Deluxe Edition | 154227 | [154227-vampire-the-masquerade-coteries-of-new-york-deluxe-edition.json](./154227-vampire-the-masquerade-coteries-of-new-york-deluxe-edition.json) |
 | Vampire: The Masquerade - Heartless Lullaby | 197222 | [197222-vampire-the-masquerade-heartless-lullaby.json](./197222-vampire-the-masquerade-heartless-lullaby.json) |
 | Vampire: The Masquerade - Justice | 251559 | [251559-vampire-the-masquerade-justice.json](./251559-vampire-the-masquerade-justice.json) |
@@ -616,7 +601,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vampires Fable | 316731 | [316731-vampires-fable.json](./316731-vampires-fable.json) |
 | Vampires in your area | 330018 | [330018-vampires-in-your-area.json](./330018-vampires-in-your-area.json) |
 | Vampires Live | 79011 | [79011-vampires-live.json](./79011-vampires-live.json) |
-| Vampires v. Zombies | 206260 | [206260-vampires-v-zombies.json](./206260-vampires-v-zombies.json) |
 | Vampires vs. Mechas | 334376 | [334376-vampires-vs-mechas.json](./334376-vampires-vs-mechas.json) |
 | Vampires vs. Zombies | 53933 | [53933-vampires-vs-zombies.json](./53933-vampires-vs-zombies.json) |
 | Vampires: Bloodlord Rising | 278348 | [278348-vampires-bloodlord-rising.json](./278348-vampires-bloodlord-rising.json) |
@@ -856,7 +840,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vavio | 181923 | [181923-vavio.json](./181923-vavio.json) |
 | Vaxine | 85911 | [85911-vaxine.json](./85911-vaxine.json) |
 | Vaxol: Heavy Armed Storming Vehicle | 41785 | [41785-vaxol-heavy-armed-storming-vehicle.json](./41785-vaxol-heavy-armed-storming-vehicle.json) |
-| Vaxomon | 199672 | [199672-vaxomon.json](./199672-vaxomon.json) |
 | Vay | 5460 | [5460-vay.json](./5460-vay.json) |
 | Vazial Saga XX | 166633 | [166633-vazial-saga-xx.json](./166633-vazial-saga-xx.json) |
 | VB Mario Kart | 165164 | [165164-vb-mario-kart.json](./165164-vb-mario-kart.json) |
@@ -977,9 +960,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vegas Craps by Pokerist | 350881 | [350881-vegas-craps-by-pokerist.json](./350881-vegas-craps-by-pokerist.json) |
 | Vegas Dream | 3661 | [3661-vegas-dream.json](./3661-vegas-dream.json) |
 | Vegas Fever Winner Takes All | 70792 | [70792-vegas-fever-winner-takes-all.json](./70792-vegas-fever-winner-takes-all.json) |
-| Vegas Fever: High Roller Edition | 206203 | [206203-vegas-fever-high-roller-edition.json](./206203-vegas-fever-high-roller-edition.json) |
 | Vegas Games 2000 | 46639 | [46639-vegas-games-2000.json](./46639-vegas-games-2000.json) |
-| Vegas Games: Midnight Madness | 206204 | [206204-vegas-games-midnight-madness.json](./206204-vegas-games-midnight-madness.json) |
 | Vegas Girls | 45902 | [45902-vegas-girls.json](./45902-vegas-girls.json) |
 | Vegas Infinite | 277301 | [277301-vegas-infinite.json](./277301-vegas-infinite.json) |
 | Vegas Infinite by PokerStars | 110104 | [110104-vegas-infinite-by-pokerstars.json](./110104-vegas-infinite-by-pokerstars.json) |
@@ -1004,14 +985,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vegetables Deluxe C64 | 135016 | [135016-vegetables-deluxe-c64.json](./135016-vegetables-deluxe-c64.json) |
 | Vegetarian Alliance | 119683 | [119683-vegetarian-alliance.json](./119683-vegetarian-alliance.json) |
 | Veggie Killer Remastered | 127093 | [127093-veggie-killer-remastered.json](./127093-veggie-killer-remastered.json) |
-| Veggie Menace | 203926 | [203926-veggie-menace.json](./203926-veggie-menace.json) |
 | Veggie Panino Tactics | 323787 | [323787-veggie-panino-tactics.json](./323787-veggie-panino-tactics.json) |
 | Veggie Samurai | 94124 | [94124-veggie-samurai.json](./94124-veggie-samurai.json) |
 | Veggie Tales 3D | 269838 | [269838-veggie-tales-3d.json](./269838-veggie-tales-3d.json) |
 | Veggies vs. Undead | 290659 | [290659-veggies-vs-undead.json](./290659-veggies-vs-undead.json) |
 | VeggieTales Creativity City | 124319 | [124319-veggietales-creativity-city.json](./124319-veggietales-creativity-city.json) |
-| VeggieTales: Bushels of Fun! | 206062 | [206062-veggietales-bushels-of-fun.json](./206062-veggietales-bushels-of-fun.json) |
-| VeggieTales: Dance, Dance, Dance | 205946 | [205946-veggietales-dance-dance-dance.json](./205946-veggietales-dance-dance-dance.json) |
 | VeggieTales: LarryBoy and the Bad Apple | 49374 | [49374-veggietales-larryboy-and-the-bad-apple.json](./49374-veggietales-larryboy-and-the-bad-apple.json) |
 | VeggieTales: Minnesota Cuke and the Coconut Apes | 124311 | [124311-veggietales-minnesota-cuke-and-the-coconut-apes.json](./124311-veggietales-minnesota-cuke-and-the-coconut-apes.json) |
 | VeggieTales: The Mystery of Veggie Island | 124290 | [124290-veggietales-the-mystery-of-veggie-island.json](./124290-veggietales-the-mystery-of-veggie-island.json) |
@@ -1204,7 +1182,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Venom Wing | 37210 | [37210-venom-wing.json](./37210-venom-wing.json) |
 | Venom/Spider-Man: Separation Anxiety | 46182 | [46182-venom-spider-man-separation-anxiety.json](./46182-venom-spider-man-separation-anxiety.json) |
 | Venomous | 338573 | [338573-venomous.json](./338573-venomous.json) |
-| Venova Adventure | 200002 | [200002-venova-adventure.json](./200002-venova-adventure.json) |
 | Venti Mesi | 146001 | [146001-venti-mesi.json](./146001-venti-mesi.json) |
 | Ventilate | 337305 | [337305-ventilate.json](./337305-ventilate.json) |
 | Ventilator | 57474 | [57474-ventilator.json](./57474-ventilator.json) |
@@ -1219,9 +1196,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Venture Seas | 130574 | [130574-venture-seas.json](./130574-venture-seas.json) |
 | Venture to the Vile | 250704 | [250704-venture-to-the-vile.json](./250704-venture-to-the-vile.json) |
 | Venture Towns | 65498 | [65498-venture-towns.json](./65498-venture-towns.json) |
-| Venture Tycoon | 205984 | [205984-venture-tycoon.json](./205984-venture-tycoon.json) |
 | Venture Valley | 148946 | [148946-venture-valley.json](./148946-venture-valley.json) |
-| Venture Within | 199395 | [199395-venture-within.json](./199395-venture-within.json) |
 | Venture’s Gauntlet VR: Multiplayer Update | 306960 | [306960-venture-s-gauntlet-vr-multiplayer-update.json](./306960-venture-s-gauntlet-vr-multiplayer-update.json) |
 | Venturer Plug 'n' Play | 277620 | [277620-venturer-plug-n-play.json](./277620-venturer-plug-n-play.json) |
 | VentureVerse: Legend of Ulora | 108623 | [108623-ventureverse-legend-of-ulora.json](./108623-ventureverse-legend-of-ulora.json) |
@@ -1233,7 +1208,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Venus Eleven Vivid! | 327936 | [327936-venus-eleven-vivid.json](./327936-venus-eleven-vivid.json) |
 | Venus Flytraps | 234593 | [234593-venus-flytraps.json](./234593-venus-flytraps.json) |
 | Venus Hostage | 63523 | [63523-venus-hostage.json](./63523-venus-hostage.json) |
-| Venus Looks for Jupiter | 200829 | [200829-venus-looks-for-jupiter.json](./200829-venus-looks-for-jupiter.json) |
 | Venus Meets Venus | 128592 | [128592-venus-meets-venus.json](./128592-venus-meets-venus.json) |
 | Venus One: Galactic Overlords | 253602 | [253602-venus-one-galactic-overlords.json](./253602-venus-one-galactic-overlords.json) |
 | Venus Patrol | 196369 | [196369-venus-patrol.json](./196369-venus-patrol.json) |
@@ -1272,7 +1246,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Verethragna: Seisen no Duelist | 77938 | [77938-verethragna-seisen-no-duelist.json](./77938-verethragna-seisen-no-duelist.json) |
 | Verfall | 338572 | [338572-verfall.json](./338572-verfall.json) |
 | Verge | 57348 | [57348-verge.json](./57348-verge.json) |
-| VergeWorld | 204440 | [204440-vergeworld.json](./204440-vergeworld.json) |
 | Vergjorn | 160003 | [160003-vergjorn.json](./160003-vergjorn.json) |
 | Verho: Curse of Faces | 318767 | [318767-verho-curse-of-faces.json](./318767-verho-curse-of-faces.json) |
 | Verismo | 362986 | [362986-verismo.json](./362986-verismo.json) |
@@ -1346,7 +1319,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Versus: The Elite Trials | 30025 | [30025-versus-the-elite-trials.json](./30025-versus-the-elite-trials.json) |
 | Versus: The Lost Ones | 34598 | [34598-versus-the-lost-ones.json](./34598-versus-the-lost-ones.json) |
 | Versus: Unfriendly Frenzy | 198008 | [198008-versus-unfriendly-frenzy.json](./198008-versus-unfriendly-frenzy.json) |
-| Versus. | 201700 | [201700-versus.json](./201700-versus.json) |
 | Vertebreaker | 128764 | [128764-vertebreaker.json](./128764-vertebreaker.json) |
 | Vertex | 142255 | [142255-vertex.json](./142255-vertex.json) |
 | Vertex | 314185 | [314185-vertex.json](./314185-vertex.json) |
@@ -1362,7 +1334,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vertical Fighters | 295200 | [295200-vertical-fighters.json](./295200-vertical-fighters.json) |
 | Vertical Force | 20986 | [20986-vertical-force.json](./20986-vertical-force.json) |
 | Vertical Golf | 197654 | [197654-vertical-golf.json](./197654-vertical-golf.json) |
-| Vertical Kingdom | 202602 | [202602-vertical-kingdom.json](./202602-vertical-kingdom.json) |
 | Vertical Mayhem | 57432 | [57432-vertical-mayhem.json](./57432-vertical-mayhem.json) |
 | Vertical Ramp Impossible 3D | 100894 | [100894-vertical-ramp-impossible-3d.json](./100894-vertical-ramp-impossible-3d.json) |
 | Vertical Shift | 144475 | [144475-vertical-shift.json](./144475-vertical-shift.json) |
@@ -1420,7 +1391,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vesper | 137046 | [137046-vesper.json](./137046-vesper.json) |
 | Vesper | 377291 | [377291-vesper.json](./377291-vesper.json) |
 | Vesper: Ether Saga | 158673 | [158673-vesper-ether-saga.json](./158673-vesper-ether-saga.json) |
-| Vesper: Zero Light Edition | 199180 | [199180-vesper-zero-light-edition.json](./199180-vesper-zero-light-edition.json) |
 | Vesper.5 | 139808 | [139808-vesper-5.json](./139808-vesper-5.json) |
 | Vespera_Hotel | 296105 | [296105-vespera-hotel.json](./296105-vespera-hotel.json) |
 | Vesperal Times | 318110 | [318110-vesperal-times.json](./318110-vesperal-times.json) |
@@ -1507,7 +1477,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VHSoverdose | 31591 | [31591-vhsoverdose.json](./31591-vhsoverdose.json) |
 | Vi.Dange | 152802 | [152802-vi-dange.json](./152802-vi-dange.json) |
 | Via | 147154 | [147154-via.json](./147154-via.json) |
-| Via Mortis | 200937 | [200937-via-mortis.json](./200937-via-mortis.json) |
 | Via Negativa | 186623 | [186623-via-negativa.json](./186623-via-negativa.json) |
 | Viaja Baraja | 241256 | [241256-viaja-baraja.json](./241256-viaja-baraja.json) |
 | Viaje al centro de la Tierra | 138807 | [138807-viaje-al-centro-de-la-tierra.json](./138807-viaje-al-centro-de-la-tierra.json) |
@@ -1550,7 +1519,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vicious Circle | 119134 | [119134-vicious-circle.json](./119134-vicious-circle.json) |
 | Vicious Circle | 340975 | [340975-vicious-circle.json](./340975-vicious-circle.json) |
 | Vicious Gambling Agreement | 143951 | [143951-vicious-gambling-agreement.json](./143951-vicious-gambling-agreement.json) |
-| Vicious Growth | 203924 | [203924-vicious-growth.json](./203924-vicious-growth.json) |
 | Vicious Red | 249793 | [249793-vicious-red.json](./249793-vicious-red.json) |
 | Vicious Star: Kill All | 257489 | [257489-vicious-star-kill-all.json](./257489-vicious-star-kill-all.json) |
 | Vicious, Fateful Memories | 108992 | [108992-vicious-fateful-memories.json](./108992-vicious-fateful-memories.json) |
@@ -1559,10 +1527,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vicky Adventure Shanghai | 268829 | [268829-vicky-adventure-shanghai.json](./268829-vicky-adventure-shanghai.json) |
 | Vicky Saves the Big Dumb World | 34415 | [34415-vicky-saves-the-big-dumb-world.json](./34415-vicky-saves-the-big-dumb-world.json) |
 | Vico | 193768 | [193768-vico.json](./193768-vico.json) |
-| Vico 2: Save the Children | 199160 | [199160-vico-2-save-the-children.json](./199160-vico-2-save-the-children.json) |
 | ViColumn | 78316 | [78316-vicolumn.json](./78316-vicolumn.json) |
 | ViCrew | 331165 | [331165-vicrew.json](./331165-vicrew.json) |
-| Victim | 201060 | [201060-victim.json](./201060-victim.json) |
 | Victim 10 PM | 358336 | [358336-victim-10-pm.json](./358336-victim-10-pm.json) |
 | Victim Cache: The RPG | 54973 | [54973-victim-cache-the-rpg.json](./54973-victim-cache-the-rpg.json) |
 | Victim Complex | 289916 | [289916-victim-complex.json](./289916-victim-complex.json) |
@@ -1672,7 +1638,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Video Horror Society: Reggie | 230976 | [230976-video-horror-society-reggie.json](./230976-video-horror-society-reggie.json) |
 | Video Horror Society: Ultrafan Founder's Pack | 230992 | [230992-video-horror-society-ultrafan-founders-pack.json](./230992-video-horror-society-ultrafan-founders-pack.json) |
 | Video Hustler | 38557 | [38557-video-hustler.json](./38557-video-hustler.json) |
-| Video Jam | 206063 | [206063-video-jam.json](./206063-video-jam.json) |
 | Video Jogger | 40663 | [40663-video-jogger.json](./40663-video-jogger.json) |
 | Video Life | 40647 | [40647-video-life.json](./40647-video-life.json) |
 | Video Olimpic | 69341 | [69341-video-olimpic.json](./69341-video-olimpic.json) |
@@ -1727,7 +1692,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Videocart-9: Drag Strip | 41213 | [41213-videocart-9-drag-strip.json](./41213-videocart-9-drag-strip.json) |
 | Videoclub Simulator | 339093 | [339093-videoclub-simulator.json](./339093-videoclub-simulator.json) |
 | VideoGame Construction Set | 104885 | [104885-videogame-construction-set.json](./104885-videogame-construction-set.json) |
-| Videogame Heardle | 203193 | [203193-videogame-heardle.json](./203193-videogame-heardle.json) |
 | Videogames! The Videogame Trivia Videogame | 64217 | [64217-videogames-the-videogame-trivia-videogame.json](./64217-videogames-the-videogame-trivia-videogame.json) |
 | VideoHeroeS | 228857 | [228857-videoheroes.json](./228857-videoheroes.json) |
 | VideoHole: Episode 1 | 132757 | [132757-videohole-episode-1.json](./132757-videohole-episode-1.json) |
@@ -1915,7 +1879,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Village Escape | 342481 | [342481-village-escape.json](./342481-village-escape.json) |
 | Village Farm | 289532 | [289532-village-farm.json](./289532-village-farm.json) |
 | Village Fest: Digging | 161699 | [161699-village-fest-digging.json](./161699-village-fest-digging.json) |
-| Village Guardians Break | 201400 | [201400-village-guardians-break.json](./201400-village-guardians-break.json) |
 | Village Heros | 235992 | [235992-village-heros.json](./235992-village-heros.json) |
 | Village in the Shade | 358537 | [358537-village-in-the-shade.json](./358537-village-in-the-shade.json) |
 | Village in the Shade: Invasive Species | 436193 | [436193-village-in-the-shade-invasive-species.json](./436193-village-in-the-shade-invasive-species.json) |
@@ -1955,9 +1918,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Villains inside | 184133 | [184133-villains-inside.json](./184133-villains-inside.json) |
 | VilleTown | 31322 | [31322-villetown.json](./31322-villetown.json) |
 | Villnoire | 143562 | [143562-villnoire.json](./143562-villnoire.json) |
-| Villwars | 203575 | [203575-villwars.json](./203575-villwars.json) |
 | Vilset | 137607 | [137607-vilset.json](./137607-vilset.json) |
-| Viltnemda | 205745 | [205745-viltnemda.json](./205745-viltnemda.json) |
 | Vilundia | 131658 | [131658-vilundia.json](./131658-vilundia.json) |
 | Vilzam: Cosmic Struggle | 265649 | [265649-vilzam-cosmic-struggle.json](./265649-vilzam-cosmic-struggle.json) |
 | Vimana | 39997 | [39997-vimana.json](./39997-vimana.json) |
@@ -1977,7 +1938,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vindicator | 46739 | [46739-vindicator.json](./46739-vindicator.json) |
 | Vindicator: Uprising | 35353 | [35353-vindicator-uprising.json](./35353-vindicator-uprising.json) |
 | Vindicators | 12871 | [12871-vindicators.json](./12871-vindicators.json) |
-| Vindicators | 198951 | [198951-vindicators.json](./198951-vindicators.json) |
 | Vindicators | 355960 | [355960-vindicators.json](./355960-vindicators.json) |
 | Vindicators | 83909 | [83909-vindicators.json](./83909-vindicators.json) |
 | Vindicators Part II | 39998 | [39998-vindicators-part-ii.json](./39998-vindicators-part-ii.json) |
@@ -2006,7 +1966,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vintage Flashlight | 136179 | [136179-vintage-flashlight.json](./136179-vintage-flashlight.json) |
 | Vintage Gaming Trivia Challenge | 73689 | [73689-vintage-gaming-trivia-challenge.json](./73689-vintage-gaming-trivia-challenge.json) |
 | Vintage Hero | 46482 | [46482-vintage-hero.json](./46482-vintage-hero.json) |
-| Vintage Records from Hell | 202616 | [202616-vintage-records-from-hell.json](./202616-vintage-records-from-hell.json) |
 | Vintage VR | 32749 | [32749-vintage-vr.json](./32749-vintage-vr.json) |
 | Vintage Year | 36118 | [36118-vintage-year.json](./36118-vintage-year.json) |
 | Vintergard | 354654 | [354654-vintergard.json](./354654-vintergard.json) |
@@ -2033,7 +1992,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Violent Soldier | 44323 | [44323-violent-soldier.json](./44323-violent-soldier.json) |
 | Violent Storm New | 40075 | [40075-violent-storm-new.json](./40075-violent-storm-new.json) |
 | Violent Witches: the Vindicator | 158188 | [158188-violent-witches-the-vindicator.json](./158188-violent-witches-the-vindicator.json) |
-| Violentolitin | 201787 | [201787-violentolitin.json](./201787-violentolitin.json) |
 | Violet | 184526 | [184526-violet.json](./184526-violet.json) |
 | Violet | 60138 | [60138-violet.json](./60138-violet.json) |
 | Violet and... | 178331 | [178331-violet-and.json](./178331-violet-and.json) |
@@ -2128,8 +2086,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtua Bowling | 354530 | [354530-virtua-bowling.json](./354530-virtua-bowling.json) |
 | Virtua Cop | 198653 | [198653-virtua-cop.json](./198653-virtua-cop.json) |
 | Virtua Cop | 198655 | [198655-virtua-cop.json](./198655-virtua-cop.json) |
-| Virtua Cop | 199018 | [199018-virtua-cop.json](./199018-virtua-cop.json) |
-| Virtua Cop | 206268 | [206268-virtua-cop.json](./206268-virtua-cop.json) |
 | Virtua Cop | 6289 | [6289-virtua-cop.json](./6289-virtua-cop.json) |
 | Virtua Cop 2 | 2470 | [2470-virtua-cop-2.json](./2470-virtua-cop-2.json) |
 | Virtua Cop 3 | 66555 | [66555-virtua-cop-3.json](./66555-virtua-cop-3.json) |
@@ -2139,11 +2095,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtua Fighter | 199019 | [199019-virtua-fighter.json](./199019-virtua-fighter.json) |
 | Virtua Fighter 10th Anniversary | 1553 | [1553-virtua-fighter-10th-anniversary.json](./1553-virtua-fighter-10th-anniversary.json) |
 | Virtua Fighter 2 | 1547 | [1547-virtua-fighter-2.json](./1547-virtua-fighter-2.json) |
-| Virtua Fighter 2 | 199020 | [199020-virtua-fighter-2.json](./199020-virtua-fighter-2.json) |
 | Virtua Fighter 2 | 225566 | [225566-virtua-fighter-2.json](./225566-virtua-fighter-2.json) |
 | Virtua Fighter 2 vs. Tekken 2 | 143507 | [143507-virtua-fighter-2-vs-tekken-2.json](./143507-virtua-fighter-2-vs-tekken-2.json) |
 | Virtua Fighter 3 | 1551 | [1551-virtua-fighter-3.json](./1551-virtua-fighter-3.json) |
-| Virtua Fighter 3tb | 203161 | [203161-virtua-fighter-3tb.json](./203161-virtua-fighter-3tb.json) |
 | Virtua Fighter 3tb Online | 279763 | [279763-virtua-fighter-3tb-online.json](./279763-virtua-fighter-3tb-online.json) |
 | Virtua Fighter 4 | 1552 | [1552-virtua-fighter-4.json](./1552-virtua-fighter-4.json) |
 | Virtua Fighter 4: Evolution | 22239 | [22239-virtua-fighter-4-evolution.json](./22239-virtua-fighter-4-evolution.json) |
@@ -2186,7 +2140,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtua Striker 2002 | 50567 | [50567-virtua-striker-2002.json](./50567-virtua-striker-2002.json) |
 | Virtua Striker 3 | 39789 | [39789-virtua-striker-3.json](./39789-virtua-striker-3.json) |
 | Virtua Striker 4 | 56016 | [56016-virtua-striker-4.json](./56016-virtua-striker-4.json) |
-| Virtua Tennis | 205980 | [205980-virtua-tennis.json](./205980-virtua-tennis.json) |
 | Virtua Tennis 2009 | 5257 | [5257-virtua-tennis-2009.json](./5257-virtua-tennis-2009.json) |
 | Virtua Tennis 3 | 7235 | [7235-virtua-tennis-3.json](./7235-virtua-tennis-3.json) |
 | Virtua Tennis 4 | 5258 | [5258-virtua-tennis-4.json](./5258-virtua-tennis-4.json) |
@@ -2194,7 +2147,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtua Tennis Challenge | 46754 | [46754-virtua-tennis-challenge.json](./46754-virtua-tennis-challenge.json) |
 | Virtua Tennis: Mobile Edition | 317005 | [317005-virtua-tennis-mobile-edition.json](./317005-virtua-tennis-mobile-edition.json) |
 | Virtua Tennis: World Tour | 22312 | [22312-virtua-tennis-world-tour.json](./22312-virtua-tennis-world-tour.json) |
-| Virtua Unlimited Project | 206432 | [206432-virtua-unlimited-project.json](./206432-virtua-unlimited-project.json) |
 | Virtua Volleyball | 195122 | [195122-virtua-volleyball.json](./195122-virtua-volleyball.json) |
 | Virtuacall S | 131239 | [131239-virtuacall-s.json](./131239-virtuacall-s.json) |
 | VirtuaCreature | 105689 | [105689-virtuacreature.json](./105689-virtuacreature.json) |
@@ -2220,19 +2172,16 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual Chess | 351645 | [351645-virtual-chess.json](./351645-virtual-chess.json) |
 | Virtual Chess | 93198 | [93198-virtual-chess.json](./93198-virtual-chess.json) |
 | Virtual Chess 2 | 73061 | [73061-virtual-chess-2.json](./73061-virtual-chess-2.json) |
-| Virtual Chess 3 | 206059 | [206059-virtual-chess-3.json](./206059-virtual-chess-3.json) |
 | Virtual Chess 64 | 3334 | [3334-virtual-chess-64.json](./3334-virtual-chess-64.json) |
 | Virtual Circuit Board | 197500 | [197500-virtual-circuit-board.json](./197500-virtual-circuit-board.json) |
 | Virtual City Playground | 88634 | [88634-virtual-city-playground.json](./88634-virtual-city-playground.json) |
 | Virtual Corporation | 94354 | [94354-virtual-corporation.json](./94354-virtual-corporation.json) |
 | Virtual Cottage | 144577 | [144577-virtual-cottage.json](./144577-virtual-cottage.json) |
 | Virtual Cottage 2 | 324942 | [324942-virtual-cottage-2.json](./324942-virtual-cottage-2.json) |
-| Virtual country: Yuan fairy summon | 201668 | [201668-virtual-country-yuan-fairy-summon.json](./201668-virtual-country-yuan-fairy-summon.json) |
 | Virtual Crime Scene: Apartment 213 | 363643 | [363643-virtual-crime-scene-apartment-213.json](./363643-virtual-crime-scene-apartment-213.json) |
 | Virtual Darling: VR | 289914 | [289914-virtual-darling-vr.json](./289914-virtual-darling-vr.json) |
 | Virtual Death | 315186 | [315186-virtual-death.json](./315186-virtual-death.json) |
 | Virtual Debating Chamber | 119833 | [119833-virtual-debating-chamber.json](./119833-virtual-debating-chamber.json) |
-| Virtual Deep Sea Fishing | 206060 | [206060-virtual-deep-sea-fishing.json](./206060-virtual-deep-sea-fishing.json) |
 | Virtual Dodgeball | 231517 | [231517-virtual-dodgeball.json](./231517-virtual-dodgeball.json) |
 | Virtual Double Yakuman | 355119 | [355119-virtual-double-yakuman.json](./355119-virtual-double-yakuman.json) |
 | Virtual Dream | 312578 | [312578-virtual-dream.json](./312578-virtual-dream.json) |
@@ -2270,7 +2219,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual Horse Racing 3D | 175464 | [175464-virtual-horse-racing-3d.json](./175464-virtual-horse-racing-3d.json) |
 | Virtual Horse Ranch II | 73250 | [73250-virtual-horse-ranch-ii.json](./73250-virtual-horse-ranch-ii.json) |
 | Virtual Hunter | 173207 | [173207-virtual-hunter.json](./173207-virtual-hunter.json) |
-| Virtual Hunting Experience | 200406 | [200406-virtual-hunting-experience.json](./200406-virtual-hunting-experience.json) |
 | Virtual Hydlide | 19738 | [19738-virtual-hydlide.json](./19738-virtual-hydlide.json) |
 | Virtual Insanity | 39779 | [39779-virtual-insanity.json](./39779-virtual-insanity.json) |
 | Virtual Interactive Fireplace | 338566 | [338566-virtual-interactive-fireplace.json](./338566-virtual-interactive-fireplace.json) |
@@ -2278,7 +2226,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual Jigsaw Puzzles: Animals | 289913 | [289913-virtual-jigsaw-puzzles-animals.json](./289913-virtual-jigsaw-puzzles-animals.json) |
 | Virtual Job Shop Simulator | 107273 | [107273-virtual-job-shop-simulator.json](./107273-virtual-job-shop-simulator.json) |
 | Virtual Jockey | 231515 | [231515-virtual-jockey.json](./231515-virtual-jockey.json) |
-| Virtual K'nex | 206020 | [206020-virtual-knex.json](./206020-virtual-knex.json) |
 | Virtual Karting | 15567 | [15567-virtual-karting.json](./15567-virtual-karting.json) |
 | Virtual Karts | 92982 | [92982-virtual-karts.json](./92982-virtual-karts.json) |
 | Virtual Kasparov | 6413 | [6413-virtual-kasparov.json](./6413-virtual-kasparov.json) |
@@ -2291,14 +2238,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual Kyoutei 21 | 166513 | [166513-virtual-kyoutei-21.json](./166513-virtual-kyoutei-21.json) |
 | Virtual Lab | 20989 | [20989-virtual-lab.json](./20989-virtual-lab.json) |
 | Virtual League Baseball | 76124 | [76124-virtual-league-baseball.json](./76124-virtual-league-baseball.json) |
-| Virtual League Baseball 2 | 201263 | [201263-virtual-league-baseball-2.json](./201263-virtual-league-baseball-2.json) |
 | Virtual Love Secrets | 266785 | [266785-virtual-love-secrets.json](./266785-virtual-love-secrets.json) |
 | Virtual Magic Kingdom | 70609 | [70609-virtual-magic-kingdom.json](./70609-virtual-magic-kingdom.json) |
 | Virtual Maid Streamer Ramie | 187437 | [187437-virtual-maid-streamer-ramie.json](./187437-virtual-maid-streamer-ramie.json) |
 | Virtual Mom Happy Family Game | 296742 | [296742-virtual-mom-happy-family-game.json](./296742-virtual-mom-happy-family-game.json) |
 | Virtual Mom: Happy Family 3D | 106962 | [106962-virtual-mom-happy-family-3d.json](./106962-virtual-mom-happy-family-3d.json) |
 | Virtual Mom: Job Simulator Manager | 268462 | [268462-virtual-mom-job-simulator-manager.json](./268462-virtual-mom-job-simulator-manager.json) |
-| Virtual Monster Battle | 206446 | [206446-virtual-monster-battle.json](./206446-virtual-monster-battle.json) |
 | Virtual Mother Home Chef Family Simulator | 103903 | [103903-virtual-mother-home-chef-family-simulator.json](./103903-virtual-mother-home-chef-family-simulator.json) |
 | Virtual Mother Twins Baby | 296743 | [296743-virtual-mother-twins-baby.json](./296743-virtual-mother-twins-baby.json) |
 | Virtual Murder 1: Who Killed Sam Rupert? | 73604 | [73604-virtual-murder-1-who-killed-sam-rupert.json](./73604-virtual-murder-1-who-killed-sam-rupert.json) |
@@ -2358,7 +2303,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual Rides 3: Ultimate Edition | 273586 | [273586-virtual-rides-3-ultimate-edition.json](./273586-virtual-rides-3-ultimate-edition.json) |
 | Virtual Robots: Robot Programming Simulator | 74518 | [74518-virtual-robots-robot-programming-simulator.json](./74518-virtual-robots-robot-programming-simulator.json) |
 | Virtual Rogue | 33375 | [33375-virtual-rogue.json](./33375-virtual-rogue.json) |
-| Virtual Safari | 205979 | [205979-virtual-safari.json](./205979-virtual-safari.json) |
 | Virtual Sailor 6 | 70255 | [70255-virtual-sailor-6.json](./70255-virtual-sailor-6.json) |
 | Virtual Shock | 182584 | [182584-virtual-shock.json](./182584-virtual-shock.json) |
 | Virtual Silence | 94014 | [94014-virtual-silence.json](./94014-virtual-silence.json) |
@@ -2386,13 +2330,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtual Viking | 133216 | [133216-virtual-viking.json](./133216-virtual-viking.json) |
 | Virtual Villagers 2: The Lost Children | 14975 | [14975-virtual-villagers-2-the-lost-children.json](./14975-virtual-villagers-2-the-lost-children.json) |
 | Virtual Villagers 2: The Lost Children for iPad | 108474 | [108474-virtual-villagers-2-the-lost-children-for-ipad.json](./108474-virtual-villagers-2-the-lost-children-for-ipad.json) |
-| Virtual Villagers 3 | 200316 | [200316-virtual-villagers-3.json](./200316-virtual-villagers-3.json) |
 | Virtual Villagers 3: The Secret City | 14910 | [14910-virtual-villagers-3-the-secret-city.json](./14910-virtual-villagers-3-the-secret-city.json) |
 | Virtual Villagers 4: The Tree of Life | 14976 | [14976-virtual-villagers-4-the-tree-of-life.json](./14976-virtual-villagers-4-the-tree-of-life.json) |
 | Virtual Villagers 5: New Believers | 14977 | [14977-virtual-villagers-5-new-believers.json](./14977-virtual-villagers-5-new-believers.json) |
 | Virtual Villagers Origins 2 | 110988 | [110988-virtual-villagers-origins-2.json](./110988-virtual-villagers-origins-2.json) |
 | Virtual Villagers: A New Home | 14909 | [14909-virtual-villagers-a-new-home.json](./14909-virtual-villagers-a-new-home.json) |
-| Virtual Villagers: A New Home | 200811 | [200811-virtual-villagers-a-new-home.json](./200811-virtual-villagers-a-new-home.json) |
 | Virtual Virtual Reality | 96698 | [96698-virtual-virtual-reality.json](./96698-virtual-virtual-reality.json) |
 | Virtual Virtual Reality 2 | 191461 | [191461-virtual-virtual-reality-2.json](./191461-virtual-virtual-reality-2.json) |
 | Virtual Volleyball | 176137 | [176137-virtual-volleyball.json](./176137-virtual-volleyball.json) |
@@ -2410,13 +2352,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Virtuále: Heist Simulations | 338567 | [338567-virtuale-heist-simulations.json](./338567-virtuale-heist-simulations.json) |
 | Virtualis World | 277679 | [277679-virtualis-world.json](./277679-virtualis-world.json) |
 | Virtuality | 182776 | [182776-virtuality.json](./182776-virtuality.json) |
-| Virtually Board Snowboarding 2 | 202947 | [202947-virtually-board-snowboarding-2.json](./202947-virtually-board-snowboarding-2.json) |
 | Virtually Real Life | 128316 | [128316-virtually-real-life.json](./128316-virtually-real-life.json) |
 | VirtualSociety Online | 142328 | [142328-virtualsociety-online.json](./142328-virtualsociety-online.json) |
 | Virtuar Z | 270869 | [270869-virtuar-z.json](./270869-virtuar-z.json) |
 | VirtuaVerse | 36850 | [36850-virtuaverse.json](./36850-virtuaverse.json) |
 | Virtue and a Sledgehammer | 381077 | [381077-virtue-and-a-sledgehammer.json](./381077-virtue-and-a-sledgehammer.json) |
-| Virtue's Heaven | 204432 | [204432-virtues-heaven.json](./204432-virtues-heaven.json) |
 | Virtues | 240955 | [240955-virtues.json](./240955-virtues.json) |
 | VirtuGO | 55643 | [55643-virtugo.json](./55643-virtugo.json) |
 | Virtuoso | 4247 | [4247-virtuoso.json](./4247-virtuoso.json) |
@@ -2563,7 +2503,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vitatio | 44088 | [44088-vitatio.json](./44088-vitatio.json) |
 | Vitatio 2 | 29603 | [29603-vitatio-2.json](./29603-vitatio-2.json) |
 | Vitatio 3 | 161630 | [161630-vitatio-3.json](./161630-vitatio-3.json) |
-| Viticulture | 200132 | [200132-viticulture.json](./200132-viticulture.json) |
 | Viticulture Essential Edition | 135729 | [135729-viticulture-essential-edition.json](./135729-viticulture-essential-edition.json) |
 | Viticulture: Essential Edition - Tuscany Expansion | 236970 | [236970-viticulture-essential-edition-tuscany-expansion.json](./236970-viticulture-essential-edition-tuscany-expansion.json) |
 | Vitrail | 293172 | [293172-vitrail.json](./293172-vitrail.json) |
@@ -2586,7 +2525,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Viva Project | 115738 | [115738-viva-project.json](./115738-viva-project.json) |
 | Viva Project | 316814 | [316814-viva-project.json](./316814-viva-project.json) |
 | Viva Soccer | 47084 | [47084-viva-soccer.json](./47084-viva-soccer.json) |
-| Vivaland | 199558 | [199558-vivaland.json](./199558-vivaland.json) |
 | Vivaland: Dream House | 268932 | [268932-vivaland-dream-house.json](./268932-vivaland-dream-house.json) |
 | Vivaldia | 140477 | [140477-vivaldia.json](./140477-vivaldia.json) |
 | Vivaldia 2 | 272358 | [272358-vivaldia-2.json](./272358-vivaldia-2.json) |
@@ -2785,7 +2723,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Void of Heroes | 126958 | [126958-void-of-heroes.json](./126958-void-of-heroes.json) |
 | Void of Space | 173295 | [173295-void-of-space.json](./173295-void-of-space.json) |
 | Void Path | 319821 | [319821-void-path.json](./319821-void-path.json) |
-| Void Prison | 199274 | [199274-void-prison.json](./199274-void-prison.json) |
 | Void Protocol | 294505 | [294505-void-protocol.json](./294505-void-protocol.json) |
 | Void Pyramid | 30302 | [30302-void-pyramid.json](./30302-void-pyramid.json) |
 | Void Racer: Extreme | 174561 | [174561-void-racer-extreme.json](./174561-void-racer-extreme.json) |
@@ -2860,8 +2797,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voidwalkers: Astora's Darkness | 170939 | [170939-voidwalkers-astoras-darkness.json](./170939-voidwalkers-astoras-darkness.json) |
 | Voidwalkers: Soul Hunters | 170931 | [170931-voidwalkers-soul-hunters.json](./170931-voidwalkers-soul-hunters.json) |
 | Voidwalkers: The Gates of Hell | 171108 | [171108-voidwalkers-the-gates-of-hell.json](./171108-voidwalkers-the-gates-of-hell.json) |
-| Voidwalkers: The Gates of Hell - Hell's Dungeon | 205036 | [205036-voidwalkers-the-gates-of-hell-hells-dungeon.json](./205036-voidwalkers-the-gates-of-hell-hells-dungeon.json) |
-| Voidwalkers: The Gates of Hell - The Devil's Towers | 205856 | [205856-voidwalkers-the-gates-of-hell-the-devils-towers.json](./205856-voidwalkers-the-gates-of-hell-the-devils-towers.json) |
 | Voin | 266585 | [266585-voin.json](./266585-voin.json) |
 | Voipas | 115556 | [115556-voipas.json](./115556-voipas.json) |
 | Voir Dire | 298019 | [298019-voir-dire.json](./298019-voir-dire.json) |
@@ -2880,7 +2815,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Volcanic Bird: Bird Quest | 278883 | [278883-volcanic-bird-bird-quest.json](./278883-volcanic-bird-bird-quest.json) |
 | Volcanic Blocks | 108335 | [108335-volcanic-blocks.json](./108335-volcanic-blocks.json) |
 | Volcanic Blocks | 146918 | [146918-volcanic-blocks.json](./146918-volcanic-blocks.json) |
-| Volcanic Core | 204021 | [204021-volcanic-core.json](./204021-volcanic-core.json) |
 | Volcanic Field 2 | 85477 | [85477-volcanic-field-2.json](./85477-volcanic-field-2.json) |
 | Volcanic Planet | 297242 | [297242-volcanic-planet.json](./297242-volcanic-planet.json) |
 | Volcano | 13768 | [13768-volcano.json](./13768-volcano.json) |
@@ -2975,7 +2909,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Volume 1-3 Complete DLC Bundle | 231226 | [231226-volume-1-3-complete-dlc-bundle.json](./231226-volume-1-3-complete-dlc-bundle.json) |
 | Volume Up | 122075 | [122075-volume-up.json](./122075-volume-up.json) |
 | Volunteers | 278953 | [278953-volunteers.json](./278953-volunteers.json) |
-| Volvalis | 200702 | [200702-volvalis.json](./200702-volvalis.json) |
 | Volvo: Drive for Life | 60274 | [60274-volvo-drive-for-life.json](./60274-volvo-drive-for-life.json) |
 | Volvo: The Game | 84449 | [84449-volvo-the-game.json](./84449-volvo-the-game.json) |
 | Volvox | 18551 | [18551-volvox.json](./18551-volvox.json) |
@@ -3060,7 +2993,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vouivre | 180334 | [180334-vouivre.json](./180334-vouivre.json) |
 | Vovu | 57745 | [57745-vovu.json](./57745-vovu.json) |
 | Vow of Heroes | 106981 | [106981-vow-of-heroes.json](./106981-vow-of-heroes.json) |
-| Vowel Movements | 201364 | [201364-vowel-movements.json](./201364-vowel-movements.json) |
 | Vowkeepers | 439463 | [439463-vowkeepers.json](./439463-vowkeepers.json) |
 | Vows of Eternity | 298872 | [298872-vows-of-eternity.json](./298872-vows-of-eternity.json) |
 | Vox Populi: Europa 2024 | 288488 | [288488-vox-populi-europa-2024.json](./288488-vox-populi-europa-2024.json) |
@@ -3139,7 +3071,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Voyage of the Starship Lexicon | 60486 | [60486-voyage-of-the-starship-lexicon.json](./60486-voyage-of-the-starship-lexicon.json) |
 | Voyage of the Valkyrie | 24882 | [24882-voyage-of-the-valkyrie.json](./24882-voyage-of-the-valkyrie.json) |
 | Voyage on the Alihacc Desert | 336361 | [336361-voyage-on-the-alihacc-desert.json](./336361-voyage-on-the-alihacc-desert.json) |
-| Voyage Phaser (Mobware) | 202009 | [202009-voyage-phaser-mobware.json](./202009-voyage-phaser-mobware.json) |
 | Voyage Router | 352752 | [352752-voyage-router.json](./352752-voyage-router.json) |
 | Voyage Senki VR | 95142 | [95142-voyage-senki-vr.json](./95142-voyage-senki-vr.json) |
 | Voyage to Fantasy | 53151 | [53151-voyage-to-fantasy.json](./53151-voyage-to-fantasy.json) |
@@ -3284,7 +3215,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Maze | 164056 | [164056-vr-maze.json](./164056-vr-maze.json) |
 | VR Meditation SkyRun | 166926 | [166926-vr-meditation-skyrun.json](./166926-vr-meditation-skyrun.json) |
 | VR Military Reporter in Middle East (with tanks & helicopters) | 163737 | [163737-vr-military-reporter-in-middle-east-with-tanks-and-helicopters.json](./163737-vr-military-reporter-in-middle-east-with-tanks-and-helicopters.json) |
-| VR Mini Bowling 2 | 202207 | [202207-vr-mini-bowling-2.json](./202207-vr-mini-bowling-2.json) |
 | VR Mini Golf | 138609 | [138609-vr-mini-golf.json](./138609-vr-mini-golf.json) |
 | VR Mini World Roller Coaster | 192238 | [192238-vr-mini-world-roller-coaster.json](./192238-vr-mini-world-roller-coaster.json) |
 | VR Modern Wars: Advance Under Air Raid | 159408 | [159408-vr-modern-wars-advance-under-air-raid.json](./159408-vr-modern-wars-advance-under-air-raid.json) |
@@ -3325,7 +3255,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Retro Snake on Girls | 163292 | [163292-vr-retro-snake-on-girls.json](./163292-vr-retro-snake-on-girls.json) |
 | VR Return to the Middle Ages: Fully Interactive | 163180 | [163180-vr-return-to-the-middle-ages-fully-interactive.json](./163180-vr-return-to-the-middle-ages-fully-interactive.json) |
 | VR Rhythm Action Seiya | 76522 | [76522-vr-rhythm-action-seiya.json](./76522-vr-rhythm-action-seiya.json) |
-| VR Robot Fight | 201605 | [201605-vr-robot-fight.json](./201605-vr-robot-fight.json) |
 | VR Roller Coaster - Cave Depths | 75659 | [75659-vr-roller-coaster-cave-depths.json](./75659-vr-roller-coaster-cave-depths.json) |
 | VR Roller Coaster at Global Wonders | 166195 | [166195-vr-roller-coaster-at-global-wonders.json](./166195-vr-roller-coaster-at-global-wonders.json) |
 | VR Room: The Flintstones | 279674 | [279674-vr-room-the-flintstones.json](./279674-vr-room-the-flintstones.json) |
@@ -3393,8 +3322,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VR Triber | 74153 | [74153-vr-triber.json](./74153-vr-triber.json) |
 | VR Tribes: The VR Edition | 256006 | [256006-vr-tribes-the-vr-edition.json](./256006-vr-tribes-the-vr-edition.json) |
 | VR Trivia Battle | 81043 | [81043-vr-trivia-battle.json](./81043-vr-trivia-battle.json) |
-| VR Troopers | 199017 | [199017-vr-troopers.json](./199017-vr-troopers.json) |
-| VR Troopers: When Worlds Collide | 198952 | [198952-vr-troopers-when-worlds-collide.json](./198952-vr-troopers-when-worlds-collide.json) |
 | VR UAV Attack | 162847 | [162847-vr-uav-attack.json](./162847-vr-uav-attack.json) |
 | VR Ultimate Paintball: Heartbreak, Regret & Paintbots | 31754 | [31754-vr-ultimate-paintball-heartbreak-regret-and-paintbots.json](./31754-vr-ultimate-paintball-heartbreak-regret-and-paintbots.json) |
 | VR Virtua Racing | 45479 | [45479-vr-virtua-racing.json](./45479-vr-virtua-racing.json) |
@@ -3534,7 +3461,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vs. Super Mario Bros. | 92342 | [92342-vs-super-mario-bros.json](./92342-vs-super-mario-bros.json) |
 | Vs. Super Sky Kid | 40538 | [40538-vs-super-sky-kid.json](./40538-vs-super-sky-kid.json) |
 | Vs. Tennis | 40535 | [40535-vs-tennis.json](./40535-vs-tennis.json) |
-| Vs. Tetris | 203108 | [203108-vs-tetris.json](./203108-vs-tetris.json) |
 | Vs. The Goonies | 40534 | [40534-vs-the-goonies.json](./40534-vs-the-goonies.json) |
 | Vs. TKO Boxing | 40536 | [40536-vs-tko-boxing.json](./40536-vs-tko-boxing.json) |
 | Vs. Tricky | 308397 | [308397-vs-tricky.json](./308397-vs-tricky.json) |
