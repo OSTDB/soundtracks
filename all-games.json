@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T06:56:23.085Z",
-  "total_soundtracks": 5470,
+  "generated_at": "2026-12-30T07:06:04.682Z",
+  "total_soundtracks": 5473,
   "games": [
     {
       "igdb_id": 292844,
@@ -8105,6 +8105,19 @@
           "album_name": "Brew (Original Video Game Soundtrack)",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/brew-original-video-game-soundtrack/1855105934",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 273380,
+      "game_name": "Brickhaven",
+      "game_url": "https://ostdb.net/games/brickhaven",
+      "albums": [
+        {
+          "album_name": "Brickhaven Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7IezvOAyFD1Rsgm1lK4RTT",
+          "apple_music_url": "https://music.apple.com/us/album/brickhaven-soundtrack/1724952793",
           "album_link_url": ""
         }
       ]
@@ -36307,6 +36320,19 @@
       ]
     },
     {
+      "igdb_id": 273401,
+      "game_name": "Mutants Ate My Carrots",
+      "game_url": "https://ostdb.net/games/mutants-ate-my-carrots",
+      "albums": [
+        {
+          "album_name": "Mutants Ate My Carrots (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5pwC39uX3iylzaCchQVNWo",
+          "apple_music_url": "https://music.apple.com/us/album/mutants-ate-my-carrots-original-game-soundtrack/1851068885",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 64957,
       "game_name": "Mutazione",
       "game_url": "https://ostdb.net/games/mutazione",
@@ -38274,6 +38300,19 @@
           "album_name": "Nuclear Blaze (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/17eqQokJultMTXTVMKTJ9Q",
           "apple_music_url": "https://music.apple.com/us/album/nuclear-blaze-original-game-soundtrack/1591090727",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 273447,
+      "game_name": "Nuclear Gladiators 3000",
+      "game_url": "https://ostdb.net/games/nuclear-gladiators-3000",
+      "albums": [
+        {
+          "album_name": "Nuclear Gladiators 3000 (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5nBJwRj76VmjMQf0IyhHw7",
+          "apple_music_url": "https://music.apple.com/us/album/nuclear-gladiators-3000-original-game-soundtrack-ep/1835672499",
           "album_link_url": ""
         }
       ]
