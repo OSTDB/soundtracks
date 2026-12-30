@@ -567,7 +567,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | 100 Kilometri | 83058 | [83058-100-kilometri.json](./83058-100-kilometri.json) |
 | 100 Korea Cats | 301030 | [301030-100-korea-cats.json](./301030-100-korea-cats.json) |
 | 100 Korea Cats: Extra Content | 325505 | [325505-100-korea-cats-extra-content.json](./325505-100-korea-cats-extra-content.json) |
-| 100 lil jumps | 283033 | [283033-100-lil-jumps.json](./283033-100-lil-jumps.json) |
 | 100 Lives | 358055 | [358055-100-lives.json](./358055-100-lives.json) |
 | 100 Logic Games: Time Killers | 232531 | [232531-100-logic-games-time-killers.json](./232531-100-logic-games-time-killers.json) |
 | 100 Los Angeles Cats | 334125 | [334125-100-los-angeles-cats.json](./334125-100-los-angeles-cats.json) |
