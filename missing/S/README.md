@@ -9098,6 +9098,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Singing Stones VR | 30353 | [30353-singing-stones-vr.json](./30353-singing-stones-vr.json) |
 | SingIt Portugal Hits Summer Party | 312402 | [312402-singit-portugal-hits-summer-party.json](./312402-singit-portugal-hits-summer-party.json) |
 | Single City | 328461 | [328461-single-city.json](./328461-single-city.json) |
+| Single Diary: Fresh Graduate | 439792 | [439792-single-diary-fresh-graduate.json](./439792-single-diary-fresh-graduate.json) |
 | Single Ennead | 310976 | [310976-single-ennead.json](./310976-single-ennead.json) |
 | Single Espresso | 312743 | [312743-single-espresso.json](./312743-single-espresso.json) |
 | Single Player Tarkov | 314711 | [314711-single-player-tarkov.json](./314711-single-player-tarkov.json) |
@@ -16605,6 +16606,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spacetime Odissey | 180964 | [180964-spacetime-odissey.json](./180964-spacetime-odissey.json) |
 | SpaceTone | 104870 | [104870-spacetone.json](./104870-spacetone.json) |
 | Spacetour Express | 315890 | [315890-spacetour-express.json](./315890-spacetour-express.json) |
+| SpaceTrix | 439798 | [439798-spacetrix.json](./439798-spacetrix.json) |
 | Spacetronic | 270683 | [270683-spacetronic.json](./270683-spacetronic.json) |
 | Spacetug | 179028 | [179028-spacetug.json](./179028-spacetug.json) |
 | Spaceum | 356050 | [356050-spaceum.json](./356050-spaceum.json) |
@@ -24155,6 +24157,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sumikko Gurashi: Sumikko Smartphone | 326891 | [326891-sumikko-gurashi-sumikko-smartphone.json](./326891-sumikko-gurashi-sumikko-smartphone.json) |
 | Sumikko Gurashi: Sumikko Water | 326890 | [326890-sumikko-gurashi-sumikko-water.json](./326890-sumikko-gurashi-sumikko-water.json) |
 | Sumikko Gurashi: Tobidasu Ehon to Himitsu no Ko | 297433 | [297433-sumikko-gurashi-tobidasu-ehon-to-himitsu-no-ko.json](./297433-sumikko-gurashi-tobidasu-ehon-to-himitsu-no-ko.json) |
+| Sumikkogurashi Welcome to Poka Poka Onsen | 439766 | [439766-sumikkogurashi-welcome-to-poka-poka-onsen.json](./439766-sumikkogurashi-welcome-to-poka-poka-onsen.json) |
 | SuMine | 118163 | [118163-sumine.json](./118163-sumine.json) |
 | Sumio Mondo Namaz Simulator | 278583 | [278583-sumio-mondo-namaz-simulator.json](./278583-sumio-mondo-namaz-simulator.json) |
 | Sumioni: Demon Arts | 21852 | [21852-sumioni-demon-arts.json](./21852-sumioni-demon-arts.json) |
