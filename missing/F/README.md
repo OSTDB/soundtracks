@@ -853,6 +853,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fallout 3: Operation Anchorage | 10301 | [10301-fallout-3-operation-anchorage.json](./10301-fallout-3-operation-anchorage.json) |
 | Fallout 3: Point Lookout | 10302 | [10302-fallout-3-point-lookout.json](./10302-fallout-3-point-lookout.json) |
 | Fallout 3: Survival Edition | 72381 | [72381-fallout-3-survival-edition.json](./72381-fallout-3-survival-edition.json) |
+| Fallout 4 RT | 439772 | [439772-fallout-4-rt.json](./439772-fallout-4-rt.json) |
 | Fallout 4 VR | 27922 | [27922-fallout-4-vr.json](./27922-fallout-4-vr.json) |
 | Fallout 4: Anniversary Edition | 375089 | [375089-fallout-4-anniversary-edition.json](./375089-fallout-4-anniversary-edition.json) |
 | Fallout 4: Automatron | 18029 | [18029-fallout-4-automatron.json](./18029-fallout-4-automatron.json) |
