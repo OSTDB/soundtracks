@@ -173,7 +173,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tabletop Simulator: Wizard's Academy | 161283 | [161283-tabletop-simulator-wizards-academy.json](./161283-tabletop-simulator-wizards-academy.json) |
 | Tabletop Simulator: Xia - Legends of a Drift System | 161265 | [161265-tabletop-simulator-xia-legends-of-a-drift-system.json](./161265-tabletop-simulator-xia-legends-of-a-drift-system.json) |
 | Tabletop Simulator: Zombicide | 161267 | [161267-tabletop-simulator-zombicide.json](./161267-tabletop-simulator-zombicide.json) |
-| TableTop Soccer: Redux | 280253 | [280253-tabletop-soccer-redux.json](./280253-tabletop-soccer-redux.json) |
 | Tabletop Speed | 235123 | [235123-tabletop-speed.json](./235123-tabletop-speed.json) |
 | Tabletop Towers | 95778 | [95778-tabletop-towers.json](./95778-tabletop-towers.json) |
 | Tabletop Warriors | 190884 | [190884-tabletop-warriors.json](./190884-tabletop-warriors.json) |
