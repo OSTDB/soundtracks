@@ -7895,7 +7895,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Boo! | 200612 | [200612-boo.json](./200612-boo.json) |
 | Boo! Greedy Kid | 88007 | [88007-boo-greedy-kid.json](./88007-boo-greedy-kid.json) |
 | Boo's Balloons | 133106 | [133106-boos-balloons.json](./133106-boos-balloons.json) |
-| Boo's There? | 280317 | [280317-boos-there.json](./280317-boos-there.json) |
 | Booble Hentai | 149432 | [149432-booble-hentai.json](./149432-booble-hentai.json) |
 | Boobs Puzzle | 107528 | [107528-boobs-puzzle.json](./107528-boobs-puzzle.json) |
 | Boobs Puzzle 2 | 109806 | [109806-boobs-puzzle-2.json](./109806-boobs-puzzle-2.json) |
@@ -8965,7 +8964,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brave Dwarves: Back for Treasures | 73533 | [73533-brave-dwarves-back-for-treasures.json](./73533-brave-dwarves-back-for-treasures.json) |
 | Brave Earth: Prologue | 43060 | [43060-brave-earth-prologue.json](./43060-brave-earth-prologue.json) |
 | Brave Eduardo | 140821 | [140821-brave-eduardo.json](./140821-brave-eduardo.json) |
-| Brave Escape | 280567 | [280567-brave-escape.json](./280567-brave-escape.json) |
 | Brave Fencer Musashi | 1810 | [1810-brave-fencer-musashi.json](./1810-brave-fencer-musashi.json) |
 | Brave Fighter 2: Frontier Free | 38952 | [38952-brave-fighter-2-frontier-free.json](./38952-brave-fighter-2-frontier-free.json) |
 | Brave Fighter: Demon Revenge | 38953 | [38953-brave-fighter-demon-revenge.json](./38953-brave-fighter-demon-revenge.json) |
