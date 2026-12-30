@@ -255,7 +255,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Earthfall: Alien Horde | 122651 | [122651-earthfall-alien-horde.json](./122651-earthfall-alien-horde.json) |
 | Earthfall: Deluxe Edition | 136297 | [136297-earthfall-deluxe-edition.json](./136297-earthfall-deluxe-edition.json) |
 | Earthflow: Fate of the Stargazer | 52205 | [52205-earthflow-fate-of-the-stargazer.json](./52205-earthflow-fate-of-the-stargazer.json) |
-| Earthion | 281015 | [281015-earthion.json](./281015-earthion.json) |
 | Earthlight | 14050 | [14050-earthlight.json](./14050-earthlight.json) |
 | Earthlight | 26190 | [26190-earthlight.json](./26190-earthlight.json) |
 | Earthlingo | 143864 | [143864-earthlingo.json](./143864-earthlingo.json) |
