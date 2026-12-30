@@ -5250,7 +5250,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nuclear Embargo | 31182 | [31182-nuclear-embargo.json](./31182-nuclear-embargo.json) |
 | Nuclear Empire | 203296 | [203296-nuclear-empire.json](./203296-nuclear-empire.json) |
 | Nuclear Fighter | 205744 | [205744-nuclear-fighter.json](./205744-nuclear-fighter.json) |
-| Nuclear Gladiators 3000 | 273447 | [273447-nuclear-gladiators-3000.json](./273447-nuclear-gladiators-3000.json) |
 | Nuclear Hack INC. - War Simulator | 106889 | [106889-nuclear-hack-inc-war-simulator.json](./106889-nuclear-hack-inc-war-simulator.json) |
 | Nuclear Heist | 30213 | [30213-nuclear-heist.json](./30213-nuclear-heist.json) |
 | Nuclear Inc 2 | 100862 | [100862-nuclear-inc-2.json](./100862-nuclear-inc-2.json) |
