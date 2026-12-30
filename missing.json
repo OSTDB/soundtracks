@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T04:20:01.014Z",
-  "total_missing": 232710,
+  "generated_at": "2026-12-30T04:27:23.337Z",
+  "total_missing": 232704,
   "games": [
     {
       "igdb_id": 191680,
@@ -395892,11 +395892,6 @@
       "file": "missing/H/154035-hookah-cafe-simulator.json"
     },
     {
-      "igdb_id": 278806,
-      "game_name": "Hookah Haze",
-      "file": "missing/H/278806-hookah-haze.json"
-    },
-    {
       "igdb_id": 112138,
       "game_name": "Hookbots",
       "file": "missing/H/112138-hookbots.json"
@@ -551947,11 +551942,6 @@
       "file": "missing/M/437300-moment-a-clockwork-melody.json"
     },
     {
-      "igdb_id": 279123,
-      "game_name": "Momento",
-      "file": "missing/M/279123-momento.json"
-    },
-    {
       "igdb_id": 298822,
       "game_name": "Momentous: Monumentum",
       "file": "missing/M/298822-momentous-monumentum.json"
@@ -592895,11 +592885,6 @@
       "igdb_id": 271902,
       "game_name": "Night Fear",
       "file": "missing/N/271902-night-fear.json"
-    },
-    {
-      "igdb_id": 279104,
-      "game_name": "Night Feeder",
-      "file": "missing/N/279104-night-feeder.json"
     },
     {
       "igdb_id": 41570,
@@ -654325,11 +654310,6 @@
       "igdb_id": 61308,
       "game_name": "Pinball Spectacular",
       "file": "missing/P/61308-pinball-spectacular.json"
-    },
-    {
-      "igdb_id": 278785,
-      "game_name": "Pinball Spire",
-      "file": "missing/P/278785-pinball-spire.json"
     },
     {
       "igdb_id": 295212,
@@ -875712,11 +875692,6 @@
       "file": "missing/S/135435-stray-cat-doors-2.json"
     },
     {
-      "igdb_id": 278796,
-      "game_name": "Stray Cat Doors 3",
-      "file": "missing/S/278796-stray-cat-doors-3.json"
-    },
-    {
       "igdb_id": 306022,
       "game_name": "Stray Cats in Cozy Town",
       "file": "missing/S/306022-stray-cats-in-cozy-town.json"
@@ -1019910,11 +1019885,6 @@
       "igdb_id": 114851,
       "game_name": "Tobit",
       "file": "missing/T/114851-tobit.json"
-    },
-    {
-      "igdb_id": 279132,
-      "game_name": "Tobla: Divine Path",
-      "file": "missing/T/279132-tobla-divine-path.json"
     },
     {
       "igdb_id": 93989,
