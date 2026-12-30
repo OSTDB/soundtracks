@@ -3980,7 +3980,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Europa Universalis IV: Trade Nations Unit Pack | 155314 | [155314-europa-universalis-iv-trade-nations-unit-pack.json](./155314-europa-universalis-iv-trade-nations-unit-pack.json) |
 | Europa Universalis IV: Ultimate Bundle | 186358 | [186358-europa-universalis-iv-ultimate-bundle.json](./186358-europa-universalis-iv-ultimate-bundle.json) |
 | Europa Universalis IV: Ultimate Unit Pack | 155309 | [155309-europa-universalis-iv-ultimate-unit-pack.json](./155309-europa-universalis-iv-ultimate-unit-pack.json) |
-| Europa Universalis IV: Utopia Holy Roman Empire Music Pack | 285108 | [285108-europa-universalis-iv-utopia-holy-roman-empire-music-pack.json](./285108-europa-universalis-iv-utopia-holy-roman-empire-music-pack.json) |
 | Europa Universalis IV: Wealth of Nations | 10284 | [10284-europa-universalis-iv-wealth-of-nations.json](./10284-europa-universalis-iv-wealth-of-nations.json) |
 | Europa Universalis IV: Wealth of Nations Collection | 52995 | [52995-europa-universalis-iv-wealth-of-nations-collection.json](./52995-europa-universalis-iv-wealth-of-nations-collection.json) |
 | Europa Universalis: Crown of the North | 24092 | [24092-europa-universalis-crown-of-the-north.json](./24092-europa-universalis-crown-of-the-north.json) |
