@@ -25274,7 +25274,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Adventure Pals: Battle Arena | 59636 | [59636-super-adventure-pals-battle-arena.json](./59636-super-adventure-pals-battle-arena.json) |
 | Super Adventure Rockman | 1732 | [1732-super-adventure-rockman.json](./1732-super-adventure-rockman.json) |
 | Super Adventurer | 61021 | [61021-super-adventurer.json](./61021-super-adventurer.json) |
-| Super Agent | 272486 | [272486-super-agent.json](./272486-super-agent.json) |
 | Super Agent: Drunk Kent | 114928 | [114928-super-agent-drunk-kent.json](./114928-super-agent-drunk-kent.json) |
 | Super Agent: Hardwood & Gridiron | 439090 | [439090-super-agent-hardwood-and-gridiron.json](./439090-super-agent-hardwood-and-gridiron.json) |
 | Super Air Combat | 63700 | [63700-super-air-combat.json](./63700-super-air-combat.json) |
