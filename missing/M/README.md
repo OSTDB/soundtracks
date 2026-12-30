@@ -6227,7 +6227,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Methods 3: The Invisible Man | 317048 | [317048-methods-3-the-invisible-man.json](./317048-methods-3-the-invisible-man.json) |
 | Methods: Detective Competition | 319558 | [319558-methods-detective-competition.json](./319558-methods-detective-competition.json) |
 | Methods: The Detective Competition | 161484 | [161484-methods-the-detective-competition.json](./161484-methods-the-detective-competition.json) |
-| Methods: The Illusion Murders | 272598 | [272598-methods-the-illusion-murders.json](./272598-methods-the-illusion-murders.json) |
 | Metin2 | 3119 | [3119-metin2.json](./3119-metin2.json) |
 | MetioTower | 152254 | [152254-metiotower.json](./152254-metiotower.json) |
 | Metis One | 100394 | [100394-metis-one.json](./100394-metis-one.json) |
