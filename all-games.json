@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T00:35:52.968Z",
-  "total_soundtracks": 5359,
+  "generated_at": "2026-12-30T00:45:59.665Z",
+  "total_soundtracks": 5361,
   "games": [
     {
       "igdb_id": 292844,
@@ -9028,6 +9028,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/carmageddon-rogue-shift-original-game-soundtrack/1849313072?uo=4",
           "album_link_url": "https://album.link/i/1849313072"
+        }
+      ]
+    },
+    {
+      "igdb_id": 287327,
+      "game_name": "Carnival of Shadows",
+      "game_url": "https://ostdb.net/games/carnival-of-shadows",
+      "albums": [
+        {
+          "album_name": "Carnival of Shadows (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7e0DuueNeO89VKXbPTIB1d",
+          "apple_music_url": "https://music.apple.com/us/album/carnival-of-shadows-original-game-soundtrack/1813217202",
+          "album_link_url": ""
         }
       ]
     },
@@ -58713,6 +58726,19 @@
           "album_name": "TimeSplitters (Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6FfNaXPZx9Zt7frfqDrgFK",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 286959,
+      "game_name": "Timeworks",
+      "game_url": "https://ostdb.net/games/timeworks",
+      "albums": [
+        {
+          "album_name": "Timeworks (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2de2pBDGsJofBE6Vj84t9i",
+          "apple_music_url": "https://music.apple.com/us/album/timeworks-original-game-soundtrack/1738684163",
           "album_link_url": ""
         }
       ]
