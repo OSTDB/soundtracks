@@ -6480,7 +6480,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hook Only | 144607 | [144607-hook-only.json](./144607-hook-only.json) |
 | Hook Worlds | 91941 | [91941-hook-worlds.json](./91941-hook-worlds.json) |
 | Hookah Cafe Simulator | 154035 | [154035-hookah-cafe-simulator.json](./154035-hookah-cafe-simulator.json) |
-| Hookah Haze | 278806 | [278806-hookah-haze.json](./278806-hookah-haze.json) |
 | Hookbots | 112138 | [112138-hookbots.json](./112138-hookbots.json) |
 | HookCat | 159267 | [159267-hookcat.json](./159267-hookcat.json) |
 | Hooked Inc: Fisher Tycoon | 103583 | [103583-hooked-inc-fisher-tycoon.json](./103583-hooked-inc-fisher-tycoon.json) |
