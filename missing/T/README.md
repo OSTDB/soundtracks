@@ -27830,7 +27830,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tricky Keys | 144942 | [144942-tricky-keys.json](./144942-tricky-keys.json) |
 | Tricky Kick | 92879 | [92879-tricky-kick.json](./92879-tricky-kick.json) |
 | Tricky Machines | 157160 | [157160-tricky-machines.json](./157160-tricky-machines.json) |
-| Tricky Madness | 282272 | [282272-tricky-madness.json](./282272-tricky-madness.json) |
 | Tricky Questions | 233074 | [233074-tricky-questions.json](./233074-tricky-questions.json) |
 | Tricky Quicky | 78066 | [78066-tricky-quicky.json](./78066-tricky-quicky.json) |
 | Tricky Shapes | 28179 | [28179-tricky-shapes.json](./28179-tricky-shapes.json) |
@@ -28845,7 +28844,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tsukame, Jinsei no Migiuchi! GoGo Zenkaiten Arashi wo Yobu! Honoo no Pachinkas Road | 314828 | [314828-tsukame-jinsei-no-migiuchi-gogo-zenkaiten-arashi-wo-yobu-honoo-no-pachinkas-road.json](./314828-tsukame-jinsei-no-migiuchi-gogo-zenkaiten-arashi-wo-yobu-honoo-no-pachinkas-road.json) |
 | Tsukasa no Satisfaction | 77851 | [77851-tsukasa-no-satisfaction.json](./77851-tsukasa-no-satisfaction.json) |
 | Tsuki Adventure | 182457 | [182457-tsuki-adventure.json](./182457-tsuki-adventure.json) |
-| Tsuki Adventure 2 | 282423 | [282423-tsuki-adventure-2.json](./282423-tsuki-adventure-2.json) |
 | Tsuki ha Higashi ni Hi ha Nishi ni: Operation Sanctuary | 165566 | [165566-tsuki-ha-higashi-ni-hi-ha-nishi-ni-operation-sanctuary.json](./165566-tsuki-ha-higashi-ni-hi-ha-nishi-ni-operation-sanctuary.json) |
 | Tsuki ni Yorisou Otome no Sahou | 86174 | [86174-tsuki-ni-yorisou-otome-no-sahou.json](./86174-tsuki-ni-yorisou-otome-no-sahou.json) |
 | Tsuki ni Yorisou Otome no Sahou: Hidamari no Hibi | 43368 | [43368-tsuki-ni-yorisou-otome-no-sahou-hidamari-no-hibi.json](./43368-tsuki-ni-yorisou-otome-no-sahou-hidamari-no-hibi.json) |
