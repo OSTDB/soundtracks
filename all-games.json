@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T03:56:13.612Z",
-  "total_soundtracks": 5414,
+  "generated_at": "2026-12-30T04:06:02.761Z",
+  "total_soundtracks": 5417,
   "games": [
     {
       "igdb_id": 292844,
@@ -10564,6 +10564,19 @@
           "album_name": "Closer the Distance (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2VFvnbAeiybuGDLMnUmtm0",
           "apple_music_url": "https://music.apple.com/us/album/closer-the-distance-original-game-soundtrack/1760147007",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 279895,
+      "game_name": "Closing Shift",
+      "game_url": "https://ostdb.net/games/closing-shift",
+      "albums": [
+        {
+          "album_name": "Closing Shift (Original Score) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/closing-shift-original-score-ep/1810214124",
           "album_link_url": ""
         }
       ]
@@ -43318,6 +43331,19 @@
       ]
     },
     {
+      "igdb_id": 280261,
+      "game_name": "Realms of Madness",
+      "game_url": "https://ostdb.net/games/realms-of-madness",
+      "albums": [
+        {
+          "album_name": "Realms of Madness (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3h5Om1scsX4QLUqRUUWFTq",
+          "apple_music_url": "https://music.apple.com/us/album/realms-of-madness-original-soundtrack/1851045647",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 76686,
       "game_name": "Realms of Magic",
       "game_url": "https://ostdb.net/games/realms-of-magic",
@@ -53969,6 +53995,19 @@
           "album_name": "System Shock (Remastered) [Original Video Game Soundtrack]",
           "spotify_url": "https://open.spotify.com/album/3nhrXH7EKXwDdC381DjD3n",
           "apple_music_url": "https://music.apple.com/us/album/system-shock-remastered-original-video-game-soundtrack/1516762314",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 280253,
+      "game_name": "TableTop Soccer: Redux",
+      "game_url": "https://ostdb.net/games/tabletop-soccer-redux",
+      "albums": [
+        {
+          "album_name": "TableTop Soccer: Redux (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4CyR6t9J6H107DoMyQV0XV",
+          "apple_music_url": "https://music.apple.com/us/album/tabletop-soccer-redux-original-game-soundtrack-ep/1889097499",
           "album_link_url": ""
         }
       ]
