@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T07:46:55.800Z",
-  "total_missing": 226055,
+  "generated_at": "2026-12-30T07:56:44.555Z",
+  "total_missing": 226054,
   "games": [
     {
       "igdb_id": 191680,
@@ -57110,11 +57110,6 @@
       "igdb_id": 146451,
       "game_name": "Argo",
       "file": "missing/A/146451-argo.json"
-    },
-    {
-      "igdb_id": 272353,
-      "game_name": "Argo",
-      "file": "missing/A/272353-argo.json"
     },
     {
       "igdb_id": 36607,
