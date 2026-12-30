@@ -10163,7 +10163,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Skidz | 98828 | [98828-skidz.json](./98828-skidz.json) |
 | Skies | 337858 | [337858-skies.json](./337858-skies.json) |
 | Skies | 62893 | [62893-skies.json](./62893-skies.json) |
-| Skies Above | 272931 | [272931-skies-above.json](./272931-skies-above.json) |
 | Skies of Arcadia | 19007 | [19007-skies-of-arcadia.json](./19007-skies-of-arcadia.json) |
 | Skies of Arcadia Legends | 4152 | [4152-skies-of-arcadia-legends.json](./4152-skies-of-arcadia-legends.json) |
 | Skies of Blue: Remake | 204220 | [204220-skies-of-blue-remake.json](./204220-skies-of-blue-remake.json) |
@@ -25098,7 +25097,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sunken Secrets | 69359 | [69359-sunken-secrets.json](./69359-sunken-secrets.json) |
 | Sunken Shadows | 293034 | [293034-sunken-shadows.json](./293034-sunken-shadows.json) |
 | Sunken Ships | 270887 | [270887-sunken-ships.json](./270887-sunken-ships.json) |
-| Sunken Stones | 272718 | [272718-sunken-stones.json](./272718-sunken-stones.json) |
 | Sunken Tower | 237543 | [237543-sunken-tower.json](./237543-sunken-tower.json) |
 | Sunken Veins | 332779 | [332779-sunken-veins.json](./332779-sunken-veins.json) |
 | Sunkenland | 213475 | [213475-sunkenland.json](./213475-sunkenland.json) |
