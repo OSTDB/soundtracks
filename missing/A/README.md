@@ -3616,7 +3616,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Airborn | 114234 | [114234-airborn.json](./114234-airborn.json) |
 | Airborn: Piño's Journey | 60474 | [60474-airborn-pinos-journey.json](./60474-airborn-pinos-journey.json) |
 | Airborne | 197308 | [197308-airborne.json](./197308-airborne.json) |
-| Airborne | 281030 | [281030-airborne.json](./281030-airborne.json) |
 | Airborne Assault: Conquest of the Aegean | 72759 | [72759-airborne-assault-conquest-of-the-aegean.json](./72759-airborne-assault-conquest-of-the-aegean.json) |
 | Airborne Assault: Highway to Reich | 23751 | [23751-airborne-assault-highway-to-reich.json](./23751-airborne-assault-highway-to-reich.json) |
 | Airborne Assault: Red Devils Over Arnhem | 73907 | [73907-airborne-assault-red-devils-over-arnhem.json](./73907-airborne-assault-red-devils-over-arnhem.json) |
