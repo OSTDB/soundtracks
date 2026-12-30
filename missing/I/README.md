@@ -4482,7 +4482,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | It's Full of Sparks | 88375 | [88375-its-full-of-sparks.json](./88375-its-full-of-sparks.json) |
 | It's Full of Stars | 204098 | [204098-its-full-of-stars.json](./204098-its-full-of-stars.json) |
 | It's good to be a pirate | 110780 | [110780-its-good-to-be-a-pirate.json](./110780-its-good-to-be-a-pirate.json) |
-| It's Grim Up North | 280401 | [280401-its-grim-up-north.json](./280401-its-grim-up-north.json) |
 | It's Hard Being a Dog | 199138 | [199138-its-hard-being-a-dog.json](./199138-its-hard-being-a-dog.json) |
 | It's Hard Being a Meatball | 132808 | [132808-its-hard-being-a-meatball.json](./132808-its-hard-being-a-meatball.json) |
 | It's Harvest Time! | 169595 | [169595-its-harvest-time.json](./169595-its-harvest-time.json) |
