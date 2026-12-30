@@ -7434,7 +7434,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World Wide Rally | 94271 | [94271-world-wide-rally.json](./94271-world-wide-rally.json) |
 | World Wide War | 439080 | [439080-world-wide-war.json](./439080-world-wide-war.json) |
 | World Witches: United Front | 200763 | [200763-world-witches-united-front.json](./200763-world-witches-united-front.json) |
-| World Without Reason | 284410 | [284410-world-without-reason.json](./284410-world-without-reason.json) |
 | World Wonders: Hidden Histories | 359099 | [359099-world-wonders-hidden-histories.json](./359099-world-wonders-hidden-histories.json) |
 | World Wonders: Hidden Histories 2 | 359216 | [359216-world-wonders-hidden-histories-2.json](./359216-world-wonders-hidden-histories-2.json) |
 | World Wrestling Mania: Hell Cell 2K18 | 96175 | [96175-world-wrestling-mania-hell-cell-2k18.json](./96175-world-wrestling-mania-hell-cell-2k18.json) |
