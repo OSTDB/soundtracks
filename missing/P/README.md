@@ -11778,7 +11778,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project I.G.I. Origins (working title) | 131435 | [131435-project-i-g-i-origins-working-title.json](./131435-project-i-g-i-origins-working-title.json) |
 | Project I.G.I.: I'm Going In | 3201 | [3201-project-i-g-i-im-going-in.json](./3201-project-i-g-i-im-going-in.json) |
 | Project Ichr | 174585 | [174585-project-ichr.json](./174585-project-ichr.json) |
-| Project Ictos | 286057 | [286057-project-ictos.json](./286057-project-ictos.json) |
 | Project Immortal | 124518 | [124518-project-immortal.json](./124518-project-immortal.json) |
 | Project Impulse | 203304 | [203304-project-impulse.json](./203304-project-impulse.json) |
 | Project Inline | 69461 | [69461-project-inline.json](./69461-project-inline.json) |
