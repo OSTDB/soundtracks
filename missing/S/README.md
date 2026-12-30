@@ -6454,7 +6454,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shell Out | 328047 | [328047-shell-out.json](./328047-shell-out.json) |
 | Shell Out Showdown | 148437 | [148437-shell-out-showdown.json](./148437-shell-out-showdown.json) |
 | Shell Racers | 116463 | [116463-shell-racers.json](./116463-shell-racers.json) |
-| Shell Runner | 273798 | [273798-shell-runner.json](./273798-shell-runner.json) |
 | Shell Shockers | 111890 | [111890-shell-shockers.json](./111890-shell-shockers.json) |
 | Shell Shuffle | 139621 | [139621-shell-shuffle.json](./139621-shell-shuffle.json) |
 | Shell Soldier | 201715 | [201715-shell-soldier.json](./201715-shell-soldier.json) |
