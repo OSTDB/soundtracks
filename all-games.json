@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T03:26:12.694Z",
-  "total_soundtracks": 5403,
+  "generated_at": "2026-12-30T03:46:13.063Z",
+  "total_soundtracks": 5408,
   "games": [
     {
       "igdb_id": 292844,
@@ -7565,6 +7565,19 @@
       ]
     },
     {
+      "igdb_id": 280317,
+      "game_name": "Boo's There?",
+      "game_url": "https://ostdb.net/games/boos-there",
+      "albums": [
+        {
+          "album_name": "Boo's There (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1XEmAHYnCF16h60uGqUI4y",
+          "apple_music_url": "https://music.apple.com/us/album/boos-there-original-game-soundtrack/1725046903",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2259,
       "game_name": "Boom Blox",
       "game_url": "https://ostdb.net/games/boom-blox",
@@ -7962,6 +7975,19 @@
           "album_name": "Brave (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7vSvdmI0szfMcn7LyVjp0R",
           "apple_music_url": "https://music.apple.com/us/album/brave-original-soundtrack/1440807047",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 280567,
+      "game_name": "Brave Escape",
+      "game_url": "https://ostdb.net/games/brave-escape",
+      "albums": [
+        {
+          "album_name": "Brave Escape (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4lmUAarlp9OVYtTpqKSH7I",
+          "apple_music_url": "https://music.apple.com/us/album/brave-escape-original-soundtrack/1791824999",
           "album_link_url": ""
         }
       ]
@@ -21800,6 +21826,19 @@
           "album_name": "Garten of Banban 2 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4TQrg4OMdYZJq5USS5q8DT",
           "apple_music_url": "https://music.apple.com/us/album/garten-of-banban-2-original-game-soundtrack-ep/1682823381",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 280891,
+      "game_name": "Garten of Banban 7",
+      "game_url": "https://ostdb.net/games/garten-of-banban-7",
+      "albums": [
+        {
+          "album_name": "Garten of Banban 7 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1gDueHTUEv45uX43dIxMBe",
+          "apple_music_url": "https://music.apple.com/us/album/garten-of-banban-7-original-game-soundtrack/1746039674",
           "album_link_url": ""
         }
       ]
@@ -41938,6 +41977,19 @@
       ]
     },
     {
+      "igdb_id": 280803,
+      "game_name": "Promise Me, You'll Live",
+      "game_url": "https://ostdb.net/games/promise-me-youll-live",
+      "albums": [
+        {
+          "album_name": "Promise Me, You'll Live (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0VFSWNNnJcL7JBCEPlD4YP",
+          "apple_music_url": "https://music.apple.com/us/album/promise-me-youll-live-original-game-soundtrack-ep/1727665487",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 330537,
       "game_name": "Prop Haunt",
       "game_url": "https://ostdb.net/games/prop-haunt",
@@ -45646,6 +45698,19 @@
           "album_name": "Ropuka's Idle Island (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3On78MX3xvXZWPsBiCrlKW",
           "apple_music_url": "https://music.apple.com/us/album/ropukas-idle-island-original-soundtrack/1868488178",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 280777,
+      "game_name": "Rosas are Red",
+      "game_url": "https://ostdb.net/games/rosas-are-red",
+      "albums": [
+        {
+          "album_name": "Rosas are Red (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0Xijw4NIodv3yTJemtt7wt",
+          "apple_music_url": "https://music.apple.com/us/album/rosas-are-red-original-game-soundtrack/1710936376",
           "album_link_url": ""
         }
       ]
