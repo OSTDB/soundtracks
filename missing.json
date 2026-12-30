@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T06:46:59.196Z",
-  "total_missing": 226077,
+  "generated_at": "2026-12-30T06:57:35.655Z",
+  "total_missing": 226072,
   "games": [
     {
       "igdb_id": 191680,
@@ -209297,11 +209297,6 @@
       "file": "missing/D/7260-desperados-wanted-dead-or-alive.json"
     },
     {
-      "igdb_id": 273614,
-      "game_name": "DesperaDrops",
-      "file": "missing/D/273614-desperadrops.json"
-    },
-    {
       "igdb_id": 115433,
       "game_name": "Desperate Defence",
       "file": "missing/D/115433-desperate-defence.json"
@@ -216150,11 +216145,6 @@
       "igdb_id": 160286,
       "game_name": "Dinopatch",
       "file": "missing/D/160286-dinopatch.json"
-    },
-    {
-      "igdb_id": 273648,
-      "game_name": "Dinopunk: The Cacops Adventure",
-      "file": "missing/D/273648-dinopunk-the-cacops-adventure.json"
     },
     {
       "igdb_id": 180581,
@@ -409117,11 +409107,6 @@
       "file": "missing/I/116730-inspector-waffles.json"
     },
     {
-      "igdb_id": 273621,
-      "game_name": "Inspector Waffles: Early Days",
-      "file": "missing/I/273621-inspector-waffles-early-days.json"
-    },
-    {
       "igdb_id": 154522,
       "game_name": "Inspector Waffles: Purrluxe Edition",
       "file": "missing/I/154522-inspector-waffles-purrluxe-edition.json"
@@ -569180,11 +569165,6 @@
       "igdb_id": 205155,
       "game_name": "Never After",
       "file": "missing/N/205155-never-after.json"
-    },
-    {
-      "igdb_id": 273575,
-      "game_name": "Never Alone",
-      "file": "missing/N/273575-never-alone.json"
     },
     {
       "igdb_id": 296835,
@@ -1053745,11 +1053725,6 @@
       "igdb_id": 144694,
       "game_name": "Vestiges",
       "file": "missing/V/144694-vestiges.json"
-    },
-    {
-      "igdb_id": 273566,
-      "game_name": "Vestiges: Fallen Tribes",
-      "file": "missing/V/273566-vestiges-fallen-tribes.json"
     },
     {
       "igdb_id": 233325,
