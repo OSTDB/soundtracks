@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T06:16:06.033Z",
-  "total_soundtracks": 5459,
+  "generated_at": "2026-12-30T06:25:57.302Z",
+  "total_soundtracks": 5461,
   "games": [
     {
       "igdb_id": 292844,
@@ -27318,6 +27318,19 @@
       ]
     },
     {
+      "igdb_id": 274321,
+      "game_name": "ICBM: Escalation",
+      "game_url": "https://ostdb.net/games/icbm-escalation",
+      "albums": [
+        {
+          "album_name": "ICBM Escalation (Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1QgTzrjNsutvNqtpjIac0g",
+          "apple_music_url": "https://music.apple.com/us/album/icbm-escalation-soundtrack/1792517114",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 365180,
       "game_name": "Ichorless",
       "game_url": "https://ostdb.net/games/ichorless",
@@ -45815,6 +45828,19 @@
           "album_name": "Robocop (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4hPydoZ7jW3MqNmZ7dkEDT",
           "apple_music_url": "https://music.apple.com/us/album/robocop-original-soundtrack/1500836595",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 274337,
+      "game_name": "Robot Detour",
+      "game_url": "https://ostdb.net/games/robot-detour",
+      "albums": [
+        {
+          "album_name": "Robot Detour (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0C4Hv6V0nTEOIybNGvZ0O7",
+          "apple_music_url": "https://music.apple.com/us/album/robot-detour-original-game-soundtrack-ep/1781856119",
           "album_link_url": ""
         }
       ]
