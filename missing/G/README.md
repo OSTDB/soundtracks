@@ -7328,7 +7328,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gunbuds | 134895 | [134895-gunbuds.json](./134895-gunbuds.json) |
 | Guncaster | 142417 | [142417-guncaster.json](./142417-guncaster.json) |
 | Guncho | 194751 | [194751-guncho.json](./194751-guncho.json) |
-| Guncho | 275604 | [275604-guncho.json](./275604-guncho.json) |
 | Guncom 2 | 43532 | [43532-guncom-2.json](./43532-guncom-2.json) |
 | Guncraft | 10382 | [10382-guncraft.json](./10382-guncraft.json) |
 | Gundam 0079: The War for Earth | 70795 | [70795-gundam-0079-the-war-for-earth.json](./70795-gundam-0079-the-war-for-earth.json) |
