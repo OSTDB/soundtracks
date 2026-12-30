@@ -3084,6 +3084,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Élan Vital | 114545 | [114545-elan-vital.json](./114545-elan-vital.json) |
 | Équipe Actimel contre les Mégakrasses | 436077 | [436077-equipe-actimel-contre-les-megakrasses.json](./436077-equipe-actimel-contre-les-megakrasses.json) |
 | Été | 118265 | [118265-ete.json](./118265-ete.json) |
+| Éternel Candidat 27 | 439812 | [439812-eternel-candidat-27.json](./439812-eternel-candidat-27.json) |
 | ​Gooseball Playdate: Plus Slingshot / Spars | 271699 | [271699-gooseball-playdate-plus-slingshot-spars.json](./271699-gooseball-playdate-plus-slingshot-spars.json) |
 | Île d'Or | 335517 | [335517-ile-dor.json](./335517-ile-dor.json) |
 | İnsignis | 334385 | [334385-insignis.json](./334385-insignis.json) |
