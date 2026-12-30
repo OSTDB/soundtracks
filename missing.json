@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T04:37:16.283Z",
-  "total_missing": 232699,
+  "generated_at": "2026-12-30T04:49:25.446Z",
+  "total_missing": 232696,
   "games": [
     {
       "igdb_id": 191680,
@@ -254740,11 +254740,6 @@
       "igdb_id": 194998,
       "game_name": "Easter Bunny",
       "file": "missing/E/194998-easter-bunny.json"
-    },
-    {
-      "igdb_id": 278154,
-      "game_name": "Easter Bunny",
-      "file": "missing/E/278154-easter-bunny.json"
     },
     {
       "igdb_id": 186270,
@@ -1031922,11 +1031917,6 @@
       "file": "missing/T/95146-tower-expanse.json"
     },
     {
-      "igdb_id": 278248,
-      "game_name": "Tower Factory",
-      "file": "missing/T/278248-tower-factory.json"
-    },
-    {
       "igdb_id": 211643,
       "game_name": "Tower Fall",
       "file": "missing/T/211643-tower-fall.json"
@@ -1140220,11 +1140210,6 @@
       "igdb_id": 360694,
       "game_name": "Xeno Rangers",
       "file": "missing/X/360694-xeno-rangers.json"
-    },
-    {
-      "igdb_id": 278351,
-      "game_name": "Xeno Runners",
-      "file": "missing/X/278351-xeno-runners.json"
     },
     {
       "igdb_id": 146884,
