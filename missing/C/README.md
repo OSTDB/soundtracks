@@ -6251,7 +6251,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Closet Monsters | 91284 | [91284-closet-monsters.json](./91284-closet-monsters.json) |
 | Closet Organizer | 208913 | [208913-closet-organizer.json](./208913-closet-organizer.json) |
 | Closets | 135621 | [135621-closets.json](./135621-closets.json) |
-| Closing Shift | 279895 | [279895-closing-shift.json](./279895-closing-shift.json) |
 | Closing Shift | 412551 | [412551-closing-shift.json](./412551-closing-shift.json) |
 | Closing Spaces | 178898 | [178898-closing-spaces.json](./178898-closing-spaces.json) |
 | Closure | 201622 | [201622-closure.json](./201622-closure.json) |
