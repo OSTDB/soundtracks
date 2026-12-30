@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T07:06:04.682Z",
-  "total_soundtracks": 5473,
+  "generated_at": "2026-12-30T07:15:54.514Z",
+  "total_soundtracks": 5474,
   "games": [
     {
       "igdb_id": 292844,
@@ -52755,6 +52755,19 @@
           "album_name": "Stellaris (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5hCoZYvVBKqOBst0qfgApe",
           "apple_music_url": "https://music.apple.com/us/album/stellaris-original-game-soundtrack/1482151592",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 272910,
+      "game_name": "Stellaris: Astral Planes",
+      "game_url": "https://ostdb.net/games/stellaris-astral-planes",
+      "albums": [
+        {
+          "album_name": "Stellaris: Astral Planes (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4RjhsQuKn3VLHqD6oN6dp1",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
