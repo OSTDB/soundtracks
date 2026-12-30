@@ -4177,6 +4177,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Segfault | 75430 | [75430-segfault.json](./75430-segfault.json) |
 | Segle | 311976 | [311976-segle.json](./311976-segle.json) |
 | Segment | 93728 | [93728-segment.json](./93728-segment.json) |
+| Segwheel | 439681 | [439681-segwheel.json](./439681-segwheel.json) |
 | Sehoni Island: Monsters and Adventures | 236843 | [236843-sehoni-island-monsters-and-adventures.json](./236843-sehoni-island-monsters-and-adventures.json) |
 | Sei Monmusu Festival!! Omatsuri da yo Zen'in Shuugou! | 77370 | [77370-sei-monmusu-festival-omatsuri-da-yo-zenin-shuugou.json](./77370-sei-monmusu-festival-omatsuri-da-yo-zenin-shuugou.json) |
 | Sei Monmusu Gakuen | 77606 | [77606-sei-monmusu-gakuen.json](./77606-sei-monmusu-gakuen.json) |
@@ -13498,6 +13499,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solo King: Single Player - Texas Hold'em Poker | 130130 | [130130-solo-king-single-player-texas-holdem-poker.json](./130130-solo-king-single-player-texas-holdem-poker.json) |
 | Solo Knight | 193927 | [193927-solo-knight.json](./193927-solo-knight.json) |
 | Solo Leveling: Arise | 188574 | [188574-solo-leveling-arise.json](./188574-solo-leveling-arise.json) |
+| Solo Mode | 439720 | [439720-solo-mode.json](./439720-solo-mode.json) |
 | Solo Noble | 175374 | [175374-solo-noble.json](./175374-solo-noble.json) |
 | Solo Oasis: Unlimited Places | 438790 | [438790-solo-oasis-unlimited-places.json](./438790-solo-oasis-unlimited-places.json) |
 | Solo Records | 177936 | [177936-solo-records.json](./177936-solo-records.json) |
@@ -16151,6 +16153,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Space Raiders | 52000 | [52000-space-raiders.json](./52000-space-raiders.json) |
 | Space Raiders in Space | 138622 | [138622-space-raiders-in-space.json](./138622-space-raiders-in-space.json) |
 | Space Raiders in Space + Clumsy Rush | 230406 | [230406-space-raiders-in-space-clumsy-rush.json](./230406-space-raiders-in-space-clumsy-rush.json) |
+| Space Rancher | 439689 | [439689-space-rancher.json](./439689-space-rancher.json) |
 | Space Ranger | 54570 | [54570-space-ranger.json](./54570-space-ranger.json) |
 | Space Ranger ASK | 33316 | [33316-space-ranger-ask.json](./33316-space-ranger-ask.json) |
 | Space Ranger VR | 130231 | [130231-space-ranger-vr.json](./130231-space-ranger-vr.json) |
@@ -24308,6 +24311,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Summon Quest | 291980 | [291980-summon-quest.json](./291980-summon-quest.json) |
 | Summon The Dudes! | 339480 | [339480-summon-the-dudes.json](./339480-summon-the-dudes.json) |
 | Summon: Joint Escape | 318672 | [318672-summon-joint-escape.json](./318672-summon-joint-escape.json) |
+| Summon'lidays | 439723 | [439723-summonlidays.json](./439723-summonlidays.json) |
 | Summoner | 320489 | [320489-summoner.json](./320489-summoner.json) |
 | Summoner 2 | 4186 | [4186-summoner-2.json](./4186-summoner-2.json) |
 | Summoner Apprentice | 158572 | [158572-summoner-apprentice.json](./158572-summoner-apprentice.json) |
@@ -29113,6 +29117,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sydney Hunter Collection | 251715 | [251715-sydney-hunter-collection.json](./251715-sydney-hunter-collection.json) |
 | Sydney Shark | 275486 | [275486-sydney-shark.json](./275486-sydney-shark.json) |
 | Sydney Treads the Catwalk | 71687 | [71687-sydney-treads-the-catwalk.json](./71687-sydney-treads-the-catwalk.json) |
+| Syf | 439702 | [439702-syf.json](./439702-syf.json) |
 | Syko Swinger | 97235 | [97235-syko-swinger.json](./97235-syko-swinger.json) |
 | SyLestia | 125957 | [125957-sylestia.json](./125957-sylestia.json) |
 | Sylia | 10893 | [10893-sylia.json](./10893-sylia.json) |
