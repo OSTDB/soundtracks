@@ -1747,7 +1747,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Carnival King | 51127 | [51127-carnival-king.json](./51127-carnival-king.json) |
 | Carnival Massacre | 25701 | [25701-carnival-massacre.json](./25701-carnival-massacre.json) |
 | Carnival of Gods: Oppression | 208536 | [208536-carnival-of-gods-oppression.json](./208536-carnival-of-gods-oppression.json) |
-| Carnival of Shadows | 287327 | [287327-carnival-of-shadows.json](./287327-carnival-of-shadows.json) |
 | Carnival of the Animals | 76910 | [76910-carnival-of-the-animals.json](./76910-carnival-of-the-animals.json) |
 | Carnival Rhythm | 212575 | [212575-carnival-rhythm.json](./212575-carnival-rhythm.json) |
 | Carnival VR Orientation | 150395 | [150395-carnival-vr-orientation.json](./150395-carnival-vr-orientation.json) |
