@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T04:36:14.708Z",
-  "total_soundtracks": 5435,
+  "generated_at": "2026-12-30T04:46:26.119Z",
+  "total_soundtracks": 5438,
   "games": [
     {
       "igdb_id": 292844,
@@ -16792,6 +16792,19 @@
           "album_name": "Earthworms (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/523GUNEStwiepZm422AHNg",
           "apple_music_url": "https://music.apple.com/us/album/earthworms-original-game-soundtrack/1533810241",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 278154,
+      "game_name": "Easter Bunny",
+      "game_url": "https://ostdb.net/games/easter-bunny",
+      "albums": [
+        {
+          "album_name": "The Easter Bunny (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/26yntPJ7GLYHYOJC8PUPjp",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -60479,6 +60492,19 @@
       ]
     },
     {
+      "igdb_id": 278248,
+      "game_name": "Tower Factory",
+      "game_url": "https://ostdb.net/games/tower-factory",
+      "albums": [
+        {
+          "album_name": "Tower Factory (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5euBgRqIfDyjf0t3XszcEQ",
+          "apple_music_url": "https://music.apple.com/us/album/tower-factory-original-soundtrack-ep/6766805278",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 75968,
       "game_name": "Tower Fortress",
       "game_url": "https://ostdb.net/games/tower-fortress",
@@ -66109,6 +66135,19 @@
           "album_name": "Xena: Warrior Princess, Volume Four (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/30sDSmnAhYHRo7Cgc8ICvx",
           "apple_music_url": "https://music.apple.com/us/album/xena-warrior-princess-vol-four-original-soundtrack/1443722105",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 278351,
+      "game_name": "Xeno Runners",
+      "game_url": "https://ostdb.net/games/xeno-runners",
+      "albums": [
+        {
+          "album_name": "Xeno Runners (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0yTaJ4ED9b31tKhbGYTIfn",
+          "apple_music_url": "https://music.apple.com/us/album/xeno-runners-original-game-soundtrack/1755648537",
           "album_link_url": ""
         }
       ]
