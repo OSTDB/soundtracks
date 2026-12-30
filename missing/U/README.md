@@ -2474,7 +2474,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Untold Stories 8: Burnout Fantasy | 355141 | [355141-untold-stories-8-burnout-fantasy.json](./355141-untold-stories-8-burnout-fantasy.json) |
 | Untold Story | 143205 | [143205-untold-story.json](./143205-untold-story.json) |
 | Untold Story | 311636 | [311636-untold-story.json](./311636-untold-story.json) |
-| Untold Tales of Citadale: The Shadow Maker | 272228 | [272228-untold-tales-of-citadale-the-shadow-maker.json](./272228-untold-tales-of-citadale-the-shadow-maker.json) |
 | Untold Tales: A Scarlet Way | 312567 | [312567-untold-tales-a-scarlet-way.json](./312567-untold-tales-a-scarlet-way.json) |
 | Untouchable | 101594 | [101594-untouchable.json](./101594-untouchable.json) |
 | Untouchable | 195063 | [195063-untouchable.json](./195063-untouchable.json) |
