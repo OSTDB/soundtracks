@@ -3465,6 +3465,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eternal Radiance | 128856 | [128856-eternal-radiance.json](./128856-eternal-radiance.json) |
 | Eternal Realm | 35156 | [35156-eternal-realm.json](./35156-eternal-realm.json) |
 | Eternal Realm II: Dark Matter | 111951 | [111951-eternal-realm-ii-dark-matter.json](./111951-eternal-realm-ii-dark-matter.json) |
+| Eternal Realms | 439758 | [439758-eternal-realms.json](./439758-eternal-realms.json) |
 | Eternal Remnant: The First Chapter | 195411 | [195411-eternal-remnant-the-first-chapter.json](./195411-eternal-remnant-the-first-chapter.json) |
 | Eternal Return | 31290 | [31290-eternal-return.json](./31290-eternal-return.json) |
 | Eternal Return: Character Pack | 197473 | [197473-eternal-return-character-pack.json](./197473-eternal-return-character-pack.json) |
