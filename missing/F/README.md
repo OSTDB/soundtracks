@@ -3620,7 +3620,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Final Notice | 351112 | [351112-final-notice.json](./351112-final-notice.json) |
 | Final Orbit 2 | 137164 | [137164-final-orbit-2.json](./137164-final-orbit-2.json) |
 | Final Outpost: Definitive Edition | 315985 | [315985-final-outpost-definitive-edition.json](./315985-final-outpost-definitive-edition.json) |
-| Final Paradox | 280351 | [280351-final-paradox.json](./280351-final-paradox.json) |
 | Final Pilot | 152559 | [152559-final-pilot.json](./152559-final-pilot.json) |
 | Final Profit: A Shop RPG | 196721 | [196721-final-profit-a-shop-rpg.json](./196721-final-profit-a-shop-rpg.json) |
 | Final Prophet | 37420 | [37420-final-prophet.json](./37420-final-prophet.json) |
