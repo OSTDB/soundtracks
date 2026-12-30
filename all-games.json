@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T03:16:05.127Z",
-  "total_soundtracks": 5398,
+  "generated_at": "2026-12-30T03:26:12.694Z",
+  "total_soundtracks": 5403,
   "games": [
     {
       "igdb_id": 292844,
@@ -1662,6 +1662,19 @@
           "album_name": "Air Twister (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0qbN1qYALctvd0DcSEHKOF",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 281030,
+      "game_name": "Airborne",
+      "game_url": "https://ostdb.net/games/airborne",
+      "albums": [
+        {
+          "album_name": "Airborne (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2GABnJo8lE6InpRVtz6XTX",
+          "apple_music_url": "https://music.apple.com/us/album/airborne-original-game-soundtrack/1724064510",
           "album_link_url": ""
         }
       ]
@@ -11848,6 +11861,19 @@
       ]
     },
     {
+      "igdb_id": 280998,
+      "game_name": "Cruel",
+      "game_url": "https://ostdb.net/games/cruel",
+      "albums": [
+        {
+          "album_name": "CRUEL (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/50iJOaVWHCFcixyNYauZPP",
+          "apple_music_url": "https://music.apple.com/us/album/cruel-original-game-soundtrack/1804662565",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 303441,
       "game_name": "Crunky's Fun Rager",
       "game_url": "https://ostdb.net/games/crunkys-fun-rager",
@@ -16623,6 +16649,19 @@
           "album_name": "éalú (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/011AKpcst6ILRQXkrYBmyg",
           "apple_music_url": "https://music.apple.com/us/album/%C3%A9al%C3%BA-original-game-soundtrack/1843411076",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 281015,
+      "game_name": "Earthion",
+      "game_url": "https://ostdb.net/games/earthion",
+      "albums": [
+        {
+          "album_name": "Earthion (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/26JRrjATVhDP8FO99MB8vW",
+          "apple_music_url": "https://music.apple.com/us/album/earthion-original-soundtrack/1850675982",
           "album_link_url": ""
         }
       ]
@@ -42288,6 +42327,19 @@
       ]
     },
     {
+      "igdb_id": 281051,
+      "game_name": "Qix",
+      "game_url": "https://ostdb.net/games/qix",
+      "albums": [
+        {
+          "album_name": "QIX++ (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/qix-original-soundtrack/996875568",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 354547,
       "game_name": "QQQbeats!!!",
       "game_url": "https://ostdb.net/games/qqqbeats",
@@ -59415,6 +59467,19 @@
           "album_name": "Titanfall 2 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6obLTHdJ6Dt2fubk4iP9QB",
           "apple_music_url": "https://music.apple.com/us/album/titanfall-2-original-soundtrack/1499557009",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 281425,
+      "game_name": "To Die in the Shade",
+      "game_url": "https://ostdb.net/games/to-die-in-the-shade",
+      "albums": [
+        {
+          "album_name": "To Die in the Shade (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3Ghb9DCTBM9YiLkdKonURO",
+          "apple_music_url": "https://music.apple.com/us/album/to-die-in-the-shade-original-game-soundtrack-ep/1813205446",
           "album_link_url": ""
         }
       ]
