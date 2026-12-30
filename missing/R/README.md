@@ -2732,7 +2732,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Realms of Exether | 356269 | [356269-realms-of-exether.json](./356269-realms-of-exether.json) |
 | Realms of Flow | 253591 | [253591-realms-of-flow.json](./253591-realms-of-flow.json) |
 | Realms of Illusion: Sentinel | 25485 | [25485-realms-of-illusion-sentinel.json](./25485-realms-of-illusion-sentinel.json) |
-| Realms of Madness | 280261 | [280261-realms-of-madness.json](./280261-realms-of-madness.json) |
 | Realms of Pixel | 333553 | [333553-realms-of-pixel.json](./333553-realms-of-pixel.json) |
 | Realms of Riddles: Wizards'Keep | 273794 | [273794-realms-of-riddles-wizardskeep.json](./273794-realms-of-riddles-wizardskeep.json) |
 | Realms of Supremacy | 102191 | [102191-realms-of-supremacy.json](./102191-realms-of-supremacy.json) |
