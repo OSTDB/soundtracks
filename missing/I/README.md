@@ -1586,6 +1586,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Impossible Mission II | 12154 | [12154-impossible-mission-ii.json](./12154-impossible-mission-ii.json) |
 | Impossible Mission Remastered | 171358 | [171358-impossible-mission-remastered.json](./171358-impossible-mission-remastered.json) |
 | Impossible Pixels | 140867 | [140867-impossible-pixels.json](./140867-impossible-pixels.json) |
+| Impossible Pop | 439678 | [439678-impossible-pop.json](./439678-impossible-pop.json) |
 | Impossible Road | 22158 | [22158-impossible-road.json](./22158-impossible-road.json) |
 | Impossible Road 2 | 278688 | [278688-impossible-road-2.json](./278688-impossible-road-2.json) |
 | Impossible Runner | 86296 | [86296-impossible-runner.json](./86296-impossible-runner.json) |
