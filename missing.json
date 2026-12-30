@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T03:46:42.181Z",
-  "total_missing": 232726,
+  "generated_at": "2026-12-30T03:57:17.514Z",
+  "total_missing": 232720,
   "games": [
     {
       "igdb_id": 191680,
@@ -297677,11 +297677,6 @@
       "file": "missing/F/315985-final-outpost-definitive-edition.json"
     },
     {
-      "igdb_id": 280351,
-      "game_name": "Final Paradox",
-      "file": "missing/F/280351-final-paradox.json"
-    },
-    {
       "igdb_id": 152559,
       "game_name": "Final Pilot",
       "file": "missing/F/152559-final-pilot.json"
@@ -366132,11 +366127,6 @@
       "file": "missing/H/121857-hallway-simulator-2020.json"
     },
     {
-      "igdb_id": 280421,
-      "game_name": "Hallways",
-      "file": "missing/H/280421-hallways.json"
-    },
-    {
       "igdb_id": 178812,
       "game_name": "Hallways of Fear",
       "file": "missing/H/178812-hallways-of-fear.json"
@@ -429172,11 +429162,6 @@
       "file": "missing/I/110780-its-good-to-be-a-pirate.json"
     },
     {
-      "igdb_id": 280401,
-      "game_name": "It's Grim Up North",
-      "file": "missing/I/280401-its-grim-up-north.json"
-    },
-    {
       "igdb_id": 199138,
       "game_name": "It's Hard Being a Dog",
       "file": "missing/I/199138-its-hard-being-a-dog.json"
@@ -457670,11 +457655,6 @@
       "igdb_id": 436986,
       "game_name": "Kingdom's Conflict",
       "file": "missing/K/436986-kingdoms-conflict.json"
-    },
-    {
-      "igdb_id": 280095,
-      "game_name": "Kingdom's Deck",
-      "file": "missing/K/280095-kingdoms-deck.json"
     },
     {
       "igdb_id": 207610,
@@ -1080322,11 +1080302,6 @@
       "file": "missing/V/194047-valkyrie-rush.json"
     },
     {
-      "igdb_id": 280437,
-      "game_name": "Valkyrie Saga",
-      "file": "missing/V/280437-valkyrie-saga.json"
-    },
-    {
       "igdb_id": 189991,
       "game_name": "Valkyrie Spirits",
       "file": "missing/V/189991-valkyrie-spirits.json"
@@ -1134115,11 +1134090,6 @@
       "igdb_id": 352242,
       "game_name": "Worldshadow",
       "file": "missing/W/352242-worldshadow.json"
-    },
-    {
-      "igdb_id": 280099,
-      "game_name": "WorldShaper Idle",
-      "file": "missing/W/280099-worldshaper-idle.json"
     },
     {
       "igdb_id": 21581,
