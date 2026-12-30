@@ -297,7 +297,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jailbreak Simulator | 121482 | [121482-jailbreak-simulator.json](./121482-jailbreak-simulator.json) |
 | Jailbreak: The Ultimate Escape | 256260 | [256260-jailbreak-the-ultimate-escape.json](./256260-jailbreak-the-ultimate-escape.json) |
 | Jailbreak!: Source | 165134 | [165134-jailbreak-source.json](./165134-jailbreak-source.json) |
-| JailBreaker | 274775 | [274775-jailbreaker.json](./274775-jailbreaker.json) |
 | JailBreaker | 98478 | [98478-jailbreaker.json](./98478-jailbreaker.json) |
 | Jaja-Kun Jr. Denshouki | 49612 | [49612-jaja-kun-jr-denshouki.json](./49612-jaja-kun-jr-denshouki.json) |
 | JaJaMaru Gekimaden: Maboroshi no Kinmajou | 48458 | [48458-jajamaru-gekimaden-maboroshi-no-kinmajou.json](./48458-jajamaru-gekimaden-maboroshi-no-kinmajou.json) |
