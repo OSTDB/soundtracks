@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T00:46:27.588Z",
-  "total_missing": 232770,
+  "generated_at": "2026-12-30T00:57:07.124Z",
+  "total_missing": 232766,
   "games": [
     {
       "igdb_id": 191680,
@@ -127537,11 +127537,6 @@
       "file": "missing/B/128738-bump.json"
     },
     {
-      "igdb_id": 286906,
-      "game_name": "BUMP! Superbrawl",
-      "file": "missing/B/286906-bump-superbrawl.json"
-    },
-    {
       "igdb_id": 106960,
       "game_name": "Bump.io: Arena of Bumper",
       "file": "missing/B/106960-bump-io-arena-of-bumper.json"
@@ -149105,11 +149100,6 @@
       "igdb_id": 253998,
       "game_name": "Chase",
       "file": "missing/C/253998-chase.json"
-    },
-    {
-      "igdb_id": 286775,
-      "game_name": "Chase",
-      "file": "missing/C/286775-chase.json"
     },
     {
       "igdb_id": 317902,
@@ -323835,11 +323825,6 @@
       "igdb_id": 106170,
       "game_name": "Fusion Dots",
       "file": "missing/F/106170-fusion-dots.json"
-    },
-    {
-      "igdb_id": 286350,
-      "game_name": "Fusion Fling",
-      "file": "missing/F/286350-fusion-fling.json"
     },
     {
       "igdb_id": 116450,
@@ -1065640,11 +1065625,6 @@
       "igdb_id": 283814,
       "game_name": "Ultimate Mortal Kombat 3",
       "file": "missing/U/283814-ultimate-mortal-kombat-3.json"
-    },
-    {
-      "igdb_id": 286690,
-      "game_name": "Ultimate Mortal Kombat 3",
-      "file": "missing/U/286690-ultimate-mortal-kombat-3.json"
     },
     {
       "igdb_id": 308711,
