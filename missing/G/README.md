@@ -2804,6 +2804,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gintama Kabuki District Great Action Movie | 51463 | [51463-gintama-kabuki-district-great-action-movie.json](./51463-gintama-kabuki-district-great-action-movie.json) |
 | Gintama no Sugoroku | 51461 | [51461-gintama-no-sugoroku.json](./51461-gintama-no-sugoroku.json) |
 | Gintama Rumble | 51464 | [51464-gintama-rumble.json](./51464-gintama-rumble.json) |
+| Gintama Rumble Recomp | 439779 | [439779-gintama-rumble-recomp.json](./439779-gintama-rumble-recomp.json) |
 | Gintama: Gintoki vs. Hijikata!? Kabukichou Gintama Dai-soudatsusen!! | 124566 | [124566-gintama-gintoki-vs-hijikata-kabukichou-gintama-dai-soudatsusen.json](./124566-gintama-gintoki-vs-hijikata-kabukichou-gintama-dai-soudatsusen.json) |
 | Gintama: Gintoki vs. Hijikata!? The Kabukicho Silver Ball Competition!! | 51454 | [51454-gintama-gintoki-vs-hijikata-the-kabukicho-silver-ball-competition.json](./51454-gintama-gintoki-vs-hijikata-the-kabukicho-silver-ball-competition.json) |
 | Gintama: Silver Ball Quest - Gin Changed Jobs and Saved the World | 51459 | [51459-gintama-silver-ball-quest-gin-changed-jobs-and-saved-the-world.json](./51459-gintama-silver-ball-quest-gin-changed-jobs-and-saved-the-world.json) |
@@ -3073,6 +3074,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Glasswinged Ascension | 46484 | [46484-glasswinged-ascension.json](./46484-glasswinged-ascension.json) |
 | Glaxxons | 92945 | [92945-glaxxons.json](./92945-glaxxons.json) |
 | Glaze Cup: Journey to the West | 164156 | [164156-glaze-cup-journey-to-the-west.json](./164156-glaze-cup-journey-to-the-west.json) |
+| Gleam | 439796 | [439796-gleam.json](./439796-gleam.json) |
 | Gleam and The Eternal Night | 274075 | [274075-gleam-and-the-eternal-night.json](./274075-gleam-and-the-eternal-night.json) |
 | Gleam of Fire | 105817 | [105817-gleam-of-fire.json](./105817-gleam-of-fire.json) |
 | Gleamlight | 127304 | [127304-gleamlight.json](./127304-gleamlight.json) |
