@@ -9106,7 +9106,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rosaline | 343043 | [343043-rosaline.json](./343043-rosaline.json) |
 | Rosario + Vampire Capu 2: The Rhapsody of Love and Dreams | 68398 | [68398-rosario-vampire-capu-2-the-rhapsody-of-love-and-dreams.json](./68398-rosario-vampire-capu-2-the-rhapsody-of-love-and-dreams.json) |
 | Rosario + Vampire: Tanabata no Miss Yokai Gakuen | 58727 | [58727-rosario-vampire-tanabata-no-miss-yokai-gakuen.json](./58727-rosario-vampire-tanabata-no-miss-yokai-gakuen.json) |
-| Rosas are Red | 280777 | [280777-rosas-are-red.json](./280777-rosas-are-red.json) |
 | Rosco McQueen: Firefighter Extreme | 44899 | [44899-rosco-mcqueen-firefighter-extreme.json](./44899-rosco-mcqueen-firefighter-extreme.json) |
 | Roscosmas Landing | 162080 | [162080-roscosmas-landing.json](./162080-roscosmas-landing.json) |
 | Rose | 236374 | [236374-rose.json](./236374-rose.json) |
