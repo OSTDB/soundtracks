@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T07:36:09.593Z",
-  "total_soundtracks": 5482,
+  "generated_at": "2026-12-30T07:46:14.736Z",
+  "total_soundtracks": 5487,
   "games": [
     {
       "igdb_id": 292844,
@@ -34390,6 +34390,19 @@
       ]
     },
     {
+      "igdb_id": 272598,
+      "game_name": "Methods: The Illusion Murders",
+      "game_url": "https://ostdb.net/games/methods-the-illusion-murders",
+      "albums": [
+        {
+          "album_name": "Methods: The Illusion Murders (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0FPZEknWxBYAZN7TVtkLLA",
+          "apple_music_url": "https://music.apple.com/us/album/methods-the-illusion-murders-original-videogame/1604020664",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 495,
       "game_name": "Metro 2033",
       "game_url": "https://ostdb.net/games/metro-2033",
@@ -42406,6 +42419,19 @@
       ]
     },
     {
+      "igdb_id": 272216,
+      "game_name": "Princess Pomu and the 5 Moons",
+      "game_url": "https://ostdb.net/games/princess-pomu-and-the-5-moons",
+      "albums": [
+        {
+          "album_name": "Princess Pomu and the 5 Moons (Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/19k4TqJge2ErIurYb7V1Tv",
+          "apple_music_url": "https://music.apple.com/us/album/princess-pomu-and-the-5-moons-soundtrack/6784796605",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 358539,
       "game_name": "Pritto Prisoner",
       "game_url": "https://ostdb.net/games/pritto-prisoner",
@@ -46881,6 +46907,19 @@
           "album_name": "Sagas of Lumin (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5zE08ijoFaEfEiclz84giD",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 272590,
+      "game_name": "Sailaway III",
+      "game_url": "https://ostdb.net/games/sailaway-iii",
+      "albums": [
+        {
+          "album_name": "Sailaway III (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/10tnFVMjsa7vc4kkKhYkSl",
+          "apple_music_url": "https://music.apple.com/us/album/sailaway-iii-original-soundtrack/1762639245",
           "album_link_url": ""
         }
       ]
@@ -62822,6 +62861,19 @@
       ]
     },
     {
+      "igdb_id": 272228,
+      "game_name": "Untold Tales of Citadale: The Shadow Maker",
+      "game_url": "https://ostdb.net/games/untold-tales-of-citadale-the-shadow-maker",
+      "albums": [
+        {
+          "album_name": "Untold Tales of Citadale: The Shadow Maker (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3X3vjmEfWenBGRYZGVuLRf",
+          "apple_music_url": "https://music.apple.com/us/album/untold-tales-of-citadale-the-shadow-maker-original/1711961239",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 25314,
       "game_name": "Unworthy",
       "game_url": "https://ostdb.net/games/unworthy",
@@ -63917,6 +63969,19 @@
           "album_name": "Voxel Eras Volume Alpha (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ACZvurvrHBl7GmLNtksEm",
           "apple_music_url": "https://music.apple.com/us/album/voxel-eras-volume-alpha-original-video-game-soundtrack/6824338367",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 272585,
+      "game_name": "Voxile",
+      "game_url": "https://ostdb.net/games/voxile",
+      "albums": [
+        {
+          "album_name": "Voxile (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7gbxmcfuIRxW9jbDdaegnS",
+          "apple_music_url": "https://music.apple.com/us/album/voxile-original-game-soundtrack/1842441667",
           "album_link_url": ""
         }
       ]
