@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T02:45:54.407Z",
-  "total_soundtracks": 5387,
+  "generated_at": "2026-12-30T02:56:22.191Z",
+  "total_soundtracks": 5394,
   "games": [
     {
       "igdb_id": 292844,
@@ -13101,6 +13101,19 @@
       ]
     },
     {
+      "igdb_id": 282415,
+      "game_name": "Dead Estate: Assignment Anya",
+      "game_url": "https://ostdb.net/games/dead-estate-assignment-anya",
+      "albums": [
+        {
+          "album_name": "Dead Estate: Assignment Anya (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0hzwSCvpmAqivx9Ym6kvK3",
+          "apple_music_url": "https://music.apple.com/us/album/dead-estate-assignment-anya-original-game-soundtrack/1788409220",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 334669,
       "game_name": "Dead In Antares",
       "game_url": "https://ostdb.net/games/dead-in-antares",
@@ -21196,6 +21209,19 @@
           "album_name": "Frogun Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1Lb82zadlcJ94haFbv4mL3",
           "apple_music_url": "https://music.apple.com/us/album/frogun-original-soundtrack/1649647806",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 282139,
+      "game_name": "From Nava",
+      "game_url": "https://ostdb.net/games/from-nava",
+      "albums": [
+        {
+          "album_name": "From Nava (Original Game Soundtrack) - Single",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/from-nava-original-game-soundtrack-single/1699357734",
           "album_link_url": ""
         }
       ]
@@ -60433,6 +60459,19 @@
       ]
     },
     {
+      "igdb_id": 282272,
+      "game_name": "Tricky Madness",
+      "game_url": "https://ostdb.net/games/tricky-madness",
+      "albums": [
+        {
+          "album_name": "Tricky Madness (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3Rbexrjh8n0q2B3Dvh4Xkj",
+          "apple_music_url": "https://music.apple.com/us/album/tricky-madness-original-game-soundtrack/1780343475",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 21623,
       "game_name": "Tricky Towers",
       "game_url": "https://ostdb.net/games/tricky-towers",
@@ -60654,6 +60693,19 @@
           "album_name": "TRYANGLE: SHAPES WARFARE (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5LTyU0gHNKHv0ltljclFmJ",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 282423,
+      "game_name": "Tsuki Adventure 2",
+      "game_url": "https://ostdb.net/games/tsuki-adventure-2",
+      "albums": [
+        {
+          "album_name": "Tsuki Adventure 2 (Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/77fk9fjFh0VoIv72dPYZ32",
+          "apple_music_url": "https://music.apple.com/us/album/tsuki-adventure-2-game-soundtrack/6773790657",
           "album_link_url": ""
         }
       ]
@@ -64621,6 +64673,19 @@
       ]
     },
     {
+      "igdb_id": 282197,
+      "game_name": "Wolf Peak: The Case of Ruth Choi",
+      "game_url": "https://ostdb.net/games/wolf-peak-the-case-of-ruth-choi",
+      "albums": [
+        {
+          "album_name": "Wolf Peak: The Case of Ruth Choi (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/16eDw45HkZi2aUZvCmhLkz",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 36952,
       "game_name": "Wolfenstein II: The New Colossus",
       "game_url": "https://ostdb.net/games/wolfenstein-ii-the-new-colossus",
@@ -65451,6 +65516,19 @@
       ]
     },
     {
+      "igdb_id": 282202,
+      "game_name": "X4: Timelines",
+      "game_url": "https://ostdb.net/games/x4-timelines",
+      "albums": [
+        {
+          "album_name": "X4: Timelines (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6a82VIYsXE2V5ph2hQUQU8",
+          "apple_music_url": "https://music.apple.com/us/album/x4-timelines-original-soundtrack/1753453126",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 10919,
       "game_name": "XCOM 2",
       "game_url": "https://ostdb.net/games/xcom-2",
@@ -65861,6 +65939,19 @@
           "album_name": "Yoru Ga Kuru! -Square of the Moon- Remastered Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/3rHKkWdck6j6iUk4KAa9ht",
           "apple_music_url": "https://music.apple.com/us/album/yoru-ga-kuru-square-of-the-moon-remastered/1740985795",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 282189,
+      "game_name": "You Can Save Everyone",
+      "game_url": "https://ostdb.net/games/you-can-save-everyone",
+      "albums": [
+        {
+          "album_name": "You Can Save Everyone (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7Hlo5xSzGiZObR7JtbA2Uk",
+          "apple_music_url": "https://music.apple.com/us/album/you-can-save-everyone-official-game-soundtrack/1766820033",
           "album_link_url": ""
         }
       ]
