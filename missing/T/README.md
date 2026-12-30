@@ -3490,7 +3490,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Temtem: Collector's Edition | 206674 | [206674-temtem-collectors-edition.json](./206674-temtem-collectors-edition.json) |
 | Temtem: Deluxe Edition | 212338 | [212338-temtem-deluxe-edition.json](./212338-temtem-deluxe-edition.json) |
 | Temtem: Showdown | 254718 | [254718-temtem-showdown.json](./254718-temtem-showdown.json) |
-| Temtem: Swarm | 287618 | [287618-temtem-swarm.json](./287618-temtem-swarm.json) |
 | Temujin | 8184 | [8184-temujin.json](./8184-temujin.json) |
 | Ten | 202770 | [202770-ten.json](./202770-ten.json) |
 | Ten 1K Games | 319526 | [319526-ten-1k-games.json](./319526-ten-1k-games.json) |
