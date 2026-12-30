@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T04:16:38.042Z",
-  "total_soundtracks": 5424,
+  "generated_at": "2026-12-30T04:26:15.904Z",
+  "total_soundtracks": 5430,
   "games": [
     {
       "igdb_id": 292844,
@@ -26285,6 +26285,19 @@
       ]
     },
     {
+      "igdb_id": 278806,
+      "game_name": "Hookah Haze",
+      "game_url": "https://ostdb.net/games/hookah-haze",
+      "albums": [
+        {
+          "album_name": "Hookah Haze -Original Soundtrack-",
+          "spotify_url": "https://open.spotify.com/album/3s0RtXD0lUZSWsCp2GROCe",
+          "apple_music_url": "https://music.apple.com/us/album/hookah-haze-original-soundtrack/1754148800",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 202141,
       "game_name": "Hooked on You: A Dead by Daylight Dating Sim",
       "game_url": "https://ostdb.net/games/hooked-on-you-a-dead-by-daylight-dating-sim",
@@ -35072,6 +35085,19 @@
       ]
     },
     {
+      "igdb_id": 279123,
+      "game_name": "Momento",
+      "game_url": "https://ostdb.net/games/momento",
+      "albums": [
+        {
+          "album_name": "Momento (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1ZBcjkP9zRwEHNhxCHTNNF",
+          "apple_music_url": "https://music.apple.com/us/album/momento-original-game-soundtrack/6770576705",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 17436,
       "game_name": "Momodora III",
       "game_url": "https://ostdb.net/games/momodora-iii",
@@ -37184,6 +37210,19 @@
           "album_name": "Night Call (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4QgsDkD1aiEv8M0w70vR88",
           "apple_music_url": "https://music.apple.com/us/album/night-call-original-soundtrack/1473002928",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 279104,
+      "game_name": "Night Feeder",
+      "game_url": "https://ostdb.net/games/night-feeder",
+      "albums": [
+        {
+          "album_name": "Night Feeder Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3m3RZW49BTuehAbqhcJMQC",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -40586,6 +40625,19 @@
           "spotify_url": "https://open.spotify.com/album/3LM4lHnGyNHnLIBVqcpp7o",
           "apple_music_url": "https://music.apple.com/us/album/pillars-of-eternity-ii-deadfire-original-soundtrack/1561048868",
           "album_link_url": "https://album.link/i/1561048868"
+        }
+      ]
+    },
+    {
+      "igdb_id": 278785,
+      "game_name": "Pinball Spire",
+      "game_url": "https://ostdb.net/games/pinball-spire",
+      "albums": [
+        {
+          "album_name": "Pinball Spire (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2R5pcyV0zh20O2Rx2bAD1k",
+          "apple_music_url": "https://music.apple.com/us/album/pinball-spire-original-soundtrack/1769730162",
+          "album_link_url": ""
         }
       ]
     },
@@ -52617,6 +52669,19 @@
       ]
     },
     {
+      "igdb_id": 278796,
+      "game_name": "Stray Cat Doors 3",
+      "game_url": "https://ostdb.net/games/stray-cat-doors-3",
+      "albums": [
+        {
+          "album_name": "Stray Cat Doors 3 Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4UtzfPq9fp8AvAxHrkox0k",
+          "apple_music_url": "https://music.apple.com/us/album/stray-cat-doors-3-original-soundtrack/6827525484",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 233576,
       "game_name": "Strayed Lights",
       "game_url": "https://ostdb.net/games/strayed-lights",
@@ -59792,6 +59857,19 @@
           "album_name": "Toast Ghost (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/53ljT1v0yqvYEnm8oA9Vjk",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 279132,
+      "game_name": "Tobla: Divine Path",
+      "game_url": "https://ostdb.net/games/tobla-divine-path",
+      "albums": [
+        {
+          "album_name": "Tobla - Divine Path (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1yatLuJEAYYG4xrzrUAtfE",
+          "apple_music_url": "https://music.apple.com/us/album/tobla-divine-path-original-soundtrack/1741617019",
           "album_link_url": ""
         }
       ]
