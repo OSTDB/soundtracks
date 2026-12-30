@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T04:46:26.119Z",
-  "total_soundtracks": 5438,
+  "generated_at": "2026-12-30T05:05:58.544Z",
+  "total_soundtracks": 5440,
   "games": [
     {
       "igdb_id": 292844,
@@ -9637,6 +9637,19 @@
           "album_name": "Celeste: Farewell (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6bVmGJJBkWfmSZKK4eeLBh",
           "apple_music_url": "https://music.apple.com/us/album/celeste-farewell-original-soundtrack/6813189300",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 277763,
+      "game_name": "Celestial Return",
+      "game_url": "https://ostdb.net/games/celestial-return",
+      "albums": [
+        {
+          "album_name": "Celestial Return (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/73ifLpDPGejgapTrPD1YwP",
+          "apple_music_url": "https://music.apple.com/us/album/celestial-return-original-soundtrack/6789609973",
           "album_link_url": ""
         }
       ]
@@ -29929,6 +29942,19 @@
           "album_name": "Kokoa (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4MHUSB22NwxyEpQLBDrcog",
           "apple_music_url": "https://music.apple.com/us/album/kokoa-original-game-soundtrack/1698857470",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 277599,
+      "game_name": "Konkwest",
+      "game_url": "https://ostdb.net/games/konkwest",
+      "albums": [
+        {
+          "album_name": "Konkwest (Original Game Soundtrack) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/konkwest-original-game-soundtrack-ep/1750225949",
           "album_link_url": ""
         }
       ]
