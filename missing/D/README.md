@@ -3980,7 +3980,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Demeritocracy or the Two Faces of Arias Ruth | 68388 | [68388-demeritocracy-or-the-two-faces-of-arias-ruth.json](./68388-demeritocracy-or-the-two-faces-of-arias-ruth.json) |
 | Demeter | 280059 | [280059-demeter.json](./280059-demeter.json) |
 | Demeter and Persephone | 138963 | [138963-demeter-and-persephone.json](./138963-demeter-and-persephone.json) |
-| Demeter: The Asklepios Chronicles | 279398 | [279398-demeter-the-asklepios-chronicles.json](./279398-demeter-the-asklepios-chronicles.json) |
 | Demetria Spirit | 166843 | [166843-demetria-spirit.json](./166843-demetria-spirit.json) |
 | Demetrios: The Big Cynical Adventure | 23425 | [23425-demetrios-the-big-cynical-adventure.json](./23425-demetrios-the-big-cynical-adventure.json) |
 | Demetrios: The BIG Cynical Adventure - Deluxe Edition | 52895 | [52895-demetrios-the-big-cynical-adventure-deluxe-edition.json](./52895-demetrios-the-big-cynical-adventure-deluxe-edition.json) |
