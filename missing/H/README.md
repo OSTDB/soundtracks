@@ -2386,7 +2386,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hearts++ | 88040 | [88040-hearts.json](./88040-hearts.json) |
 | Heartscape | 177467 | [177467-heartscape.json](./177467-heartscape.json) |
 | Heartseeker | 174935 | [174935-heartseeker.json](./174935-heartseeker.json) |
-| Heartshot | 278683 | [278683-heartshot.json](./278683-heartshot.json) |
 | Heartstop | 199510 | [199510-heartstop.json](./199510-heartstop.json) |
 | Heartstrings | 202371 | [202371-heartstrings.json](./202371-heartstrings.json) |
 | HeartWeaver | 322090 | [322090-heartweaver.json](./322090-heartweaver.json) |
