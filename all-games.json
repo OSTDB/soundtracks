@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T01:26:04.005Z",
-  "total_soundtracks": 5374,
+  "generated_at": "2026-12-30T01:36:17.972Z",
+  "total_soundtracks": 5378,
   "games": [
     {
       "igdb_id": 292844,
@@ -8740,6 +8740,19 @@
       ]
     },
     {
+      "igdb_id": 284560,
+      "game_name": "Cameo: CCTV Detective",
+      "game_url": "https://ostdb.net/games/cameo-cctv-detective",
+      "albums": [
+        {
+          "album_name": "Cameo: CCTV Detective (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6S3eQKYbZmkndqH5KOFED6",
+          "apple_music_url": "https://music.apple.com/us/album/cameo-cctv-detective-original-video-game-soundtrack/1517229418",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 401706,
       "game_name": "Candellum",
       "game_url": "https://ostdb.net/games/candellum",
@@ -9430,6 +9443,19 @@
           "album_name": "Catmouth Island (Extended Beach Party Edition Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7E3gfrA2ep68IadCNHaxPW",
           "apple_music_url": "https://music.apple.com/us/album/catmouth-island-extended-beach-party-edition-official/916726701",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 284802,
+      "game_name": "Cauldron",
+      "game_url": "https://ostdb.net/games/cauldron",
+      "albums": [
+        {
+          "album_name": "Cauldron (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4Irpz1xxQK3m3sxO6U8yjn",
+          "apple_music_url": "https://music.apple.com/us/album/cauldron-original-soundtrack/1820499377",
           "album_link_url": ""
         }
       ]
@@ -17938,6 +17964,19 @@
       ]
     },
     {
+      "igdb_id": 285108,
+      "game_name": "Europa Universalis IV: Utopia Holy Roman Empire Music Pack",
+      "game_url": "https://ostdb.net/games/europa-universalis-iv-utopia-holy-roman-empire-music-pack",
+      "albums": [
+        {
+          "album_name": "Europa Universalis IV - Utopia Holy Roman Empire Music Pack (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6jq6CgM9bwgwxzGid6hmvW",
+          "apple_music_url": "https://music.apple.com/us/album/europa-universalis-iv-utopia-holy-roman-empire-music/1722394162",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 298306,
       "game_name": "Europa Universalis IV: Winds of Change",
       "game_url": "https://ostdb.net/games/europa-universalis-iv-winds-of-change",
@@ -22218,6 +22257,19 @@
           "album_name": "Gigachess Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7clKWp4Ws7nHynjC0tl8pn",
           "apple_music_url": "https://music.apple.com/us/album/gigachess-original-soundtrack-ep/1591248199",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 285083,
+      "game_name": "Giggly's Park",
+      "game_url": "https://ostdb.net/games/gigglys-park",
+      "albums": [
+        {
+          "album_name": "Giggly's Park Original Score",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/gigglys-park-original-score/1510705307",
           "album_link_url": ""
         }
       ]
