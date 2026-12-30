@@ -10338,7 +10338,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bugged | 195115 | [195115-bugged.json](./195115-bugged.json) |
 | Bugged | 92210 | [92210-bugged.json](./92210-bugged.json) |
 | Bugged Dungeon | 191979 | [191979-bugged-dungeon.json](./191979-bugged-dungeon.json) |
-| Bugger Off! | 278712 | [278712-bugger-off.json](./278712-bugger-off.json) |
 | Buggerworld | 165928 | [165928-buggerworld.json](./165928-buggerworld.json) |
 | Buggish | 184786 | [184786-buggish.json](./184786-buggish.json) |
 | Buggos | 151331 | [151331-buggos.json](./151331-buggos.json) |
