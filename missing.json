@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T07:37:07.871Z",
-  "total_missing": 226060,
+  "generated_at": "2026-12-30T07:46:55.800Z",
+  "total_missing": 226055,
   "games": [
     {
       "igdb_id": 191680,
@@ -518137,11 +518137,6 @@
       "file": "missing/M/161484-methods-the-detective-competition.json"
     },
     {
-      "igdb_id": 272598,
-      "game_name": "Methods: The Illusion Murders",
-      "file": "missing/M/272598-methods-the-illusion-murders.json"
-    },
-    {
       "igdb_id": 3119,
       "game_name": "Metin2",
       "file": "missing/M/3119-metin2.json"
@@ -659557,11 +659552,6 @@
       "file": "missing/P/252078-princess-poffin-and-the-spider-invasion.json"
     },
     {
-      "igdb_id": 272216,
-      "game_name": "Princess Pomu and the 5 Moons",
-      "file": "missing/P/272216-princess-pomu-and-the-5-moons.json"
-    },
-    {
       "igdb_id": 337985,
       "game_name": "Princess Pony's Magic Seesaw",
       "file": "missing/P/337985-princess-ponys-magic-seesaw.json"
@@ -735260,11 +735250,6 @@
       "igdb_id": 28200,
       "game_name": "Sailaway",
       "file": "missing/S/28200-sailaway.json"
-    },
-    {
-      "igdb_id": 272590,
-      "game_name": "Sailaway III",
-      "file": "missing/S/272590-sailaway-iii.json"
     },
     {
       "igdb_id": 181121,
@@ -1043717,11 +1043702,6 @@
       "file": "missing/U/311636-untold-story.json"
     },
     {
-      "igdb_id": 272228,
-      "game_name": "Untold Tales of Citadale: The Shadow Maker",
-      "file": "missing/U/272228-untold-tales-of-citadale-the-shadow-maker.json"
-    },
-    {
       "igdb_id": 312567,
       "game_name": "Untold Tales: A Scarlet Way",
       "file": "missing/U/312567-untold-tales-a-scarlet-way.json"
@@ -1062070,11 +1062050,6 @@
       "igdb_id": 178092,
       "game_name": "Voxie Tactics",
       "file": "missing/V/178092-voxie-tactics.json"
-    },
-    {
-      "igdb_id": 272585,
-      "game_name": "Voxile",
-      "file": "missing/V/272585-voxile.json"
     },
     {
       "igdb_id": 139381,
