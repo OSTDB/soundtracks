@@ -11999,7 +11999,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Merchant's Guide to the Kingdom | 207481 | [207481-the-merchants-guide-to-the-kingdom.json](./207481-the-merchants-guide-to-the-kingdom.json) |
 | The Mercury Man | 80879 | [80879-the-mercury-man.json](./80879-the-mercury-man.json) |
 | The Meridian Shard | 55963 | [55963-the-meridian-shard.json](./55963-the-meridian-shard.json) |
-| The Meridian Under the Heaven: Valhalla | 285311 | [285311-the-meridian-under-the-heaven-valhalla.json](./285311-the-meridian-under-the-heaven-valhalla.json) |
 | The Merlies | 265820 | [265820-the-merlies.json](./265820-the-merlies.json) |
 | The Mermaid Mask | 279369 | [279369-the-mermaid-mask.json](./279369-the-mermaid-mask.json) |
 | The Mermaid of Zennor | 156736 | [156736-the-mermaid-of-zennor.json](./156736-the-mermaid-of-zennor.json) |
