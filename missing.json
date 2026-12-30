@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T01:07:33.815Z",
-  "total_missing": 232762,
+  "generated_at": "2026-12-30T01:16:57.632Z",
+  "total_missing": 232760,
   "games": [
     {
       "igdb_id": 191680,
@@ -455722,11 +455722,6 @@
       "file": "missing/K/164421-king-arthur-knights-and-vassals.json"
     },
     {
-      "igdb_id": 285440,
-      "game_name": "King Arthur: Legion IX",
-      "file": "missing/K/285440-king-arthur-legion-ix.json"
-    },
-    {
       "igdb_id": 10483,
       "game_name": "King Arthur: The Druids",
       "file": "missing/K/10483-king-arthur-the-druids.json"
@@ -636125,11 +636120,6 @@
       "igdb_id": 308071,
       "game_name": "Parallel Doomensions",
       "file": "missing/P/308071-parallel-doomensions.json"
-    },
-    {
-      "igdb_id": 285166,
-      "game_name": "Parallel Experiment",
-      "file": "missing/P/285166-parallel-experiment.json"
     },
     {
       "igdb_id": 153737,
