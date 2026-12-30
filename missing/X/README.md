@@ -686,6 +686,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XI O'Clock | 341878 | [341878-xi-oclock.json](./341878-xi-oclock.json) |
 | XI Sai Jumbo | 165156 | [165156-xi-sai-jumbo.json](./165156-xi-sai-jumbo.json) |
 | Xī Yóujì | 64043 | [64043-xi-youji.json](./64043-xi-youji.json) |
+| Xi-7 Colony | 439814 | [439814-xi-7-colony.json](./439814-xi-7-colony.json) |
 | Xia-Xia | 9745 | [9745-xia-xia.json](./9745-xia-xia.json) |
 | Xiákè Yīngxióng Zhuán | 86019 | [86019-xiake-yingxiong-zhuan.json](./86019-xiake-yingxiong-zhuan.json) |
 | Xiama | 69813 | [69813-xiama.json](./69813-xiama.json) |
