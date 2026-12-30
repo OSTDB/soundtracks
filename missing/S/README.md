@@ -15921,7 +15921,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Soul Worker Rush | 193850 | [193850-soul-worker-rush.json](./193850-soul-worker-rush.json) |
 | Soul-Arena | 61985 | [61985-soul-arena.json](./61985-soul-arena.json) |
 | Soul-Ivy: C0 | 110517 | [110517-soul-ivy-c0.json](./110517-soul-ivy-c0.json) |
-| Soul's Remnant | 278614 | [278614-souls-remnant.json](./278614-souls-remnant.json) |
 | Soul's Spectrum | 232974 | [232974-souls-spectrum.json](./232974-souls-spectrum.json) |
 | Soul's Spectrum: Awakening | 267110 | [267110-souls-spectrum-awakening.json](./267110-souls-spectrum-awakening.json) |
 | Soulace | 157926 | [157926-soulace.json](./157926-soulace.json) |
