@@ -2880,7 +2880,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Equalizer | 55498 | [55498-equalizer.json](./55498-equalizer.json) |
 | Equations | 44352 | [44352-equations.json](./44352-equations.json) |
 | Equestria | 128563 | [128563-equestria.json](./128563-equestria.json) |
-| Equestria at War | 285300 | [285300-equestria-at-war.json](./285300-equestria-at-war.json) |
 | EquestriaBound: Return of the Nightmare | 205642 | [205642-equestriabound-return-of-the-nightmare.json](./205642-equestriabound-return-of-the-nightmare.json) |
 | Equestrian Showcase | 45081 | [45081-equestrian-showcase.json](./45081-equestrian-showcase.json) |
 | Equestrian Simulator: Saddle Royale | 137576 | [137576-equestrian-simulator-saddle-royale.json](./137576-equestrian-simulator-saddle-royale.json) |
