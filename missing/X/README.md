@@ -424,7 +424,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X4: Foundations - Tides of Avarice | 186900 | [186900-x4-foundations-tides-of-avarice.json](./186900-x4-foundations-tides-of-avarice.json) |
 | X4: Kingdom End | 230806 | [230806-x4-kingdom-end.json](./230806-x4-kingdom-end.json) |
 | X4: Split Vendetta | 124814 | [124814-x4-split-vendetta.json](./124814-x4-split-vendetta.json) |
-| X4: Timelines | 282202 | [282202-x4-timelines.json](./282202-x4-timelines.json) |
 | X8: Japan Only Version | 277508 | [277508-x8-japan-only-version.json](./277508-x8-japan-only-version.json) |
 | XA: Contra Los Cuatreros Galácticos | 159012 | [159012-xa-contra-los-cuatreros-galacticos.json](./159012-xa-contra-los-cuatreros-galacticos.json) |
 | Xadom | 294729 | [294729-xadom.json](./294729-xadom.json) |
