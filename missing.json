@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T01:37:27.362Z",
-  "total_missing": 232754,
+  "generated_at": "2026-12-30T01:56:30.192Z",
+  "total_missing": 232752,
   "games": [
     {
       "igdb_id": 191680,
@@ -581387,11 +581387,6 @@
       "file": "missing/N/114752-nayras-popstactic-adventures-in-cadiz.json"
     },
     {
-      "igdb_id": 284431,
-      "game_name": "Nayuta no Kiseki",
-      "file": "missing/N/284431-nayuta-no-kiseki.json"
-    },
-    {
       "igdb_id": 146036,
       "game_name": "Nayuta no Kiseki: Kai",
       "file": "missing/N/146036-nayuta-no-kiseki-kai.json"
@@ -1133830,11 +1133825,6 @@
       "igdb_id": 200763,
       "game_name": "World Witches: United Front",
       "file": "missing/W/200763-world-witches-united-front.json"
-    },
-    {
-      "igdb_id": 284410,
-      "game_name": "World Without Reason",
-      "file": "missing/W/284410-world-without-reason.json"
     },
     {
       "igdb_id": 359099,
