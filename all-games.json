@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T05:26:09.219Z",
-  "total_soundtracks": 5445,
+  "generated_at": "2026-12-30T05:36:10.182Z",
+  "total_soundtracks": 5450,
   "games": [
     {
       "igdb_id": 292844,
@@ -2479,6 +2479,19 @@
           "album_name": "Ancient Frontier (Original Score)",
           "spotify_url": "https://open.spotify.com/album/5Ck6JyV21XcXoj5Bakhm1M",
           "apple_music_url": "https://music.apple.com/us/album/ancient-frontier-original-score/1280137111",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 276736,
+      "game_name": "Anemoi",
+      "game_url": "https://ostdb.net/games/anemoi",
+      "albums": [
+        {
+          "album_name": "Anemoi Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6xvwdv2JRFhMo1t6h0MYB1",
+          "apple_music_url": "https://music.apple.com/us/album/anemoi-original-soundtrack/6791438484",
           "album_link_url": ""
         }
       ]
@@ -6483,6 +6496,19 @@
           "album_name": "BIRDCAGE Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1DJve6NFs8GSf8xXsD0QcW",
           "apple_music_url": "https://music.apple.com/us/album/birdcage-original-soundtrack/1846107649",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 276686,
+      "game_name": "Birdminton",
+      "game_url": "https://ostdb.net/games/birdminton",
+      "albums": [
+        {
+          "album_name": "Birdminton (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2oIuGJ6UAvvcLeVQNF7b7G",
+          "apple_music_url": "https://music.apple.com/us/album/birdminton-original-video-game-soundtrack/6774511560",
           "album_link_url": ""
         }
       ]
@@ -21727,6 +21753,19 @@
       ]
     },
     {
+      "igdb_id": 276658,
+      "game_name": "Gacha Fever",
+      "game_url": "https://ostdb.net/games/gacha-fever",
+      "albums": [
+        {
+          "album_name": "Gacha Fever (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2QNLvdB8c8R5mjQro8IcJa",
+          "apple_music_url": "https://music.apple.com/us/album/gacha-fever-original-soundtrack/1758421263",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 103264,
       "game_name": "Gadgeteer",
       "game_url": "https://ostdb.net/games/gadgeteer",
@@ -36926,6 +36965,19 @@
           "album_name": "Neon Cipher (Original Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/5OXsUnV8JTUcsNTaxhdqOl",
           "apple_music_url": "https://music.apple.com/us/album/neon-cipher-original-soundtrack-ep/1818683022",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 276732,
+      "game_name": "Neon Clash: Echoes of the Lost",
+      "game_url": "https://ostdb.net/games/neon-clash-echoes-of-the-lost",
+      "albums": [
+        {
+          "album_name": "Neon Clash -Echoes of the Lost- (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/neon-clash-echoes-of-the-lost-original-soundtrack/6795008717",
           "album_link_url": ""
         }
       ]
@@ -54866,6 +54918,19 @@
           "album_name": "Teardown, Relics of Barkuna (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5b05gllgUmCdyDzXJzGZPr",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 276809,
+      "game_name": "Teardown: Time Campers",
+      "game_url": "https://ostdb.net/games/teardown-time-campers",
+      "albums": [
+        {
+          "album_name": "Teardown, Time Campers (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2ebBjxHykOaNixbvP4bxLA",
+          "apple_music_url": "https://music.apple.com/us/album/teardown-time-campers-original-game-soundtrack/1716058075",
           "album_link_url": ""
         }
       ]
