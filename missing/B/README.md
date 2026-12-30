@@ -5021,7 +5021,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Birding Simulator | 191654 | [191654-birding-simulator.json](./191654-birding-simulator.json) |
 | Birdiy | 38592 | [38592-birdiy.json](./38592-birdiy.json) |
 | Birdland | 20339 | [20339-birdland.json](./20339-birdland.json) |
-| Birdminton | 276686 | [276686-birdminton.json](./276686-birdminton.json) |
 | Birdopolis | 65262 | [65262-birdopolis.json](./65262-birdopolis.json) |
 | Birds & Balls | 95233 | [95233-birds-and-balls.json](./95233-birds-and-balls.json) |
 | Birds and Blocks | 147926 | [147926-birds-and-blocks.json](./147926-birds-and-blocks.json) |
