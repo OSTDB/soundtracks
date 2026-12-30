@@ -755,6 +755,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Zenless Zone Zero: Update 1.6 - Among the Forgotten Ruins | 334411 | [334411-zenless-zone-zero-update-1-6-among-the-forgotten-ruins.json](./334411-zenless-zone-zero-update-1-6-among-the-forgotten-ruins.json) |
 | Zenless Zone Zero: Update 1.7 - Bury Your Tears With the Past | 339793 | [339793-zenless-zone-zero-update-1-7-bury-your-tears-with-the-past.json](./339793-zenless-zone-zero-update-1-7-bury-your-tears-with-the-past.json) |
 | Zenless Zone Zero: Update 2.1 - The Impending Crash of Waves | 353155 | [353155-zenless-zone-zero-update-2-1-the-impending-crash-of-waves.json](./353155-zenless-zone-zero-update-2-1-the-impending-crash-of-waves.json) |
+| Zenless Zone Zero: Update 3.5 - In Our Times | 439810 | [439810-zenless-zone-zero-update-3-5-in-our-times.json](./439810-zenless-zone-zero-update-3-5-in-our-times.json) |
 | Zenmai Zamurai | 124128 | [124128-zenmai-zamurai.json](./124128-zenmai-zamurai.json) |
 | Zeno | 186429 | [186429-zeno.json](./186429-zeno.json) |
 | Zeno Archives | 52109 | [52109-zeno-archives.json](./52109-zeno-archives.json) |
