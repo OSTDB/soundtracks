@@ -46,6 +46,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Bug's Life | 247330 | [247330-a-bugs-life.json](./247330-a-bugs-life.json) |
 | A Bug's Life | 2847 | [2847-a-bugs-life.json](./2847-a-bugs-life.json) |
 | A Bug's Life | 49841 | [49841-a-bugs-life.json](./49841-a-bugs-life.json) |
+| A Bug's Life: A Bug's Land | 439705 | [439705-a-bugs-life-a-bugs-land.json](./439705-a-bugs-life-a-bugs-land.json) |
 | A Bug's Life: Burn'm Again | 439783 | [439783-a-bugs-life-burnm-again.json](./439783-a-bugs-life-burnm-again.json) |
 | A Bug's Life: Flik's Food Fight | 439771 | [439771-a-bugs-life-fliks-food-fight.json](./439771-a-bugs-life-fliks-food-fight.json) |
 | A buggy Adventure | 143353 | [143353-a-buggy-adventure.json](./143353-a-buggy-adventure.json) |
@@ -1242,6 +1243,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Abstrrkt Explorers | 143607 | [143607-abstrrkt-explorers.json](./143607-abstrrkt-explorers.json) |
 | Absurbia: A Trashy Satire of Suburban Outcries | 159858 | [159858-absurbia-a-trashy-satire-of-suburban-outcries.json](./159858-absurbia-a-trashy-satire-of-suburban-outcries.json) |
 | Absurd Chess | 172982 | [172982-absurd-chess.json](./172982-absurd-chess.json) |
+| Absurd Craft | 439722 | [439722-absurd-craft.json](./439722-absurd-craft.json) |
 | Absurd Trolley Problems | 267592 | [267592-absurd-trolley-problems.json](./267592-absurd-trolley-problems.json) |
 | Absurdistan | 166671 | [166671-absurdistan.json](./166671-absurdistan.json) |
 | Absylon 7 | 165403 | [165403-absylon-7.json](./165403-absylon-7.json) |
@@ -1253,6 +1255,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Abunai Koi no Sousashitsu: Eternal Happiness | 60422 | [60422-abunai-koi-no-sousashitsu-eternal-happiness.json](./60422-abunai-koi-no-sousashitsu-eternal-happiness.json) |
 | Abundant | 97617 | [97617-abundant.json](./97617-abundant.json) |
 | Abuzittin'in Maceraları: Yüzük Arkadaşlığı | 142120 | [142120-abuzittinin-maceralar-yuzuk-arkadasl-g.json](./142120-abuzittinin-maceralar-yuzuk-arkadasl-g.json) |
+| Abxy Bxya Xyab Yabx | 439700 | [439700-abxy-bxya-xyab-yabx.json](./439700-abxy-bxya-xyab-yabx.json) |
 | Aby Escape Deluxe | 38685 | [38685-aby-escape-deluxe.json](./38685-aby-escape-deluxe.json) |
 | Abysm 2: Infernal Contract | 141322 | [141322-abysm-2-infernal-contract.json](./141322-abysm-2-infernal-contract.json) |
 | Abysm: Dawn of Innocence | 141321 | [141321-abysm-dawn-of-innocence.json](./141321-abysm-dawn-of-innocence.json) |
@@ -2643,6 +2646,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | After the Suns | 119533 | [119533-after-the-suns.json](./119533-after-the-suns.json) |
 | After the War | 141376 | [141376-after-the-war.json](./141376-after-the-war.json) |
 | After the War | 5713 | [5713-after-the-war.json](./5713-after-the-war.json) |
+| After Triumph | 439721 | [439721-after-triumph.json](./439721-after-triumph.json) |
 | After Wave: Downfall | 212284 | [212284-after-wave-downfall.json](./212284-after-wave-downfall.json) |
 | After You | 149776 | [149776-after-you.json](./149776-after-you.json) |
 | After-H | 100434 | [100434-after-h.json](./100434-after-h.json) |
@@ -6241,6 +6245,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anime Studio Story | 58912 | [58912-anime-studio-story.json](./58912-anime-studio-story.json) |
 | Anime Studio Tycoon | 128027 | [128027-anime-studio-tycoon.json](./128027-anime-studio-tycoon.json) |
 | Anime Sunset Ride | 153014 | [153014-anime-sunset-ride.json](./153014-anime-sunset-ride.json) |
+| Anime Tactics | 439696 | [439696-anime-tactics.json](./439696-anime-tactics.json) |
 | Anime Tetris | 173975 | [173975-anime-tetris.json](./173975-anime-tetris.json) |
 | Anime Vampire Slayer | 118421 | [118421-anime-vampire-slayer.json](./118421-anime-vampire-slayer.json) |
 | Anime War: Modern Campaign | 135664 | [135664-anime-war-modern-campaign.json](./135664-anime-war-modern-campaign.json) |
@@ -8799,6 +8804,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ashes of Kanaka | 28260 | [28260-ashes-of-kanaka.json](./28260-ashes-of-kanaka.json) |
 | Ashes of Oahu | 116196 | [116196-ashes-of-oahu.json](./116196-ashes-of-oahu.json) |
 | Ashes of the Ark | 103798 | [103798-ashes-of-the-ark.json](./103798-ashes-of-the-ark.json) |
+| Ashes of the Crown | 439687 | [439687-ashes-of-the-crown.json](./439687-ashes-of-the-crown.json) |
 | Ashes of the Singularity | 11666 | [11666-ashes-of-the-singularity.json](./11666-ashes-of-the-singularity.json) |
 | Ashes of the Singularity II | 359885 | [359885-ashes-of-the-singularity-ii.json](./359885-ashes-of-the-singularity-ii.json) |
 | Ashes of the Singularity: Escalation | 25741 | [25741-ashes-of-the-singularity-escalation.json](./25741-ashes-of-the-singularity-escalation.json) |
