@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T05:56:35.828Z",
-  "total_missing": 232683,
+  "generated_at": "2026-12-30T06:07:02.803Z",
+  "total_missing": 232680,
   "games": [
     {
       "igdb_id": 191680,
@@ -48335,11 +48335,6 @@
       "igdb_id": 431114,
       "game_name": "Animal Appetite",
       "file": "missing/A/431114-animal-appetite.json"
-    },
-    {
-      "igdb_id": 274950,
-      "game_name": "Animal Arena",
-      "file": "missing/A/274950-animal-arena.json"
     },
     {
       "igdb_id": 436117,
@@ -206835,11 +206830,6 @@
       "igdb_id": 45869,
       "game_name": "Death Bringer",
       "file": "missing/D/45869-death-bringer.json"
-    },
-    {
-      "igdb_id": 275250,
-      "game_name": "Death by AI",
-      "file": "missing/D/275250-death-by-ai.json"
     },
     {
       "igdb_id": 22977,
@@ -495895,11 +495885,6 @@
       "igdb_id": 90202,
       "game_name": "Lost In Night",
       "file": "missing/L/90202-lost-in-night.json"
-    },
-    {
-      "igdb_id": 275556,
-      "game_name": "Lost in Nowhere",
-      "file": "missing/L/275556-lost-in-nowhere.json"
     },
     {
       "igdb_id": 177215,
