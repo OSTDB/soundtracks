@@ -23765,7 +23765,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Stray Cat Crossing | 21641 | [21641-stray-cat-crossing.json](./21641-stray-cat-crossing.json) |
 | Stray Cat Doors | 95811 | [95811-stray-cat-doors.json](./95811-stray-cat-doors.json) |
 | Stray Cat Doors 2 | 135435 | [135435-stray-cat-doors-2.json](./135435-stray-cat-doors-2.json) |
-| Stray Cat Doors 3 | 278796 | [278796-stray-cat-doors-3.json](./278796-stray-cat-doors-3.json) |
 | Stray Cats in Cozy Town | 306022 | [306022-stray-cats-in-cozy-town.json](./306022-stray-cats-in-cozy-town.json) |
 | Stray Cats in Cozy Town: Night Lights | 312994 | [312994-stray-cats-in-cozy-town-night-lights.json](./312994-stray-cats-in-cozy-town-night-lights.json) |
 | Stray Children | 266692 | [266692-stray-children.json](./266692-stray-children.json) |
