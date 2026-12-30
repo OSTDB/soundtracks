@@ -10524,6 +10524,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mooshie's Kitchen | 256980 | [256980-mooshies-kitchen.json](./256980-mooshies-kitchen.json) |
 | Mooshie's Kitchen 2 | 273983 | [273983-mooshies-kitchen-2.json](./273983-mooshies-kitchen-2.json) |
 | Mooshie's Kitchen 3 | 273984 | [273984-mooshies-kitchen-3.json](./273984-mooshies-kitchen-3.json) |
+| Mooslingen | 439815 | [439815-mooslingen.json](./439815-mooslingen.json) |
 | Moot District | 114436 | [114436-moot-district.json](./114436-moot-district.json) |
 | Mootantz Escape | 56011 | [56011-mootantz-escape.json](./56011-mootantz-escape.json) |
 | Mop & Plot | 438190 | [438190-mop-and-plot.json](./438190-mop-and-plot.json) |
