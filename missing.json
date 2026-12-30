@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T06:31:03.263Z",
-  "total_missing": 226081,
+  "generated_at": "2026-12-30T06:36:46.006Z",
+  "total_missing": 226080,
   "games": [
     {
       "igdb_id": 191680,
@@ -944730,11 +944730,6 @@
       "igdb_id": 294777,
       "game_name": "The New York Times Simulator",
       "file": "missing/T/294777-the-new-york-times-simulator.json"
-    },
-    {
-      "igdb_id": 274066,
-      "game_name": "The NewZealand Story",
-      "file": "missing/T/274066-the-newzealand-story.json"
     },
     {
       "igdb_id": 274068,
