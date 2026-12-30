@@ -80,9 +80,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Men Legends II: Rise of Apocalypse | 200901 | [200901-x-men-legends-ii-rise-of-apocalypse.json](./200901-x-men-legends-ii-rise-of-apocalypse.json) |
 | X-Men Legends II: Rise of Apocalypse | 44495 | [44495-x-men-legends-ii-rise-of-apocalypse.json](./44495-x-men-legends-ii-rise-of-apocalypse.json) |
 | X-Men Origins: Wolverine | 200898 | [200898-x-men-origins-wolverine.json](./200898-x-men-origins-wolverine.json) |
-| X-Men Origins: Wolverine | 209931 | [209931-x-men-origins-wolverine.json](./209931-x-men-origins-wolverine.json) |
 | X-Men Origins: Wolverine | 573 | [573-x-men-origins-wolverine.json](./573-x-men-origins-wolverine.json) |
-| X-Men Origins: Wolverine - The Mobile Game | 209932 | [209932-x-men-origins-wolverine-the-mobile-game.json](./209932-x-men-origins-wolverine-the-mobile-game.json) |
 | X-Men Origins: Wolverine Uncaged Edition | 20478 | [20478-x-men-origins-wolverine-uncaged-edition.json](./20478-x-men-origins-wolverine-uncaged-edition.json) |
 | X-Men vs. Street Fighter | 8244 | [8244-x-men-vs-street-fighter.json](./8244-x-men-vs-street-fighter.json) |
 | X-Men: 001 - Character: Wolverine | 290363 | [290363-x-men-001-character-wolverine.json](./290363-x-men-001-character-wolverine.json) |
@@ -444,7 +442,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xanadu II | 37640 | [37640-xanadu-ii.json](./37640-xanadu-ii.json) |
 | Xanadu Next | 6296 | [6296-xanadu-next.json](./6296-xanadu-next.json) |
 | Xanadu Scenario II | 62583 | [62583-xanadu-scenario-ii.json](./62583-xanadu-scenario-ii.json) |
-| XanChuchamel | 207368 | [207368-xanchuchamel.json](./207368-xanchuchamel.json) |
 | Xander the Monster Morpher: Universe Breaker | 120983 | [120983-xander-the-monster-morpher-universe-breaker.json](./120983-xander-the-monster-morpher-universe-breaker.json) |
 | Xander: 7-Shot | 337108 | [337108-xander-7-shot.json](./337108-xander-7-shot.json) |
 | Xando: Xtreme & Over the Top | 163707 | [163707-xando-xtreme-and-over-the-top.json](./163707-xando-xtreme-and-over-the-top.json) |
@@ -519,7 +516,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xega Brain Trainer | 241534 | [241534-xega-brain-trainer.json](./241534-xega-brain-trainer.json) |
 | XeGrader | 352364 | [352364-xegrader.json](./352364-xegrader.json) |
 | Xel | 164866 | [164866-xel.json](./164866-xel.json) |
-| Xel: Save the World Edition | 210946 | [210946-xel-save-the-world-edition.json](./210946-xel-save-the-world-edition.json) |
 | Xelan Force | 277340 | [277340-xelan-force.json](./277340-xelan-force.json) |
 | Xemo: Robot Sim | 30939 | [30939-xemo-robot-sim.json](./30939-xemo-robot-sim.json) |
 | Xen | 312536 | [312536-xen.json](./312536-xen.json) |
@@ -538,7 +534,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xeno | 295168 | [295168-xeno.json](./295168-xeno.json) |
 | Xeno | 36864 | [36864-xeno.json](./36864-xeno.json) |
 | Xeno Arena | 90947 | [90947-xeno-arena.json](./90947-xeno-arena.json) |
-| Xeno Command | 213693 | [213693-xeno-command.json](./213693-xeno-command.json) |
 | Xeno Crisis | 80010 | [80010-xeno-crisis.json](./80010-xeno-crisis.json) |
 | Xeno Crisis & Tanglewood | 133500 | [133500-xeno-crisis-and-tanglewood.json](./133500-xeno-crisis-and-tanglewood.json) |
 | Xeno Fighters R | 280020 | [280020-xeno-fighters-r.json](./280020-xeno-fighters-r.json) |
@@ -675,7 +670,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xess: The New Revolution | 39933 | [39933-xess-the-new-revolution.json](./39933-xess-the-new-revolution.json) |
 | Xeta | 274283 | [274283-xeta.json](./274283-xeta.json) |
 | Xetanon | 289685 | [289685-xetanon.json](./289685-xetanon.json) |
-| Xevious | 284382 | [284382-xevious.json](./284382-xevious.json) |
 | Xevious 3D | 23394 | [23394-xevious-3d.json](./23394-xevious-3d.json) |
 | Xevious 3D/G | 20133 | [20133-xevious-3d-g.json](./20133-xevious-3d-g.json) |
 | Xevious Arrangement | 229441 | [229441-xevious-arrangement.json](./229441-xevious-arrangement.json) |
@@ -858,7 +852,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XOXO Droplets | 28678 | [28678-xoxo-droplets.json](./28678-xoxo-droplets.json) |
 | XOXO Droplets: Full Version Extension | 168203 | [168203-xoxo-droplets-full-version-extension.json](./168203-xoxo-droplets-full-version-extension.json) |
 | XP Racing | 289880 | [289880-xp-racing.json](./289880-xp-racing.json) |
-| XP Soccer | 207754 | [207754-xp-soccer.json](./207754-xp-soccer.json) |
 | XP8 | 15569 | [15569-xp8.json](./15569-xp8.json) |
 | Xpand Rally | 8034 | [8034-xpand-rally.json](./8034-xpand-rally.json) |
 | Xpand Rally Xtreme | 9310 | [9310-xpand-rally-xtreme.json](./9310-xpand-rally-xtreme.json) |
@@ -899,7 +892,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XS Moto | 49350 | [49350-xs-moto.json](./49350-xs-moto.json) |
 | Xscorch | 63240 | [63240-xscorch.json](./63240-xscorch.json) |
 | XSection | 163350 | [163350-xsection.json](./163350-xsection.json) |
-| XSpeed | 211773 | [211773-xspeed.json](./211773-xspeed.json) |
 | XSpelunker | 360106 | [360106-xspelunker.json](./360106-xspelunker.json) |
 | XStoryPlayer | 79398 | [79398-xstoryplayer.json](./79398-xstoryplayer.json) |
 | Xterium: War of Alliances | 195922 | [195922-xterium-war-of-alliances.json](./195922-xterium-war-of-alliances.json) |
@@ -963,12 +955,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xuéyuàn Táoshēng | 164094 | [164094-xueyuan-taosheng.json](./164094-xueyuan-taosheng.json) |
 | Xulaph Kaizo World | 267926 | [267926-xulaph-kaizo-world.json](./267926-xulaph-kaizo-world.json) |
 | Xump 2: Back to Space | 311040 | [311040-xump-2-back-to-space.json](./311040-xump-2-back-to-space.json) |
-| Xump Jump | 211373 | [211373-xump-jump.json](./211373-xump-jump.json) |
 | Xump: The Final Run | 138434 | [138434-xump-the-final-run.json](./138434-xump-the-final-run.json) |
 | Xump: The Final Run | 153828 | [153828-xump-the-final-run.json](./153828-xump-the-final-run.json) |
 | Xurb | 292382 | [292382-xurb.json](./292382-xurb.json) |
 | Xuxa e os Duendes 2: No Caminho das Fadas | 185904 | [185904-xuxa-e-os-duendes-2-no-caminho-das-fadas.json](./185904-xuxa-e-os-duendes-2-no-caminho-das-fadas.json) |
-| XV | 212778 | [212778-xv.json](./212778-xv.json) |
 | XVM | 277404 | [277404-xvm.json](./277404-xvm.json) |
 | XVTM | 288457 | [288457-xvtm.json](./288457-xvtm.json) |
 | XWing Fighter | 25158 | [25158-xwing-fighter.json](./25158-xwing-fighter.json) |
