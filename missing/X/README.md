@@ -543,7 +543,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xeno Crisis & Tanglewood | 133500 | [133500-xeno-crisis-and-tanglewood.json](./133500-xeno-crisis-and-tanglewood.json) |
 | Xeno Fighters R | 280020 | [280020-xeno-fighters-r.json](./280020-xeno-fighters-r.json) |
 | Xeno Rangers | 360694 | [360694-xeno-rangers.json](./360694-xeno-rangers.json) |
-| Xeno Runners | 278351 | [278351-xeno-runners.json](./278351-xeno-runners.json) |
 | Xeno Shooter | 146884 | [146884-xeno-shooter.json](./146884-xeno-shooter.json) |
 | Xeno TD | 319292 | [319292-xeno-td.json](./319292-xeno-td.json) |
 | Xeno Time Inception | 104938 | [104938-xeno-time-inception.json](./104938-xeno-time-inception.json) |
