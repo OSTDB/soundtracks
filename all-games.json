@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T05:15:55.341Z",
-  "total_soundtracks": 5441,
+  "generated_at": "2026-12-30T05:26:09.219Z",
+  "total_soundtracks": 5445,
   "games": [
     {
       "igdb_id": 292844,
@@ -15423,6 +15423,19 @@
           "album_name": "Don't Stop, Girlypop! (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3UfwDFwjcbzjkuFz1RWoOi",
           "apple_music_url": "https://music.apple.com/us/album/dont-stop-girlypop-original-soundtrack/1867818629",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 277185,
+      "game_name": "Donny Donut 3",
+      "game_url": "https://ostdb.net/games/donny-donut-3",
+      "albums": [
+        {
+          "album_name": "Donny Donut 3 (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1fky2n4eaD7ZOPhtuyUYNZ",
+          "apple_music_url": "https://music.apple.com/us/album/donny-donut-3-original-soundtrack/1635109648",
           "album_link_url": ""
         }
       ]
@@ -35891,6 +35904,19 @@
       ]
     },
     {
+      "igdb_id": 276630,
+      "game_name": "Movie Cinema Simulator",
+      "game_url": "https://ostdb.net/games/movie-cinema-simulator",
+      "albums": [
+        {
+          "album_name": "Movie Cinema Simulator (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5YAGtWO5Q7awNP1TE8ORvq",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 214397,
       "game_name": "Moving Out 2",
       "game_url": "https://ostdb.net/games/moving-out-2",
@@ -35912,6 +35938,19 @@
           "album_name": "Mr.Elevator (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6u9OKju72hcVVVKfz8IzJ5",
           "apple_music_url": "https://music.apple.com/us/album/mr-elevator-original-soundtrack/1837764816",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 277456,
+      "game_name": "Mr. Sanna Clozz",
+      "game_url": "https://ostdb.net/games/mr-sanna-clozz",
+      "albums": [
+        {
+          "album_name": "Mr. Sanna Clozz (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/mr-sanna-clozz-original-game-soundtrack/1726821990",
           "album_link_url": ""
         }
       ]
@@ -48593,6 +48632,19 @@
           "album_name": "Sidyq (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6qM1scoAldB8l3otZiQWBI",
           "apple_music_url": "https://music.apple.com/us/album/sidyq-original-game-soundtrack/1849852143",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 276967,
+      "game_name": "Siegebreaker",
+      "game_url": "https://ostdb.net/games/siegebreaker",
+      "albums": [
+        {
+          "album_name": "Siegebreaker (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2NVyaXaPue3DIcgGyipoZv",
+          "apple_music_url": "https://music.apple.com/us/album/siegebreaker-original-game-soundtrack/1731481230",
           "album_link_url": ""
         }
       ]
