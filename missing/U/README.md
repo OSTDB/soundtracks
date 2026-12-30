@@ -2044,6 +2044,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Unluck Quest | 232016 | [232016-unluck-quest.json](./232016-unluck-quest.json) |
 | Unlucky Charlie | 114685 | [114685-unlucky-charlie.json](./114685-unlucky-charlie.json) |
 | Unlucky Chicken | 330586 | [330586-unlucky-chicken.json](./330586-unlucky-chicken.json) |
+| Unlucky Duck | 439789 | [439789-unlucky-duck.json](./439789-unlucky-duck.json) |
 | Unlucky Mage | 85467 | [85467-unlucky-mage.json](./85467-unlucky-mage.json) |
 | Unlucky Seven | 29783 | [29783-unlucky-seven.json](./29783-unlucky-seven.json) |
 | Unlucky Sniper | 195397 | [195397-unlucky-sniper.json](./195397-unlucky-sniper.json) |
