@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T03:26:47.402Z",
-  "total_missing": 232731,
+  "generated_at": "2026-12-30T03:46:42.181Z",
+  "total_missing": 232726,
   "games": [
     {
       "igdb_id": 191680,
@@ -113737,11 +113737,6 @@
       "file": "missing/B/133106-boos-balloons.json"
     },
     {
-      "igdb_id": 280317,
-      "game_name": "Boo's There?",
-      "file": "missing/B/280317-boos-there.json"
-    },
-    {
       "igdb_id": 149432,
       "game_name": "Booble Hentai",
       "file": "missing/B/149432-booble-hentai.json"
@@ -119085,11 +119080,6 @@
       "igdb_id": 140821,
       "game_name": "Brave Eduardo",
       "file": "missing/B/140821-brave-eduardo.json"
-    },
-    {
-      "igdb_id": 280567,
-      "game_name": "Brave Escape",
-      "file": "missing/B/280567-brave-escape.json"
     },
     {
       "igdb_id": 1810,
@@ -331750,11 +331740,6 @@
       "igdb_id": 261135,
       "game_name": "Garten of Banban 6",
       "file": "missing/G/261135-garten-of-banban-6.json"
-    },
-    {
-      "igdb_id": 280891,
-      "game_name": "Garten of Banban 7",
-      "file": "missing/G/280891-garten-of-banban-7.json"
     },
     {
       "igdb_id": 54047,
@@ -688477,11 +688462,6 @@
       "file": "missing/P/299593-promise-mascot-agency.json"
     },
     {
-      "igdb_id": 280803,
-      "game_name": "Promise Me, You'll Live",
-      "file": "missing/P/280803-promise-me-youll-live.json"
-    },
-    {
       "igdb_id": 255120,
       "game_name": "Promise of Lingyun",
       "file": "missing/P/255120-promise-of-lingyun.json"
@@ -748555,11 +748535,6 @@
       "igdb_id": 58727,
       "game_name": "Rosario + Vampire: Tanabata no Miss Yokai Gakuen",
       "file": "missing/R/58727-rosario-vampire-tanabata-no-miss-yokai-gakuen.json"
-    },
-    {
-      "igdb_id": 280777,
-      "game_name": "Rosas are Red",
-      "file": "missing/R/280777-rosas-are-red.json"
     },
     {
       "igdb_id": 44899,
