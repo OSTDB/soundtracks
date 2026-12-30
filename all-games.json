@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T06:25:57.302Z",
-  "total_soundtracks": 5461,
+  "generated_at": "2026-12-30T06:35:54.370Z",
+  "total_soundtracks": 5462,
   "games": [
     {
       "igdb_id": 292844,
@@ -58098,6 +58098,19 @@
           "album_name": "The Name I Wear (Original Game Soundtrack 2026)",
           "spotify_url": "https://open.spotify.com/album/7o74tt7AU3IdTcehrsg649",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 274066,
+      "game_name": "The NewZealand Story",
+      "game_url": "https://ostdb.net/games/the-newzealand-story",
+      "albums": [
+        {
+          "album_name": "The Newzealand Story (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-newzealand-story-original-soundtrack/1235521678",
           "album_link_url": ""
         }
       ]
