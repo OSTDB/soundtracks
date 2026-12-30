@@ -10725,7 +10725,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crude | 171388 | [171388-crude.json](./171388-crude.json) |
 | Crudelis | 33952 | [33952-crudelis.json](./33952-crudelis.json) |
 | Crüe Ball | 46282 | [46282-crue-ball.json](./46282-crue-ball.json) |
-| Cruel | 280998 | [280998-cruel.json](./280998-cruel.json) |
 | Cruel | 282123 | [282123-cruel.json](./282123-cruel.json) |
 | Cruel Bands Career | 121990 | [121990-cruel-bands-career.json](./121990-cruel-bands-career.json) |
 | Cruel Galaxy: Discordia | 159896 | [159896-cruel-galaxy-discordia.json](./159896-cruel-galaxy-discordia.json) |
