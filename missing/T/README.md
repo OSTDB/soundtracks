@@ -21633,7 +21633,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tobin's Tale | 211018 | [211018-tobins-tale.json](./211018-tobins-tale.json) |
 | Tobira no Densetsu: Kaze no Tsubasa | 143862 | [143862-tobira-no-densetsu-kaze-no-tsubasa.json](./143862-tobira-no-densetsu-kaze-no-tsubasa.json) |
 | Tobit | 114851 | [114851-tobit.json](./114851-tobit.json) |
-| Tobla: Divine Path | 279132 | [279132-tobla-divine-path.json](./279132-tobla-divine-path.json) |
 | Toblo | 93989 | [93989-toblo.json](./93989-toblo.json) |
 | Tobor Party | 196782 | [196782-tobor-party.json](./196782-tobor-party.json) |
 | TobPaCharge | 311841 | [311841-tobpacharge.json](./311841-tobpacharge.json) |
