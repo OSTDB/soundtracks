@@ -9130,7 +9130,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brickdown | 184741 | [184741-brickdown.json](./184741-brickdown.json) |
 | BrickFall: Fun Game of Bricks | 97213 | [97213-brickfall-fun-game-of-bricks.json](./97213-brickfall-fun-game-of-bricks.json) |
 | Brickfest | 97192 | [97192-brickfest.json](./97192-brickfest.json) |
-| Brickhaven | 273380 | [273380-brickhaven.json](./273380-brickhaven.json) |
 | Brickin | 175871 | [175871-brickin.json](./175871-brickin.json) |
 | Bricking in America | 90430 | [90430-bricking-in-america.json](./90430-bricking-in-america.json) |
 | Brickochet | 55483 | [55483-brickochet.json](./55483-brickochet.json) |
