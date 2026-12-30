@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T06:36:46.006Z",
-  "total_missing": 226080,
+  "generated_at": "2026-12-30T06:46:59.196Z",
+  "total_missing": 226077,
   "games": [
     {
       "igdb_id": 191680,
@@ -281447,11 +281447,6 @@
       "file": "missing/F/314818-fat-frumos.json"
     },
     {
-      "igdb_id": 273495,
-      "game_name": "Fat Goblins",
-      "file": "missing/F/273495-fat-goblins.json"
-    },
-    {
       "igdb_id": 179494,
       "game_name": "Fat Kevin",
       "file": "missing/F/179494-fat-kevin.json"
@@ -474270,11 +474265,6 @@
       "igdb_id": 104689,
       "game_name": "Little Yellow Submarine",
       "file": "missing/L/104689-little-yellow-submarine.json"
-    },
-    {
-      "igdb_id": 273654,
-      "game_name": "Little-Known Galaxy",
-      "file": "missing/L/273654-little-known-galaxy.json"
     },
     {
       "igdb_id": 24239,
@@ -765035,11 +765025,6 @@
       "igdb_id": 116463,
       "game_name": "Shell Racers",
       "file": "missing/S/116463-shell-racers.json"
-    },
-    {
-      "igdb_id": 273798,
-      "game_name": "Shell Runner",
-      "file": "missing/S/273798-shell-runner.json"
     },
     {
       "igdb_id": 111890,
