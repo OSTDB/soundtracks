@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T05:36:10.182Z",
-  "total_soundtracks": 5450,
+  "generated_at": "2026-12-30T05:56:07.244Z",
+  "total_soundtracks": 5454,
   "games": [
     {
       "igdb_id": 292844,
@@ -6184,6 +6184,19 @@
           "album_name": "Below Nowhere (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7vOgdBkVKKmKj5EQHLMHEH",
           "apple_music_url": "https://music.apple.com/us/album/below-nowhere-original-game-soundtrack/1815220439",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 275677,
+      "game_name": "Bem Feito",
+      "game_url": "https://ostdb.net/games/bem-feito",
+      "albums": [
+        {
+          "album_name": "Bem Feito (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3Lb0YyvDjnv4EQQpbOqTXo",
+          "apple_music_url": "https://music.apple.com/us/album/bem-feito-original-video-game-soundtrack/1622863960",
           "album_link_url": ""
         }
       ]
@@ -15350,6 +15363,19 @@
       ]
     },
     {
+      "igdb_id": 275939,
+      "game_name": "Domino: The Little One",
+      "game_url": "https://ostdb.net/games/domino-the-little-one",
+      "albums": [
+        {
+          "album_name": "DOMINO : The Little One (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4pumidZipshco8CfKvugTd",
+          "apple_music_url": "https://music.apple.com/us/album/domino-the-little-one-original-game-soundtrack/1716259325",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 388704,
       "game_name": "Don Memo",
       "game_url": "https://ostdb.net/games/don-memo",
@@ -18336,6 +18362,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/the-everspace-2-vol-2-official-soundtrack/1832910949?uo=4",
           "album_link_url": "https://album.link/i/1832910949"
+        }
+      ]
+    },
+    {
+      "igdb_id": 275578,
+      "game_name": "Everwarder",
+      "game_url": "https://ostdb.net/games/everwarder",
+      "albums": [
+        {
+          "album_name": "Everwarder (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/16Yk2GTZf5WcHX4HwaSXgm",
+          "apple_music_url": "https://music.apple.com/us/album/everwarder-original-game-soundtrack-ep/1805590057",
+          "album_link_url": ""
         }
       ]
     },
@@ -24190,6 +24229,19 @@
           "album_name": "Gunbrella (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5koXoCmzFwAXaq002LMUs8",
           "apple_music_url": "https://music.apple.com/us/album/gunbrella-original-soundtrack/1745066444",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 275604,
+      "game_name": "Guncho",
+      "game_url": "https://ostdb.net/games/guncho",
+      "albums": [
+        {
+          "album_name": "Guncho (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5saZSlPUZ4xxsrLwMhhwq3",
+          "apple_music_url": "https://music.apple.com/us/album/guncho-original-game-soundtrack/1753633728",
           "album_link_url": ""
         }
       ]
