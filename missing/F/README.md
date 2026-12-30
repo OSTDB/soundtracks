@@ -3807,7 +3807,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fine China | 31267 | [31267-fine-china.json](./31267-fine-china.json) |
 | Fine Ski Jumping | 188333 | [188333-fine-ski-jumping.json](./188333-fine-ski-jumping.json) |
 | Fine Sweeper | 35349 | [35349-fine-sweeper.json](./35349-fine-sweeper.json) |
-| Fine Work Act I | 285980 | [285980-fine-work-act-i.json](./285980-fine-work-act-i.json) |
 | Finely Crafted Fetish Film | 140921 | [140921-finely-crafted-fetish-film.json](./140921-finely-crafted-fetish-film.json) |
 | Finely Diced | 251981 | [251981-finely-diced.json](./251981-finely-diced.json) |
 | Finesse | 248599 | [248599-finesse.json](./248599-finesse.json) |
