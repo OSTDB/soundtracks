@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T01:15:59.515Z",
-  "total_soundtracks": 5371,
+  "generated_at": "2026-12-30T01:26:04.005Z",
+  "total_soundtracks": 5374,
   "games": [
     {
       "igdb_id": 292844,
@@ -17569,6 +17569,19 @@
           "album_name": "EqqO (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2BkrNkS17OcEfwpGh35nzd",
           "apple_music_url": "https://music.apple.com/us/album/eqqo-original-game-soundtrack/1607842014",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 285300,
+      "game_name": "Equestria at War",
+      "game_url": "https://ostdb.net/games/equestria-at-war",
+      "albums": [
+        {
+          "album_name": "Equestria at War (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5RWKj0P6Pf8MBYIljfuKNf",
+          "apple_music_url": "https://music.apple.com/us/album/equestria-at-war-original-game-soundtrack/1637808535",
           "album_link_url": ""
         }
       ]
@@ -54737,6 +54750,19 @@
       ]
     },
     {
+      "igdb_id": 285217,
+      "game_name": "Thanatos",
+      "game_url": "https://ostdb.net/games/thanatos",
+      "albums": [
+        {
+          "album_name": "Thanatos (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3rQpQlLfWdqsRx1rAXtY9H",
+          "apple_music_url": "https://music.apple.com/us/album/thanatos-original-soundtrack/1594833113",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 15925,
       "game_name": "That Dragon, Cancer",
       "game_url": "https://ostdb.net/games/that-dragon-cancer",
@@ -56981,6 +57007,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/the-medium-original-game-soundtrack/1746308052?uo=4",
           "album_link_url": "https://album.link/i/1746308052"
+        }
+      ]
+    },
+    {
+      "igdb_id": 285311,
+      "game_name": "The Meridian Under the Heaven: Valhalla",
+      "game_url": "https://ostdb.net/games/the-meridian-under-the-heaven-valhalla",
+      "albums": [
+        {
+          "album_name": "The Meridian Under the Heaven: Valhalla (Original Game Soundtrack (Prelude) - EP",
+          "spotify_url": "https://open.spotify.com/album/2ryHtkufyLkTMp2JVzQ9gd",
+          "apple_music_url": "https://music.apple.com/us/album/the-meridian-under-the-heaven-valhalla-original/1802457624",
+          "album_link_url": ""
         }
       ]
     },
