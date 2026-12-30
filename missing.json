@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T02:16:31.523Z",
-  "total_missing": 232750,
+  "generated_at": "2026-12-30T02:27:03.453Z",
+  "total_missing": 232747,
   "games": [
     {
       "igdb_id": 191680,
@@ -2810,11 +2810,6 @@
       "igdb_id": 325505,
       "game_name": "100 Korea Cats: Extra Content",
       "file": "missing/0-9/325505-100-korea-cats-extra-content.json"
-    },
-    {
-      "igdb_id": 283033,
-      "game_name": "100 lil jumps",
-      "file": "missing/0-9/283033-100-lil-jumps.json"
     },
     {
       "igdb_id": 358055,
@@ -42005,11 +42000,6 @@
       "igdb_id": 35588,
       "game_name": "Alter World",
       "file": "missing/A/35588-alter-world.json"
-    },
-    {
-      "igdb_id": 283006,
-      "game_name": "Alter: Between Two Worlds",
-      "file": "missing/A/283006-alter-between-two-worlds.json"
     },
     {
       "igdb_id": 88385,
@@ -560870,11 +560860,6 @@
       "igdb_id": 120060,
       "game_name": "Mose Three Kingdoms",
       "file": "missing/M/120060-mose-three-kingdoms.json"
-    },
-    {
-      "igdb_id": 283084,
-      "game_name": "Moses & Plato: Last Train to Clawville",
-      "file": "missing/M/283084-moses-and-plato-last-train-to-clawville.json"
     },
     {
       "igdb_id": 85802,
