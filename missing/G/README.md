@@ -1426,7 +1426,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Garshasp: The Monster Slayer | 3279 | [3279-garshasp-the-monster-slayer.json](./3279-garshasp-the-monster-slayer.json) |
 | Garten of Banban 4 | 248696 | [248696-garten-of-banban-4.json](./248696-garten-of-banban-4.json) |
 | Garten of Banban 6 | 261135 | [261135-garten-of-banban-6.json](./261135-garten-of-banban-6.json) |
-| Garten of Banban 7 | 280891 | [280891-garten-of-banban-7.json](./280891-garten-of-banban-7.json) |
 | Garters & Ghouls | 54047 | [54047-garters-and-ghouls.json](./54047-garters-and-ghouls.json) |
 | Gartic | 50158 | [50158-gartic.json](./50158-gartic.json) |
 | Gartic on Stream | 185152 | [185152-gartic-on-stream.json](./185152-gartic-on-stream.json) |
