@@ -2896,6 +2896,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PeeTee Babybuu | 103197 | [103197-peetee-babybuu.json](./103197-peetee-babybuu.json) |
 | Peg | 68823 | [68823-peg.json](./68823-peg.json) |
 | Peg Adventure - Solo Noble | 148841 | [148841-peg-adventure-solo-noble.json](./148841-peg-adventure-solo-noble.json) |
+| Peg Cascade | 439715 | [439715-peg-cascade.json](./439715-peg-cascade.json) |
 | Peg Solitaire | 171493 | [171493-peg-solitaire.json](./171493-peg-solitaire.json) |
 | Peg Solitaire | 314621 | [314621-peg-solitaire.json](./314621-peg-solitaire.json) |
 | Peg Solitaire | 57062 | [57062-peg-solitaire.json](./57062-peg-solitaire.json) |
@@ -3243,6 +3244,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perfect Ace 2: The Championships | 43247 | [43247-perfect-ace-2-the-championships.json](./43247-perfect-ace-2-the-championships.json) |
 | Perfect Ace: Pro Tournament Tennis | 67639 | [67639-perfect-ace-pro-tournament-tennis.json](./67639-perfect-ace-pro-tournament-tennis.json) |
 | Perfect Affection Plan: Cassiopeia | 168612 | [168612-perfect-affection-plan-cassiopeia.json](./168612-perfect-affection-plan-cassiopeia.json) |
+| Perfect Aim | 439679 | [439679-perfect-aim.json](./439679-perfect-aim.json) |
 | Perfect Angle | 69321 | [69321-perfect-angle.json](./69321-perfect-angle.json) |
 | Perfect Assassin | 73366 | [73366-perfect-assassin.json](./73366-perfect-assassin.json) |
 | Perfect Balance | 186259 | [186259-perfect-balance.json](./186259-perfect-balance.json) |
@@ -3285,6 +3287,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Perfect Match 2 | 313740 | [313740-perfect-match-2.json](./313740-perfect-match-2.json) |
 | Perfect Matter | 140089 | [140089-perfect-matter.json](./140089-perfect-matter.json) |
 | Perfect Memento of Touhou Question | 105633 | [105633-perfect-memento-of-touhou-question.json](./105633-perfect-memento-of-touhou-question.json) |
+| Perfect Memory | 439673 | [439673-perfect-memory.json](./439673-perfect-memory.json) |
 | Perfect Murder | 121969 | [121969-perfect-murder.json](./121969-perfect-murder.json) |
 | Perfect New World | 175717 | [175717-perfect-new-world.json](./175717-perfect-new-world.json) |
 | Perfect Ninja Painter | 267144 | [267144-perfect-ninja-painter.json](./267144-perfect-ninja-painter.json) |
@@ -9470,6 +9473,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Power Swing | 196750 | [196750-power-swing.json](./196750-power-swing.json) |
 | Power Tennis | 43198 | [43198-power-tennis.json](./43198-power-tennis.json) |
 | Power The Light | 254064 | [254064-power-the-light.json](./254064-power-the-light.json) |
+| Power the Unknown | 439670 | [439670-power-the-unknown.json](./439670-power-the-unknown.json) |
 | Power to Play: The Game | 255082 | [255082-power-to-play-the-game.json](./255082-power-to-play-the-game.json) |
 | Power to the People | 145263 | [145263-power-to-the-people.json](./145263-power-to-the-people.json) |
 | Power Tools VR | 74690 | [74690-power-tools-vr.json](./74690-power-tools-vr.json) |
