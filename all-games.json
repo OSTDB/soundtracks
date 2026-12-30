@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T02:05:55.272Z",
-  "total_soundtracks": 5381,
+  "generated_at": "2026-12-30T02:16:00.901Z",
+  "total_soundtracks": 5383,
   "games": [
     {
       "igdb_id": 292844,
@@ -3069,6 +3069,19 @@
           "album_name": "Arches (The Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5Wd5S7xcXMqsc6s86RmNJL",
           "apple_music_url": "https://music.apple.com/us/album/arches-the-original-soundtrack/1766419770",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 283933,
+      "game_name": "Archons",
+      "game_url": "https://ostdb.net/games/archons",
+      "albums": [
+        {
+          "album_name": "Archons (Official Soundtrack) [Original Game Soundtrack]",
+          "spotify_url": "https://open.spotify.com/album/193lq4K7v3FOTkjUYXqTbC",
+          "apple_music_url": "https://music.apple.com/us/album/archons-official-soundtrack-original-game-soundtrack/1792832794",
           "album_link_url": ""
         }
       ]
@@ -7016,6 +7029,19 @@
           "album_name": "Blood Money (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/76BInk7Ffxdif9zweU30Qu",
           "apple_music_url": "https://music.apple.com/us/album/blood-money-original-soundtrack/1725464347",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 284016,
+      "game_name": "Blood Sins",
+      "game_url": "https://ostdb.net/games/blood-sins",
+      "albums": [
+        {
+          "album_name": "Blood Sins (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7rTJdKiKyI7E4RXTa0HJI2",
+          "apple_music_url": "https://music.apple.com/us/album/blood-sins-original-soundtrack/1821350319",
           "album_link_url": ""
         }
       ]
