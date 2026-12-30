@@ -4233,7 +4233,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Reporter 2 | 123393 | [123393-reporter-2.json](./123393-reporter-2.json) |
 | Reporter: the Beginning | 175476 | [175476-reporter-the-beginning.json](./175476-reporter-the-beginning.json) |
 | Reports from Vera Cruz | 292508 | [292508-reports-from-vera-cruz.json](./292508-reports-from-vera-cruz.json) |
-| Repose | 272831 | [272831-repose.json](./272831-repose.json) |
 | Repossessed | 279738 | [279738-repossessed.json](./279738-repossessed.json) |
 | RepresaL | 201333 | [201333-represal.json](./201333-represal.json) |
 | Repressed | 121352 | [121352-repressed.json](./121352-repressed.json) |
