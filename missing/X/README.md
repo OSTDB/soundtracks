@@ -17,7 +17,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X Fugitive | 190341 | [190341-x-fugitive.json](./190341-x-fugitive.json) |
 | X Games Snow Boarder | 125783 | [125783-x-games-snow-boarder.json](./125783-x-games-snow-boarder.json) |
 | X Japan - Virtual Shock 001 | 94710 | [94710-x-japan-virtual-shock-001.json](./94710-x-japan-virtual-shock-001.json) |
-| X Mass | 217698 | [217698-x-mass.json](./217698-x-mass.json) |
 | X Multiply | 12271 | [12271-x-multiply.json](./12271-x-multiply.json) |
 | X Mutation | 290924 | [290924-x-mutation.json](./290924-x-mutation.json) |
 | X Operations | 67954 | [67954-x-operations.json](./67954-x-operations.json) |
@@ -355,9 +354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Plane 11: Verticalsim - KORF: Norfolk International Airport XP | 193116 | [193116-x-plane-11-verticalsim-korf-norfolk-international-airport-xp.json](./193116-x-plane-11-verticalsim-korf-norfolk-international-airport-xp.json) |
 | X-Plane 11: Verticalsim - KPVD: T. F. Green Airport XP | 193112 | [193112-x-plane-11-verticalsim-kpvd-t-f-green-airport-xp.json](./193112-x-plane-11-verticalsim-kpvd-t-f-green-airport-xp.json) |
 | X-Plane 11: Verticalsim - KSRQ: Sarasota-Bradenton International Airport XP | 193114 | [193114-x-plane-11-verticalsim-ksrq-sarasota-bradenton-international-airport-xp.json](./193114-x-plane-11-verticalsim-ksrq-sarasota-bradenton-international-airport-xp.json) |
-| X-Plane 12 | 215544 | [215544-x-plane-12.json](./215544-x-plane-12.json) |
-| X-Plane 12 Global Scenery: Africa | 220533 | [220533-x-plane-12-global-scenery-africa.json](./220533-x-plane-12-global-scenery-africa.json) |
-| X-Plane 12 Global Scenery: Asia | 220637 | [220637-x-plane-12-global-scenery-asia.json](./220637-x-plane-12-global-scenery-asia.json) |
 | X-Plane 12: Aerosoft - Airport Madrid | 312521 | [312521-x-plane-12-aerosoft-airport-madrid.json](./312521-x-plane-12-aerosoft-airport-madrid.json) |
 | X-Plane 12: Aerosoft - Airport Marseille | 252227 | [252227-x-plane-12-aerosoft-airport-marseille.json](./252227-x-plane-12-aerosoft-airport-marseille.json) |
 | X-Plane 12: Aerosoft - Airport Menorca | 266303 | [266303-x-plane-12-aerosoft-airport-menorca.json](./266303-x-plane-12-aerosoft-airport-menorca.json) |
@@ -377,7 +373,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Plane: Starship | 255743 | [255743-x-plane-starship.json](./255743-x-plane-starship.json) |
 | X-Point | 115378 | [115378-x-point.json](./115378-x-point.json) |
 | X-Race | 318101 | [318101-x-race.json](./318101-x-race.json) |
-| X-Racing | 220633 | [220633-x-racing.json](./220633-x-racing.json) |
 | X-Ray & Dilligas | 144319 | [144319-x-ray-and-dilligas.json](./144319-x-ray-and-dilligas.json) |
 | X-Ray Ball | 68976 | [68976-x-ray-ball.json](./68976-x-ray-ball.json) |
 | X-Ray Ball: Winter Storm | 62159 | [62159-x-ray-ball-winter-storm.json](./62159-x-ray-ball-winter-storm.json) |
@@ -411,7 +406,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X+X the game | 27061 | [27061-x-x-the-game.json](./27061-x-x-the-game.json) |
 | X10 | 307828 | [307828-x10.json](./307828-x10.json) |
 | X2 | 79811 | [79811-x2.json](./79811-x2.json) |
-| X2 Blocks | 220197 | [220197-x2-blocks.json](./220197-x2-blocks.json) |
 | X2: The Threat | 9318 | [9318-x2-the-threat.json](./9318-x2-the-threat.json) |
 | X2: Wolverine's Revenge | 4579 | [4579-x2-wolverines-revenge.json](./4579-x2-wolverines-revenge.json) |
 | X2O | 89802 | [89802-x2o.json](./89802-x2o.json) |
@@ -518,7 +512,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XDefiant: Season 2 - Highwayman | 317698 | [317698-xdefiant-season-2-highwayman.json](./317698-xdefiant-season-2-highwayman.json) |
 | XDR: X-Dazedly-Ray | 59760 | [59760-xdr-x-dazedly-ray.json](./59760-xdr-x-dazedly-ray.json) |
 | xDx Ball Shooter | 186050 | [186050-xdx-ball-shooter.json](./186050-xdx-ball-shooter.json) |
-| Xearz | 215658 | [215658-xearz.json](./215658-xearz.json) |
 | Xecryst Remains | 115208 | [115208-xecryst-remains.json](./115208-xecryst-remains.json) |
 | Xecuter | 133346 | [133346-xecuter.json](./133346-xecuter.json) |
 | Xecutor | 55021 | [55021-xecutor.json](./55021-xecutor.json) |
@@ -529,7 +522,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xel | 164866 | [164866-xel.json](./164866-xel.json) |
 | Xel: Save the World Edition | 210946 | [210946-xel-save-the-world-edition.json](./210946-xel-save-the-world-edition.json) |
 | Xelan Force | 277340 | [277340-xelan-force.json](./277340-xelan-force.json) |
-| Xelphi: Second Limit | 213894 | [213894-xelphi-second-limit.json](./213894-xelphi-second-limit.json) |
 | Xemo: Robot Sim | 30939 | [30939-xemo-robot-sim.json](./30939-xemo-robot-sim.json) |
 | Xen | 312536 | [312536-xen.json](./312536-xen.json) |
 | Xen the Alien | 113567 | [113567-xen-the-alien.json](./113567-xen-the-alien.json) |
@@ -607,7 +599,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenomare | 168624 | [168624-xenomare.json](./168624-xenomare.json) |
 | Xenomia | 57308 | [57308-xenomia.json](./57308-xenomia.json) |
 | XenoMiner | 62728 | [62728-xenominer.json](./62728-xenominer.json) |
-| XenoMoon | 216359 | [216359-xenomoon.json](./216359-xenomoon.json) |
 | Xenomorph | 2281 | [2281-xenomorph.json](./2281-xenomorph.json) |
 | Xenomorph | 231999 | [231999-xenomorph.json](./231999-xenomorph.json) |
 | Xenomorph | 83494 | [83494-xenomorph.json](./83494-xenomorph.json) |
@@ -689,7 +680,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xevious | 284382 | [284382-xevious.json](./284382-xevious.json) |
 | Xevious 3D | 23394 | [23394-xevious-3d.json](./23394-xevious-3d.json) |
 | Xevious 3D/G | 20133 | [20133-xevious-3d-g.json](./20133-xevious-3d-g.json) |
-| Xevious 3D/G+ | 220149 | [220149-xevious-3d-g.json](./220149-xevious-3d-g.json) |
 | Xevious Arrangement | 229441 | [229441-xevious-arrangement.json](./229441-xevious-arrangement.json) |
 | Xevious Resurrection | 229454 | [229454-xevious-resurrection.json](./229454-xevious-resurrection.json) |
 | Xevious: Fardraut Densetsu | 38074 | [38074-xevious-fardraut-densetsu.json](./38074-xevious-fardraut-densetsu.json) |
@@ -811,7 +801,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xmas Boom | 254136 | [254136-xmas-boom.json](./254136-xmas-boom.json) |
 | Xmas Gift | 277689 | [277689-xmas-gift.json](./277689-xmas-gift.json) |
 | Xmas Jam 2017 | 271230 | [271230-xmas-jam-2017.json](./271230-xmas-jam-2017.json) |
-| Xmas Lemmings | 213867 | [213867-xmas-lemmings.json](./213867-xmas-lemmings.json) |
 | Xmas Lemmings | 70466 | [70466-xmas-lemmings.json](./70466-xmas-lemmings.json) |
 | Xmas Puzzle | 62036 | [62036-xmas-puzzle.json](./62036-xmas-puzzle.json) |
 | Xmas Santa Mad Sleigh Run | 232082 | [232082-xmas-santa-mad-sleigh-run.json](./232082-xmas-santa-mad-sleigh-run.json) |
@@ -882,7 +871,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xploquest 2 | 86593 | [86593-xploquest-2.json](./86593-xploquest-2.json) |
 | Xploquest 3 | 231106 | [231106-xploquest-3.json](./231106-xploquest-3.json) |
 | Xplora 1: Peter Gabriel's Secret World | 78862 | [78862-xplora-1-peter-gabriels-secret-world.json](./78862-xplora-1-peter-gabriels-secret-world.json) |
-| XPlorasi3D | 218312 | [218312-xplorasi3d.json](./218312-xplorasi3d.json) |
 | Xplore Health | 60391 | [60391-xplore-health.json](./60391-xplore-health.json) |
 | Xplorite | 364273 | [364273-xplorite.json](./364273-xplorite.json) |
 | Xplosiv Collection Volume 2 - Racing | 138298 | [138298-xplosiv-collection-volume-2-racing.json](./138298-xplosiv-collection-volume-2-racing.json) |
@@ -975,7 +963,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XueFeng Mountain: Secret Opera | 197539 | [197539-xuefeng-mountain-secret-opera.json](./197539-xuefeng-mountain-secret-opera.json) |
 | Xuěgāo Māo | 157914 | [157914-xuegao-mao.json](./157914-xuegao-mao.json) |
 | Xuéyuàn Táoshēng | 164094 | [164094-xueyuan-taosheng.json](./164094-xueyuan-taosheng.json) |
-| Xuhivan's Autonomous Cube | 216479 | [216479-xuhivans-autonomous-cube.json](./216479-xuhivans-autonomous-cube.json) |
 | Xulaph Kaizo World | 267926 | [267926-xulaph-kaizo-world.json](./267926-xulaph-kaizo-world.json) |
 | Xump 2: Back to Space | 311040 | [311040-xump-2-back-to-space.json](./311040-xump-2-back-to-space.json) |
 | Xump Jump | 211373 | [211373-xump-jump.json](./211373-xump-jump.json) |
@@ -999,7 +986,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XXX Puzzle: Expansion Pack 2 | 163513 | [163513-xxx-puzzle-expansion-pack-2.json](./163513-xxx-puzzle-expansion-pack-2.json) |
 | XXX Puzzle: Expansion Pack 3 | 163512 | [163512-xxx-puzzle-expansion-pack-3.json](./163512-xxx-puzzle-expansion-pack-3.json) |
 | XXX Puzzle: Expansion Pack 4 | 163514 | [163514-xxx-puzzle-expansion-pack-4.json](./163514-xxx-puzzle-expansion-pack-4.json) |
-| Xxx_Cyberrat_Xxx | 216818 | [216818-xxx-cyberrat-xxx.json](./216818-xxx-cyberrat-xxx.json) |
 | XXX, I Want You to Keep Fighting | 294385 | [294385-xxx-i-want-you-to-keep-fighting.json](./294385-xxx-i-want-you-to-keep-fighting.json) |
 | XxxHolic: Watanuki no Izayoi Sowa | 194567 | [194567-xxxholic-watanuki-no-izayoi-sowa.json](./194567-xxxholic-watanuki-no-izayoi-sowa.json) |
 | Xxxy | 184861 | [184861-xxxy.json](./184861-xxxy.json) |
@@ -1022,7 +1008,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xyphoes Fantasy | 10854 | [10854-xyphoes-fantasy.json](./10854-xyphoes-fantasy.json) |
 | Xyphr | 71812 | [71812-xyphr.json](./71812-xyphr.json) |
 | Xyphus | 25231 | [25231-xyphus.json](./25231-xyphus.json) |
-| Xyz Crossing | 214149 | [214149-xyz-crossing.json](./214149-xyz-crossing.json) |
 | Xyzolog | 41766 | [41766-xyzolog.json](./41766-xyzolog.json) |
 | Xyzygy | 184075 | [184075-xyzygy.json](./184075-xyzygy.json) |
 | XZ: XL | 102291 | [102291-xz-xl.json](./102291-xz-xl.json) |
