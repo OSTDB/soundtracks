@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T02:46:22.948Z",
-  "total_missing": 232747,
+  "generated_at": "2026-12-30T02:57:27.748Z",
+  "total_missing": 232740,
   "games": [
     {
       "igdb_id": 191680,
@@ -204292,11 +204292,6 @@
       "file": "missing/D/141453-dead-estate.json"
     },
     {
-      "igdb_id": 282415,
-      "game_name": "Dead Estate: Assignment Anya",
-      "file": "missing/D/282415-dead-estate-assignment-anya.json"
-    },
-    {
       "igdb_id": 177035,
       "game_name": "Dead Event",
       "file": "missing/D/177035-dead-event.json"
@@ -319410,11 +319405,6 @@
       "igdb_id": 59999,
       "game_name": "From Light",
       "file": "missing/F/59999-from-light.json"
-    },
-    {
-      "igdb_id": 282139,
-      "game_name": "From Nava",
-      "file": "missing/F/282139-from-nava.json"
     },
     {
       "igdb_id": 56408,
@@ -1051032,11 +1051022,6 @@
       "file": "missing/T/157160-tricky-machines.json"
     },
     {
-      "igdb_id": 282272,
-      "game_name": "Tricky Madness",
-      "file": "missing/T/282272-tricky-madness.json"
-    },
-    {
       "igdb_id": 233074,
       "game_name": "Tricky Questions",
       "file": "missing/T/233074-tricky-questions.json"
@@ -1056105,11 +1056090,6 @@
       "igdb_id": 182457,
       "game_name": "Tsuki Adventure",
       "file": "missing/T/182457-tsuki-adventure.json"
-    },
-    {
-      "igdb_id": 282423,
-      "game_name": "Tsuki Adventure 2",
-      "file": "missing/T/282423-tsuki-adventure-2.json"
     },
     {
       "igdb_id": 165566,
@@ -1126402,11 +1126382,6 @@
       "file": "missing/W/273222-wolf-pack.json"
     },
     {
-      "igdb_id": 282197,
-      "game_name": "Wolf Peak: The Case of Ruth Choi",
-      "file": "missing/W/282197-wolf-peak-the-case-of-ruth-choi.json"
-    },
-    {
       "igdb_id": 132578,
       "game_name": "Wolf Ridge",
       "file": "missing/W/132578-wolf-ridge.json"
@@ -1139857,11 +1139832,6 @@
       "file": "missing/X/124814-x4-split-vendetta.json"
     },
     {
-      "igdb_id": 282202,
-      "game_name": "X4: Timelines",
-      "file": "missing/X/282202-x4-timelines.json"
-    },
-    {
       "igdb_id": 277508,
       "game_name": "X8: Japan Only Version",
       "file": "missing/X/277508-x8-japan-only-version.json"
@@ -1147395,11 +1147365,6 @@
       "igdb_id": 158704,
       "game_name": "You Can Pet the Dog VR",
       "file": "missing/Y/158704-you-can-pet-the-dog-vr.json"
-    },
-    {
-      "igdb_id": 282189,
-      "game_name": "You Can Save Everyone",
-      "file": "missing/Y/282189-you-can-save-everyone.json"
     },
     {
       "igdb_id": 184072,
