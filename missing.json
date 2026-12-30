@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T04:07:02.893Z",
-  "total_missing": 232717,
+  "generated_at": "2026-12-30T04:20:01.014Z",
+  "total_missing": 232710,
   "games": [
     {
       "igdb_id": 191680,
@@ -181947,11 +181947,6 @@
       "file": "missing/C/32930-crime-secrets-crimson-lily.json"
     },
     {
-      "igdb_id": 279382,
-      "game_name": "Crime Shop Simulator",
-      "file": "missing/C/279382-crime-shop-simulator.json"
-    },
-    {
       "igdb_id": 301426,
       "game_name": "Crime Simulator",
       "file": "missing/C/301426-crime-simulator.json"
@@ -212400,11 +212395,6 @@
       "igdb_id": 138963,
       "game_name": "Demeter and Persephone",
       "file": "missing/D/138963-demeter-and-persephone.json"
-    },
-    {
-      "igdb_id": 279398,
-      "game_name": "Demeter: The Asklepios Chronicles",
-      "file": "missing/D/279398-demeter-the-asklepios-chronicles.json"
     },
     {
       "igdb_id": 166843,
@@ -344560,11 +344550,6 @@
       "igdb_id": 163196,
       "game_name": "God of the Arena Dungeon",
       "file": "missing/G/163196-god-of-the-arena-dungeon.json"
-    },
-    {
-      "igdb_id": 279278,
-      "game_name": "God Of This World",
-      "file": "missing/G/279278-god-of-this-world.json"
     },
     {
       "igdb_id": 2526,
@@ -482315,11 +482300,6 @@
       "igdb_id": 92088,
       "game_name": "Level Crossing",
       "file": "missing/L/92088-level-crossing.json"
-    },
-    {
-      "igdb_id": 279687,
-      "game_name": "Level Devil",
-      "file": "missing/L/279687-level-devil.json"
     },
     {
       "igdb_id": 133828,
@@ -801187,11 +801167,6 @@
       "file": "missing/S/63440-silent-nights-the-pianist.json"
     },
     {
-      "igdb_id": 279401,
-      "game_name": "Silent North",
-      "file": "missing/S/279401-silent-north.json"
-    },
-    {
       "igdb_id": 333350,
       "game_name": "Silent Observer",
       "file": "missing/S/333350-silent-observer.json"
@@ -835720,11 +835695,6 @@
       "igdb_id": 189007,
       "game_name": "Soul Climb",
       "file": "missing/S/189007-soul-climb.json"
-    },
-    {
-      "igdb_id": 279381,
-      "game_name": "Soul Covenant",
-      "file": "missing/S/279381-soul-covenant.json"
     },
     {
       "igdb_id": 47194,
@@ -1091905,11 +1091875,6 @@
       "igdb_id": 197208,
       "game_name": "Voice from Beyond",
       "file": "missing/V/197208-voice-from-beyond.json"
-    },
-    {
-      "igdb_id": 279843,
-      "game_name": "Voice Love on Air",
-      "file": "missing/V/279843-voice-love-on-air.json"
     },
     {
       "igdb_id": 310440,
