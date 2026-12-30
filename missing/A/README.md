@@ -6202,6 +6202,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Anekan | 97621 | [97621-anekan.json](./97621-anekan.json) |
 | Anekan: Onechan Kansatsu Nikki | 108144 | [108144-anekan-onechan-kansatsu-nikki.json](./108144-anekan-onechan-kansatsu-nikki.json) |
 | Anekouji Naoko to Gin'iro no Shinigami | 60476 | [60476-anekouji-naoko-to-giniro-no-shinigami.json](./60476-anekouji-naoko-to-giniro-no-shinigami.json) |
+| Anemoi | 276736 | [276736-anemoi.json](./276736-anemoi.json) |
 | Anemoia | 436761 | [436761-anemoia.json](./436761-anemoia.json) |
 | Anemoiapolis | 141855 | [141855-anemoiapolis.json](./141855-anemoiapolis.json) |
 | Anemoiapolis: Chapter 1 | 168855 | [168855-anemoiapolis-chapter-1.json](./168855-anemoiapolis-chapter-1.json) |
@@ -6468,7 +6469,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Animal | 2309 | [2309-animal.json](./2309-animal.json) |
 | Animal Agents | 94658 | [94658-animal-agents.json](./94658-animal-agents.json) |
 | Animal Appetite | 431114 | [431114-animal-appetite.json](./431114-animal-appetite.json) |
-| Animal Arena | 274950 | [274950-animal-arena.json](./274950-animal-arena.json) |
 | Animal Avenue | 436117 | [436117-animal-avenue.json](./436117-animal-avenue.json) |
 | Animal Babysister Fighter | 200474 | [200474-animal-babysister-fighter.json](./200474-animal-babysister-fighter.json) |
 | Animal Bomber | 147466 | [147466-animal-bomber.json](./147466-animal-bomber.json) |
