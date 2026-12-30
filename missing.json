@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T06:57:35.655Z",
-  "total_missing": 226072,
+  "generated_at": "2026-12-30T07:06:58.402Z",
+  "total_missing": 226069,
   "games": [
     {
       "igdb_id": 191680,
@@ -117950,11 +117950,6 @@
       "igdb_id": 97192,
       "game_name": "Brickfest",
       "file": "missing/B/97192-brickfest.json"
-    },
-    {
-      "igdb_id": 273380,
-      "game_name": "Brickhaven",
-      "file": "missing/B/273380-brickhaven.json"
     },
     {
       "igdb_id": 175871,
@@ -550312,11 +550307,6 @@
       "file": "missing/M/278532-mutants-and-zombies.json"
     },
     {
-      "igdb_id": 273401,
-      "game_name": "Mutants Ate My Carrots",
-      "file": "missing/M/273401-mutants-ate-my-carrots.json"
-    },
-    {
       "igdb_id": 165545,
       "game_name": "Mutants from the Deep",
       "file": "missing/M/165545-mutants-from-the-deep.json"
@@ -584480,11 +584470,6 @@
       "igdb_id": 205744,
       "game_name": "Nuclear Fighter",
       "file": "missing/N/205744-nuclear-fighter.json"
-    },
-    {
-      "igdb_id": 273447,
-      "game_name": "Nuclear Gladiators 3000",
-      "file": "missing/N/273447-nuclear-gladiators-3000.json"
     },
     {
       "igdb_id": 106889,
