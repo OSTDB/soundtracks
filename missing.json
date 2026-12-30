@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T07:27:00.916Z",
-  "total_missing": 226064,
+  "generated_at": "2026-12-30T07:37:07.871Z",
+  "total_missing": 226060,
   "games": [
     {
       "igdb_id": 191680,
@@ -189527,11 +189527,6 @@
       "file": "missing/D/148566-dancing-dreamer.json"
     },
     {
-      "igdb_id": 272470,
-      "game_name": "Dancing Duelists",
-      "file": "missing/D/272470-dancing-duelists.json"
-    },
-    {
       "igdb_id": 39305,
       "game_name": "Dancing Eyes",
       "file": "missing/D/39305-dancing-eyes.json"
@@ -367125,11 +367120,6 @@
       "igdb_id": 101532,
       "game_name": "Hello Crazy : Neighbor Doctor",
       "file": "missing/H/101532-hello-crazy-neighbor-doctor.json"
-    },
-    {
-      "igdb_id": 272839,
-      "game_name": "Hello Cruel World",
-      "file": "missing/H/272839-hello-cruel-world.json"
     },
     {
       "igdb_id": 153521,
@@ -859092,11 +859082,6 @@
       "file": "missing/S/61021-super-adventurer.json"
     },
     {
-      "igdb_id": 272486,
-      "game_name": "Super Agent",
-      "file": "missing/S/272486-super-agent.json"
-    },
-    {
       "igdb_id": 114928,
       "game_name": "Super Agent: Drunk Kent",
       "file": "missing/S/114928-super-agent-drunk-kent.json"
@@ -995880,11 +995865,6 @@
       "igdb_id": 88448,
       "game_name": "Topple Drop",
       "file": "missing/T/88448-topple-drop.json"
-    },
-    {
-      "igdb_id": 272547,
-      "game_name": "Topple Tactics",
-      "file": "missing/T/272547-topple-tactics.json"
     },
     {
       "igdb_id": 41316,
