@@ -555,7 +555,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Faith and a .45 | 80705 | [80705-faith-and-a-45.json](./80705-faith-and-a-45.json) |
 | Faith Fighter | 71391 | [71391-faith-fighter.json](./71391-faith-fighter.json) |
 | Faith Fighter 2 | 64375 | [64375-faith-fighter-2.json](./64375-faith-fighter-2.json) |
-| Faith in Despair | 287907 | [287907-faith-in-despair.json](./287907-faith-in-despair.json) |
 | Faith of Fate | 119668 | [119668-faith-of-fate.json](./119668-faith-of-fate.json) |
 | Faith of the Guardians | 65743 | [65743-faith-of-the-guardians.json](./65743-faith-of-the-guardians.json) |
 | Faith Romance | 185039 | [185039-faith-romance.json](./185039-faith-romance.json) |
@@ -5170,6 +5169,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Fleetoad Mac | 184928 | [184928-fleetoad-mac.json](./184928-fleetoad-mac.json) |
 | Fleets of Ascendancy | 86444 | [86444-fleets-of-ascendancy.json](./86444-fleets-of-ascendancy.json) |
 | Fleets of Heroes | 113384 | [113384-fleets-of-heroes.json](./113384-fleets-of-heroes.json) |
+| Fleets Will Fall | 438742 | [438742-fleets-will-fall.json](./438742-fleets-will-fall.json) |
 | Fleish & Cherry in Crazy Hotel | 62054 | [62054-fleish-and-cherry-in-crazy-hotel.json](./62054-fleish-and-cherry-in-crazy-hotel.json) |
 | Flerp | 215575 | [215575-flerp.json](./215575-flerp.json) |
 | Flesh | 169095 | [169095-flesh.json](./169095-flesh.json) |
