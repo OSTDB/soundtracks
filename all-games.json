@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T01:06:18.602Z",
-  "total_soundtracks": 5369,
+  "generated_at": "2026-12-30T01:15:59.515Z",
+  "total_soundtracks": 5371,
   "games": [
     {
       "igdb_id": 292844,
@@ -29051,6 +29051,19 @@
       ]
     },
     {
+      "igdb_id": 285440,
+      "game_name": "King Arthur: Legion IX",
+      "game_url": "https://ostdb.net/games/king-arthur-legion-ix",
+      "albums": [
+        {
+          "album_name": "King Arthur: Legion IX (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0RavBF5HaVdoG0lxUz4Lvn",
+          "apple_music_url": "https://music.apple.com/us/album/king-arthur-legion-ix-original-game-soundtrack/1895033016",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 219196,
       "game_name": "King of the Castle",
       "game_url": "https://ostdb.net/games/king-of-the-castle",
@@ -39243,6 +39256,19 @@
           "album_name": "Papo & Yo Soundtrack",
           "spotify_url": "https://open.spotify.com/album/73qxzEZNtpyke9P7IYvbr5",
           "apple_music_url": "https://music.apple.com/us/album/papo-yo-original-soundtrack/605376192",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 285166,
+      "game_name": "Parallel Experiment",
+      "game_url": "https://ostdb.net/games/parallel-experiment",
+      "albums": [
+        {
+          "album_name": "Parallel Experiment (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/33QsAPQVnMAzLwG5caE3xq",
+          "apple_music_url": "https://music.apple.com/us/album/parallel-experiment-original-game-soundtrack/1851901796",
           "album_link_url": ""
         }
       ]
