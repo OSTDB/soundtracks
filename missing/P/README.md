@@ -12206,7 +12206,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Prometheus: The Fire Thief | 35433 | [35433-prometheus-the-fire-thief.json](./35433-prometheus-the-fire-thief.json) |
 | Promise | 277498 | [277498-promise.json](./277498-promise.json) |
 | Promise Mascot Agency | 299593 | [299593-promise-mascot-agency.json](./299593-promise-mascot-agency.json) |
-| Promise Me, You'll Live | 280803 | [280803-promise-me-youll-live.json](./280803-promise-me-youll-live.json) |
 | Promise of Lingyun | 255120 | [255120-promise-of-lingyun.json](./255120-promise-of-lingyun.json) |
 | Promise of Wizard | 153007 | [153007-promise-of-wizard.json](./153007-promise-of-wizard.json) |
 | Promises | 207139 | [207139-promises.json](./207139-promises.json) |
