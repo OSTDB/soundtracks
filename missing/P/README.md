@@ -1375,6 +1375,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | PaperPlane | 203634 | [203634-paperplane.json](./203634-paperplane.json) |
 | PaperPlane | 221867 | [221867-paperplane.json](./221867-paperplane.json) |
 | PaperPlanets | 106612 | [106612-paperplanets.json](./106612-paperplanets.json) |
+| Paperstack | 439788 | [439788-paperstack.json](./439788-paperstack.json) |
 | Paperthin | 184839 | [184839-paperthin.json](./184839-paperthin.json) |
 | Papertris | 190941 | [190941-papertris.json](./190941-papertris.json) |
 | Papi Chocolate | 87107 | [87107-papi-chocolate.json](./87107-papi-chocolate.json) |
