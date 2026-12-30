@@ -18174,7 +18174,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Spellbook Demonslayers NSFW | 297743 | [297743-spellbook-demonslayers-nsfw.json](./297743-spellbook-demonslayers-nsfw.json) |
 | Spellborn | 251759 | [251759-spellborn.json](./251759-spellborn.json) |
 | Spellborne | 230198 | [230198-spellborne.json](./230198-spellborne.json) |
-| Spellbounce | 281328 | [281328-spellbounce.json](./281328-spellbounce.json) |
 | Spellbound | 122469 | [122469-spellbound.json](./122469-spellbound.json) |
 | Spellbound | 12361 | [12361-spellbound.json](./12361-spellbound.json) |
 | Spellbound | 179683 | [179683-spellbound.json](./179683-spellbound.json) |
