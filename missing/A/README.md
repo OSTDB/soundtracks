@@ -5204,7 +5204,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alter Ego Complex | 174307 | [174307-alter-ego-complex.json](./174307-alter-ego-complex.json) |
 | Alter Ego: DreamWalker | 63535 | [63535-alter-ego-dreamwalker.json](./63535-alter-ego-dreamwalker.json) |
 | Alter World | 35588 | [35588-alter-world.json](./35588-alter-world.json) |
-| Alter: Between Two Worlds | 283006 | [283006-alter-between-two-worlds.json](./283006-alter-between-two-worlds.json) |
 | Altera | 88385 | [88385-altera.json](./88385-altera.json) |
 | Alteration | 180803 | [180803-alteration.json](./180803-alteration.json) |
 | Alterborn | 194738 | [194738-alterborn.json](./194738-alterborn.json) |
