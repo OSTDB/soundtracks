@@ -3289,6 +3289,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Otsuge Uranai nan desu | 69268 | [69268-otsuge-uranai-nan-desu.json](./69268-otsuge-uranai-nan-desu.json) |
 | Otter of My Life | 104662 | [104662-otter-of-my-life.json](./104662-otter-of-my-life.json) |
 | Otter Space Rescue | 121866 | [121866-otter-space-rescue.json](./121866-otter-space-rescue.json) |
+| Otter Tackle | 439773 | [439773-otter-tackle.json](./439773-otter-tackle.json) |
 | Otter Turmoil | 269216 | [269216-otter-turmoil.json](./269216-otter-turmoil.json) |
 | Otter’s Odyssey | 297254 | [297254-otter-s-odyssey.json](./297254-otter-s-odyssey.json) |
 | OtterBash | 50524 | [50524-otterbash.json](./50524-otterbash.json) |
