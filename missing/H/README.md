@@ -523,7 +523,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Hallway of Adventures | 71713 | [71713-hallway-of-adventures.json](./71713-hallway-of-adventures.json) |
 | Hallway of Horrors | 319804 | [319804-hallway-of-horrors.json](./319804-hallway-of-horrors.json) |
 | Hallway Simulator 2020 | 121857 | [121857-hallway-simulator-2020.json](./121857-hallway-simulator-2020.json) |
-| Hallways | 280421 | [280421-hallways.json](./280421-hallways.json) |
 | Hallways of Fear | 178812 | [178812-hallways-of-fear.json](./178812-hallways-of-fear.json) |
 | Halma | 102289 | [102289-halma.json](./102289-halma.json) |
 | Halnote | 97801 | [97801-halnote.json](./97801-halnote.json) |
