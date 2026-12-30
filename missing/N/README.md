@@ -3729,6 +3729,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninja Midori | 102913 | [102913-ninja-midori.json](./102913-ninja-midori.json) |
 | Ninja Ming: Wu | 341478 | [341478-ninja-ming-wu.json](./341478-ninja-ming-wu.json) |
 | Ninja Must Die | 143069 | [143069-ninja-must-die.json](./143069-ninja-must-die.json) |
+| Ninja Neon Night Fight | 439799 | [439799-ninja-neon-night-fight.json](./439799-ninja-neon-night-fight.json) |
 | Ninja Noboken | 196218 | [196218-ninja-noboken.json](./196218-ninja-noboken.json) |
 | Ninja Online | 58607 | [58607-ninja-online.json](./58607-ninja-online.json) |
 | Ninja Origin | 274811 | [274811-ninja-origin.json](./274811-ninja-origin.json) |
@@ -4809,6 +4810,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nostromo's Run | 274197 | [274197-nostromos-run.json](./274197-nostromos-run.json) |
 | Not 4 Usual Games | 182912 | [182912-not-4-usual-games.json](./182912-not-4-usual-games.json) |
 | Not a Bug | 433798 | [433798-not-a-bug.json](./433798-not-a-bug.json) |
+| Not a Bug: Idle Defense | 439782 | [439782-not-a-bug-idle-defense.json](./439782-not-a-bug-idle-defense.json) |
 | Not a Creature Was Stirring... | 177435 | [177435-not-a-creature-was-stirring.json](./177435-not-a-creature-was-stirring.json) |
 | Not A Donut | 185423 | [185423-not-a-donut.json](./185423-not-a-donut.json) |
 | Not a Happy Family | 143342 | [143342-not-a-happy-family.json](./143342-not-a-happy-family.json) |
