@@ -342,6 +342,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yeah! Wow! Hey! | 272713 | [272713-yeah-wow-hey.json](./272713-yeah-wow-hey.json) |
 | Yeah! You Want "Those Games", Right? So Here You Go! Now, Let's See You Clear Them! | 257267 | [257267-yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them.json](./257267-yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them.json) |
 | Yeah! You Want "Those Games", Right? So Here You Go! Now, Let's See You Clear Them! 1+2 | 328718 | [328718-yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-1-2.json](./328718-yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-1-2.json) |
+| Yeah! You Want "Those Games", Right? So Here You Go! Now, Let's See You Clear Them! 1+2 & Extreme | 439802 | [439802-yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-1-2-and-extreme.json](./439802-yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-1-2-and-extreme.json) |
 | Yeah! You Want "Those Games", Right? So Here You Go! Now, Let's See You Clear Them! 2 | 308732 | [308732-yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-2.json](./308732-yeah-you-want-those-games-right-so-here-you-go-now-lets-see-you-clear-them-2.json) |
 | Year 0 | 62404 | [62404-year-0.json](./62404-year-0.json) |
 | Year 2088 | 276094 | [276094-year-2088.json](./276094-year-2088.json) |
@@ -1152,6 +1153,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Your Phone Dies in 20 Seconds | 181278 | [181278-your-phone-dies-in-20-seconds.json](./181278-your-phone-dies-in-20-seconds.json) |
 | Your Pixel Dungeon | 313947 | [313947-your-pixel-dungeon.json](./313947-your-pixel-dungeon.json) |
 | Your planet in 60 seconds | 157965 | [157965-your-planet-in-60-seconds.json](./157965-your-planet-in-60-seconds.json) |
+| Your Presence Is Delaying Progress | 439803 | [439803-your-presence-is-delaying-progress.json](./439803-your-presence-is-delaying-progress.json) |
 | Your Principal | 126596 | [126596-your-principal.json](./126596-your-principal.json) |
 | Your Quest 2 | 128287 | [128287-your-quest-2.json](./128287-your-quest-2.json) |
 | Your Riding School | 149004 | [149004-your-riding-school.json](./149004-your-riding-school.json) |
@@ -1466,6 +1468,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yukigatari | 268663 | [268663-yukigatari.json](./268663-yukigatari.json) |
 | Yukigatari Renewal | 268664 | [268664-yukigatari-renewal.json](./268664-yukigatari-renewal.json) |
 | Yukiguni no Shoujo | 164514 | [164514-yukiguni-no-shoujo.json](./164514-yukiguni-no-shoujo.json) |
+| Yukikaki: Snow Plow Simulator | 439791 | [439791-yukikaki-snow-plow-simulator.json](./439791-yukikaki-snow-plow-simulator.json) |
 | Yukikoi Melt | 60458 | [60458-yukikoi-melt.json](./60458-yukikoi-melt.json) |
 | Yukinas Diary | 114254 | [114254-yukinas-diary.json](./114254-yukinas-diary.json) |
 | Yukinko Burning | 167122 | [167122-yukinko-burning.json](./167122-yukinko-burning.json) |
@@ -1708,6 +1711,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Yuza | 188779 | [188779-yuza.json](./188779-yuza.json) |
 | Yuzai x Muzai | 69206 | [69206-yuzai-x-muzai.json](./69206-yuzai-x-muzai.json) |
 | Yúzhě zhī Mèng: Língshí Jiāngzhì | 436981 | [436981-yuzhe-zhi-meng-lingshi-jiangzhi.json](./436981-yuzhe-zhi-meng-lingshi-jiangzhi.json) |
+| Yǔzhōng de Shēngmìng zhī Gē | 439765 | [439765-yuzhong-de-shengming-zhi-ge.json](./439765-yuzhong-de-shengming-zhi-ge.json) |
 | Yuzi Lims: anime runner | 81961 | [81961-yuzi-lims-anime-runner.json](./81961-yuzi-lims-anime-runner.json) |
 | Yuzi Lims: Hentai | 111109 | [111109-yuzi-lims-hentai.json](./111109-yuzi-lims-hentai.json) |
 | Yuzi Lims: Puzzle | 173862 | [173862-yuzi-lims-puzzle.json](./173862-yuzi-lims-puzzle.json) |
