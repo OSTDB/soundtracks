@@ -1444,7 +1444,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vestige | 187882 | [187882-vestige.json](./187882-vestige.json) |
 | Vestige of V'othlog | 277095 | [277095-vestige-of-vothlog.json](./277095-vestige-of-vothlog.json) |
 | Vestiges | 144694 | [144694-vestiges.json](./144694-vestiges.json) |
-| Vestiges: Fallen Tribes | 273566 | [273566-vestiges-fallen-tribes.json](./273566-vestiges-fallen-tribes.json) |
 | Vestigial | 233325 | [233325-vestigial.json](./233325-vestigial.json) |
 | Vestigium | 147507 | [147507-vestigium.json](./147507-vestigium.json) |
 | Vestria Story | 193940 | [193940-vestria-story.json](./193940-vestria-story.json) |
