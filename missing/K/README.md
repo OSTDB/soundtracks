@@ -3750,7 +3750,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Konjiki no Gash Bell!! The Card Battle for GBA | 49677 | [49677-konjiki-no-gash-bell-the-card-battle-for-gba.json](./49677-konjiki-no-gash-bell-the-card-battle-for-gba.json) |
 | Konjiki no Gash Bell!! Unare! Yuujou no Zakeru 2 | 49678 | [49678-konjiki-no-gash-bell-unare-yuujou-no-zakeru-2.json](./49678-konjiki-no-gash-bell-unare-yuujou-no-zakeru-2.json) |
 | Konkord | 204949 | [204949-konkord.json](./204949-konkord.json) |
-| Konkwest | 277599 | [277599-konkwest.json](./277599-konkwest.json) |
 | KonMari Spark Joy! | 174292 | [174292-konmari-spark-joy.json](./174292-konmari-spark-joy.json) |
 | Konna | 275598 | [275598-konna.json](./275598-konna.json) |
 | Konna Tokoro ni? Mitsuketa! | 253231 | [253231-konna-tokoro-ni-mitsuketa.json](./253231-konna-tokoro-ni-mitsuketa.json) |
