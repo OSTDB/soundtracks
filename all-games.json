@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T04:26:15.904Z",
-  "total_soundtracks": 5430,
+  "generated_at": "2026-12-30T04:36:14.708Z",
+  "total_soundtracks": 5435,
   "games": [
     {
       "igdb_id": 292844,
@@ -8261,6 +8261,19 @@
           "album_name": "Buddy Simulator 1984 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/23nXte6A3iTPGKBT7tb5en",
           "apple_music_url": "https://music.apple.com/us/album/buddy-simulator-1984-original-soundtrack/1565604263",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 278712,
+      "game_name": "Bugger Off!",
+      "game_url": "https://ostdb.net/games/bugger-off",
+      "albums": [
+        {
+          "album_name": "Bugger Off! (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3sx8TVuOUjtWQAFfnQWnvX",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -16585,6 +16598,19 @@
           "album_name": "Dwarf Fortress (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1IzWFdH2pfCbho7naePC9o",
           "apple_music_url": "https://music.apple.com/us/album/dwarf-fortress-original-game-soundtrack/1656317303",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 278599,
+      "game_name": "Dwarf Fortress: Adventure Mode",
+      "game_url": "https://ostdb.net/games/dwarf-fortress-adventure-mode",
+      "albums": [
+        {
+          "album_name": "Dwarf Fortress: Adventure Mode (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1pT1sYQtsoqQnfOgy91UlL",
+          "apple_music_url": "https://music.apple.com/us/album/dwarf-fortress-adventure-mode-original-game-soundtrack/1740282337",
           "album_link_url": ""
         }
       ]
@@ -25276,6 +25302,19 @@
           "album_name": "Hearts of Iron IV - Peace For Our Time (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3lQjLWsSyekmpXdBd8YdPe",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 278683,
+      "game_name": "Heartshot",
+      "game_url": "https://ostdb.net/games/heartshot",
+      "albums": [
+        {
+          "album_name": "HEARTSHOT, Vol. 1 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2gKCL6lPjoaG4dG10BwcQP",
+          "apple_music_url": "https://music.apple.com/us/album/heartshot-vol-1-original-game-soundtrack/1746368266",
           "album_link_url": ""
         }
       ]
@@ -42055,6 +42094,19 @@
       ]
     },
     {
+      "igdb_id": 278534,
+      "game_name": "Project N.E.X.T",
+      "game_url": "https://ostdb.net/games/project-n-e-x-t",
+      "albums": [
+        {
+          "album_name": "Project N.E.X.T.(Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4QdhZVHDVj9p1cei68cjJ3",
+          "apple_music_url": "https://music.apple.com/us/album/project-n-e-x-t-original-game-soundtrack-ep/1737712535",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 379356,
       "game_name": "Project P.I.T.T.",
       "game_url": "https://ostdb.net/games/project-p-i-t-t",
@@ -50358,6 +50410,19 @@
           "album_name": "Soul Sight (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4XhZLef5GLQlYHwJIUti9A",
           "apple_music_url": "https://music.apple.com/us/album/soul-sight-original-video-game-soundtrack/1823367715",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 278614,
+      "game_name": "Soul's Remnant",
+      "game_url": "https://ostdb.net/games/souls-remnant",
+      "albums": [
+        {
+          "album_name": "Soul's Remnant (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/719cKZK6ndp7LQCkiYx428",
+          "apple_music_url": "https://music.apple.com/us/album/souls-remnant-original-game-soundtrack/6811765514",
           "album_link_url": ""
         }
       ]
