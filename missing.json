@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T00:29:55.528Z",
-  "total_missing": 232772,
+  "generated_at": "2026-12-30T00:46:27.588Z",
+  "total_missing": 232770,
   "games": [
     {
       "igdb_id": 191680,
@@ -139595,11 +139595,6 @@
       "igdb_id": 208536,
       "game_name": "Carnival of Gods: Oppression",
       "file": "missing/C/208536-carnival-of-gods-oppression.json"
-    },
-    {
-      "igdb_id": 287327,
-      "game_name": "Carnival of Shadows",
-      "file": "missing/C/287327-carnival-of-shadows.json"
     },
     {
       "igdb_id": 76910,
@@ -1015800,11 +1015795,6 @@
       "igdb_id": 288607,
       "game_name": "Timewinder",
       "file": "missing/T/288607-timewinder.json"
-    },
-    {
-      "igdb_id": 286959,
-      "game_name": "Timeworks",
-      "file": "missing/T/286959-timeworks.json"
     },
     {
       "igdb_id": 173037,
