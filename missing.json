@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T03:06:48.468Z",
-  "total_missing": 232739,
+  "generated_at": "2026-12-30T03:17:04.332Z",
+  "total_missing": 232736,
   "games": [
     {
       "igdb_id": 191680,
@@ -570497,11 +570497,6 @@
       "file": "missing/M/22137-my-friend-spooner.json"
     },
     {
-      "igdb_id": 281606,
-      "game_name": "My Friend the Spider",
-      "file": "missing/M/281606-my-friend-the-spider.json"
-    },
-    {
       "igdb_id": 251376,
       "game_name": "My Friendly Little Island",
       "file": "missing/M/251376-my-friendly-little-island.json"
@@ -709297,11 +709292,6 @@
       "file": "missing/R/193385-raising-the-bar-redux.json"
     },
     {
-      "igdb_id": 281376,
-      "game_name": "Raising the Bar: Salvation",
-      "file": "missing/R/281376-raising-the-bar-salvation.json"
-    },
-    {
       "igdb_id": 78402,
       "game_name": "Raising the Flag on Mount Yo Momma",
       "file": "missing/R/78402-raising-the-flag-on-mount-yo-momma.json"
@@ -847855,11 +847845,6 @@
       "igdb_id": 230198,
       "game_name": "Spellborne",
       "file": "missing/S/230198-spellborne.json"
-    },
-    {
-      "igdb_id": 281328,
-      "game_name": "Spellbounce",
-      "file": "missing/S/281328-spellbounce.json"
     },
     {
       "igdb_id": 122469,
