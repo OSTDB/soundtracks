@@ -10448,7 +10448,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Princess Peach: Showtime! | 254340 | [254340-princess-peach-showtime.json](./254340-princess-peach-showtime.json) |
 | Princess Piano | 174230 | [174230-princess-piano.json](./174230-princess-piano.json) |
 | Princess Poffin and the Spider Invasion | 252078 | [252078-princess-poffin-and-the-spider-invasion.json](./252078-princess-poffin-and-the-spider-invasion.json) |
-| Princess Pomu and the 5 Moons | 272216 | [272216-princess-pomu-and-the-5-moons.json](./272216-princess-pomu-and-the-5-moons.json) |
 | Princess Pony's Magic Seesaw | 337985 | [337985-princess-ponys-magic-seesaw.json](./337985-princess-ponys-magic-seesaw.json) |
 | Princess Princess: Himetachi no Abunai Houkago | 72671 | [72671-princess-princess-himetachi-no-abunai-houkago.json](./72671-princess-princess-himetachi-no-abunai-houkago.json) |
 | Princess Principal: Game of Mission | 70907 | [70907-princess-principal-game-of-mission.json](./70907-princess-principal-game-of-mission.json) |
