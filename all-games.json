@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T06:46:03.259Z",
-  "total_soundtracks": 5465,
+  "generated_at": "2026-12-30T06:56:23.085Z",
+  "total_soundtracks": 5470,
   "games": [
     {
       "igdb_id": 292844,
@@ -14247,6 +14247,19 @@
       ]
     },
     {
+      "igdb_id": 273614,
+      "game_name": "DesperaDrops",
+      "game_url": "https://ostdb.net/games/desperadrops",
+      "albums": [
+        {
+          "album_name": "Desperadrops (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/desperadrops-original-soundtrack/1730624156",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1939,
       "game_name": "Destiny",
       "game_url": "https://ostdb.net/games/destiny",
@@ -14859,6 +14872,19 @@
           "album_name": "Dinocop Soundtrack (Video Game Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4N31ARtiJFIwBtROeSPvkm",
           "apple_music_url": "https://music.apple.com/us/album/dinocop-soundtrack-video-game-original-soundtrack/1860731884",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 273648,
+      "game_name": "Dinopunk: The Cacops Adventure",
+      "game_url": "https://ostdb.net/games/dinopunk-the-cacops-adventure",
+      "albums": [
+        {
+          "album_name": "Dinopunk: The Cacops Adventure (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/42SbwkAZ8RclHIxce4pCjL",
+          "apple_music_url": "https://music.apple.com/us/album/dinopunk-the-cacops-adventure-original-soundtrack/1861955696",
           "album_link_url": ""
         }
       ]
@@ -28040,6 +28066,19 @@
       ]
     },
     {
+      "igdb_id": 273621,
+      "game_name": "Inspector Waffles: Early Days",
+      "game_url": "https://ostdb.net/games/inspector-waffles-early-days",
+      "albums": [
+        {
+          "album_name": "Inspector Waffles Early Days (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5NQCmYVoJa4MZOGck2OmID",
+          "apple_music_url": "https://music.apple.com/us/album/inspector-waffles-early-days-original-soundtrack/1781492111",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 18088,
       "game_name": "Insurgency: Sandstorm",
       "game_url": "https://ostdb.net/games/insurgency-sandstorm",
@@ -37295,6 +37334,19 @@
         {
           "album_name": "Never Again Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2FaZW8ZH2BL9bfNPWwmbJU",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 273575,
+      "game_name": "Never Alone",
+      "game_url": "https://ostdb.net/games/never-alone",
+      "albums": [
+        {
+          "album_name": "Never Alone (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/01aAZS4vF5Rpe1ak4Ngcf3",
           "apple_music_url": "",
           "album_link_url": ""
         }
@@ -63385,6 +63437,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/vestige-of-the-past-original-soundtrack/1535312575?uo=4",
           "album_link_url": "https://album.link/i/1535312575"
+        }
+      ]
+    },
+    {
+      "igdb_id": 273566,
+      "game_name": "Vestiges: Fallen Tribes",
+      "game_url": "https://ostdb.net/games/vestiges-fallen-tribes",
+      "albums": [
+        {
+          "album_name": "Vestiges: Fallen Tribes (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1KHay0O49AXtnAvaBm0Tdr",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
