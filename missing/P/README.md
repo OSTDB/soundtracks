@@ -5388,7 +5388,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pinball Shuffle | 88315 | [88315-pinball-shuffle.json](./88315-pinball-shuffle.json) |
 | Pinball Soccer '98 | 66494 | [66494-pinball-soccer-98.json](./66494-pinball-soccer-98.json) |
 | Pinball Spectacular | 61308 | [61308-pinball-spectacular.json](./61308-pinball-spectacular.json) |
-| Pinball Spire | 278785 | [278785-pinball-spire.json](./278785-pinball-spire.json) |
 | Pinball Storm: Lokanta | 295212 | [295212-pinball-storm-lokanta.json](./295212-pinball-storm-lokanta.json) |
 | Pinball Track | 277644 | [277644-pinball-track.json](./277644-pinball-track.json) |
 | Pinball Tycoon | 64477 | [64477-pinball-tycoon.json](./64477-pinball-tycoon.json) |
