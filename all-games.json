@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T03:05:54.397Z",
-  "total_soundtracks": 5395,
+  "generated_at": "2026-12-30T03:16:05.127Z",
+  "total_soundtracks": 5398,
   "games": [
     {
       "igdb_id": 292844,
@@ -35826,6 +35826,19 @@
       ]
     },
     {
+      "igdb_id": 281606,
+      "game_name": "My Friend the Spider",
+      "game_url": "https://ostdb.net/games/my-friend-the-spider",
+      "albums": [
+        {
+          "album_name": "My Friend The Spider (Original Soundtrack) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/my-friend-the-spider-original-soundtrack-ep/1851736385",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 207161,
       "game_name": "My Little Universe",
       "game_url": "https://ostdb.net/games/my-little-universe",
@@ -42741,6 +42754,19 @@
           "album_name": "Rainswept (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1N5rFddUUVycGt9AlAEbfd",
           "apple_music_url": "https://music.apple.com/us/album/rainswept-original-game-soundtrack/1763572132",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 281376,
+      "game_name": "Raising the Bar: Salvation",
+      "game_url": "https://ostdb.net/games/raising-the-bar-salvation",
+      "albums": [
+        {
+          "album_name": "Raising the Bar: Salvation (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5nYVFI4s8GFcDaKLwd0sIl",
+          "apple_music_url": "https://music.apple.com/us/album/raising-the-bar-salvation-original-game-soundtrack/1744577000",
           "album_link_url": ""
         }
       ]
@@ -50681,6 +50707,19 @@
           "album_name": "Speedrun Simulator (Original Game Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/6Y0J5gXNdYxlDebObwKQ9x",
           "apple_music_url": "https://music.apple.com/us/album/speedrun-simulator-original-game-soundtrack-ep/1818378616",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 281328,
+      "game_name": "Spellbounce",
+      "game_url": "https://ostdb.net/games/spellbounce",
+      "albums": [
+        {
+          "album_name": "Spellbounce (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3jsRAZYtfUZ9qv3PCQE1nd",
+          "apple_music_url": "https://music.apple.com/us/album/spellbounce-original-soundtrack-ep/1714568077",
           "album_link_url": ""
         }
       ]
