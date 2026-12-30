@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T03:17:04.332Z",
-  "total_missing": 232736,
+  "generated_at": "2026-12-30T03:26:47.402Z",
+  "total_missing": 232731,
   "games": [
     {
       "igdb_id": 191680,
@@ -34040,11 +34040,6 @@
       "igdb_id": 197308,
       "game_name": "Airborne",
       "file": "missing/A/197308-airborne.json"
-    },
-    {
-      "igdb_id": 281030,
-      "game_name": "Airborne",
-      "file": "missing/A/281030-airborne.json"
     },
     {
       "igdb_id": 72759,
@@ -184462,11 +184457,6 @@
       "file": "missing/C/46282-crue-ball.json"
     },
     {
-      "igdb_id": 280998,
-      "game_name": "Cruel",
-      "file": "missing/C/280998-cruel.json"
-    },
-    {
       "igdb_id": 282123,
       "game_name": "Cruel",
       "file": "missing/C/282123-cruel.json"
@@ -254510,11 +254500,6 @@
       "igdb_id": 52205,
       "game_name": "Earthflow: Fate of the Stargazer",
       "file": "missing/E/52205-earthflow-fate-of-the-stargazer.json"
-    },
-    {
-      "igdb_id": 281015,
-      "game_name": "Earthion",
-      "file": "missing/E/281015-earthion.json"
     },
     {
       "igdb_id": 14050,
@@ -698312,11 +698297,6 @@
       "file": "missing/Q/196821-qix.json"
     },
     {
-      "igdb_id": 281051,
-      "game_name": "Qix",
-      "file": "missing/Q/281051-qix.json"
-    },
-    {
       "igdb_id": 281052,
       "game_name": "Qix",
       "file": "missing/Q/281052-qix.json"
@@ -1019065,11 +1019045,6 @@
       "igdb_id": 136847,
       "game_name": "To Dawn and Back",
       "file": "missing/T/136847-to-dawn-and-back.json"
-    },
-    {
-      "igdb_id": 281425,
-      "game_name": "To Die in the Shade",
-      "file": "missing/T/281425-to-die-in-the-shade.json"
     },
     {
       "igdb_id": 176834,
