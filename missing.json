@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T00:57:07.124Z",
-  "total_missing": 232766,
+  "generated_at": "2026-12-30T01:07:33.815Z",
+  "total_missing": 232762,
   "games": [
     {
       "igdb_id": 191680,
@@ -245757,11 +245757,6 @@
       "file": "missing/D/23859-drone-lander.json"
     },
     {
-      "igdb_id": 285941,
-      "game_name": "Drone Perspective",
-      "file": "missing/D/285941-drone-perspective.json"
-    },
-    {
       "igdb_id": 127200,
       "game_name": "Drone Racer",
       "file": "missing/D/127200-drone-racer.json"
@@ -298690,11 +298685,6 @@
       "igdb_id": 35349,
       "game_name": "Fine Sweeper",
       "file": "missing/F/35349-fine-sweeper.json"
-    },
-    {
-      "igdb_id": 285980,
-      "game_name": "Fine Work Act I",
-      "file": "missing/F/285980-fine-work-act-i.json"
     },
     {
       "igdb_id": 140921,
@@ -542107,11 +542097,6 @@
       "file": "missing/M/275683-mimic.json"
     },
     {
-      "igdb_id": 286103,
-      "game_name": "Mimic",
-      "file": "missing/M/286103-mimic.json"
-    },
-    {
       "igdb_id": 359605,
       "game_name": "Mimic",
       "file": "missing/M/359605-mimic.json"
@@ -686445,11 +686430,6 @@
       "igdb_id": 174585,
       "game_name": "Project Ichr",
       "file": "missing/P/174585-project-ichr.json"
-    },
-    {
-      "igdb_id": 286057,
-      "game_name": "Project Ictos",
-      "file": "missing/P/286057-project-ictos.json"
     },
     {
       "igdb_id": 124518,
