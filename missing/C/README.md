@@ -3649,7 +3649,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Chasa: Twilight Reaper | 435312 | [435312-chasa-twilight-reaper.json](./435312-chasa-twilight-reaper.json) |
 | Chase | 195500 | [195500-chase.json](./195500-chase.json) |
 | Chase | 253998 | [253998-chase.json](./253998-chase.json) |
-| Chase | 286775 | [286775-chase.json](./286775-chase.json) |
 | Chase | 317902 | [317902-chase.json](./317902-chase.json) |
 | Chase | 85997 | [85997-chase.json](./85997-chase.json) |
 | Chase 1929 | 39444 | [39444-chase-1929.json](./39444-chase-1929.json) |
