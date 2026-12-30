@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T00:16:05.067Z",
-  "total_soundtracks": 5356,
+  "generated_at": "2026-12-30T00:26:01.298Z",
+  "total_soundtracks": 5358,
   "games": [
     {
       "igdb_id": 292844,
@@ -46034,6 +46034,19 @@
       ]
     },
     {
+      "igdb_id": 287782,
+      "game_name": "Scape",
+      "game_url": "https://ostdb.net/games/scape",
+      "albums": [
+        {
+          "album_name": "Scape (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1LyW89AbPrdmETEcIifp0i",
+          "apple_music_url": "https://music.apple.com/us/album/scape-original-soundtrack/1562468192",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 356880,
       "game_name": "Scarlet City of Devils",
       "game_url": "https://ostdb.net/games/scarlet-city-of-devils",
@@ -54293,6 +54306,19 @@
           "album_name": "Temporal Titans (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4k7uj17UsEk1ay3JTtIeyV",
           "apple_music_url": "https://music.apple.com/us/album/temporal-titans-original-soundtrack/1896456270",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 287618,
+      "game_name": "Temtem: Swarm",
+      "game_url": "https://ostdb.net/games/temtem-swarm",
+      "albums": [
+        {
+          "album_name": "Temtem: Swarm (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5qkfmWIQLCNC8ebSvBgqjg",
+          "apple_music_url": "https://music.apple.com/us/album/temtem-swarm-original-game-soundtrack/1882154185",
           "album_link_url": ""
         }
       ]
