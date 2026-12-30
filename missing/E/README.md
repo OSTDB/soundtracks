@@ -4292,7 +4292,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Evertown | 33782 | [33782-evertown.json](./33782-evertown.json) |
 | Evertried | 142081 | [142081-evertried.json](./142081-evertried.json) |
 | Evertwine | 206877 | [206877-evertwine.json](./206877-evertwine.json) |
-| Everwarder | 275578 | [275578-everwarder.json](./275578-everwarder.json) |
 | Everwild | 125623 | [125623-everwild.json](./125623-everwild.json) |
 | EverWing | 56924 | [56924-everwing.json](./56924-everwing.json) |
 | EverWorld | 163774 | [163774-everworld.json](./163774-everworld.json) |
