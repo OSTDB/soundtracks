@@ -231,7 +231,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Plane 11: Aerosoft - Airport Anchorage | 162784 | [162784-x-plane-11-aerosoft-airport-anchorage.json](./162784-x-plane-11-aerosoft-airport-anchorage.json) |
 | X-Plane 11: Aerosoft - Airport Antalya | 162756 | [162756-x-plane-11-aerosoft-airport-antalya.json](./162756-x-plane-11-aerosoft-airport-antalya.json) |
 | X-Plane 11: Aerosoft - Airport Bali | 162787 | [162787-x-plane-11-aerosoft-airport-bali.json](./162787-x-plane-11-aerosoft-airport-bali.json) |
-| X-Plane 11: Aerosoft - Airport Ben Gurion | 193121 | [193121-x-plane-11-aerosoft-airport-ben-gurion.json](./193121-x-plane-11-aerosoft-airport-ben-gurion.json) |
 | X-Plane 11: Aerosoft - Airport Bergen | 162759 | [162759-x-plane-11-aerosoft-airport-bergen.json](./162759-x-plane-11-aerosoft-airport-bergen.json) |
 | X-Plane 11: Aerosoft - Airport Berlin Brandenburg V2 | 162762 | [162762-x-plane-11-aerosoft-airport-berlin-brandenburg-v2.json](./162762-x-plane-11-aerosoft-airport-berlin-brandenburg-v2.json) |
 | X-Plane 11: Aerosoft - Airport Berlin-Brandenburg | 238541 | [238541-x-plane-11-aerosoft-airport-berlin-brandenburg.json](./238541-x-plane-11-aerosoft-airport-berlin-brandenburg.json) |
@@ -246,15 +245,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Plane 11: Aerosoft - Airport Friedrichshafen | 162803 | [162803-x-plane-11-aerosoft-airport-friedrichshafen.json](./162803-x-plane-11-aerosoft-airport-friedrichshafen.json) |
 | X-Plane 11: Aerosoft - Airport Istanbul | 162758 | [162758-x-plane-11-aerosoft-airport-istanbul.json](./162758-x-plane-11-aerosoft-airport-istanbul.json) |
 | X-Plane 11: Aerosoft - Airport John F. Kennedy International | 162801 | [162801-x-plane-11-aerosoft-airport-john-f-kennedy-international.json](./162801-x-plane-11-aerosoft-airport-john-f-kennedy-international.json) |
-| X-Plane 11: Aerosoft - Airport Kassel | 193118 | [193118-x-plane-11-aerosoft-airport-kassel.json](./193118-x-plane-11-aerosoft-airport-kassel.json) |
 | X-Plane 11: Aerosoft - Airport Lugano | 162765 | [162765-x-plane-11-aerosoft-airport-lugano.json](./162765-x-plane-11-aerosoft-airport-lugano.json) |
 | X-Plane 11: Aerosoft - Airport Maastricht-Aachen | 162789 | [162789-x-plane-11-aerosoft-airport-maastricht-aachen.json](./162789-x-plane-11-aerosoft-airport-maastricht-aachen.json) |
-| X-Plane 11: Aerosoft - Airport Menorca | 193119 | [193119-x-plane-11-aerosoft-airport-menorca.json](./193119-x-plane-11-aerosoft-airport-menorca.json) |
 | X-Plane 11: Aerosoft - Airport Milano Malpensa | 162814 | [162814-x-plane-11-aerosoft-airport-milano-malpensa.json](./162814-x-plane-11-aerosoft-airport-milano-malpensa.json) |
 | X-Plane 11: Aerosoft - Airport Newcastle | 162819 | [162819-x-plane-11-aerosoft-airport-newcastle.json](./162819-x-plane-11-aerosoft-airport-newcastle.json) |
 | X-Plane 11: Aerosoft - Airport Southwest Florida Intl. | 162763 | [162763-x-plane-11-aerosoft-airport-southwest-florida-intl.json](./162763-x-plane-11-aerosoft-airport-southwest-florida-intl.json) |
 | X-Plane 11: Aerosoft - Airport Split | 162775 | [162775-x-plane-11-aerosoft-airport-split.json](./162775-x-plane-11-aerosoft-airport-split.json) |
-| X-Plane 11: Aerosoft - Airport Stuttgart | 193117 | [193117-x-plane-11-aerosoft-airport-stuttgart.json](./193117-x-plane-11-aerosoft-airport-stuttgart.json) |
 | X-Plane 11: Aerosoft - Airport Wilmington | 162800 | [162800-x-plane-11-aerosoft-airport-wilmington.json](./162800-x-plane-11-aerosoft-airport-wilmington.json) |
 | X-Plane 11: Aerosoft - Airport Zurich V2 | 162781 | [162781-x-plane-11-aerosoft-airport-zurich-v2.json](./162781-x-plane-11-aerosoft-airport-zurich-v2.json) |
 | X-Plane 11: Aerosoft - CRJ 200 | 168401 | [168401-x-plane-11-aerosoft-crj-200.json](./168401-x-plane-11-aerosoft-crj-200.json) |
@@ -263,7 +259,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Plane 11: Aerosoft - Ibiza XP | 168408 | [168408-x-plane-11-aerosoft-ibiza-xp.json](./168408-x-plane-11-aerosoft-ibiza-xp.json) |
 | X-Plane 11: Aerosoft - KTNP: Airport Twentynine Palms | 162785 | [162785-x-plane-11-aerosoft-ktnp-airport-twentynine-palms.json](./162785-x-plane-11-aerosoft-ktnp-airport-twentynine-palms.json) |
 | X-Plane 11: Aerosoft - Paderborn XP | 168411 | [168411-x-plane-11-aerosoft-paderborn-xp.json](./168411-x-plane-11-aerosoft-paderborn-xp.json) |
-| X-Plane 11: Aerosoft - SAM GroundService | 196202 | [196202-x-plane-11-aerosoft-sam-groundservice.json](./196202-x-plane-11-aerosoft-sam-groundservice.json) |
 | X-Plane 11: Aerosoft - SCEL Intl. Airport & Santiago City 2020 | 162816 | [162816-x-plane-11-aerosoft-scel-intl-airport-and-santiago-city-2020.json](./162816-x-plane-11-aerosoft-scel-intl-airport-and-santiago-city-2020.json) |
 | X-Plane 11: Aerosoft - Society Islands XP: Bora Bora & Leeward Islands | 174137 | [174137-x-plane-11-aerosoft-society-islands-xp-bora-bora-and-leeward-islands.json](./174137-x-plane-11-aerosoft-society-islands-xp-bora-bora-and-leeward-islands.json) |
 | X-Plane 11: Aerosoft - Society Islands XP: Tahiti & Windward Islands | 289892 | [289892-x-plane-11-aerosoft-society-islands-xp-tahiti-and-windward-islands.json](./289892-x-plane-11-aerosoft-society-islands-xp-tahiti-and-windward-islands.json) |
@@ -297,7 +292,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Plane 11: Airfield Canada - CYQY: J.A. Douglas McCurdy Sydney Airport | 162809 | [162809-x-plane-11-airfield-canada-cyqy-j-a-douglas-mccurdy-sydney-airport.json](./162809-x-plane-11-airfield-canada-cyqy-j-a-douglas-mccurdy-sydney-airport.json) |
 | X-Plane 11: FACO Simulations - F-15C Eagle | 168416 | [168416-x-plane-11-faco-simulations-f-15c-eagle.json](./168416-x-plane-11-faco-simulations-f-15c-eagle.json) |
 | X-Plane 11: FeelThere - KLGA: La Guardia Airport | 174391 | [174391-x-plane-11-feelthere-klga-la-guardia-airport.json](./174391-x-plane-11-feelthere-klga-la-guardia-airport.json) |
-| X-Plane 11: FeelThere - KRDU: Raleigh Durham | 193110 | [193110-x-plane-11-feelthere-krdu-raleigh-durham.json](./193110-x-plane-11-feelthere-krdu-raleigh-durham.json) |
 | X-Plane 11: FeelThere - TIST: St. Thomas International Airport | 174393 | [174393-x-plane-11-feelthere-tist-st-thomas-international-airport.json](./174393-x-plane-11-feelthere-tist-st-thomas-international-airport.json) |
 | X-Plane 11: FlyLogic Airport Bern-Belp | 162768 | [162768-x-plane-11-flylogic-airport-bern-belp.json](./162768-x-plane-11-flylogic-airport-bern-belp.json) |
 | X-Plane 11: FSDG - Agadir | 168406 | [168406-x-plane-11-fsdg-agadir.json](./168406-x-plane-11-fsdg-agadir.json) |
@@ -335,16 +329,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Plane 11: Skyline Simulations - LXGB: Gibraltar Airport | 162761 | [162761-x-plane-11-skyline-simulations-lxgb-gibraltar-airport.json](./162761-x-plane-11-skyline-simulations-lxgb-gibraltar-airport.json) |
 | X-Plane 11: Skyline Simulations - MKJS: Montego Bay Jamaica | 168397 | [168397-x-plane-11-skyline-simulations-mkjs-montego-bay-jamaica.json](./168397-x-plane-11-skyline-simulations-mkjs-montego-bay-jamaica.json) |
 | X-Plane 11: Skyline Simulations CYTZ - Billy Bishop Toronto City Airport | 162807 | [162807-x-plane-11-skyline-simulations-cytz-billy-bishop-toronto-city-airport.json](./162807-x-plane-11-skyline-simulations-cytz-billy-bishop-toronto-city-airport.json) |
-| X-Plane 11: Verticalsim - KBWI: Baltimore Professional Edition XP | 193107 | [193107-x-plane-11-verticalsim-kbwi-baltimore-professional-edition-xp.json](./193107-x-plane-11-verticalsim-kbwi-baltimore-professional-edition-xp.json) |
-| X-Plane 11: Verticalsim - KCRP: Corpus Christi International Airport XP | 193111 | [193111-x-plane-11-verticalsim-kcrp-corpus-christi-international-airport-xp.json](./193111-x-plane-11-verticalsim-kcrp-corpus-christi-international-airport-xp.json) |
-| X-Plane 11: Verticalsim - KFAY: Fayetteville Regional Airport XP | 193115 | [193115-x-plane-11-verticalsim-kfay-fayetteville-regional-airport-xp.json](./193115-x-plane-11-verticalsim-kfay-fayetteville-regional-airport-xp.json) |
-| X-Plane 11: Verticalsim - KGEG: Spokane International Airport XP | 193109 | [193109-x-plane-11-verticalsim-kgeg-spokane-international-airport-xp.json](./193109-x-plane-11-verticalsim-kgeg-spokane-international-airport-xp.json) |
-| X-Plane 11: Verticalsim - KISP: Long Island MacArthur Airport XP | 193113 | [193113-x-plane-11-verticalsim-kisp-long-island-macarthur-airport-xp.json](./193113-x-plane-11-verticalsim-kisp-long-island-macarthur-airport-xp.json) |
-| X-Plane 11: Verticalsim - KMSY: New Orleans International Airport XP | 193120 | [193120-x-plane-11-verticalsim-kmsy-new-orleans-international-airport-xp.json](./193120-x-plane-11-verticalsim-kmsy-new-orleans-international-airport-xp.json) |
-| X-Plane 11: Verticalsim - KMYR: Myrtle Beach International Airport XP | 193108 | [193108-x-plane-11-verticalsim-kmyr-myrtle-beach-international-airport-xp.json](./193108-x-plane-11-verticalsim-kmyr-myrtle-beach-international-airport-xp.json) |
-| X-Plane 11: Verticalsim - KORF: Norfolk International Airport XP | 193116 | [193116-x-plane-11-verticalsim-korf-norfolk-international-airport-xp.json](./193116-x-plane-11-verticalsim-korf-norfolk-international-airport-xp.json) |
-| X-Plane 11: Verticalsim - KPVD: T. F. Green Airport XP | 193112 | [193112-x-plane-11-verticalsim-kpvd-t-f-green-airport-xp.json](./193112-x-plane-11-verticalsim-kpvd-t-f-green-airport-xp.json) |
-| X-Plane 11: Verticalsim - KSRQ: Sarasota-Bradenton International Airport XP | 193114 | [193114-x-plane-11-verticalsim-ksrq-sarasota-bradenton-international-airport-xp.json](./193114-x-plane-11-verticalsim-ksrq-sarasota-bradenton-international-airport-xp.json) |
 | X-Plane 12: Aerosoft - Airport Madrid | 312521 | [312521-x-plane-12-aerosoft-airport-madrid.json](./312521-x-plane-12-aerosoft-airport-madrid.json) |
 | X-Plane 12: Aerosoft - Airport Marseille | 252227 | [252227-x-plane-12-aerosoft-airport-marseille.json](./252227-x-plane-12-aerosoft-airport-marseille.json) |
 | X-Plane 12: Aerosoft - Airport Menorca | 266303 | [266303-x-plane-12-aerosoft-airport-menorca.json](./266303-x-plane-12-aerosoft-airport-menorca.json) |
@@ -360,7 +344,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Plane 7 | 64000 | [64000-x-plane-7.json](./64000-x-plane-7.json) |
 | X-Plane 8 | 94229 | [94229-x-plane-8.json](./94229-x-plane-8.json) |
 | X-Plane 9 | 51270 | [51270-x-plane-9.json](./51270-x-plane-9.json) |
-| X-Plane Flight Simulator | 196325 | [196325-x-plane-flight-simulator.json](./196325-x-plane-flight-simulator.json) |
 | X-Plane: Starship | 255743 | [255743-x-plane-starship.json](./255743-x-plane-starship.json) |
 | X-Point | 115378 | [115378-x-point.json](./115378-x-point.json) |
 | X-Race | 318101 | [318101-x-race.json](./318101-x-race.json) |
@@ -460,7 +443,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xaxa Machine | 270503 | [270503-xaxa-machine.json](./270503-xaxa-machine.json) |
 | XBall | 337927 | [337927-xball.json](./337927-xball.json) |
 | XBall Champion | 86232 | [86232-xball-champion.json](./86232-xball-champion.json) |
-| XBattle | 192104 | [192104-xbattle.json](./192104-xbattle.json) |
 | XBlaze Code: Embryo | 11636 | [11636-xblaze-code-embryo.json](./11636-xblaze-code-embryo.json) |
 | XBlaze Lost: Memories | 11637 | [11637-xblaze-lost-memories.json](./11637-xblaze-lost-memories.json) |
 | Xbox Buddies | 138977 | [138977-xbox-buddies.json](./138977-xbox-buddies.json) |
@@ -544,7 +526,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenoblade Chronicles 3: DLC Wave 3 | 236668 | [236668-xenoblade-chronicles-3-dlc-wave-3.json](./236668-xenoblade-chronicles-3-dlc-wave-3.json) |
 | Xenoblade Chronicles 3: Expansion Pass | 236670 | [236670-xenoblade-chronicles-3-expansion-pass.json](./236670-xenoblade-chronicles-3-expansion-pass.json) |
 | Xenoblade Chronicles 3: Future Redeemed | 236669 | [236669-xenoblade-chronicles-3-future-redeemed.json](./236669-xenoblade-chronicles-3-future-redeemed.json) |
-| Xenoblade Chronicles 3: Special Edition | 198151 | [198151-xenoblade-chronicles-3-special-edition.json](./198151-xenoblade-chronicles-3-special-edition.json) |
 | Xenoblade Chronicles 3D | 9553 | [9553-xenoblade-chronicles-3d.json](./9553-xenoblade-chronicles-3d.json) |
 | Xenoblade Chronicles X | 2366 | [2366-xenoblade-chronicles-x.json](./2366-xenoblade-chronicles-x.json) |
 | Xenoblade Chronicles X: Definitive Edition | 321048 | [321048-xenoblade-chronicles-x-definitive-edition.json](./321048-xenoblade-chronicles-x-definitive-edition.json) |
@@ -573,7 +554,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XenoGrove | 113555 | [113555-xenogrove.json](./113555-xenogrove.json) |
 | Xenogunner | 98587 | [98587-xenogunner.json](./98587-xenogunner.json) |
 | Xenogunner Returns: Rule of Chaos | 316693 | [316693-xenogunner-returns-rule-of-chaos.json](./316693-xenogunner-returns-rule-of-chaos.json) |
-| Xenoids | 191203 | [191203-xenoids.json](./191203-xenoids.json) |
 | Xenomare | 168624 | [168624-xenomare.json](./168624-xenomare.json) |
 | Xenomia | 57308 | [57308-xenomia.json](./57308-xenomia.json) |
 | XenoMiner | 62728 | [62728-xenominer.json](./62728-xenominer.json) |
@@ -621,7 +601,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenostar | 73192 | [73192-xenostar.json](./73192-xenostar.json) |
 | Xenotech Arena | 318085 | [318085-xenotech-arena.json](./318085-xenotech-arena.json) |
 | Xenoterrestrial | 270532 | [270532-xenoterrestrial.json](./270532-xenoterrestrial.json) |
-| XenoTown | 192884 | [192884-xenotown.json](./192884-xenotown.json) |
 | XenoTrigger | 183336 | [183336-xenotrigger.json](./183336-xenotrigger.json) |
 | Xenotype | 156966 | [156966-xenotype.json](./156966-xenotype.json) |
 | XenovaderS | 133355 | [133355-xenovaders.json](./133355-xenovaders.json) |
@@ -646,7 +625,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xerd no Densetsu | 298848 | [298848-xerd-no-densetsu.json](./298848-xerd-no-densetsu.json) |
 | Xerd no Densetsu 2: Xerd!! Gishin no Ryouiki | 298851 | [298851-xerd-no-densetsu-2-xerd-gishin-no-ryouiki.json](./298851-xerd-no-densetsu-2-xerd-gishin-no-ryouiki.json) |
 | Xerix | 93458 | [93458-xerix.json](./93458-xerix.json) |
-| Xermatt Redux | 196089 | [196089-xermatt-redux.json](./196089-xermatt-redux.json) |
 | Xero | 259111 | [259111-xero.json](./259111-xero.json) |
 | Xeroes | 312527 | [312527-xeroes.json](./312527-xeroes.json) |
 | Xerxes | 295671 | [295671-xerxes.json](./295671-xerxes.json) |
@@ -671,7 +649,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xezi: Story Mode | 23861 | [23861-xezi-story-mode.json](./23861-xezi-story-mode.json) |
 | XF Drive | 321100 | [321100-xf-drive.json](./321100-xf-drive.json) |
 | XF Racing Institute | 321101 | [321101-xf-racing-institute.json](./321101-xf-racing-institute.json) |
-| XF: Football Arena | 193869 | [193869-xf-football-arena.json](./193869-xf-football-arena.json) |
 | XF5700 Mantis Experimental Fighter | 93316 | [93316-xf5700-mantis-experimental-fighter.json](./93316-xf5700-mantis-experimental-fighter.json) |
 | XF5700 Mantis Experimental Fighter: Speech Pack | 137497 | [137497-xf5700-mantis-experimental-fighter-speech-pack.json](./137497-xf5700-mantis-experimental-fighter-speech-pack.json) |
 | xFart | 79429 | [79429-xfart.json](./79429-xfart.json) |
@@ -752,11 +729,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xīn zhī Kǎn | 111379 | [111379-xin-zhi-kan.json](./111379-xin-zhi-kan.json) |
 | Xing Chess | 53100 | [53100-xing-chess.json](./53100-xing-chess.json) |
 | Xing Kakuro | 53099 | [53099-xing-kakuro.json](./53099-xing-kakuro.json) |
-| Xīng zhī Chuánshuō | 196921 | [196921-xing-zhi-chuanshuo.json](./196921-xing-zhi-chuanshuo.json) |
 | Xing: The Land Beyond | 36300 | [36300-xing-the-land-beyond.json](./36300-xing-the-land-beyond.json) |
 | Xìngcúnzhě Lèyuán | 165655 | [165655-xingcunzhe-leyuan.json](./165655-xingcunzhe-leyuan.json) |
-| Xīngjì Shéngé | 196875 | [196875-xingji-shenge.json](./196875-xingji-shenge.json) |
-| Xio: Survival | 193496 | [193496-xio-survival.json](./193496-xio-survival.json) |
 | Xion Leak | 216815 | [216815-xion-leak.json](./216815-xion-leak.json) |
 | Xióng Chuǎng Tiānxià | 325062 | [325062-xiong-chuang-tianxia.json](./325062-xiong-chuang-tianxia.json) |
 | Xiphos | 72242 | [72242-xiphos.json](./72242-xiphos.json) |
@@ -806,7 +780,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | xoEl Empire | 29542 | [29542-xoel-empire.json](./29542-xoel-empire.json) |
 | Xol | 155394 | [155394-xol.json](./155394-xol.json) |
 | XOL: Space Mech Wars | 356334 | [356334-xol-space-mech-wars.json](./356334-xol-space-mech-wars.json) |
-| Xolotl | 195762 | [195762-xolotl.json](./195762-xolotl.json) |
 | Xolt | 18085 | [18085-xolt.json](./18085-xolt.json) |
 | Xombee | 150634 | [150634-xombee.json](./150634-xombee.json) |
 | Xon | 247946 | [247946-xon.json](./247946-xon.json) |
@@ -828,7 +801,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xor | 54669 | [54669-xor.json](./54669-xor.json) |
 | XOR | 270430 | [270430-xor.json](./270430-xor.json) |
 | XorceD - Sashiro's Laedrum | 33432 | [33432-xorced-sashiros-laedrum.json](./33432-xorced-sashiros-laedrum.json) |
-| Xordle | 197903 | [197903-xordle.json](./197903-xordle.json) |
 | Xorple | 86555 | [86555-xorple.json](./86555-xorple.json) |
 | Xoru | 324973 | [324973-xoru.json](./324973-xoru.json) |
 | Xotic | 15085 | [15085-xotic.json](./15085-xotic.json) |
@@ -857,7 +829,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xposed | 151907 | [151907-xposed.json](./151907-xposed.json) |
 | Xposed Reloaded | 187746 | [187746-xposed-reloaded.json](./187746-xposed-reloaded.json) |
 | Xposed Switched | 232562 | [232562-xposed-switched.json](./232562-xposed-switched.json) |
-| Xpressorcist | 197139 | [197139-xpressorcist.json](./197139-xpressorcist.json) |
 | XQuest | 79503 | [79503-xquest.json](./79503-xquest.json) |
 | XR-35 | 55210 | [55210-xr-35.json](./55210-xr-35.json) |
 | XRacer 2: Evolution | 132472 | [132472-xracer-2-evolution.json](./132472-xracer-2-evolution.json) |
@@ -866,7 +837,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | xRC Simulator | 137422 | [137422-xrc-simulator.json](./137422-xrc-simulator.json) |
 | XRick | 289883 | [289883-xrick.json](./289883-xrick.json) |
 | Xrodon | 62565 | [62565-xrodon.json](./62565-xrodon.json) |
-| Xross Dreams | 192593 | [192593-xross-dreams.json](./192593-xross-dreams.json) |
 | XRY | 103650 | [103650-xry.json](./103650-xry.json) |
 | XS | 78410 | [78410-xs.json](./78410-xs.json) |
 | XS Airboat Racing | 43942 | [43942-xs-airboat-racing.json](./43942-xs-airboat-racing.json) |
@@ -878,7 +848,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XSection | 163350 | [163350-xsection.json](./163350-xsection.json) |
 | XSpelunker | 360106 | [360106-xspelunker.json](./360106-xspelunker.json) |
 | XStoryPlayer | 79398 | [79398-xstoryplayer.json](./79398-xstoryplayer.json) |
-| Xterium: War of Alliances | 195922 | [195922-xterium-war-of-alliances.json](./195922-xterium-war-of-alliances.json) |
 | XThrust | 130046 | [130046-xthrust.json](./130046-xthrust.json) |
 | Xtodie | 62991 | [62991-xtodie.json](./62991-xtodie.json) |
 | Xtom 3D | 45978 | [45978-xtom-3d.json](./45978-xtom-3d.json) |
@@ -913,7 +882,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xuán Chén Xiāntú | 130928 | [130928-xuan-chen-xiantu.json](./130928-xuan-chen-xiantu.json) |
 | Xuan Dou Zhi Wang | 93555 | [93555-xuan-dou-zhi-wang.json](./93555-xuan-dou-zhi-wang.json) |
 | Xuan Yuan Fú Mó Lu | 124643 | [124643-xuan-yuan-fu-mo-lu.json](./124643-xuan-yuan-fu-mo-lu.json) |
-| Xuan Yuan Sword Luminary | 196321 | [196321-xuan-yuan-sword-luminary.json](./196321-xuan-yuan-sword-luminary.json) |
 | Xuan Yuan Sword: The Gate of Firmament | 90974 | [90974-xuan-yuan-sword-the-gate-of-firmament.json](./90974-xuan-yuan-sword-the-gate-of-firmament.json) |
 | Xuan-Yuan Jiàn Wàizhuàn: Cāng zhī Tāo | 86029 | [86029-xuan-yuan-jian-waizhuan-cang-zhi-tao.json](./86029-xuan-yuan-jian-waizhuan-cang-zhi-tao.json) |
 | Xuan-Yuan Sword | 93064 | [93064-xuan-yuan-sword.json](./93064-xuan-yuan-sword.json) |
@@ -932,7 +900,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xuan-Yuan Sword: The Han Clouds | 79218 | [79218-xuan-yuan-sword-the-han-clouds.json](./79218-xuan-yuan-sword-the-han-clouds.json) |
 | Xuè zhī Jībàn | 433970 | [433970-xue-zhi-jiban.json](./433970-xue-zhi-jiban.json) |
 | Xuece Border | 112990 | [112990-xuece-border.json](./112990-xuece-border.json) |
-| XueFeng Mountain: Secret Opera | 197539 | [197539-xuefeng-mountain-secret-opera.json](./197539-xuefeng-mountain-secret-opera.json) |
 | Xuěgāo Māo | 157914 | [157914-xuegao-mao.json](./157914-xuegao-mao.json) |
 | Xuéyuàn Táoshēng | 164094 | [164094-xueyuan-taosheng.json](./164094-xueyuan-taosheng.json) |
 | Xulaph Kaizo World | 267926 | [267926-xulaph-kaizo-world.json](./267926-xulaph-kaizo-world.json) |
@@ -957,7 +924,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XXX Puzzle: Expansion Pack 3 | 163512 | [163512-xxx-puzzle-expansion-pack-3.json](./163512-xxx-puzzle-expansion-pack-3.json) |
 | XXX Puzzle: Expansion Pack 4 | 163514 | [163514-xxx-puzzle-expansion-pack-4.json](./163514-xxx-puzzle-expansion-pack-4.json) |
 | XXX, I Want You to Keep Fighting | 294385 | [294385-xxx-i-want-you-to-keep-fighting.json](./294385-xxx-i-want-you-to-keep-fighting.json) |
-| XxxHolic: Watanuki no Izayoi Sowa | 194567 | [194567-xxxholic-watanuki-no-izayoi-sowa.json](./194567-xxxholic-watanuki-no-izayoi-sowa.json) |
 | Xxxy | 184861 | [184861-xxxy.json](./184861-xxxy.json) |
 | XXZ | 55272 | [55272-xxz.json](./55272-xxz.json) |
 | XXZ 2 | 97177 | [97177-xxz-2.json](./97177-xxz-2.json) |
@@ -981,6 +947,5 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xyzolog | 41766 | [41766-xyzolog.json](./41766-xyzolog.json) |
 | Xyzygy | 184075 | [184075-xyzygy.json](./184075-xyzygy.json) |
 | XZ: XL | 102291 | [102291-xz-xl.json](./102291-xz-xl.json) |
-| XZR II: Kanketsu-hen | 191664 | [191664-xzr-ii-kanketsu-hen.json](./191664-xzr-ii-kanketsu-hen.json) |
 | XZR: Hakai no Guuzou | 70299 | [70299-xzr-hakai-no-guuzou.json](./70299-xzr-hakai-no-guuzou.json) |
 | X遊戲 | 163986 | [163986-x.json](./163986-x.json) |
