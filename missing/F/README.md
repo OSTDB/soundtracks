@@ -7960,7 +7960,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | From Ivan | 109102 | [109102-from-ivan.json](./109102-from-ivan.json) |
 | From Lex to Rex | 195574 | [195574-from-lex-to-rex.json](./195574-from-lex-to-rex.json) |
 | From Light | 59999 | [59999-from-light.json](./59999-from-light.json) |
-| From Nava | 282139 | [282139-from-nava.json](./282139-from-nava.json) |
 | From Next Door | 56408 | [56408-from-next-door.json](./56408-from-next-door.json) |
 | From Orbit | 109810 | [109810-from-orbit.json](./109810-from-orbit.json) |
 | From Other Suns | 27516 | [27516-from-other-suns.json](./27516-from-other-suns.json) |
