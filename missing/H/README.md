@@ -278,6 +278,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Half Billion: Love Choice | 320281 | [320281-half-billion-love-choice.json](./320281-half-billion-love-choice.json) |
 | Half Billion: Love Choice - 2K DLC | 320284 | [320284-half-billion-love-choice-2k-dlc.json](./320284-half-billion-love-choice-2k-dlc.json) |
 | Half Blood RPG | 163735 | [163735-half-blood-rpg.json](./163735-half-blood-rpg.json) |
+| Half Cut | 439672 | [439672-half-cut.json](./439672-half-cut.json) |
 | Half Dead | 33726 | [33726-half-dead.json](./33726-half-dead.json) |
 | Half Dead 2 | 110817 | [110817-half-dead-2.json](./110817-half-dead-2.json) |
 | Half Dead 3 | 165106 | [165106-half-dead-3.json](./165106-half-dead-3.json) |
@@ -1439,6 +1440,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Haruoto Alice Gram: Snow Drop | 113585 | [113585-haruoto-alice-gram-snow-drop.json](./113585-haruoto-alice-gram-snow-drop.json) |
 | Harusame Youbi | 71191 | [71191-harusame-youbi.json](./71191-harusame-youbi.json) |
 | Harve | 275851 | [275851-harve.json](./275851-harve.json) |
+| Harveeps | 439699 | [439699-harveeps.json](./439699-harveeps.json) |
 | Harvenia Online | 435695 | [435695-harvenia-online.json](./435695-harvenia-online.json) |
 | Harvest | 88389 | [88389-harvest.json](./88389-harvest.json) |
 | Harvest | 99400 | [99400-harvest.json](./99400-harvest.json) |
