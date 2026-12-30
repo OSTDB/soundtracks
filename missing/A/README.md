@@ -8335,7 +8335,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Archon II: Adept | 11912 | [11912-archon-ii-adept.json](./11912-archon-ii-adept.json) |
 | Archon Ultra | 47028 | [47028-archon-ultra.json](./47028-archon-ultra.json) |
 | Archon-9: Alien Defense | 150249 | [150249-archon-9-alien-defense.json](./150249-archon-9-alien-defense.json) |
-| Archons | 283933 | [283933-archons.json](./283933-archons.json) |
 | Archons of Doom | 155865 | [155865-archons-of-doom.json](./155865-archons-of-doom.json) |
 | Archquest | 154056 | [154056-archquest.json](./154056-archquest.json) |
 | ArchRobo: Robotic Annihilation | 55283 | [55283-archrobo-robotic-annihilation.json](./55283-archrobo-robotic-annihilation.json) |
