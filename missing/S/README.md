@@ -435,6 +435,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Saga | 266812 | [266812-saga.json](./266812-saga.json) |
 | SaGa 2: Hihou Densetsu - Goddess of Destiny | 62328 | [62328-saga-2-hihou-densetsu-goddess-of-destiny.json](./62328-saga-2-hihou-densetsu-goddess-of-destiny.json) |
 | SaGa 3: Jikuu no Hasha - Shadow or Light | 66404 | [66404-saga-3-jikuu-no-hasha-shadow-or-light.json](./66404-saga-3-jikuu-no-hasha-shadow-or-light.json) |
+| Saga Allstars | 438547 | [438547-saga-allstars.json](./438547-saga-allstars.json) |
 | Saga Cube | 220493 | [220493-saga-cube.json](./220493-saga-cube.json) |
 | SaGa Frontier 2 | 2353 | [2353-saga-frontier-2.json](./2353-saga-frontier-2.json) |
 | SaGa Frontier 2 Remastered | 294870 | [294870-saga-frontier-2-remastered.json](./294870-saga-frontier-2-remastered.json) |
@@ -591,6 +592,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Saint Dragon | 12207 | [12207-saint-dragon.json](./12207-saint-dragon.json) |
 | Saint Estella Gakuin no Shichi-nin no Majo | 77937 | [77937-saint-estella-gakuin-no-shichi-nin-no-majo.json](./77937-saint-estella-gakuin-no-shichi-nin-no-majo.json) |
 | Saint Eyes | 241235 | [241235-saint-eyes.json](./241235-saint-eyes.json) |
+| Saint Hallow | 438733 | [438733-saint-hallow.json](./438733-saint-hallow.json) |
 | Saint Hazel's Horsepital | 116709 | [116709-saint-hazels-horsepital.json](./116709-saint-hazels-horsepital.json) |
 | Saint Kotar | 169552 | [169552-saint-kotar.json](./169552-saint-kotar.json) |
 | Saint Kotar: The Yellow Mask | 104876 | [104876-saint-kotar-the-yellow-mask.json](./104876-saint-kotar-the-yellow-mask.json) |
@@ -2317,7 +2319,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Scanline | 180810 | [180810-scanline.json](./180810-scanline.json) |
 | Scanner Sombre | 28224 | [28224-scanner-sombre.json](./28224-scanner-sombre.json) |
 | Scanner Sombre Pack | 154462 | [154462-scanner-sombre-pack.json](./154462-scanner-sombre-pack.json) |
-| Scape | 287782 | [287782-scape.json](./287782-scape.json) |
 | Scapefall | 238932 | [238932-scapefall.json](./238932-scapefall.json) |
 | Scapeghost | 12208 | [12208-scapeghost.json](./12208-scapeghost.json) |
 | Scapegoat | 199295 | [199295-scapegoat.json](./199295-scapegoat.json) |
@@ -6745,6 +6746,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Shelf | 278694 | [278694-shelf.json](./278694-shelf.json) |
 | Shelf Heroes | 336147 | [336147-shelf-heroes.json](./336147-shelf-heroes.json) |
 | Shelf Life | 292490 | [292490-shelf-life.json](./292490-shelf-life.json) |
+| Shelf Preservation | 438751 | [438751-shelf-preservation.json](./438751-shelf-preservation.json) |
 | Shelf Therapy | 435389 | [435389-shelf-therapy.json](./435389-shelf-therapy.json) |
 | ShelfLife: Art School Detective | 266769 | [266769-shelflife-art-school-detective.json](./266769-shelflife-art-school-detective.json) |
 | Shell | 111343 | [111343-shell.json](./111343-shell.json) |
@@ -14561,6 +14563,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Solstice Arena | 51673 | [51673-solstice-arena.json](./51673-solstice-arena.json) |
 | Solstice Chronicles: MIA | 27381 | [27381-solstice-chronicles-mia.json](./27381-solstice-chronicles-mia.json) |
 | Solstice Chronicles: Missing in Action | 51613 | [51613-solstice-chronicles-missing-in-action.json](./51613-solstice-chronicles-missing-in-action.json) |
+| Solstice Galaktikos | 438752 | [438752-solstice-galaktikos.json](./438752-solstice-galaktikos.json) |
 | Solstice: Digital Collector's Edition | 154447 | [154447-solstice-digital-collectors-edition.json](./154447-solstice-digital-collectors-edition.json) |
 | Soltrio Solitaire | 21831 | [21831-soltrio-solitaire.json](./21831-soltrio-solitaire.json) |
 | Soltys | 93179 | [93179-soltys.json](./93179-soltys.json) |
@@ -15220,6 +15223,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sonic Liola: Begins | 330704 | [330704-sonic-liola-begins.json](./330704-sonic-liola-begins.json) |
 | Sonic Logic | 237488 | [237488-sonic-logic.json](./237488-sonic-logic.json) |
 | Sonic Lost Adventure | 330302 | [330302-sonic-lost-adventure.json](./330302-sonic-lost-adventure.json) |
+| Sonic Lost in Mario World | 438746 | [438746-sonic-lost-in-mario-world.json](./438746-sonic-lost-in-mario-world.json) |
 | Sonic Lost World | 21902 | [21902-sonic-lost-world.json](./21902-sonic-lost-world.json) |
 | Sonic Lost World | 2607 | [2607-sonic-lost-world.json](./2607-sonic-lost-world.json) |
 | Sonic Lost World: DLC Restoration | 338481 | [338481-sonic-lost-world-dlc-restoration.json](./338481-sonic-lost-world-dlc-restoration.json) |
@@ -20243,6 +20247,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Square Saga: The Trials | 296469 | [296469-square-saga-the-trials.json](./296469-square-saga-the-trials.json) |
 | Square Shooter | 108482 | [108482-square-shooter.json](./108482-square-shooter.json) |
 | Square Sort | 219844 | [219844-square-sort.json](./219844-square-sort.json) |
+| Square Story | 438525 | [438525-square-story.json](./438525-square-story.json) |
 | Square Up | 184551 | [184551-square-up.json](./184551-square-up.json) |
 | Square Valley | 200051 | [200051-square-valley.json](./200051-square-valley.json) |
 | Square vs Triangles | 156054 | [156054-square-vs-triangles.json](./156054-square-vs-triangles.json) |
@@ -26217,6 +26222,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Sundered | 24428 | [24428-sundered.json](./24428-sundered.json) |
 | Sundered: Eldritch Edition | 113102 | [113102-sundered-eldritch-edition.json](./113102-sundered-eldritch-edition.json) |
 | Sundermead | 209426 | [209426-sundermead.json](./209426-sundermead.json) |
+| Sunderstar | 438542 | [438542-sunderstar.json](./438542-sunderstar.json) |
 | Sundial | 337325 | [337325-sundial.json](./337325-sundial.json) |
 | Sundog: Frozen Legacy | 15380 | [15380-sundog-frozen-legacy.json](./15380-sundog-frozen-legacy.json) |
 | Sundown | 299443 | [299443-sundown.json](./299443-sundown.json) |
@@ -28005,6 +28011,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super Mario World Redone: Luigi Version | 278033 | [278033-super-mario-world-redone-luigi-version.json](./278033-super-mario-world-redone-luigi-version.json) |
 | Super Mario World Remastered | 339866 | [339866-super-mario-world-remastered.json](./339866-super-mario-world-remastered.json) |
 | Super Mario World Remix | 141607 | [141607-super-mario-world-remix.json](./141607-super-mario-world-remix.json) |
+| Super Mario World Revived | 438748 | [438748-super-mario-world-revived.json](./438748-super-mario-world-revived.json) |
 | Super Mario World The Pit Version | 267973 | [267973-super-mario-world-the-pit-version.json](./267973-super-mario-world-the-pit-version.json) |
 | Super Mario World U | 336106 | [336106-super-mario-world-u.json](./336106-super-mario-world-u.json) |
 | Super Mario World Widescreen | 165069 | [165069-super-mario-world-widescreen.json](./165069-super-mario-world-widescreen.json) |
