@@ -5515,6 +5515,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Merchant | 139231 | [139231-merchant.json](./139231-merchant.json) |
 | Merchant | 7714 | [7714-merchant.json](./7714-merchant.json) |
 | Merchant Adventurer | 299654 | [299654-merchant-adventurer.json](./299654-merchant-adventurer.json) |
+| Merchant and Adventurers | 439703 | [439703-merchant-and-adventurers.json](./439703-merchant-and-adventurers.json) |
 | Merchant Colony | 38835 | [38835-merchant-colony.json](./38835-merchant-colony.json) |
 | Merchant Empire | 176270 | [176270-merchant-empire.json](./176270-merchant-empire.json) |
 | Merchant Isle | 279488 | [279488-merchant-isle.json](./279488-merchant-isle.json) |
@@ -7441,6 +7442,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mind Palace | 277775 | [277775-mind-palace.json](./277775-mind-palace.json) |
 | Mind Portal | 81865 | [81865-mind-portal.json](./81865-mind-portal.json) |
 | Mind Prober | 71750 | [71750-mind-prober.json](./71750-mind-prober.json) |
+| Mind Psychometry | 439707 | [439707-mind-psychometry.json](./439707-mind-psychometry.json) |
 | Mind Quiz | 92809 | [92809-mind-quiz.json](./92809-mind-quiz.json) |
 | Mind Quiz: Your Brain Coach | 123356 | [123356-mind-quiz-your-brain-coach.json](./123356-mind-quiz-your-brain-coach.json) |
 | Mind Reader | 107130 | [107130-mind-reader.json](./107130-mind-reader.json) |
