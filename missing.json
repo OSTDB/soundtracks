@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T05:06:29.003Z",
-  "total_missing": 232694,
+  "generated_at": "2026-12-30T05:37:13.021Z",
+  "total_missing": 232685,
   "games": [
     {
       "igdb_id": 191680,
@@ -46995,11 +46995,6 @@
       "igdb_id": 60476,
       "game_name": "Anekouji Naoko to Gin'iro no Shinigami",
       "file": "missing/A/60476-anekouji-naoko-to-giniro-no-shinigami.json"
-    },
-    {
-      "igdb_id": 276736,
-      "game_name": "Anemoi",
-      "file": "missing/A/276736-anemoi.json"
     },
     {
       "igdb_id": 436761,
@@ -99365,11 +99360,6 @@
       "igdb_id": 20339,
       "game_name": "Birdland",
       "file": "missing/B/20339-birdland.json"
-    },
-    {
-      "igdb_id": 276686,
-      "game_name": "Birdminton",
-      "file": "missing/B/276686-birdminton.json"
     },
     {
       "igdb_id": 65262,
@@ -232752,11 +232742,6 @@
       "file": "missing/D/77539-donnie-darko-the-adventure-game.json"
     },
     {
-      "igdb_id": 277185,
-      "game_name": "Donny Donut 3",
-      "file": "missing/D/277185-donny-donut-3.json"
-    },
-    {
       "igdb_id": 265689,
       "game_name": "Donny Donut: Dokrats",
       "file": "missing/D/265689-donny-donut-dokrats.json"
@@ -325325,11 +325310,6 @@
       "igdb_id": 142408,
       "game_name": "Gacha Club",
       "file": "missing/G/142408-gacha-club.json"
-    },
-    {
-      "igdb_id": 276658,
-      "game_name": "Gacha Fever",
-      "file": "missing/G/276658-gacha-fever.json"
     },
     {
       "igdb_id": 125828,
@@ -563117,11 +563097,6 @@
       "file": "missing/M/84373-movie-challenge.json"
     },
     {
-      "igdb_id": 276630,
-      "game_name": "Movie Cinema Simulator",
-      "file": "missing/M/276630-movie-cinema-simulator.json"
-    },
-    {
       "igdb_id": 51062,
       "game_name": "Movie Games",
       "file": "missing/M/51062-movie-games.json"
@@ -564360,11 +564335,6 @@
       "igdb_id": 228357,
       "game_name": "Mr. Saitou",
       "file": "missing/M/228357-mr-saitou.json"
-    },
-    {
-      "igdb_id": 277456,
-      "game_name": "Mr. Sanna Clozz",
-      "file": "missing/M/277456-mr-sanna-clozz.json"
     },
     {
       "igdb_id": 295159,
@@ -585660,11 +585630,6 @@
       "igdb_id": 169181,
       "game_name": "Neon City Riders: Super-Powered Edition",
       "file": "missing/N/169181-neon-city-riders-super-powered-edition.json"
-    },
-    {
-      "igdb_id": 276732,
-      "game_name": "Neon Clash: Echoes of the Lost",
-      "file": "missing/N/276732-neon-clash-echoes-of-the-lost.json"
     },
     {
       "igdb_id": 55612,
@@ -799792,11 +799757,6 @@
       "file": "missing/S/28494-siege.json"
     },
     {
-      "igdb_id": 276967,
-      "game_name": "Siegebreaker",
-      "file": "missing/S/276967-siegebreaker.json"
-    },
-    {
       "igdb_id": 175493,
       "game_name": "Siegecraft",
       "file": "missing/S/175493-siegecraft.json"
@@ -829310,11 +829270,6 @@
       "igdb_id": 119032,
       "game_name": "Songs of Skydale",
       "file": "missing/S/119032-songs-of-skydale.json"
-    },
-    {
-      "igdb_id": 277369,
-      "game_name": "Songs of Steel: Hispania",
-      "file": "missing/S/277369-songs-of-steel-hispania.json"
     },
     {
       "igdb_id": 123861,
