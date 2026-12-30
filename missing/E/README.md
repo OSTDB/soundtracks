@@ -310,7 +310,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Easter | 130733 | [130733-easter.json](./130733-easter.json) |
 | Easter Bunneh | 79941 | [79941-easter-bunneh.json](./79941-easter-bunneh.json) |
 | Easter Bunny | 194998 | [194998-easter-bunny.json](./194998-easter-bunny.json) |
-| Easter Bunny | 278154 | [278154-easter-bunny.json](./278154-easter-bunny.json) |
 | Easter Bunny on Speed | 186270 | [186270-easter-bunny-on-speed.json](./186270-easter-bunny-on-speed.json) |
 | Easter Bunny's Big Day | 44947 | [44947-easter-bunnys-big-day.json](./44947-easter-bunnys-big-day.json) |
 | Easter Candy Break | 145310 | [145310-easter-candy-break.json](./145310-easter-candy-break.json) |
