@@ -10225,7 +10225,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crime Scene Technician | 166930 | [166930-crime-scene-technician.json](./166930-crime-scene-technician.json) |
 | Crime Scene: Reconstruction of Crime | 103606 | [103606-crime-scene-reconstruction-of-crime.json](./103606-crime-scene-reconstruction-of-crime.json) |
 | Crime Secrets: Crimson Lily | 32930 | [32930-crime-secrets-crimson-lily.json](./32930-crime-secrets-crimson-lily.json) |
-| Crime Shop Simulator | 279382 | [279382-crime-shop-simulator.json](./279382-crime-shop-simulator.json) |
 | Crime Simulator | 301426 | [301426-crime-simulator.json](./301426-crime-simulator.json) |
 | Crime Solitaire 2: The Smoking Gun | 22125 | [22125-crime-solitaire-2-the-smoking-gun.json](./22125-crime-solitaire-2-the-smoking-gun.json) |
 | Crime Solvers | 208798 | [208798-crime-solvers.json](./208798-crime-solvers.json) |
