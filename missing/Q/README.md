@@ -14,7 +14,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Q with VTubers | 342963 | [342963-q-with-vtubers.json](./342963-q-with-vtubers.json) |
 | Q-Ball: Billiards Master | 43272 | [43272-q-ball-billiards-master.json](./43272-q-ball-billiards-master.json) |
 | Q-Boy | 56721 | [56721-q-boy.json](./56721-q-boy.json) |
-| Q-Cubed | 203047 | [203047-q-cubed.json](./203047-q-cubed.json) |
 | Q-Deck | 271445 | [271445-q-deck.json](./271445-q-deck.json) |
 | Q-Linq | 290623 | [290623-q-linq.json](./290623-q-linq.json) |
 | Q-Pop: Evolution im Weltraum | 12465 | [12465-q-pop-evolution-im-weltraum.json](./12465-q-pop-evolution-im-weltraum.json) |
@@ -101,7 +100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qīyún Yìmèng | 250442 | [250442-qiyun-yimeng.json](./250442-qiyun-yimeng.json) |
 | Qiyun's World | 265597 | [265597-qiyuns-world.json](./265597-qiyuns-world.json) |
 | QJ | 130992 | [130992-qj.json](./130992-qj.json) |
-| QL Pawn | 203377 | [203377-ql-pawn.json](./203377-ql-pawn.json) |
 | Qlione | 50840 | [50840-qlione.json](./50840-qlione.json) |
 | Qlione 2 | 65629 | [65629-qlione-2.json](./65629-qlione-2.json) |
 | Qlione Evolve | 52680 | [52680-qlione-evolve.json](./52680-qlione-evolve.json) |
@@ -122,7 +120,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | QQ Chinese Chess | 86193 | [86193-qq-chinese-chess.json](./86193-qq-chinese-chess.json) |
 | QQ Dazzling Dance | 279214 | [279214-qq-dazzling-dance.json](./279214-qq-dazzling-dance.json) |
 | QQ Free Fantasy | 279212 | [279212-qq-free-fantasy.json](./279212-qq-free-fantasy.json) |
-| QQ Speed | 199934 | [199934-qq-speed.json](./199934-qq-speed.json) |
 | QQTang | 240882 | [240882-qqtang.json](./240882-qqtang.json) |
 | QR Code Killer | 123514 | [123514-qr-code-killer.json](./123514-qr-code-killer.json) |
 | QR Dead | 320837 | [320837-qr-dead.json](./320837-qr-dead.json) |
@@ -164,7 +161,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quadle | 34926 | [34926-quadle.json](./34926-quadle.json) |
 | Quadline | 194181 | [194181-quadline.json](./194181-quadline.json) |
 | Quadnet | 50249 | [50249-quadnet.json](./50249-quadnet.json) |
-| Quadoban | 200027 | [200027-quadoban.json](./200027-quadoban.json) |
 | Quadpawn | 41154 | [41154-quadpawn.json](./41154-quadpawn.json) |
 | Quadpop | 57428 | [57428-quadpop.json](./57428-quadpop.json) |
 | Quadra | 81023 | [81023-quadra.json](./81023-quadra.json) |
@@ -176,7 +172,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quadrantica | 83655 | [83655-quadrantica.json](./83655-quadrantica.json) |
 | Quadrapassel | 122774 | [122774-quadrapassel.json](./122774-quadrapassel.json) |
 | Quadrapong | 79040 | [79040-quadrapong.json](./79040-quadrapong.json) |
-| QuadraPop Robotic | 203488 | [203488-quadrapop-robotic.json](./203488-quadrapop-robotic.json) |
 | Quadratic Puzzle 4 | 195431 | [195431-quadratic-puzzle-4.json](./195431-quadratic-puzzle-4.json) |
 | Quadrax | 69907 | [69907-quadrax.json](./69907-quadrax.json) |
 | Quadrax III | 69590 | [69590-quadrax-iii.json](./69590-quadrax-iii.json) |
@@ -207,7 +202,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quake | 165247 | [165247-quake.json](./165247-quake.json) |
 | Quake | 239551 | [239551-quake.json](./239551-quake.json) |
 | Quake 1.5 | 117771 | [117771-quake-1-5.json](./117771-quake-1-5.json) |
-| Quake 2 TC | 201187 | [201187-quake-2-tc.json](./201187-quake-2-tc.json) |
 | Quake 2: Co-Op or Die! | 94997 | [94997-quake-2-co-op-or-die.json](./94997-quake-2-co-op-or-die.json) |
 | Quake 3 Rally | 278874 | [278874-quake-3-rally.json](./278874-quake-3-rally.json) |
 | Quake 4 | 356 | [356-quake-4.json](./356-quake-4.json) |
@@ -224,7 +218,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quake II Mission Pack: The Reckoning | 15620 | [15620-quake-ii-mission-pack-the-reckoning.json](./15620-quake-ii-mission-pack-the-reckoning.json) |
 | Quake II Netpack I: Extremities | 144613 | [144613-quake-ii-netpack-i-extremities.json](./144613-quake-ii-netpack-i-extremities.json) |
 | Quake II RTX | 119455 | [119455-quake-ii-rtx.json](./119455-quake-ii-rtx.json) |
-| Quake II: Colossus | 200673 | [200673-quake-ii-colossus.json](./200673-quake-ii-colossus.json) |
 | Quake II: Quad Damage | 46628 | [46628-quake-ii-quad-damage.json](./46628-quake-ii-quad-damage.json) |
 | Quake II: Sewer Jam Volume 1 | 299383 | [299383-quake-ii-sewer-jam-volume-1.json](./299383-quake-ii-sewer-jam-volume-1.json) |
 | Quake III: Gold | 46626 | [46626-quake-iii-gold.json](./46626-quake-iii-gold.json) |
@@ -240,7 +233,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quake: Alkaline Jam | 196802 | [196802-quake-alkaline-jam.json](./196802-quake-alkaline-jam.json) |
 | Quake: Altars of Storm | 196460 | [196460-quake-altars-of-storm.json](./196460-quake-altars-of-storm.json) |
 | Quake: Arcanum | 196457 | [196457-quake-arcanum.json](./196457-quake-arcanum.json) |
-| Quake: Autumn Haunting | 202931 | [202931-quake-autumn-haunting.json](./202931-quake-autumn-haunting.json) |
 | Quake: Backsteingotik | 196494 | [196494-quake-backsteingotik.json](./196494-quake-backsteingotik.json) |
 | Quake: Bestial Devastation | 196503 | [196503-quake-bestial-devastation.json](./196503-quake-bestial-devastation.json) |
 | Quake: Blue Monday Jam | 196488 | [196488-quake-blue-monday-jam.json](./196488-quake-blue-monday-jam.json) |
@@ -248,8 +240,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quake: Cassandra Calamity | 196520 | [196520-quake-cassandra-calamity.json](./196520-quake-cassandra-calamity.json) |
 | Quake: Coffee Quake | 196490 | [196490-quake-coffee-quake.json](./196490-quake-coffee-quake.json) |
 | Quake: Coppertone Summer Jam | 196500 | [196500-quake-coppertone-summer-jam.json](./196500-quake-coppertone-summer-jam.json) |
-| Quake: Death's Dominion | 202932 | [202932-quake-deaths-dominion.json](./202932-quake-deaths-dominion.json) |
-| Quake: DM4 Jam | 203156 | [203156-quake-dm4-jam.json](./203156-quake-dm4-jam.json) |
 | Quake: Doom Tintin Jam | 196646 | [196646-quake-doom-tintin-jam.json](./196646-quake-doom-tintin-jam.json) |
 | Quake: Dwell | 195992 | [195992-quake-dwell.json](./195992-quake-dwell.json) |
 | Quake: Egyptoagula | 196658 | [196658-quake-egyptoagula.json](./196658-quake-egyptoagula.json) |
@@ -275,8 +265,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quake: Halloween Jam 4 | 196487 | [196487-quake-halloween-jam-4.json](./196487-quake-halloween-jam-4.json) |
 | Quake: Imhotep's Legacy | 196501 | [196501-quake-imhoteps-legacy.json](./196501-quake-imhoteps-legacy.json) |
 | Quake: Insomnia | 196497 | [196497-quake-insomnia.json](./196497-quake-insomnia.json) |
-| Quake: January Jump Jam | 202930 | [202930-quake-january-jump-jam.json](./202930-quake-january-jump-jam.json) |
-| Quake: January Jump Jam 2 | 202928 | [202928-quake-january-jump-jam-2.json](./202928-quake-january-jump-jam-2.json) |
 | Quake: Marcher Fortress | 196538 | [196538-quake-marcher-fortress.json](./196538-quake-marcher-fortress.json) |
 | Quake: Mission Pack 1 - Scourge of Armagon | 15760 | [15760-quake-mission-pack-1-scourge-of-armagon.json](./15760-quake-mission-pack-1-scourge-of-armagon.json) |
 | Quake: Mission Pack 2 - Dissolution of Eternity | 15759 | [15759-quake-mission-pack-2-dissolution-of-eternity.json](./15759-quake-mission-pack-2-dissolution-of-eternity.json) |
@@ -288,7 +276,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quake: Rapture | 196653 | [196653-quake-rapture.json](./196653-quake-rapture.json) |
 | Quake: Raven Keep | 142275 | [142275-quake-raven-keep.json](./142275-quake-raven-keep.json) |
 | Quake: Realms of the Lost | 196451 | [196451-quake-realms-of-the-lost.json](./196451-quake-realms-of-the-lost.json) |
-| Quake: Realms of Tiddles | 202929 | [202929-quake-realms-of-tiddles.json](./202929-quake-realms-of-tiddles.json) |
 | Quake: Reliquary | 196456 | [196456-quake-reliquary.json](./196456-quake-reliquary.json) |
 | Quake: Retro Jam Egyptian | 196725 | [196725-quake-retro-jam-egyptian.json](./196725-quake-retro-jam-egyptian.json) |
 | Quake: Retro Jam Koohoo | 196736 | [196736-quake-retro-jam-koohoo.json](./196736-quake-retro-jam-koohoo.json) |
@@ -306,11 +293,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quake: The Punishment Due | 196447 | [196447-quake-the-punishment-due.json](./196447-quake-the-punishment-due.json) |
 | Quake: The Purifier | 196449 | [196449-quake-the-purifier.json](./196449-quake-the-purifier.json) |
 | Quake: Torrent of Impurities | 196498 | [196498-quake-torrent-of-impurities.json](./196498-quake-torrent-of-impurities.json) |
-| Quake: Travail | 203189 | [203189-quake-travail.json](./203189-quake-travail.json) |
-| Quake: Underdark Overbright & Copper | 199075 | [199075-quake-underdark-overbright-and-copper.json](./199075-quake-underdark-overbright-and-copper.json) |
 | Quake: Underwater Jam | 196632 | [196632-quake-underwater-jam.json](./196632-quake-underwater-jam.json) |
 | Quake: Unforgiven | 196459 | [196459-quake-unforgiven.json](./196459-quake-unforgiven.json) |
-| Quake: Unused Jam | 203157 | [203157-quake-unused-jam.json](./203157-quake-unused-jam.json) |
 | Quake: Warp Spasm | 196631 | [196631-quake-warp-spasm.json](./196631-quake-warp-spasm.json) |
 | Quake: Xmas Jam 2018 | 196464 | [196464-quake-xmas-jam-2018.json](./196464-quake-xmas-jam-2018.json) |
 | Quake: Xmas Jam 2019 | 196465 | [196465-quake-xmas-jam-2019.json](./196465-quake-xmas-jam-2019.json) |
@@ -394,7 +378,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quantum Siege | 54725 | [54725-quantum-siege.json](./54725-quantum-siege.json) |
 | Quantum Sleeper | 318358 | [318358-quantum-sleeper.json](./318358-quantum-sleeper.json) |
 | Quantum Theory | 7149 | [7149-quantum-theory.json](./7149-quantum-theory.json) |
-| Quantum Tripper | 202619 | [202619-quantum-tripper.json](./202619-quantum-tripper.json) |
 | Quantum Tripper: Math | 267084 | [267084-quantum-tripper-math.json](./267084-quantum-tripper-math.json) |
 | Quantum Tripper: Max | 296520 | [296520-quantum-tripper-max.json](./296520-quantum-tripper-max.json) |
 | Quantum War | 266024 | [266024-quantum-war.json](./266024-quantum-war.json) |
@@ -504,10 +487,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qubika | 86276 | [86276-qubika.json](./86276-qubika.json) |
 | Qubo | 160041 | [160041-qubo.json](./160041-qubo.json) |
 | QUByte Classics: Beat 'Em Up Archives | 252629 | [252629-qubyte-classics-beat-em-up-archives.json](./252629-qubyte-classics-beat-em-up-archives.json) |
-| QUByte Classics: Jim Power - The Lost Dimension by Piko | 203269 | [203269-qubyte-classics-jim-power-the-lost-dimension-by-piko.json](./203269-qubyte-classics-jim-power-the-lost-dimension-by-piko.json) |
 | QUByte Classics: Risky Woods | 256070 | [256070-qubyte-classics-risky-woods.json](./256070-qubyte-classics-risky-woods.json) |
 | QUByte Classics: The Humans by Piko | 187578 | [187578-qubyte-classics-the-humans-by-piko.json](./187578-qubyte-classics-the-humans-by-piko.json) |
-| QUByte Classics: Zero Tolerance Collection by Piko | 206478 | [206478-qubyte-classics-zero-tolerance-collection-by-piko.json](./206478-qubyte-classics-zero-tolerance-collection-by-piko.json) |
 | Que ~Ancient Leaf no Yousei~ | 62408 | [62408-que-ancient-leaf-no-yousei.json](./62408-que-ancient-leaf-no-yousei.json) |
 | Qué pasa Neng: El videojuego | 128211 | [128211-que-pasa-neng-el-videojuego.json](./128211-que-pasa-neng-el-videojuego.json) |
 | Que Pasa Perro? | 86043 | [86043-que-pasa-perro.json](./86043-que-pasa-perro.json) |
@@ -528,7 +509,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Queen Frances and the Rat Rebellion | 112307 | [112307-queen-frances-and-the-rat-rebellion.json](./112307-queen-frances-and-the-rat-rebellion.json) |
 | Queen Mary's Script | 150211 | [150211-queen-marys-script.json](./150211-queen-marys-script.json) |
 | Queen of Dark | 292821 | [292821-queen-of-dark.json](./292821-queen-of-dark.json) |
-| Queen of Darkness: The First Moon | 204570 | [204570-queen-of-darkness-the-first-moon.json](./204570-queen-of-darkness-the-first-moon.json) |
 | Queen of Hearts | 79020 | [79020-queen-of-hearts.json](./79020-queen-of-hearts.json) |
 | Queen of Honor | 166955 | [166955-queen-of-honor.json](./166955-queen-of-honor.json) |
 | Queen of Moths | 253515 | [253515-queen-of-moths.json](./253515-queen-of-moths.json) |
@@ -577,7 +557,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Queen's Tales: Sins of the Past HD | 108963 | [108963-queens-tales-sins-of-the-past-hd.json](./108963-queens-tales-sins-of-the-past-hd.json) |
 | Queen's Tales: The Beast and the Nightingale | 140280 | [140280-queens-tales-the-beast-and-the-nightingale.json](./140280-queens-tales-the-beast-and-the-nightingale.json) |
 | Queen's Tales: The Beast and the Nightingale - Collector's Edition | 29189 | [29189-queens-tales-the-beast-and-the-nightingale-collectors-edition.json](./29189-queens-tales-the-beast-and-the-nightingale-collectors-edition.json) |
-| Queen's Wish 2: The Tormentor | 203743 | [203743-queens-wish-2-the-tormentor.json](./203743-queens-wish-2-the-tormentor.json) |
 | Queen's Wish: The Conqueror | 109539 | [109539-queens-wish-the-conqueror.json](./109539-queens-wish-the-conqueror.json) |
 | Queenchantment | 192801 | [192801-queenchantment.json](./192801-queenchantment.json) |
 | Queens | 320636 | [320636-queens.json](./320636-queens.json) |
@@ -677,7 +656,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quest of Yipe! II | 139160 | [139160-quest-of-yipe-ii.json](./139160-quest-of-yipe-ii.json) |
 | Quest of Yipe! III | 139161 | [139161-quest-of-yipe-iii.json](./139161-quest-of-yipe-iii.json) |
 | Quest Quest | 434063 | [434063-quest-quest.json](./434063-quest-quest.json) |
-| Quest Room | 199565 | [199565-quest-room.json](./199565-quest-room.json) |
 | Quest Run | 54314 | [54314-quest-run.json](./54314-quest-run.json) |
 | Quest to Aztlan | 266551 | [266551-quest-to-aztlan.json](./266551-quest-to-aztlan.json) |
 | Quest to be King | 99101 | [99101-quest-to-be-king.json](./99101-quest-to-be-king.json) |
@@ -702,7 +680,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Questizin | 180666 | [180666-questizin.json](./180666-questizin.json) |
 | Questland: Swords & Spirits | 100896 | [100896-questland-swords-and-spirits.json](./100896-questland-swords-and-spirits.json) |
 | Questlike | 93781 | [93781-questlike.json](./93781-questlike.json) |
-| Questlike: Pocket - Monster Hunt | 204228 | [204228-questlike-pocket-monster-hunt.json](./204228-questlike-pocket-monster-hunt.json) |
 | QuestLord | 38895 | [38895-questlord.json](./38895-questlord.json) |
 | QuestLord 2 | 113385 | [113385-questlord-2.json](./113385-questlord-2.json) |
 | QuestMania | 79305 | [79305-questmania.json](./79305-questmania.json) |
@@ -757,7 +734,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quick Math Game | 64607 | [64607-quick-math-game.json](./64607-quick-math-game.json) |
 | Quick Maths: addition and subtraction | 107741 | [107741-quick-maths-addition-and-subtraction.json](./107741-quick-maths-addition-and-subtraction.json) |
 | Quick Packer 2 | 148667 | [148667-quick-packer-2.json](./148667-quick-packer-2.json) |
-| Quick Quack | 201136 | [201136-quick-quack.json](./201136-quick-quack.json) |
 | Quick Race | 158925 | [158925-quick-race.json](./158925-quick-race.json) |
 | Quick Revolver | 180588 | [180588-quick-revolver.json](./180588-quick-revolver.json) |
 | Quick Scrap | 185111 | [185111-quick-scrap.json](./185111-quick-scrap.json) |
@@ -771,7 +747,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quick Wordz | 24581 | [24581-quick-wordz.json](./24581-quick-wordz.json) |
 | Quick Yoga Training | 47877 | [47877-quick-yoga-training.json](./47877-quick-yoga-training.json) |
 | Quick-Change | 176953 | [176953-quick-change.json](./176953-quick-change.json) |
-| Quick, Draw! | 205795 | [205795-quick-draw.json](./205795-quick-draw.json) |
 | Quick, Quack! | 335552 | [335552-quick-quack.json](./335552-quick-quack.json) |
 | Quick! Mom's Home! | 107013 | [107013-quick-moms-home.json](./107013-quick-moms-home.json) |
 | QuickBite Express | 314200 | [314200-quickbite-express.json](./314200-quickbite-express.json) |
@@ -779,9 +754,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quickdrive | 434248 | [434248-quickdrive.json](./434248-quickdrive.json) |
 | Quickerflak | 186860 | [186860-quickerflak.json](./186860-quickerflak.json) |
 | Quickerflak 2 | 296857 | [296857-quickerflak-2.json](./296857-quickerflak-2.json) |
-| Quickerflak_Ruthlessmod | 203628 | [203628-quickerflak-ruthlessmod.json](./203628-quickerflak-ruthlessmod.json) |
 | Quickflash: A Fabula Story | 192431 | [192431-quickflash-a-fabula-story.json](./192431-quickflash-a-fabula-story.json) |
-| Quickie World | 201267 | [201267-quickie-world.json](./201267-quickie-world.json) |
 | Quickie World 2 | 268338 | [268338-quickie-world-2.json](./268338-quickie-world-2.json) |
 | Quickie: A Love Hotel Story | 158549 | [158549-quickie-a-love-hotel-story.json](./158549-quickie-a-love-hotel-story.json) |
 | Quickie: Fantasy Adventure | 275437 | [275437-quickie-fantasy-adventure.json](./275437-quickie-fantasy-adventure.json) |
@@ -861,7 +834,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiver | 94546 | [94546-quiver.json](./94546-quiver.json) |
 | Quiver & Die | 340336 | [340336-quiver-and-die.json](./340336-quiver-and-die.json) |
 | Quiver Dick's Epic Book of Fairy Fails | 119697 | [119697-quiver-dicks-epic-book-of-fairy-fails.json](./119697-quiver-dicks-epic-book-of-fairy-fails.json) |
-| Quiver Quarrel | 204942 | [204942-quiver-quarrel.json](./204942-quiver-quarrel.json) |
 | QuiVr | 32870 | [32870-quivr.json](./32870-quivr.json) |
 | QuiVr Vanguard | 111696 | [111696-quivr-vanguard.json](./111696-quivr-vanguard.json) |
 | Quixzel Rush Halloween Party | 180048 | [180048-quixzel-rush-halloween-party.json](./180048-quixzel-rush-halloween-party.json) |
@@ -942,7 +914,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quiz Thiz Italy: Gold Edition | 242166 | [242166-quiz-thiz-italy-gold-edition.json](./242166-quiz-thiz-italy-gold-edition.json) |
 | Quiz Thiz Italy: Silver Edition | 241858 | [241858-quiz-thiz-italy-silver-edition.json](./241858-quiz-thiz-italy-silver-edition.json) |
 | Quiz Tonosama no Yabou | 60835 | [60835-quiz-tonosama-no-yabou.json](./60835-quiz-tonosama-no-yabou.json) |
-| Quiz Wiz: Cyber Trivia | 199432 | [199432-quiz-wiz-cyber-trivia.json](./199432-quiz-wiz-cyber-trivia.json) |
 | Quiz x RPG | 193253 | [193253-quiz-x-rpg.json](./193253-quiz-x-rpg.json) |
 | Quiz-Race | 102696 | [102696-quiz-race.json](./102696-quiz-race.json) |
 | Quiz: Adult Edition | 104168 | [104168-quiz-adult-edition.json](./104168-quiz-adult-edition.json) |
@@ -969,8 +940,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quizzy | 436554 | [436554-quizzy.json](./436554-quizzy.json) |
 | Qūlíngshī | 128957 | [128957-qulingshi.json](./128957-qulingshi.json) |
 | Qullusrent3 | 307758 | [307758-qullusrent3.json](./307758-qullusrent3.json) |
-| Quo | 202014 | [202014-quo.json](./202014-quo.json) |
-| Quo | 206237 | [206237-quo.json](./206237-quo.json) |
 | Quo Vadis | 25828 | [25828-quo-vadis.json](./25828-quo-vadis.json) |
 | Quoala | 181475 | [181475-quoala.json](./181475-quoala.json) |
 | Quod: Episode 1 | 288185 | [288185-quod-episode-1.json](./288185-quod-episode-1.json) |
@@ -1004,7 +973,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qwerty's Prison | 120602 | [120602-qwertys-prison.json](./120602-qwertys-prison.json) |
 | Qwess | 276192 | [276192-qwess.json](./276192-qwess.json) |
 | QwikWits | 314866 | [314866-qwikwits.json](./314866-qwikwits.json) |
-| Qwilight | 203526 | [203526-qwilight.json](./203526-qwilight.json) |
 | Qwirkle | 97290 | [97290-qwirkle.json](./97290-qwirkle.json) |
 | Qwirks | 93398 | [93398-qwirks.json](./93398-qwirks.json) |
 | Qwixx | 175421 | [175421-qwixx.json](./175421-qwixx.json) |
