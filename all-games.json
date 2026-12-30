@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T00:45:59.665Z",
-  "total_soundtracks": 5361,
+  "generated_at": "2026-12-30T00:56:06.233Z",
+  "total_soundtracks": 5365,
   "games": [
     {
       "igdb_id": 292844,
@@ -8214,6 +8214,19 @@
       ]
     },
     {
+      "igdb_id": 286906,
+      "game_name": "BUMP! Superbrawl",
+      "game_url": "https://ostdb.net/games/bump-superbrawl",
+      "albums": [
+        {
+          "album_name": "BUMP! Superbrawl (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2yQZ1zpYva2QeKAvYXWc29",
+          "apple_music_url": "https://music.apple.com/us/album/bump-superbrawl-original-game-soundtrack/1796402030",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 348131,
       "game_name": "Burial of Shortcake",
       "game_url": "https://ostdb.net/games/burial-of-shortcake",
@@ -9689,6 +9702,19 @@
           "album_name": "Charlie Murder: Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6A0OBzWtSYt6Rd2yxtjscm",
           "apple_music_url": "https://music.apple.com/us/album/charlie-murder-original-soundtrack/1573657928",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 286775,
+      "game_name": "Chase",
+      "game_url": "https://ostdb.net/games/chase",
+      "albums": [
+        {
+          "album_name": "Chase Soundtrack - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/chase-soundtrack-ep/1451824746",
           "album_link_url": ""
         }
       ]
@@ -21306,6 +21332,19 @@
           "album_name": "Furry Master: Slutbunnies (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1Frc4fhSaLYbrM4SpNFYe7",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 286350,
+      "game_name": "Fusion Fling",
+      "game_url": "https://ostdb.net/games/fusion-fling",
+      "albums": [
+        {
+          "album_name": "Fusion Fling (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5Cj3EV3mY8P7YfXNLkAQMU",
+          "apple_music_url": "https://music.apple.com/us/album/fusion-fling-original-soundtrack-ep/1723339954",
           "album_link_url": ""
         }
       ]
@@ -60616,6 +60655,19 @@
           "spotify_url": "https://open.spotify.com/album/6aZJusKpK3tdiUJYaTqbv0",
           "apple_music_url": "https://music.apple.com/us/album/ultimate-chicken-horse-original-soundtrack/1175097476",
           "album_link_url": "https://album.link/i/1175097476"
+        }
+      ]
+    },
+    {
+      "igdb_id": 286690,
+      "game_name": "Ultimate Mortal Kombat 3",
+      "game_url": "https://ostdb.net/games/ultimate-mortal-kombat-3",
+      "albums": [
+        {
+          "album_name": "Ultimate Mortal Kombat 3 (Soundtrack from the Arcade Game) [2021 Remaster]",
+          "spotify_url": "https://open.spotify.com/album/7wGHgnZcfBWDSLCKQAcEnZ",
+          "apple_music_url": "https://music.apple.com/us/album/ultimate-mortal-kombat-3-soundtrack-from-the-arcade/1559632473",
+          "album_link_url": ""
         }
       ]
     },
