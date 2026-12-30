@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T07:16:44.488Z",
-  "total_missing": 226068,
+  "generated_at": "2026-12-30T07:27:00.916Z",
+  "total_missing": 226064,
   "games": [
     {
       "igdb_id": 191680,
@@ -125405,11 +125405,6 @@
       "igdb_id": 149641,
       "game_name": "Burning Sun",
       "file": "missing/B/149641-burning-sun.json"
-    },
-    {
-      "igdb_id": 272780,
-      "game_name": "Burning Sword: Death Sun",
-      "file": "missing/B/272780-burning-sword-death-sun.json"
     },
     {
       "igdb_id": 184970,
@@ -701487,11 +701482,6 @@
       "file": "missing/R/292508-reports-from-vera-cruz.json"
     },
     {
-      "igdb_id": 272831,
-      "game_name": "Repose",
-      "file": "missing/R/272831-repose.json"
-    },
-    {
       "igdb_id": 279738,
       "game_name": "Repossessed",
       "file": "missing/R/279738-repossessed.json"
@@ -783537,11 +783527,6 @@
       "file": "missing/S/62893-skies.json"
     },
     {
-      "igdb_id": 272931,
-      "game_name": "Skies Above",
-      "file": "missing/S/272931-skies-above.json"
-    },
-    {
       "igdb_id": 19007,
       "game_name": "Skies of Arcadia",
       "file": "missing/S/19007-skies-of-arcadia.json"
@@ -858220,11 +858205,6 @@
       "igdb_id": 270887,
       "game_name": "Sunken Ships",
       "file": "missing/S/270887-sunken-ships.json"
-    },
-    {
-      "igdb_id": 272718,
-      "game_name": "Sunken Stones",
-      "file": "missing/S/272718-sunken-stones.json"
     },
     {
       "igdb_id": 237543,
