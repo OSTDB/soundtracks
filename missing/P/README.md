@@ -11846,7 +11846,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project MW | 278929 | [278929-project-mw.json](./278929-project-mw.json) |
 | Project Myriad | 97010 | [97010-project-myriad.json](./97010-project-myriad.json) |
 | Project Myriad 2 | 187033 | [187033-project-myriad-2.json](./187033-project-myriad-2.json) |
-| Project N.E.X.T | 278534 | [278534-project-n-e-x-t.json](./278534-project-n-e-x-t.json) |
 | Project N3T | 266966 | [266966-project-n3t.json](./266966-project-n3t.json) |
 | Project Nasu | 270954 | [270954-project-nasu.json](./270954-project-nasu.json) |
 | Project Nautilus | 199399 | [199399-project-nautilus.json](./199399-project-nautilus.json) |
