@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T00:26:01.298Z",
-  "total_soundtracks": 5358,
+  "generated_at": "2026-12-30T00:35:52.968Z",
+  "total_soundtracks": 5359,
   "games": [
     {
       "igdb_id": 292844,
@@ -13494,6 +13494,19 @@
           "album_name": "Deep Space Dapper Squad (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3J9DECR58K6jIuBB9Ly5Rr",
           "apple_music_url": "https://music.apple.com/us/album/deep-space-dapper-squad-original-game-soundtrack/1753055226",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 287421,
+      "game_name": "Defender Bros",
+      "game_url": "https://ostdb.net/games/defender-bros",
+      "albums": [
+        {
+          "album_name": "Defender Bros (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3lSKk8unWLRqwcowO6Kzns",
+          "apple_music_url": "https://music.apple.com/us/album/defender-bros-original-game-soundtrack/1770327864",
           "album_link_url": ""
         }
       ]
