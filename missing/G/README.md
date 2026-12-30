@@ -151,7 +151,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Gabrielle's Zombie Attack | 274845 | [274845-gabrielles-zombie-attack.json](./274845-gabrielles-zombie-attack.json) |
 | Gacha | 119220 | [119220-gacha.json](./119220-gacha.json) |
 | Gacha Club | 142408 | [142408-gacha-club.json](./142408-gacha-club.json) |
-| Gacha Fever | 276658 | [276658-gacha-fever.json](./276658-gacha-fever.json) |
 | Gacha Life | 125828 | [125828-gacha-life.json](./125828-gacha-life.json) |
 | Gacha Mash Fight | 437883 | [437883-gacha-mash-fight.json](./437883-gacha-mash-fight.json) |
 | Gacha Memories | 102680 | [102680-gacha-memories.json](./102680-gacha-memories.json) |
