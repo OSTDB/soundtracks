@@ -95,7 +95,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Qisah Tomang: Cycle Ends | 235989 | [235989-qisah-tomang-cycle-ends.json](./235989-qisah-tomang-cycle-ends.json) |
 | Qix | 12266 | [12266-qix.json](./12266-qix.json) |
 | Qix | 196821 | [196821-qix.json](./196821-qix.json) |
-| Qix | 281051 | [281051-qix.json](./281051-qix.json) |
 | Qix | 281052 | [281052-qix.json](./281052-qix.json) |
 | Qix | 281053 | [281053-qix.json](./281053-qix.json) |
 | Qix | 281055 | [281055-qix.json](./281055-qix.json) |
