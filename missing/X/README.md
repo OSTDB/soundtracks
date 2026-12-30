@@ -68,7 +68,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Kaliber 2097 | 38406 | [38406-x-kaliber-2097.json](./38406-x-kaliber-2097.json) |
 | X-Man | 79301 | [79301-x-man.json](./79301-x-man.json) |
 | X-mas Lamers | 72320 | [72320-x-mas-lamers.json](./72320-x-mas-lamers.json) |
-| X-Men | 202167 | [202167-x-men.json](./202167-x-men.json) |
 | X-Men | 363894 | [363894-x-men.json](./363894-x-men.json) |
 | X-Men | 4531 | [4531-x-men.json](./4531-x-men.json) |
 | X-Men | 80408 | [80408-x-men.json](./80408-x-men.json) |
@@ -77,9 +76,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Men Cartoon Maker | 130739 | [130739-x-men-cartoon-maker.json](./130739-x-men-cartoon-maker.json) |
 | X-Men II: The Fall of the Mutants | 50262 | [50262-x-men-ii-the-fall-of-the-mutants.json](./50262-x-men-ii-the-fall-of-the-mutants.json) |
 | X-Men Legends | 4575 | [4575-x-men-legends.json](./4575-x-men-legends.json) |
-| X-Men Legends II: Rise of Apocalypse | 200901 | [200901-x-men-legends-ii-rise-of-apocalypse.json](./200901-x-men-legends-ii-rise-of-apocalypse.json) |
 | X-Men Legends II: Rise of Apocalypse | 44495 | [44495-x-men-legends-ii-rise-of-apocalypse.json](./44495-x-men-legends-ii-rise-of-apocalypse.json) |
-| X-Men Origins: Wolverine | 200898 | [200898-x-men-origins-wolverine.json](./200898-x-men-origins-wolverine.json) |
 | X-Men Origins: Wolverine | 573 | [573-x-men-origins-wolverine.json](./573-x-men-origins-wolverine.json) |
 | X-Men Origins: Wolverine Uncaged Edition | 20478 | [20478-x-men-origins-wolverine-uncaged-edition.json](./20478-x-men-origins-wolverine-uncaged-edition.json) |
 | X-Men vs. Street Fighter | 8244 | [8244-x-men-vs-street-fighter.json](./8244-x-men-vs-street-fighter.json) |
@@ -161,7 +158,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Men: Mutant Apocalypse | 42576 | [42576-x-men-mutant-apocalypse.json](./42576-x-men-mutant-apocalypse.json) |
 | X-Men: Mutant Wars | 49887 | [49887-x-men-mutant-wars.json](./49887-x-men-mutant-wars.json) |
 | X-Men: Next Dimension | 4577 | [4577-x-men-next-dimension.json](./4577-x-men-next-dimension.json) |
-| X-Men: Project X | 198991 | [198991-x-men-project-x.json](./198991-x-men-project-x.json) |
 | X-Men: Reign of Apocalypse | 6688 | [6688-x-men-reign-of-apocalypse.json](./6688-x-men-reign-of-apocalypse.json) |
 | X-Men: The Official Game | 200902 | [200902-x-men-the-official-game.json](./200902-x-men-the-official-game.json) |
 | X-Men: The Official Game | 218615 | [218615-x-men-the-official-game.json](./218615-x-men-the-official-game.json) |
@@ -220,7 +216,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Plane 10 Global: Europe Scenery | 168796 | [168796-x-plane-10-global-europe-scenery.json](./168796-x-plane-10-global-europe-scenery.json) |
 | X-Plane 10 Global: North America Scenery | 168809 | [168809-x-plane-10-global-north-america-scenery.json](./168809-x-plane-10-global-north-america-scenery.json) |
 | X-Plane 10 Global: South America Scenery | 168814 | [168814-x-plane-10-global-south-america-scenery.json](./168814-x-plane-10-global-south-america-scenery.json) |
-| X-Plane 10: Regional Edition - North America | 205810 | [205810-x-plane-10-regional-edition-north-america.json](./205810-x-plane-10-regional-edition-north-america.json) |
 | X-Plane 11 | 25136 | [25136-x-plane-11.json](./25136-x-plane-11.json) |
 | X-Plane 11 + Aerosoft Airport Collection | 135974 | [135974-x-plane-11-aerosoft-airport-collection.json](./135974-x-plane-11-aerosoft-airport-collection.json) |
 | X-Plane 11: 29 Palms/Captain7 - EDDN: Nuernberg XP | 168419 | [168419-x-plane-11-29-palms-captain7-eddn-nuernberg-xp.json](./168419-x-plane-11-29-palms-captain7-eddn-nuernberg-xp.json) |
@@ -320,7 +315,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Plane 11: Global Scenery - North America | 168425 | [168425-x-plane-11-global-scenery-north-america.json](./168425-x-plane-11-global-scenery-north-america.json) |
 | X-Plane 11: Global Scenery - South America | 168420 | [168420-x-plane-11-global-scenery-south-america.json](./168420-x-plane-11-global-scenery-south-america.json) |
 | X-Plane 11: Globall Art - CYYZ: Toronto Pearson International | 168415 | [168415-x-plane-11-globall-art-cyyz-toronto-pearson-international.json](./168415-x-plane-11-globall-art-cyyz-toronto-pearson-international.json) |
-| X-Plane 11: Globall Art - SBGR: São Paulo - Guarulhos International Airport | 204929 | [204929-x-plane-11-globall-art-sbgr-sao-paulo-guarulhos-international-airport.json](./204929-x-plane-11-globall-art-sbgr-sao-paulo-guarulhos-international-airport.json) |
 | X-Plane 11: Globall Art CYUL - Montreal International Airport | 162794 | [162794-x-plane-11-globall-art-cyul-montreal-international-airport.json](./162794-x-plane-11-globall-art-cyul-montreal-international-airport.json) |
 | X-Plane 11: Globall Art SBSP - Congonhas Airport | 174392 | [174392-x-plane-11-globall-art-sbsp-congonhas-airport.json](./174392-x-plane-11-globall-art-sbsp-congonhas-airport.json) |
 | X-Plane 11: JustAsia - CYYT: St. John's International Airport | 162821 | [162821-x-plane-11-justasia-cyyt-st-johns-international-airport.json](./162821-x-plane-11-justasia-cyyt-st-johns-international-airport.json) |
@@ -333,7 +327,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Plane 11: MSK Productions - Sharjah Intl Airport | 162764 | [162764-x-plane-11-msk-productions-sharjah-intl-airport.json](./162764-x-plane-11-msk-productions-sharjah-intl-airport.json) |
 | X-Plane 11: Pilot's - LEAM: Almeria Airport | 162802 | [162802-x-plane-11-pilots-leam-almeria-airport.json](./162802-x-plane-11-pilots-leam-almeria-airport.json) |
 | X-Plane 11: SAM Airport Vehicles | 162779 | [162779-x-plane-11-sam-airport-vehicles.json](./162779-x-plane-11-sam-airport-vehicles.json) |
-| X-Plane 11: Skyline Simulations - KAST: Astoria Regional Airport | 204219 | [204219-x-plane-11-skyline-simulations-kast-astoria-regional-airport.json](./204219-x-plane-11-skyline-simulations-kast-astoria-regional-airport.json) |
 | X-Plane 11: Skyline Simulations - KCVG: Cincinnati/Northern Kentucky International XP | 168405 | [168405-x-plane-11-skyline-simulations-kcvg-cincinnati-northern-kentucky-international-xp.json](./168405-x-plane-11-skyline-simulations-kcvg-cincinnati-northern-kentucky-international-xp.json) |
 | X-Plane 11: Skyline Simulations - KLGB: Long Beach Airport XP | 162813 | [162813-x-plane-11-skyline-simulations-klgb-long-beach-airport-xp.json](./162813-x-plane-11-skyline-simulations-klgb-long-beach-airport-xp.json) |
 | X-Plane 11: Skyline Simulations - KSNA: John Wayne International | 168404 | [168404-x-plane-11-skyline-simulations-ksna-john-wayne-international.json](./168404-x-plane-11-skyline-simulations-ksna-john-wayne-international.json) |
@@ -397,9 +390,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X: Card of Fate | 37348 | [37348-x-card-of-fate.json](./37348-x-card-of-fate.json) |
 | X: Gold | 51776 | [51776-x-gold.json](./51776-x-gold.json) |
 | X.A.O.C Online | 81539 | [81539-x-a-o-c-online.json](./81539-x-a-o-c-online.json) |
-| X'mas Painter | 206046 | [206046-xmas-painter.json](./206046-xmas-painter.json) |
 | X's & O's | 131129 | [131129-xs-and-os.json](./131129-xs-and-os.json) |
-| X'Treme Roller | 205814 | [205814-xtreme-roller.json](./205814-xtreme-roller.json) |
 | X*L*C*R: Squiggly Snake II | 128471 | [128471-x-l-c-r-squiggly-snake-ii.json](./128471-x-l-c-r-squiggly-snake-ii.json) |
 | X+X the game | 27061 | [27061-x-x-the-game.json](./27061-x-x-the-game.json) |
 | X10 | 307828 | [307828-x10.json](./307828-x10.json) |
@@ -415,7 +406,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X3: Reunion | 9319 | [9319-x3-reunion.json](./9319-x3-reunion.json) |
 | X3: Terran Conflict | 9320 | [9320-x3-terran-conflict.json](./9320-x3-terran-conflict.json) |
 | X3: Terran War Pack | 155207 | [155207-x3-terran-war-pack.json](./155207-x3-terran-war-pack.json) |
-| X4 2022 Bundle | 199411 | [199411-x4-2022-bundle.json](./199411-x4-2022-bundle.json) |
 | X4: Cradle of Humanity | 155196 | [155196-x4-cradle-of-humanity.json](./155196-x4-cradle-of-humanity.json) |
 | X4: Foundations - Collector's Edition | 124803 | [124803-x4-foundations-collectors-edition.json](./124803-x4-foundations-collectors-edition.json) |
 | X4: Foundations - Diplomacy Update | 339616 | [339616-x4-foundations-diplomacy-update.json](./339616-x4-foundations-diplomacy-update.json) |
@@ -446,7 +436,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xander: 7-Shot | 337108 | [337108-xander-7-shot.json](./337108-xander-7-shot.json) |
 | Xando: Xtreme & Over the Top | 163707 | [163707-xando-xtreme-and-over-the-top.json](./163707-xando-xtreme-and-over-the-top.json) |
 | Xangel | 181044 | [181044-xangel.json](./181044-xangel.json) |
-| Xango Tango | 205820 | [205820-xango-tango.json](./205820-xango-tango.json) |
 | Xanguito Aventura | 150763 | [150763-xanguito-aventura.json](./150763-xanguito-aventura.json) |
 | Xanniban | 231495 | [231495-xanniban.json](./231495-xanniban.json) |
 | Xanthaphobia | 266789 | [266789-xanthaphobia.json](./266789-xanthaphobia.json) |
@@ -520,11 +509,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xemo: Robot Sim | 30939 | [30939-xemo-robot-sim.json](./30939-xemo-robot-sim.json) |
 | Xen | 312536 | [312536-xen.json](./312536-xen.json) |
 | Xen the Alien | 113567 | [113567-xen-the-alien.json](./113567-xen-the-alien.json) |
-| Xena: The Warrior Princess | 205821 | [205821-xena-the-warrior-princess.json](./205821-xena-the-warrior-princess.json) |
 | Xena: Warrior Princess | 80369 | [80369-xena-warrior-princess.json](./80369-xena-warrior-princess.json) |
 | Xena: Warrior Princess | 80370 | [80370-xena-warrior-princess.json](./80370-xena-warrior-princess.json) |
-| Xena: Warrior Princess - Death in Chains | 205822 | [205822-xena-warrior-princess-death-in-chains.json](./205822-xena-warrior-princess-death-in-chains.json) |
-| Xena: Warrior Princess - Girls Just Wanna Have Fun | 205823 | [205823-xena-warrior-princess-girls-just-wanna-have-fun.json](./205823-xena-warrior-princess-girls-just-wanna-have-fun.json) |
 | Xena: Warrior Princess - The Talisman of Fate | 3647 | [3647-xena-warrior-princess-the-talisman-of-fate.json](./3647-xena-warrior-princess-the-talisman-of-fate.json) |
 | Xendless | 164069 | [164069-xendless.json](./164069-xendless.json) |
 | Xenia's Ark | 110535 | [110535-xenias-ark.json](./110535-xenias-ark.json) |
@@ -542,7 +528,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xeno TD | 319292 | [319292-xeno-td.json](./319292-xeno-td.json) |
 | Xeno Time Inception | 104938 | [104938-xeno-time-inception.json](./104938-xeno-time-inception.json) |
 | Xeno Wipeout! | 337926 | [337926-xeno-wipeout.json](./337926-xeno-wipeout.json) |
-| Xeno: Summoner | 199899 | [199899-xeno-summoner.json](./199899-xeno-summoner.json) |
 | Xeno's Adventure | 357259 | [357259-xenos-adventure.json](./357259-xenos-adventure.json) |
 | Xenoage Plus | 145605 | [145605-xenoage-plus.json](./145605-xenoage-plus.json) |
 | Xenoage: Knight of the Rihas | 145575 | [145575-xenoage-knight-of-the-rihas.json](./145575-xenoage-knight-of-the-rihas.json) |
@@ -820,7 +805,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | xoEl Empire | 29542 | [29542-xoel-empire.json](./29542-xoel-empire.json) |
 | Xol | 155394 | [155394-xol.json](./155394-xol.json) |
 | XOL: Space Mech Wars | 356334 | [356334-xol-space-mech-wars.json](./356334-xol-space-mech-wars.json) |
-| Xoldiers | 199151 | [199151-xoldiers.json](./199151-xoldiers.json) |
 | Xolotl | 195762 | [195762-xolotl.json](./195762-xolotl.json) |
 | Xolt | 18085 | [18085-xolt.json](./18085-xolt.json) |
 | Xombee | 150634 | [150634-xombee.json](./150634-xombee.json) |
@@ -888,7 +872,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XS Junior League Dodgeball | 43943 | [43943-xs-junior-league-dodgeball.json](./43943-xs-junior-league-dodgeball.json) |
 | XS Junior League Football | 43944 | [43944-xs-junior-league-football.json](./43944-xs-junior-league-football.json) |
 | XS Junior League Soccer | 43945 | [43945-xs-junior-league-soccer.json](./43945-xs-junior-league-soccer.json) |
-| XS Moto | 205811 | [205811-xs-moto.json](./205811-xs-moto.json) |
 | XS Moto | 49350 | [49350-xs-moto.json](./49350-xs-moto.json) |
 | Xscorch | 63240 | [63240-xscorch.json](./63240-xscorch.json) |
 | XSection | 163350 | [163350-xsection.json](./163350-xsection.json) |
@@ -905,7 +888,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xtreme Aces Racing | 186928 | [186928-xtreme-aces-racing.json](./186928-xtreme-aces-racing.json) |
 | Xtreme Air Racing | 61165 | [61165-xtreme-air-racing.json](./61165-xtreme-air-racing.json) |
 | Xtreme Air Racing 2 | 24110 | [24110-xtreme-air-racing-2.json](./24110-xtreme-air-racing-2.json) |
-| Xtreme Boarders: Precision Skating | 205813 | [205813-xtreme-boarders-precision-skating.json](./205813-xtreme-boarders-precision-skating.json) |
 | Xtreme Break Chain Rivals | 96319 | [96319-xtreme-break-chain-rivals.json](./96319-xtreme-break-chain-rivals.json) |
 | Xtreme Club Racing | 117960 | [117960-xtreme-club-racing.json](./117960-xtreme-club-racing.json) |
 | Xtreme Garage: Drifter | 234329 | [234329-xtreme-garage-drifter.json](./234329-xtreme-garage-drifter.json) |
@@ -920,7 +902,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xtreme Speed | 43259 | [43259-xtreme-speed.json](./43259-xtreme-speed.json) |
 | Xtreme Sports | 127512 | [127512-xtreme-sports.json](./127512-xtreme-sports.json) |
 | Xtreme Sports | 49869 | [49869-xtreme-sports.json](./49869-xtreme-sports.json) |
-| Xtreme Sports Arcade: Summer Edition | 205808 | [205808-xtreme-sports-arcade-summer-edition.json](./205808-xtreme-sports-arcade-summer-edition.json) |
 | Xtreme Tankz Madness II | 71831 | [71831-xtreme-tankz-madness-ii.json](./71831-xtreme-tankz-madness-ii.json) |
 | Xtreme Typing | 150660 | [150660-xtreme-typing.json](./150660-xtreme-typing.json) |
 | Xtreme Wheels | 175475 | [175475-xtreme-wheels.json](./175475-xtreme-wheels.json) |
