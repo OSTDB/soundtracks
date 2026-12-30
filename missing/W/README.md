@@ -7515,7 +7515,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Worlds: History Simulator | 125297 | [125297-worlds-history-simulator.json](./125297-worlds-history-simulator.json) |
 | Worldseekers | 315630 | [315630-worldseekers.json](./315630-worldseekers.json) |
 | Worldshadow | 352242 | [352242-worldshadow.json](./352242-worldshadow.json) |
-| WorldShaper Idle | 280099 | [280099-worldshaper-idle.json](./280099-worldshaper-idle.json) |
 | WorldShift | 21581 | [21581-worldshift.json](./21581-worldshift.json) |
 | Worldsmith | 209441 | [209441-worldsmith.json](./209441-worldsmith.json) |
 | Worldwide Arts Society | 182865 | [182865-worldwide-arts-society.json](./182865-worldwide-arts-society.json) |
