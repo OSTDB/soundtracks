@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T02:57:27.748Z",
-  "total_missing": 232740,
+  "generated_at": "2026-12-30T03:06:48.468Z",
+  "total_missing": 232739,
   "games": [
     {
       "igdb_id": 191680,
@@ -62220,11 +62220,6 @@
       "igdb_id": 197810,
       "game_name": "Artisan Adventure",
       "file": "missing/A/197810-artisan-adventure.json"
-    },
-    {
-      "igdb_id": 281796,
-      "game_name": "Artisan TD",
-      "file": "missing/A/281796-artisan-td.json"
     },
     {
       "igdb_id": 31384,
