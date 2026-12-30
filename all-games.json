@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T07:15:54.514Z",
-  "total_soundtracks": 5474,
+  "generated_at": "2026-12-30T07:26:07.764Z",
+  "total_soundtracks": 5478,
   "games": [
     {
       "igdb_id": 292844,
@@ -8443,6 +8443,19 @@
           "album_name": "BURIED STARS (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0WOwuQO2cd4NwzLGGEEhLR",
           "apple_music_url": "https://music.apple.com/us/album/buried-stars-original-soundtrack/1698483556",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 272780,
+      "game_name": "Burning Sword: Death Sun",
+      "game_url": "https://ostdb.net/games/burning-sword-death-sun",
+      "albums": [
+        {
+          "album_name": "Burning Sword: Death Sun Vol.1 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3ZgwEdtelfBPvpSSQ9WDrn",
+          "apple_music_url": "https://music.apple.com/us/album/burning-sword-death-sun-vol-1-original-game-soundtrack/6833943567",
           "album_link_url": ""
         }
       ]
@@ -44662,6 +44675,19 @@
       ]
     },
     {
+      "igdb_id": 272831,
+      "game_name": "Repose",
+      "game_url": "https://ostdb.net/games/repose",
+      "albums": [
+        {
+          "album_name": "REPOSE (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3RwvHeKcCSacZJ1y5i07if",
+          "apple_music_url": "https://music.apple.com/us/album/repose-original-game-soundtrack/1806585663",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 10236,
       "game_name": "Republic: The Revolution",
       "game_url": "https://ostdb.net/games/republic-the-revolution",
@@ -49527,6 +49553,19 @@
       ]
     },
     {
+      "igdb_id": 272931,
+      "game_name": "Skies Above",
+      "game_url": "https://ostdb.net/games/skies-above",
+      "albums": [
+        {
+          "album_name": "Skies Above (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6V20ZyWoAohMNidLTcNnsP",
+          "apple_music_url": "https://music.apple.com/us/album/skies-above-original-game-soundtrack/1770962072",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 371733,
       "game_name": "Skigill",
       "game_url": "https://ostdb.net/games/skigill",
@@ -53795,6 +53834,19 @@
           "album_name": "Sunderfolk (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4FH9LTX3kmiwJiv9FobWy9",
           "apple_music_url": "https://music.apple.com/us/album/sunderfolk-original-game-soundtrack/1883096300",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 272718,
+      "game_name": "Sunken Stones",
+      "game_url": "https://ostdb.net/games/sunken-stones",
+      "albums": [
+        {
+          "album_name": "Sunken Stones Original Soundtrack (feat. Cheridah Best) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/sunken-stones-original-soundtrack-feat-cheridah-best-ep/1826446064",
           "album_link_url": ""
         }
       ]
