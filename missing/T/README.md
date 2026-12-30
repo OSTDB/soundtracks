@@ -7565,6 +7565,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The ever-changing case of the unpaid rent | 182689 | [182689-the-ever-changing-case-of-the-unpaid-rent.json](./182689-the-ever-changing-case-of-the-unpaid-rent.json) |
 | The Ever-Changing Jianghu | 280080 | [280080-the-ever-changing-jianghu.json](./280080-the-ever-changing-jianghu.json) |
 | The Everlasting Lovestory at the Windcap | 322019 | [322019-the-everlasting-lovestory-at-the-windcap.json](./322019-the-everlasting-lovestory-at-the-windcap.json) |
+| The Evertree Must Live | 439797 | [439797-the-evertree-must-live.json](./439797-the-evertree-must-live.json) |
 | The Eviction Game | 142559 | [142559-the-eviction-game.json](./142559-the-eviction-game.json) |
 | The Evil Church | 179319 | [179319-the-evil-church.json](./179319-the-evil-church.json) |
 | The Evil D | 330047 | [330047-the-evil-d.json](./330047-the-evil-d.json) |
@@ -7862,6 +7863,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Feudal | 251879 | [251879-the-feudal.json](./251879-the-feudal.json) |
 | The Fever | 141745 | [141745-the-fever.json](./141745-the-fever.json) |
 | The Fey Lands | 109107 | [109107-the-fey-lands.json](./109107-the-fey-lands.json) |
+| The Fiancée Has Never Known First Love: The Complete Bride | 439764 | [439764-the-fiancee-has-never-known-first-love-the-complete-bride.json](./439764-the-fiancee-has-never-known-first-love-the-complete-bride.json) |
 | The Fibos: Cosmic Invasion | 103251 | [103251-the-fibos-cosmic-invasion.json](./103251-the-fibos-cosmic-invasion.json) |
 | The Fickle Hands of Fate | 231459 | [231459-the-fickle-hands-of-fate.json](./231459-the-fickle-hands-of-fate.json) |
 | The Fickle Wand | 437423 | [437423-the-fickle-wand.json](./437423-the-fickle-wand.json) |
@@ -10034,6 +10036,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Last Game | 362294 | [362294-the-last-game.json](./362294-the-last-game.json) |
 | The Last Gas Station | 354933 | [354933-the-last-gas-station.json](./354933-the-last-gas-station.json) |
 | The Last Gas Station: Collector's Edition | 433095 | [433095-the-last-gas-station-collectors-edition.json](./433095-the-last-gas-station-collectors-edition.json) |
+| The Last Gate | 439793 | [439793-the-last-gate.json](./439793-the-last-gate.json) |
 | The Last General | 265279 | [265279-the-last-general.json](./265279-the-last-general.json) |
 | The Last Gift | 337328 | [337328-the-last-gift.json](./337328-the-last-gift.json) |
 | The Last Girl ~ Janna's diary of survive | 103658 | [103658-the-last-girl-jannas-diary-of-survive.json](./103658-the-last-girl-jannas-diary-of-survive.json) |
@@ -22155,6 +22158,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tota Life: Parent-kid Suite | 299206 | [299206-tota-life-parent-kid-suite.json](./299206-tota-life-parent-kid-suite.json) |
 | Total 15 | 105155 | [105155-total-15.json](./105155-total-15.json) |
 | Total Adrenaline 3D Drag Racing | 73708 | [73708-total-adrenaline-3d-drag-racing.json](./73708-total-adrenaline-3d-drag-racing.json) |
+| Total Air War | 439787 | [439787-total-air-war.json](./439787-total-air-war.json) |
 | Total Alarm | 102299 | [102299-total-alarm.json](./102299-total-alarm.json) |
 | Total Anarchy: Pavilion City | 188807 | [188807-total-anarchy-pavilion-city.json](./188807-total-anarchy-pavilion-city.json) |
 | Total Annihilation | 918 | [918-total-annihilation.json](./918-total-annihilation.json) |
@@ -27831,6 +27835,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Turtle Invaders | 252138 | [252138-turtle-invaders.json](./252138-turtle-invaders.json) |
 | Turtle Jump | 307652 | [307652-turtle-jump.json](./307652-turtle-jump.json) |
 | Turtle Lu | 90133 | [90133-turtle-lu.json](./90133-turtle-lu.json) |
+| Turtle Noir | 439805 | [439805-turtle-noir.json](./439805-turtle-noir.json) |
 | Turtle Odyssey | 34157 | [34157-turtle-odyssey.json](./34157-turtle-odyssey.json) |
 | Turtle Odyssey 2 | 53948 | [53948-turtle-odyssey-2.json](./53948-turtle-odyssey-2.json) |
 | Turtle Quest | 74915 | [74915-turtle-quest.json](./74915-turtle-quest.json) |
@@ -27986,6 +27991,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Twilight Phenomena: Strange Menagerie - Collector's Edition | 81080 | [81080-twilight-phenomena-strange-menagerie-collectors-edition.json](./81080-twilight-phenomena-strange-menagerie-collectors-edition.json) |
 | Twilight Phenomena: The Incredible Show - Collector's Edition | 95243 | [95243-twilight-phenomena-the-incredible-show-collectors-edition.json](./95243-twilight-phenomena-the-incredible-show-collectors-edition.json) |
 | Twilight Phenomena: The Lodgers of House 13 - Collector's Edition | 29127 | [29127-twilight-phenomena-the-lodgers-of-house-13-collectors-edition.json](./29127-twilight-phenomena-the-lodgers-of-house-13-collectors-edition.json) |
+| Twilight Princess HD: Recompiled - Windows Edition | 439777 | [439777-twilight-princess-hd-recompiled-windows-edition.json](./439777-twilight-princess-hd-recompiled-windows-edition.json) |
 | Twilight Refrain | 63843 | [63843-twilight-refrain.json](./63843-twilight-refrain.json) |
 | Twilight Requiem | 363270 | [363270-twilight-requiem.json](./363270-twilight-requiem.json) |
 | Twilight Romance | 299599 | [299599-twilight-romance.json](./299599-twilight-romance.json) |
