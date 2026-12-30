@@ -46,6 +46,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Bug's Life | 247330 | [247330-a-bugs-life.json](./247330-a-bugs-life.json) |
 | A Bug's Life | 2847 | [2847-a-bugs-life.json](./2847-a-bugs-life.json) |
 | A Bug's Life | 49841 | [49841-a-bugs-life.json](./49841-a-bugs-life.json) |
+| A Bug's Life: Burn'm Again | 439783 | [439783-a-bugs-life-burnm-again.json](./439783-a-bugs-life-burnm-again.json) |
+| A Bug's Life: Flik's Food Fight | 439771 | [439771-a-bugs-life-fliks-food-fight.json](./439771-a-bugs-life-fliks-food-fight.json) |
 | A buggy Adventure | 143353 | [143353-a-buggy-adventure.json](./143353-a-buggy-adventure.json) |
 | A Building Full of Cats | 199237 | [199237-a-building-full-of-cats.json](./199237-a-building-full-of-cats.json) |
 | A Bunch of you in a Crowded Room | 177363 | [177363-a-bunch-of-you-in-a-crowded-room.json](./177363-a-bunch-of-you-in-a-crowded-room.json) |
@@ -4419,6 +4421,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Alimardan's Mischiefs | 52378 | [52378-alimardans-mischiefs.json](./52378-alimardans-mischiefs.json) |
 | Alina of the Arena | 187284 | [187284-alina-of-the-arena.json](./187284-alina-of-the-arena.json) |
 | Aline | 127978 | [127978-aline.json](./127978-aline.json) |
+| Aliona: Moonstruck | 439769 | [439769-aliona-moonstruck.json](./439769-aliona-moonstruck.json) |
 | Alisa | 130320 | [130320-alisa.json](./130320-alisa.json) |
 | Alisa Quest | 146060 | [146060-alisa-quest.json](./146060-alisa-quest.json) |
 | Alisia Dragoon | 19508 | [19508-alisia-dragoon.json](./19508-alisia-dragoon.json) |
