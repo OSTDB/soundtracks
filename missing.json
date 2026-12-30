@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T04:49:25.446Z",
-  "total_missing": 232696,
+  "generated_at": "2026-12-30T05:06:29.003Z",
+  "total_missing": 232694,
   "games": [
     {
       "igdb_id": 191680,
@@ -145735,11 +145735,6 @@
       "igdb_id": 161570,
       "game_name": "Celestial Reactors",
       "file": "missing/C/161570-celestial-reactors.json"
-    },
-    {
-      "igdb_id": 277763,
-      "game_name": "Celestial Return",
-      "file": "missing/C/277763-celestial-return.json"
     },
     {
       "igdb_id": 34885,
@@ -463765,11 +463760,6 @@
       "igdb_id": 204949,
       "game_name": "Konkord",
       "file": "missing/K/204949-konkord.json"
-    },
-    {
-      "igdb_id": 277599,
-      "game_name": "Konkwest",
-      "file": "missing/K/277599-konkwest.json"
     },
     {
       "igdb_id": 174292,
