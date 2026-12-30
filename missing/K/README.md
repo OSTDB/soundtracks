@@ -2111,7 +2111,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | King Arthur Project | 252341 | [252341-king-arthur-project.json](./252341-king-arthur-project.json) |
 | King Arthur: Knight's Tale | 139883 | [139883-king-arthur-knights-tale.json](./139883-king-arthur-knights-tale.json) |
 | King Arthur: Knights and Vassals | 164421 | [164421-king-arthur-knights-and-vassals.json](./164421-king-arthur-knights-and-vassals.json) |
-| King Arthur: Legion IX | 285440 | [285440-king-arthur-legion-ix.json](./285440-king-arthur-legion-ix.json) |
 | King Arthur: The Druids | 10483 | [10483-king-arthur-the-druids.json](./10483-king-arthur-the-druids.json) |
 | King Arthur: The Role-Playing Wargame | 2038 | [2038-king-arthur-the-role-playing-wargame.json](./2038-king-arthur-the-role-playing-wargame.json) |
 | King Arthur: The Saxons | 10482 | [10482-king-arthur-the-saxons.json](./10482-king-arthur-the-saxons.json) |
