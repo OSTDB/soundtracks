@@ -5605,6 +5605,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Blazer | 46842 | [46842-blazer.json](./46842-blazer.json) |
 | Blazer | 54577 | [54577-blazer.json](./54577-blazer.json) |
 | Blazer Drive | 70575 | [70575-blazer-drive.json](./70575-blazer-drive.json) |
+| Blazerunner | 439671 | [439671-blazerunner.json](./439671-blazerunner.json) |
 | BlazeRush | 14567 | [14567-blazerush.json](./14567-blazerush.json) |
 | BlazeSky | 131611 | [131611-blazesky.json](./131611-blazesky.json) |
 | Blazin' Aces | 61107 | [61107-blazin-aces.json](./61107-blazin-aces.json) |
@@ -6076,6 +6077,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | BlockShip Wars: Roguelike | 81689 | [81689-blockship-wars-roguelike.json](./81689-blockship-wars-roguelike.json) |
 | Blockshock | 83482 | [83482-blockshock.json](./83482-blockshock.json) |
 | BlockShot Champion | 56783 | [56783-blockshot-champion.json](./56783-blockshot-champion.json) |
+| BlockSmith: The Last Forge | 439692 | [439692-blocksmith-the-last-forge.json](./439692-blocksmith-the-last-forge.json) |
 | Blocksplode | 118250 | [118250-blocksplode.json](./118250-blocksplode.json) |
 | BlockStar VR | 197099 | [197099-blockstar-vr.json](./197099-blockstar-vr.json) |
 | BlockStarPlanet | 55168 | [55168-blockstarplanet.json](./55168-blockstarplanet.json) |
@@ -8785,6 +8787,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Brick Stacker | 110013 | [110013-brick-stacker.json](./110013-brick-stacker.json) |
 | Brick Survivors: Roguelite | 433799 | [433799-brick-survivors-roguelite.json](./433799-brick-survivors-roguelite.json) |
 | Brick Thru | 89932 | [89932-brick-thru.json](./89932-brick-thru.json) |
+| Brick Torture | 439704 | [439704-brick-torture.json](./439704-brick-torture.json) |
 | Brick Up | 435382 | [435382-brick-up.json](./435382-brick-up.json) |
 | Brick vs. Paddle | 93666 | [93666-brick-vs-paddle.json](./93666-brick-vs-paddle.json) |
 | Brick Zone | 64459 | [64459-brick-zone.json](./64459-brick-zone.json) |
@@ -9728,6 +9731,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Build 'm up, Shoot 'm down! | 125065 | [125065-build-m-up-shoot-m-down.json](./125065-build-m-up-shoot-m-down.json) |
 | Build & Battle | 166694 | [166694-build-and-battle.json](./166694-build-and-battle.json) |
 | Build & Defend: A Tale of Survival | 51672 | [51672-build-and-defend-a-tale-of-survival.json](./51672-build-and-defend-a-tale-of-survival.json) |
+| Build a Billion-Dollar City | 439680 | [439680-build-a-billion-dollar-city.json](./439680-build-a-billion-dollar-city.json) |
 | Build a Boss | 158391 | [158391-build-a-boss.json](./158391-build-a-boss.json) |
 | Build a Bridge! | 114190 | [114190-build-a-bridge.json](./114190-build-a-bridge.json) |
 | Build a Game Universe | 34814 | [34814-build-a-game-universe.json](./34814-build-a-game-universe.json) |
