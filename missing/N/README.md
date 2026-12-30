@@ -923,7 +923,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Naya's Quest | 62911 | [62911-nayas-quest.json](./62911-nayas-quest.json) |
 | Nayati River | 165404 | [165404-nayati-river.json](./165404-nayati-river.json) |
 | Nayra's Popstactic Adventures in Cadiz | 114752 | [114752-nayras-popstactic-adventures-in-cadiz.json](./114752-nayras-popstactic-adventures-in-cadiz.json) |
-| Nayuta no Kiseki | 284431 | [284431-nayuta-no-kiseki.json](./284431-nayuta-no-kiseki.json) |
 | Nayuta no Kiseki: Kai | 146036 | [146036-nayuta-no-kiseki-kai.json](./146036-nayuta-no-kiseki-kai.json) |
 | Nazar | 319003 | [319003-nazar.json](./319003-nazar.json) |
 | Nazi 2 | 105248 | [105248-nazi-2.json](./105248-nazi-2.json) |
