@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T03:57:17.514Z",
-  "total_missing": 232720,
+  "generated_at": "2026-12-30T04:07:02.893Z",
+  "total_missing": 232717,
   "games": [
     {
       "igdb_id": 191680,
@@ -162075,11 +162075,6 @@
       "igdb_id": 135621,
       "game_name": "Closets",
       "file": "missing/C/135621-closets.json"
-    },
-    {
-      "igdb_id": 279895,
-      "game_name": "Closing Shift",
-      "file": "missing/C/279895-closing-shift.json"
     },
     {
       "igdb_id": 412551,
@@ -716647,11 +716642,6 @@
       "file": "missing/R/25485-realms-of-illusion-sentinel.json"
     },
     {
-      "igdb_id": 280261,
-      "game_name": "Realms of Madness",
-      "file": "missing/R/280261-realms-of-madness.json"
-    },
-    {
       "igdb_id": 333553,
       "game_name": "Realms of Pixel",
       "file": "missing/R/333553-realms-of-pixel.json"
@@ -912640,11 +912630,6 @@
       "igdb_id": 161267,
       "game_name": "Tabletop Simulator: Zombicide",
       "file": "missing/T/161267-tabletop-simulator-zombicide.json"
-    },
-    {
-      "igdb_id": 280253,
-      "game_name": "TableTop Soccer: Redux",
-      "file": "missing/T/280253-tabletop-soccer-redux.json"
     },
     {
       "igdb_id": 235123,
