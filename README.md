@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 5,462" src="https://img.shields.io/badge/soundtracks-5%2C462-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 4,956" src="https://img.shields.io/badge/games-4%2C956-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 232,772" src="https://img.shields.io/badge/missing-232%2C772-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 226,080" src="https://img.shields.io/badge/missing-226%2C080-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/trom"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7t65.jpg" width="120" alt="" /></a><br /><sub><b>Trom</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/vertical-velocity"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7teh.jpg" width="120" alt="" /></a><br /><sub><b>Vertical Velocity</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/zombie-army-vr"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8eat.jpg" width="120" alt="" /></a><br /><sub><b>Zombie Army VR</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/quantum-void"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7tny.jpg" width="120" alt="" /></a><br /><sub><b>Quantum Void</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dungeon-settlers"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cobjy2.jpg" width="120" alt="" /></a><br /><sub><b>Dungeon Settlers</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/massacre-at-the-mirage"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8mh5.jpg" width="120" alt="" /></a><br /><sub><b>Massacre at the Mirage</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/guncho"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7c15.jpg" width="120" alt="" /></a><br /><sub><b>Guncho</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bem-feito"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7ces.jpg" width="120" alt="" /></a><br /><sub><b>Bem Feito</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/domino-the-little-one"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7exm.jpg" width="120" alt="" /></a><br /><sub><b>Domino: The Little One</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/everwarder"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7bzj.jpg" width="120" alt="" /></a><br /><sub><b>Everwarder</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/neon-clash-echoes-of-the-lost"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co97r3.jpg" width="120" alt="" /></a><br /><sub><b>Neon Clash: Echoes of the Lost</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/anemoi"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8cdw.jpg" width="120" alt="" /></a><br /><sub><b>Anemoi</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/life-eater"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co83nl.jpg" width="120" alt="" /></a><br /><sub><b>Life Eater</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/crusader-kings-iii-legends-of-the-dead"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co9i6j.jpg" width="120" alt="" /></a><br /><sub><b>Crusader Kings III: Legends of the Dead</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/a-haunted-house"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7u5c.jpg" width="120" alt="" /></a><br /><sub><b>A Haunted House</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/cold-lazarus"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co9ep4.jpg" width="120" alt="" /></a><br /><sub><b>Cold Lazarus</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/panik"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co9wc9.jpg" width="120" alt="" /></a><br /><sub><b>Panik</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lumina-rush"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8wv9.jpg" width="120" alt="" /></a><br /><sub><b>Lumina Rush</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/teardown-time-campers"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cobw5y.jpg" width="120" alt="" /></a><br /><sub><b>Teardown: Time Campers</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/gacha-fever"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7mel.jpg" width="120" alt="" /></a><br /><sub><b>Gacha Fever</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/birdminton"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/codl5m.jpg" width="120" alt="" /></a><br /><sub><b>Birdminton</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/siegebreaker"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co9s4w.jpg" width="120" alt="" /></a><br /><sub><b>Siegebreaker</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/movie-cinema-simulator"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8186.jpg" width="120" alt="" /></a><br /><sub><b>Movie Cinema Simulator</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mr-sanna-clozz"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8e4z.jpg" width="120" alt="" /></a><br /><sub><b>Mr. Sanna Clozz</b></sub></td>
 </tr>
 </table>
 
@@ -68,7 +68,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (232,772 games).
+More in **[missing/](missing/README.md)** (226,080 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -105,4 +105,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,462 soundtracks &middot; last updated 2026-12-30T06:35:49.990Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,462 soundtracks &middot; last updated 2026-12-30T06:41:04.379Z</sub>
