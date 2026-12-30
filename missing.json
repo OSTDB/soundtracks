@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T02:06:51.140Z",
-  "total_missing": 232752,
+  "generated_at": "2026-12-30T02:16:31.523Z",
+  "total_missing": 232750,
   "games": [
     {
       "igdb_id": 191680,
@@ -57692,11 +57692,6 @@
       "file": "missing/A/150249-archon-9-alien-defense.json"
     },
     {
-      "igdb_id": 283933,
-      "game_name": "Archons",
-      "file": "missing/A/283933-archons.json"
-    },
-    {
       "igdb_id": 155865,
       "game_name": "Archons of Doom",
       "file": "missing/A/155865-archons-of-doom.json"
@@ -107845,11 +107840,6 @@
       "igdb_id": 126863,
       "game_name": "Blood Scrolls",
       "file": "missing/B/126863-blood-scrolls.json"
-    },
-    {
-      "igdb_id": 284016,
-      "game_name": "Blood Sins",
-      "file": "missing/B/284016-blood-sins.json"
     },
     {
       "igdb_id": 199339,
