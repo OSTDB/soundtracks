@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T04:06:02.761Z",
-  "total_soundtracks": 5417,
+  "generated_at": "2026-12-30T04:16:38.042Z",
+  "total_soundtracks": 5424,
   "games": [
     {
       "igdb_id": 292844,
@@ -11718,6 +11718,19 @@
       ]
     },
     {
+      "igdb_id": 279382,
+      "game_name": "Crime Shop Simulator",
+      "game_url": "https://ostdb.net/games/crime-shop-simulator",
+      "albums": [
+        {
+          "album_name": "Crime Shop Simulator (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/28caVUTYu07CG7kc8xe3Ek",
+          "apple_music_url": "https://music.apple.com/us/album/crime-shop-simulator-original-soundtrack/1859332507",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 305969,
       "game_name": "Crimson Capes",
       "game_url": "https://ostdb.net/games/crimson-capes",
@@ -13914,6 +13927,19 @@
           "album_name": "Demeo x Dungeons & Dragons: Battlemarked (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0CqJZ8SkoRc61nHAGBAqpb",
           "apple_music_url": "https://music.apple.com/us/album/demeo-x-dungeons-dragons-battlemarked-official-soundtrack/6770577757",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 279398,
+      "game_name": "Demeter: The Asklepios Chronicles",
+      "game_url": "https://ostdb.net/games/demeter-the-asklepios-chronicles",
+      "albums": [
+        {
+          "album_name": "Demeter, The Asklepios Chronicles (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/30AqyfzZUrHhWoy7T0ejTN",
+          "apple_music_url": "https://music.apple.com/us/album/demeter-the-asklepios-chronicles-original-game/1726036135",
           "album_link_url": ""
         }
       ]
@@ -22717,6 +22743,19 @@
       ]
     },
     {
+      "igdb_id": 279278,
+      "game_name": "God Of This World",
+      "game_url": "https://ostdb.net/games/god-of-this-world",
+      "albums": [
+        {
+          "album_name": "God of This World Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/2XL2NAEnwvWvmqNzMAxWvZ",
+          "apple_music_url": "https://music.apple.com/us/album/god-of-this-world-soundtrack-ep/1760780482",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 549,
       "game_name": "God of War",
       "game_url": "https://ostdb.net/games/god-of-war",
@@ -30779,6 +30818,19 @@
           "album_name": "Letter Lost (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7Ajb6kTtuWV5Y1RUCPii1r",
           "apple_music_url": "https://music.apple.com/us/album/letter-lost-original-soundtrack/6801782598",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 279687,
+      "game_name": "Level Devil",
+      "game_url": "https://ostdb.net/games/level-devil",
+      "albums": [
+        {
+          "album_name": "Level Devil (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/10vSw6A0592se2JpHzoZlz",
+          "apple_music_url": "https://music.apple.com/us/album/level-devil-original-video-game-soundtrack/1869791894",
           "album_link_url": ""
         }
       ]
@@ -48565,6 +48617,19 @@
       ]
     },
     {
+      "igdb_id": 279401,
+      "game_name": "Silent North",
+      "game_url": "https://ostdb.net/games/silent-north",
+      "albums": [
+        {
+          "album_name": "Silent North (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/41hBBqTvZ2cFQ5ToUtFkfb",
+          "apple_music_url": "https://music.apple.com/us/album/silent-north-original-soundtrack/1804649539",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 382829,
       "game_name": "Silicon Scars",
       "game_url": "https://ostdb.net/games/silicon-scars",
@@ -50202,6 +50267,19 @@
           "album_name": "Soul Cards (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6a5ZfxxTZZyozXE6hkx6cm",
           "apple_music_url": "https://music.apple.com/us/album/soul-cards-original-soundtrack/1818919315",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 279381,
+      "game_name": "Soul Covenant",
+      "game_url": "https://ostdb.net/games/soul-covenant",
+      "albums": [
+        {
+          "album_name": "Soul Covenant (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/78rAti82py9Yrb8oY8nOgy",
+          "apple_music_url": "https://music.apple.com/us/album/soul-covenant-original-soundtrack/1739313009",
           "album_link_url": ""
         }
       ]
@@ -62942,6 +63020,19 @@
           "album_name": "Viviette (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/57Qo0OswcWlJYg2u3HOEaw",
           "apple_music_url": "https://music.apple.com/us/album/viviette-original-game-soundtrack/1830221443",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 279843,
+      "game_name": "Voice Love on Air",
+      "game_url": "https://ostdb.net/games/voice-love-on-air",
+      "albums": [
+        {
+          "album_name": "Voice Love On Air (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/777nSC6KsrpW86X42qmXYY",
+          "apple_music_url": "https://music.apple.com/us/album/voice-love-on-air-original-game-soundtrack/1745464316",
           "album_link_url": ""
         }
       ]
