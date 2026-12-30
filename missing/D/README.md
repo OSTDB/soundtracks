@@ -4529,7 +4529,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Desperados III: Money for the Vultures - Part 2: Five Steps Ahead | 152235 | [152235-desperados-iii-money-for-the-vultures-part-2-five-steps-ahead.json](./152235-desperados-iii-money-for-the-vultures-part-2-five-steps-ahead.json) |
 | Desperados III: Money for the Vultures - Part 3: Once More With Feeling | 152236 | [152236-desperados-iii-money-for-the-vultures-part-3-once-more-with-feeling.json](./152236-desperados-iii-money-for-the-vultures-part-3-once-more-with-feeling.json) |
 | Desperados: Wanted Dead or Alive | 7260 | [7260-desperados-wanted-dead-or-alive.json](./7260-desperados-wanted-dead-or-alive.json) |
-| DesperaDrops | 273614 | [273614-desperadrops.json](./273614-desperadrops.json) |
 | Desperate Defence | 115433 | [115433-desperate-defence.json](./115433-desperate-defence.json) |
 | Desperate game | 82050 | [82050-desperate-game.json](./82050-desperate-game.json) |
 | Desperate Gods | 63167 | [63167-desperate-gods.json](./63167-desperate-gods.json) |
@@ -5900,7 +5899,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DinoOps | 33334 | [33334-dinoops.json](./33334-dinoops.json) |
 | DinoPark Tycoon | 4338 | [4338-dinopark-tycoon.json](./4338-dinopark-tycoon.json) |
 | Dinopatch | 160286 | [160286-dinopatch.json](./160286-dinopatch.json) |
-| Dinopunk: The Cacops Adventure | 273648 | [273648-dinopunk-the-cacops-adventure.json](./273648-dinopunk-the-cacops-adventure.json) |
 | Dinorage | 180581 | [180581-dinorage.json](./180581-dinorage.json) |
 | DinoRPG | 176881 | [176881-dinorpg.json](./176881-dinorpg.json) |
 | Dinos In Space | 135463 | [135463-dinos-in-space.json](./135463-dinos-in-space.json) |
