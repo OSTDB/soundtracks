@@ -5954,7 +5954,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Wolf of the Mountain | 196571 | [196571-wolf-of-the-mountain.json](./196571-wolf-of-the-mountain.json) |
 | Wolf or Boy | 117709 | [117709-wolf-or-boy.json](./117709-wolf-or-boy.json) |
 | Wolf Pack | 273222 | [273222-wolf-pack.json](./273222-wolf-pack.json) |
-| Wolf Peak: The Case of Ruth Choi | 282197 | [282197-wolf-peak-the-case-of-ruth-choi.json](./282197-wolf-peak-the-case-of-ruth-choi.json) |
 | Wolf Ridge | 132578 | [132578-wolf-ridge.json](./132578-wolf-ridge.json) |
 | Wolf Riot | 193491 | [193491-wolf-riot.json](./193491-wolf-riot.json) |
 | Wolf Sheep Cabbage | 276580 | [276580-wolf-sheep-cabbage.json](./276580-wolf-sheep-cabbage.json) |
