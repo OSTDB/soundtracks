@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T04:27:23.337Z",
-  "total_missing": 232704,
+  "generated_at": "2026-12-30T04:37:16.283Z",
+  "total_missing": 232699,
   "games": [
     {
       "igdb_id": 191680,
@@ -125950,11 +125950,6 @@
       "igdb_id": 191979,
       "game_name": "Bugged Dungeon",
       "file": "missing/B/191979-bugged-dungeon.json"
-    },
-    {
-      "igdb_id": 278712,
-      "game_name": "Bugger Off!",
-      "file": "missing/B/278712-bugger-off.json"
     },
     {
       "igdb_id": 165928,
@@ -251952,11 +251947,6 @@
       "file": "missing/D/104312-dwarf-fortress-remote.json"
     },
     {
-      "igdb_id": 278599,
-      "game_name": "Dwarf Fortress: Adventure Mode",
-      "file": "missing/D/278599-dwarf-fortress-adventure-mode.json"
-    },
-    {
       "igdb_id": 144137,
       "game_name": "Dwarf Journey",
       "file": "missing/D/144137-dwarf-journey.json"
@@ -375420,11 +375410,6 @@
       "igdb_id": 174935,
       "game_name": "Heartseeker",
       "file": "missing/H/174935-heartseeker.json"
-    },
-    {
-      "igdb_id": 278683,
-      "game_name": "Heartshot",
-      "file": "missing/H/278683-heartshot.json"
     },
     {
       "igdb_id": 199510,
@@ -686602,11 +686587,6 @@
       "file": "missing/P/187033-project-myriad-2.json"
     },
     {
-      "igdb_id": 278534,
-      "game_name": "Project N.E.X.T",
-      "file": "missing/P/278534-project-n-e-x-t.json"
-    },
-    {
       "igdb_id": 266966,
       "game_name": "Project N3T",
       "file": "missing/P/266966-project-n3t.json"
@@ -836465,11 +836445,6 @@
       "igdb_id": 110517,
       "game_name": "Soul-Ivy: C0",
       "file": "missing/S/110517-soul-ivy-c0.json"
-    },
-    {
-      "igdb_id": 278614,
-      "game_name": "Soul's Remnant",
-      "file": "missing/S/278614-souls-remnant.json"
     },
     {
       "igdb_id": 232974,
