@@ -3992,7 +3992,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | God of Rock | 214507 | [214507-god-of-rock.json](./214507-god-of-rock.json) |
 | God of Stickfights | 279454 | [279454-god-of-stickfights.json](./279454-god-of-stickfights.json) |
 | God of the Arena Dungeon | 163196 | [163196-god-of-the-arena-dungeon.json](./163196-god-of-the-arena-dungeon.json) |
-| God Of This World | 279278 | [279278-god-of-this-world.json](./279278-god-of-this-world.json) |
 | God of Thunder | 2526 | [2526-god-of-thunder.json](./2526-god-of-thunder.json) |
 | God of War | 117883 | [117883-god-of-war.json](./117883-god-of-war.json) |
 | God of War | 273174 | [273174-god-of-war.json](./273174-god-of-war.json) |
