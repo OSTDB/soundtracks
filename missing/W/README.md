@@ -1517,6 +1517,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Warpath: Jurassic Park | 8278 | [8278-warpath-jurassic-park.json](./8278-warpath-jurassic-park.json) |
 | WarpBall | 34482 | [34482-warpball.json](./34482-warpball.json) |
 | Warped Continuity | 288481 | [288481-warped-continuity.json](./288481-warped-continuity.json) |
+| Warped Cue | 439776 | [439776-warped-cue.json](./439776-warped-cue.json) |
 | Warped Reality | 29268 | [29268-warped-reality.json](./29268-warped-reality.json) |
 | Warped Space Shooter | 182980 | [182980-warped-space-shooter.json](./182980-warped-space-shooter.json) |
 | WarpedSpace | 143311 | [143311-warpedspace.json](./143311-warpedspace.json) |
@@ -6737,6 +6738,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | World of Submarines | 255764 | [255764-world-of-submarines.json](./255764-world-of-submarines.json) |
 | World of Subways Vol.3: Circle Line | 79924 | [79924-world-of-subways-vol-3-circle-line.json](./79924-world-of-subways-vol-3-circle-line.json) |
 | World of Subways: Volume 1 - The Path | 36284 | [36284-world-of-subways-volume-1-the-path.json](./36284-world-of-subways-volume-1-the-path.json) |
+| World of Surfcasting | 439767 | [439767-world-of-surfcasting.json](./439767-world-of-surfcasting.json) |
 | World of Sword 2 | 174985 | [174985-world-of-sword-2.json](./174985-world-of-sword-2.json) |
 | World of Sword 3 | 174527 | [174527-world-of-sword-3.json](./174527-world-of-sword-3.json) |
 | World of Swordia | 83014 | [83014-world-of-swordia.json](./83014-world-of-swordia.json) |
