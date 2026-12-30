@@ -2187,7 +2187,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nevedomo | 187193 | [187193-nevedomo.json](./187193-nevedomo.json) |
 | Neven | 75205 | [75205-neven.json](./75205-neven.json) |
 | Never After | 205155 | [205155-never-after.json](./205155-never-after.json) |
-| Never Alone | 273575 | [273575-never-alone.json](./273575-never-alone.json) |
 | Never Alone 2 | 296835 | [296835-never-alone-2.json](./296835-never-alone-2.json) |
 | Never Alone: Arctic Collection | 46702 | [46702-never-alone-arctic-collection.json](./46702-never-alone-arctic-collection.json) |
 | Never Alone: Foxtales | 14549 | [14549-never-alone-foxtales.json](./14549-never-alone-foxtales.json) |
