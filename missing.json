@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T07:06:58.402Z",
-  "total_missing": 226069,
+  "generated_at": "2026-12-30T07:16:44.488Z",
+  "total_missing": 226068,
   "games": [
     {
       "igdb_id": 191680,
@@ -843290,11 +843290,6 @@
       "igdb_id": 90095,
       "game_name": "Stellaris: Apocalypse",
       "file": "missing/S/90095-stellaris-apocalypse.json"
-    },
-    {
-      "igdb_id": 272910,
-      "game_name": "Stellaris: Astral Planes",
-      "file": "missing/S/272910-stellaris-astral-planes.json"
     },
     {
       "igdb_id": 118706,
