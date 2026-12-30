@@ -3726,7 +3726,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beltex | 207637 | [207637-beltex.json](./207637-beltex.json) |
 | Beltmatic | 281960 | [281960-beltmatic.json](./281960-beltmatic.json) |
 | Belzerion | 122881 | [122881-belzerion.json](./122881-belzerion.json) |
-| Bem Feito | 275677 | [275677-bem-feito.json](./275677-bem-feito.json) |
 | Bem Feito: Legacy Edition | 140328 | [140328-bem-feito-legacy-edition.json](./140328-bem-feito-legacy-edition.json) |
 | Bemuddled | 101378 | [101378-bemuddled.json](./101378-bemuddled.json) |
 | Bemuzed | 135908 | [135908-bemuzed.json](./135908-bemuzed.json) |
