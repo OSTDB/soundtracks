@@ -2985,7 +2985,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Celestial Oath | 437565 | [437565-celestial-oath.json](./437565-celestial-oath.json) |
 | Celestial Project | 189149 | [189149-celestial-project.json](./189149-celestial-project.json) |
 | Celestial Reactors | 161570 | [161570-celestial-reactors.json](./161570-celestial-reactors.json) |
-| Celestial Return | 277763 | [277763-celestial-return.json](./277763-celestial-return.json) |
 | Celestial Tear: Demon's Revenge | 34885 | [34885-celestial-tear-demons-revenge.json](./34885-celestial-tear-demons-revenge.json) |
 | Celestial Tear: Lost World | 211170 | [211170-celestial-tear-lost-world.json](./211170-celestial-tear-lost-world.json) |
 | Celestial Vale | 25028 | [25028-celestial-vale.json](./25028-celestial-vale.json) |
