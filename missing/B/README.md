@@ -10621,7 +10621,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Burning Soldier | 11861 | [11861-burning-soldier.json](./11861-burning-soldier.json) |
 | Burning Steel: Superschiffe im Atlantik | 92067 | [92067-burning-steel-superschiffe-im-atlantik.json](./92067-burning-steel-superschiffe-im-atlantik.json) |
 | Burning Sun | 149641 | [149641-burning-sun.json](./149641-burning-sun.json) |
-| Burning Sword: Death Sun | 272780 | [272780-burning-sword-death-sun.json](./272780-burning-sword-death-sun.json) |
 | Burning Tenshi | 184970 | [184970-burning-tenshi.json](./184970-burning-tenshi.json) |
 | Burning Wood 99 | 176576 | [176576-burning-wood-99.json](./176576-burning-wood-99.json) |
 | Burning: Magical Sword | 124516 | [124516-burning-magical-sword.json](./124516-burning-magical-sword.json) |
