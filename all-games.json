@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T06:06:03.961Z",
-  "total_soundtracks": 5457,
+  "generated_at": "2026-12-30T06:16:06.033Z",
+  "total_soundtracks": 5459,
   "games": [
     {
       "igdb_id": 292844,
@@ -28611,6 +28611,19 @@
       ]
     },
     {
+      "igdb_id": 274775,
+      "game_name": "JailBreaker",
+      "game_url": "https://ostdb.net/games/jailbreaker",
+      "albums": [
+        {
+          "album_name": "Jailbreaker Ost (From \"Jailbreaker\")",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/jailbreaker-ost-from-jailbreaker/1716101793",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 20908,
       "game_name": "Jalopy",
       "game_url": "https://ostdb.net/games/jalopy",
@@ -36601,6 +36614,19 @@
           "album_name": "Naughty Bear: Panic in Paradise (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2qOFKd7dkIUAGlz2eTCKqb",
           "apple_music_url": "https://music.apple.com/us/album/naughty-bear-panic-in-paradise-original-game-soundtrack/1551667965",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 274549,
+      "game_name": "Navigating the Labyrinth",
+      "game_url": "https://ostdb.net/games/navigating-the-labyrinth",
+      "albums": [
+        {
+          "album_name": "Navigating The Labyrinth (Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5YPw4pAkZKVJQnfYnYbr7n",
+          "apple_music_url": "https://music.apple.com/us/album/navigating-the-labyrinth-game-soundtrack/1797896768",
           "album_link_url": ""
         }
       ]
