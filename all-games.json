@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T01:36:17.972Z",
-  "total_soundtracks": 5378,
+  "generated_at": "2026-12-30T01:55:59.099Z",
+  "total_soundtracks": 5380,
   "games": [
     {
       "igdb_id": 292844,
@@ -35995,6 +35995,19 @@
       ]
     },
     {
+      "igdb_id": 284431,
+      "game_name": "Nayuta no Kiseki",
+      "game_url": "https://ostdb.net/games/nayuta-no-kiseki",
+      "albums": [
+        {
+          "album_name": "Nayuta No Kiseki (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2sUEYMaMeCXuHMLxyeXWse",
+          "apple_music_url": "https://music.apple.com/us/album/nayuta-no-kiseki-original-soundtrack/561940857",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 255788,
       "game_name": "NBA 2K24",
       "game_url": "https://ostdb.net/games/nba-2k24",
@@ -64971,6 +64984,19 @@
           "album_name": "World to the West - Official Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1qh6LxpuzPV5azeZ8Cu41D",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 284410,
+      "game_name": "World Without Reason",
+      "game_url": "https://ostdb.net/games/world-without-reason",
+      "albums": [
+        {
+          "album_name": "World Without Reason (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/659dScN5pmLhaMmyksjc9Z",
+          "apple_music_url": "https://music.apple.com/us/album/world-without-reason-original-soundtrack-ep/1807877176",
           "album_link_url": ""
         }
       ]
