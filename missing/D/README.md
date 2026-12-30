@@ -7709,7 +7709,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Domino Solitaire | 83430 | [83430-domino-solitaire.json](./83430-domino-solitaire.json) |
 | Domino VR | 31894 | [31894-domino-vr.json](./31894-domino-vr.json) |
 | Domino World AR | 95752 | [95752-domino-world-ar.json](./95752-domino-world-ar.json) |
-| Domino: The Little One | 275939 | [275939-domino-the-little-one.json](./275939-domino-the-little-one.json) |
 | Domino's App feat. Hatsune Miku | 150225 | [150225-dominos-app-feat-hatsune-miku.json](./150225-dominos-app-feat-hatsune-miku.json) |
 | Dominoes | 60322 | [60322-dominoes.json](./60322-dominoes.json) |
 | Dominoes 3D Simulator | 192488 | [192488-dominoes-3d-simulator.json](./192488-dominoes-3d-simulator.json) |
