@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T05:56:07.244Z",
-  "total_soundtracks": 5454,
+  "generated_at": "2026-12-30T06:06:03.961Z",
+  "total_soundtracks": 5457,
   "games": [
     {
       "igdb_id": 292844,
@@ -2687,6 +2687,19 @@
           "album_name": "Shine Beyond the Sky (\"Aniimo\"The Game Awards Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5zcqhr2NN4TiVh2ydl8TP2",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 274950,
+      "game_name": "Animal Arena",
+      "game_url": "https://ostdb.net/games/animal-arena",
+      "albums": [
+        {
+          "album_name": "Animal Arena (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4AXI9ltEehZZdtNJEgJyTg",
+          "apple_music_url": "https://music.apple.com/us/album/animal-arena-original-soundtrack-ep/1712353666",
           "album_link_url": ""
         }
       ]
@@ -13529,6 +13542,19 @@
           "album_name": "Death and Taxes (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5wIUCGPUOR4m7QmbF3XP4v",
           "apple_music_url": "https://music.apple.com/us/album/death-and-taxes-original-game-soundtrack/1500617926",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 275250,
+      "game_name": "Death by AI",
+      "game_url": "https://ostdb.net/games/death-by-ai",
+      "albums": [
+        {
+          "album_name": "Death By AI (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5M8wHYMLvRDO1R0Vq8kX98",
+          "apple_music_url": "https://music.apple.com/us/album/death-by-ai-original-game-soundtrack/1808494537",
           "album_link_url": ""
         }
       ]
@@ -31961,6 +31987,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/lost-ember-original-game-soundtrack/1489214612?uo=4",
           "album_link_url": "https://album.link/i/1489214612"
+        }
+      ]
+    },
+    {
+      "igdb_id": 275556,
+      "game_name": "Lost in Nowhere",
+      "game_url": "https://ostdb.net/games/lost-in-nowhere",
+      "albums": [
+        {
+          "album_name": "Lost in Nowhere (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1cljk0niNeo3fToQ4vzygk",
+          "apple_music_url": "https://music.apple.com/us/album/lost-in-nowhere-original-game-soundtrack-ep/1719505912",
+          "album_link_url": ""
         }
       ]
     },
