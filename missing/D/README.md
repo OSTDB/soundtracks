@@ -2872,7 +2872,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Death Box | 160302 | [160302-death-box.json](./160302-death-box.json) |
 | Death Brade | 38236 | [38236-death-brade.json](./38236-death-brade.json) |
 | Death Bringer | 45869 | [45869-death-bringer.json](./45869-death-bringer.json) |
-| Death by AI | 275250 | [275250-death-by-ai.json](./275250-death-by-ai.json) |
 | Death by Cube | 22977 | [22977-death-by-cube.json](./22977-death-by-cube.json) |
 | Death by Dark Shadows | 57665 | [57665-death-by-dark-shadows.json](./57665-death-by-dark-shadows.json) |
 | Death by Degrees | 1241 | [1241-death-by-degrees.json](./1241-death-by-degrees.json) |
