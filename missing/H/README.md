@@ -4719,6 +4719,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | High Heat Major League Baseball 2004 | 24089 | [24089-high-heat-major-league-baseball-2004.json](./24089-high-heat-major-league-baseball-2004.json) |
 | High Impact Football | 40061 | [40061-high-impact-football.json](./40061-high-impact-football.json) |
 | High Impact Paintball | 72468 | [72468-high-impact-paintball.json](./72468-high-impact-paintball.json) |
+| High Level Alchemy: Scenarios | 439790 | [439790-high-level-alchemy-scenarios.json](./439790-high-level-alchemy-scenarios.json) |
 | High Like a Fly | 251258 | [251258-high-like-a-fly.json](./251258-high-like-a-fly.json) |
 | High Mountain Roller Coaster VR | 160147 | [160147-high-mountain-roller-coaster-vr.json](./160147-high-mountain-roller-coaster-vr.json) |
 | High Noom VR | 95055 | [95055-high-noom-vr.json](./95055-high-noom-vr.json) |
