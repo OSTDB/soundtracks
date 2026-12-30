@@ -3125,7 +3125,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | VoxFox | 156772 | [156772-voxfox.json](./156772-voxfox.json) |
 | Voxide | 434862 | [434862-voxide.json](./434862-voxide.json) |
 | Voxie Tactics | 178092 | [178092-voxie-tactics.json](./178092-voxie-tactics.json) |
-| Voxile | 272585 | [272585-voxile.json](./272585-voxile.json) |
 | Voxiom.io | 139381 | [139381-voxiom-io.json](./139381-voxiom-io.json) |
 | Voxorp | 178628 | [178628-voxorp.json](./178628-voxorp.json) |
 | Voxquest: The Firebird | 193574 | [193574-voxquest-the-firebird.json](./193574-voxquest-the-firebird.json) |
