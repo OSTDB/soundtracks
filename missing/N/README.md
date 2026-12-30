@@ -3249,7 +3249,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Escaper | 201266 | [201266-night-escaper.json](./201266-night-escaper.json) |
 | Night Fallen | 110932 | [110932-night-fallen.json](./110932-night-fallen.json) |
 | Night Fear | 271902 | [271902-night-fear.json](./271902-night-fear.json) |
-| Night Feeder | 279104 | [279104-night-feeder.json](./279104-night-feeder.json) |
 | Night Fighter | 41570 | [41570-night-fighter.json](./41570-night-fighter.json) |
 | Night Flight | 297492 | [297492-night-flight.json](./297492-night-flight.json) |
 | Night Flight | 42137 | [42137-night-flight.json](./42137-night-flight.json) |
