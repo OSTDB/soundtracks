@@ -7842,7 +7842,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Mimic | 268062 | [268062-mimic.json](./268062-mimic.json) |
 | Mimic | 269973 | [269973-mimic.json](./269973-mimic.json) |
 | Mimic | 275683 | [275683-mimic.json](./275683-mimic.json) |
-| Mimic | 286103 | [286103-mimic.json](./286103-mimic.json) |
 | Mimic | 359605 | [359605-mimic.json](./359605-mimic.json) |
 | Mimic | 80902 | [80902-mimic.json](./80902-mimic.json) |
 | Mimic Alert | 319475 | [319475-mimic-alert.json](./319475-mimic-alert.json) |
