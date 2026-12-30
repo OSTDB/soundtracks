@@ -22380,7 +22380,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Topple | 93973 | [93973-topple.json](./93973-topple.json) |
 | Topple 2 | 69189 | [69189-topple-2.json](./69189-topple-2.json) |
 | Topple Drop | 88448 | [88448-topple-drop.json](./88448-topple-drop.json) |
-| Topple Tactics | 272547 | [272547-topple-tactics.json](./272547-topple-tactics.json) |
 | Topple Zip | 41316 | [41316-topple-zip.json](./41316-topple-zip.json) |
 | Topple! | 104193 | [104193-topple.json](./104193-topple.json) |
 | Toppled | 288099 | [288099-toppled.json](./288099-toppled.json) |
