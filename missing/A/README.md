@@ -435,7 +435,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | A Night Alone | 179859 | [179859-a-night-alone.json](./179859-a-night-alone.json) |
 | A Night At Andy's | 184620 | [184620-a-night-at-andys.json](./184620-a-night-at-andys.json) |
 | A Night at Manster Mansion | 178826 | [178826-a-night-at-manster-mansion.json](./178826-a-night-at-manster-mansion.json) |
-| A Night at the Watermill | 266072 | [266072-a-night-at-the-watermill.json](./266072-a-night-at-the-watermill.json) |
 | A Night Before the Deadline | 145625 | [145625-a-night-before-the-deadline.json](./145625-a-night-before-the-deadline.json) |
 | A Night In Berlin | 138472 | [138472-a-night-in-berlin.json](./138472-a-night-in-berlin.json) |
 | A Night in Berry | 171253 | [171253-a-night-in-berry.json](./171253-a-night-in-berry.json) |
