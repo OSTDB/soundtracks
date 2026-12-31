@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T02:56:09.529Z",
-  "total_soundtracks": 5540,
+  "generated_at": "2026-12-31T03:06:17.944Z",
+  "total_soundtracks": 5546,
   "games": [
     {
       "igdb_id": 292844,
@@ -6488,6 +6488,19 @@
       ]
     },
     {
+      "igdb_id": 265409,
+      "game_name": "Beyond Hanwell",
+      "game_url": "https://ostdb.net/games/beyond-hanwell",
+      "albums": [
+        {
+          "album_name": "Beyond Hanwell (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4vDbjnVt3i9Q7MGpIGw8ca",
+          "apple_music_url": "https://music.apple.com/us/album/beyond-hanwell-original-video-game-soundtrack/1770722582",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 370530,
       "game_name": "Beyond R: Rule Ripper",
       "game_url": "https://ostdb.net/games/beyond-r-rule-ripper",
@@ -8253,6 +8266,19 @@
       ]
     },
     {
+      "igdb_id": 265210,
+      "game_name": "Break Arts III",
+      "game_url": "https://ostdb.net/games/break-arts-iii",
+      "albums": [
+        {
+          "album_name": "Break Arts III Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1yY2l8VtNT9GG27XsZhV3Y",
+          "apple_music_url": "https://music.apple.com/us/album/break-arts-iii-original-soundtrack/1848077432",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 267161,
       "game_name": "Break the Loop",
       "game_url": "https://ostdb.net/games/break-the-loop",
@@ -9138,6 +9164,19 @@
           "album_name": "Candy Crush Saga (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2bzzpQlbIeuGrXlkyW12ex",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 265694,
+      "game_name": "Candy Rangers",
+      "game_url": "https://ostdb.net/games/candy-rangers",
+      "albums": [
+        {
+          "album_name": "Candy Rangers Original Soundtrack | yell0 Selection - EP",
+          "spotify_url": "https://open.spotify.com/album/5JzryR6gCrd6iDP1k3Yjv1",
+          "apple_music_url": "https://music.apple.com/us/album/candy-rangers-original-soundtrack-yell0-selection-ep/1843963509",
           "album_link_url": ""
         }
       ]
@@ -27073,6 +27112,19 @@
           "album_name": "Hostage Heart (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2Kmf7HuOXERyE7EquONTRA",
           "apple_music_url": "https://music.apple.com/us/album/hostage-heart-original-soundtrack/6797284893",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 265779,
+      "game_name": "Hot Lap Racing",
+      "game_url": "https://ostdb.net/games/hot-lap-racing",
+      "albums": [
+        {
+          "album_name": "Hot Lap Racing (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7luJyGRhTPNtGYa4HNkKsd",
+          "apple_music_url": "https://music.apple.com/us/album/hot-lap-racing-original-soundtrack/1755437700",
           "album_link_url": ""
         }
       ]
@@ -46496,6 +46548,19 @@
       ]
     },
     {
+      "igdb_id": 265508,
+      "game_name": "Roborne",
+      "game_url": "https://ostdb.net/games/roborne",
+      "albums": [
+        {
+          "album_name": "Roborne (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4O1zerN2ehnRLsBDxl3XBW",
+          "apple_music_url": "https://music.apple.com/us/album/roborne-original-soundtrack-ep/1831363915",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 274337,
       "game_name": "Robot Detour",
       "game_url": "https://ostdb.net/games/robot-detour",
@@ -61241,6 +61306,19 @@
           "album_name": "Tom Clancy's The Division 2: Warlords of New York (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6KhTgo7GNOXumlWO3BklH9",
           "apple_music_url": "https://music.apple.com/us/album/tom-clancys-the-division-2-warlords-of-new-york/1592346038",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 265267,
+      "game_name": "Tom the Postgirl",
+      "game_url": "https://ostdb.net/games/tom-the-postgirl",
+      "albums": [
+        {
+          "album_name": "Tom the Postgirl (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5ndOac6PgLxUcvKYzqgEyU",
+          "apple_music_url": "https://music.apple.com/us/album/tom-the-postgirl-original-soundtrack/6848468996",
           "album_link_url": ""
         }
       ]
