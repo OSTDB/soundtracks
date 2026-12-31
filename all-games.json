@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T01:06:09.176Z",
-  "total_soundtracks": 5507,
+  "generated_at": "2026-12-31T01:16:14.108Z",
+  "total_soundtracks": 5512,
   "games": [
     {
       "igdb_id": 292844,
@@ -5180,6 +5180,19 @@
           "album_name": "Barbearian (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ZqtYhGBzeng644irvFKQ1",
           "apple_music_url": "https://music.apple.com/us/album/barbearian-original-soundtrack/1455031193",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 270100,
+      "game_name": "Bardic: Quest for Love",
+      "game_url": "https://ostdb.net/games/bardic-quest-for-love",
+      "albums": [
+        {
+          "album_name": "Bardic: Quest for Love (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3Gn0scwuoeIi3vomvcUgUK",
+          "apple_music_url": "https://music.apple.com/us/album/bardic-quest-for-love-original-video-game-soundtrack/1709668563",
           "album_link_url": ""
         }
       ]
@@ -19138,6 +19151,19 @@
           "album_name": "Fallen Kingdom (Original Marketplace Map Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0RIxXI7HRVaecFWjrd3w7H",
           "apple_music_url": "https://music.apple.com/us/album/fallen-kingdom-original-marketplace-map-soundtrack/1665314089",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 270112,
+      "game_name": "Fallen Seeds",
+      "game_url": "https://ostdb.net/games/fallen-seeds",
+      "albums": [
+        {
+          "album_name": "Fallen Seeds Soundtrack (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5g4uUDC8f2tSowV3JLSDn4",
+          "apple_music_url": "https://music.apple.com/us/album/fallen-seeds-soundtrack-original-game-soundtrack/1757419310",
           "album_link_url": ""
         }
       ]
@@ -43773,6 +43799,19 @@
       ]
     },
     {
+      "igdb_id": 269853,
+      "game_name": "Ratano",
+      "game_url": "https://ostdb.net/games/ratano",
+      "albums": [
+        {
+          "album_name": "Ratano Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4deQP2HyVuKmYNGEFEPX2E",
+          "apple_music_url": "https://music.apple.com/us/album/ratano-soundtrack/1638979095",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 11065,
       "game_name": "Ratchet & Clank",
       "game_url": "https://ostdb.net/games/ratchet-and-clank",
@@ -62245,6 +62284,19 @@
       ]
     },
     {
+      "igdb_id": 269911,
+      "game_name": "Typecast",
+      "game_url": "https://ostdb.net/games/typecast",
+      "albums": [
+        {
+          "album_name": "TYPECAST (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3jqnZY2V0aLNCMN9lvWEBO",
+          "apple_music_url": "https://music.apple.com/us/album/typecast-original-soundtrack-ep/1743911006",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 11225,
       "game_name": "Typoman",
       "game_url": "https://ostdb.net/games/typoman",
@@ -65864,6 +65916,19 @@
           "album_name": "Windbound (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/77LOpuObbIxGRfOZFR8ubd",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 269953,
+      "game_name": "Windowkill",
+      "game_url": "https://ostdb.net/games/windowkill",
+      "albums": [
+        {
+          "album_name": "Windowkill Original Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/1A0oo2lFB3QqdBx6f6pQ6v",
+          "apple_music_url": "https://music.apple.com/us/album/windowkill-original-soundtrack-ep/1753763446",
           "album_link_url": ""
         }
       ]
