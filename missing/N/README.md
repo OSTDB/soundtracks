@@ -56,11 +56,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Na-Re: Great Chain of Being | 341358 | [341358-na-re-great-chain-of-being.json](./341358-na-re-great-chain-of-being.json) |
 | Na.No | 150721 | [150721-na-no.json](./150721-na-no.json) |
 | Naamu: The Lost Essence | 181600 | [181600-naamu-the-lost-essence.json](./181600-naamu-the-lost-essence.json) |
-| Naàra: Contos de Resistencia | 191065 | [191065-naara-contos-de-resistencia.json](./191065-naara-contos-de-resistencia.json) |
 | Naau: The Lost Eye | 121570 | [121570-naau-the-lost-eye.json](./121570-naau-the-lost-eye.json) |
 | Nabi | 320551 | [320551-nabi.json](./320551-nabi.json) |
 | Naboki | 125070 | [125070-naboki.json](./125070-naboki.json) |
-| Nabokos | 185140 | [185140-nabokos.json](./185140-nabokos.json) |
 | Nacah | 71348 | [71348-nacah.json](./71348-nacah.json) |
 | Nachtigal | 57177 | [57177-nachtigal.json](./57177-nachtigal.json) |
 | Nachtmahr | 356909 | [356909-nachtmahr.json](./356909-nachtmahr.json) |
@@ -92,7 +90,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nahan: The Ultimate 3D Puzzle Game | 73448 | [73448-nahan-the-ultimate-3d-puzzle-game.json](./73448-nahan-the-ultimate-3d-puzzle-game.json) |
 | Naheulbeuk's Dungeon Master | 252851 | [252851-naheulbeuks-dungeon-master.json](./252851-naheulbeuks-dungeon-master.json) |
 | Naheulbeuk's Dungeon Master: Steward Edition | 277029 | [277029-naheulbeuks-dungeon-master-steward-edition.json](./277029-naheulbeuks-dungeon-master-steward-edition.json) |
-| Nahka | 189912 | [189912-nahka.json](./189912-nahka.json) |
 | Nahlakh | 94013 | [94013-nahlakh.json](./94013-nahlakh.json) |
 | Naiad | 180277 | [180277-naiad.json](./180277-naiad.json) |
 | Naica | 433920 | [433920-naica.json](./433920-naica.json) |
@@ -104,7 +101,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nail Gun Hero | 180719 | [180719-nail-gun-hero.json](./180719-nail-gun-hero.json) |
 | Nail Salon | 89198 | [89198-nail-salon.json](./89198-nail-salon.json) |
 | Nail'd | 7096 | [7096-naild.json](./7096-naild.json) |
-| Nailed It | 189111 | [189111-nailed-it.json](./189111-nailed-it.json) |
 | Naima's Melody | 122407 | [122407-naimas-melody.json](./122407-naimas-melody.json) |
 | Nainai's Recipe | 152085 | [152085-nainais-recipe.json](./152085-nainais-recipe.json) |
 | Nair | 151951 | [151951-nair.json](./151951-nair.json) |
@@ -310,7 +306,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nankin no Adventure | 41401 | [41401-nankin-no-adventure.json](./41401-nankin-no-adventure.json) |
 | Nankoku Shirei!! Spy vs. Spy | 48812 | [48812-nankoku-shirei-spy-vs-spy.json](./48812-nankoku-shirei-spy-vs-spy.json) |
 | Nanna's Cats | 64884 | [64884-nannas-cats.json](./64884-nannas-cats.json) |
-| Nanny | 188976 | [188976-nanny.json](./188976-nanny.json) |
 | Nanny - Best Babysitter Game | 105855 | [105855-nanny-best-babysitter-game.json](./105855-nanny-best-babysitter-game.json) |
 | Nanny Mania | 142006 | [142006-nanny-mania.json](./142006-nanny-mania.json) |
 | Nannys Nightmare | 53397 | [53397-nannys-nightmare.json](./53397-nannys-nightmare.json) |
@@ -329,7 +324,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nano Nebula | 102309 | [102309-nano-nebula.json](./102309-nano-nebula.json) |
 | Nano Player Pro: Mega Man | 317711 | [317711-nano-player-pro-mega-man.json](./317711-nano-player-pro-mega-man.json) |
 | Nano Project | 28674 | [28674-nano-project.json](./28674-nano-project.json) |
-| Nano Racing | 190274 | [190274-nano-racing.json](./190274-nano-racing.json) |
 | Nano Runner | 297531 | [297531-nano-runner.json](./297531-nano-runner.json) |
 | Nano Shift VR | 48000 | [48000-nano-shift-vr.json](./48000-nano-shift-vr.json) |
 | Nano Wars | 157018 | [157018-nano-wars.json](./157018-nano-wars.json) |
@@ -345,12 +339,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nanoha no Ken | 91479 | [91479-nanoha-no-ken.json](./91479-nanoha-no-ken.json) |
 | Nanokin | 118189 | [118189-nanokin.json](./118189-nanokin.json) |
 | Nanoloop | 93994 | [93994-nanoloop.json](./93994-nanoloop.json) |
-| NanoMachina | 188915 | [188915-nanomachina.json](./188915-nanomachina.json) |
 | Nanoman | 238377 | [238377-nanoman.json](./238377-nanoman.json) |
 | Nanomano | 437233 | [437233-nanomano.json](./437233-nanomano.json) |
 | Nanomedix Inc | 31023 | [31023-nanomedix-inc.json](./31023-nanomedix-inc.json) |
 | Nanooborg | 31562 | [31562-nanooborg.json](./31562-nanooborg.json) |
-| Nanook's Revenge | 190749 | [190749-nanooks-revenge.json](./190749-nanooks-revenge.json) |
 | Nanopesos | 125256 | [125256-nanopesos.json](./125256-nanopesos.json) |
 | Nanopineapple 2018 | 315618 | [315618-nanopineapple-2018.json](./315618-nanopineapple-2018.json) |
 | Nanos | 90597 | [90597-nanos.json](./90597-nanos.json) |
@@ -386,7 +378,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Naoki Tales | 98211 | [98211-naoki-tales.json](./98211-naoki-tales.json) |
 | Naomi Clicker: Premium DLC | 321947 | [321947-naomi-clicker-premium-dlc.json](./321947-naomi-clicker-premium-dlc.json) |
 | Napalm: The Crimson Crisis | 69892 | [69892-napalm-the-crimson-crisis.json](./69892-napalm-the-crimson-crisis.json) |
-| Nape Retroverse Collection | 187486 | [187486-nape-retroverse-collection.json](./187486-nape-retroverse-collection.json) |
 | Napobination | 320946 | [320946-napobination.json](./320946-napobination.json) |
 | Napoleon | 125336 | [125336-napoleon.json](./125336-napoleon.json) |
 | Napoleon | 6501 | [6501-napoleon.json](./6501-napoleon.json) |
@@ -465,7 +456,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Naru Kiss | 108143 | [108143-naru-kiss.json](./108143-naru-kiss.json) |
 | Naruhodo! The World | 37910 | [37910-naruhodo-the-world.json](./37910-naruhodo-the-world.json) |
 | Naruto Arena | 61984 | [61984-naruto-arena.json](./61984-naruto-arena.json) |
-| Naruto Arena Next Generation | 188074 | [188074-naruto-arena-next-generation.json](./188074-naruto-arena-next-generation.json) |
 | Naruto Mobile | 79255 | [79255-naruto-mobile.json](./79255-naruto-mobile.json) |
 | Naruto Online | 22797 | [22797-naruto-online.json](./22797-naruto-online.json) |
 | Naruto RPG 2: Chidori vs. Rasengan | 21373 | [21373-naruto-rpg-2-chidori-vs-rasengan.json](./21373-naruto-rpg-2-chidori-vs-rasengan.json) |
@@ -586,12 +576,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NASCAR Heat 2002 | 5945 | [5945-nascar-heat-2002.json](./5945-nascar-heat-2002.json) |
 | NASCAR Heat 3 | 104983 | [104983-nascar-heat-3.json](./104983-nascar-heat-3.json) |
 | NASCAR Heat 4 | 120487 | [120487-nascar-heat-4.json](./120487-nascar-heat-4.json) |
-| NASCAR Heat 4: Gold Edition | 187900 | [187900-nascar-heat-4-gold-edition.json](./187900-nascar-heat-4-gold-edition.json) |
 | NASCAR Heat 5 | 134370 | [134370-nascar-heat-5.json](./134370-nascar-heat-5.json) |
 | NASCAR Heat 5: Gold Edition | 136186 | [136186-nascar-heat-5-gold-edition.json](./136186-nascar-heat-5-gold-edition.json) |
 | Nascar Heat 5: Next Gen Car Update | 254274 | [254274-nascar-heat-5-next-gen-car-update.json](./254274-nascar-heat-5-next-gen-car-update.json) |
 | NASCAR Heat 5: Ultimate Edition | 164815 | [164815-nascar-heat-5-ultimate-edition.json](./164815-nascar-heat-5-ultimate-edition.json) |
-| NASCAR Heat 5: Ultimate Edition+ | 187308 | [187308-nascar-heat-5-ultimate-edition.json](./187308-nascar-heat-5-ultimate-edition.json) |
 | NASCAR Heat Bundle | 273941 | [273941-nascar-heat-bundle.json](./273941-nascar-heat-bundle.json) |
 | NASCAR Heat Evolution | 19806 | [19806-nascar-heat-evolution.json](./19806-nascar-heat-evolution.json) |
 | NASCAR Heat Evolution: Toyota Challenge Pack 1 | 157553 | [157553-nascar-heat-evolution-toyota-challenge-pack-1.json](./157553-nascar-heat-evolution-toyota-challenge-pack-1.json) |
@@ -708,7 +696,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Natural Causes | 434974 | [434974-natural-causes.json](./434974-natural-causes.json) |
 | Natural Craft | 277570 | [277570-natural-craft.json](./277570-natural-craft.json) |
 | Natural Doctrine | 20873 | [20873-natural-doctrine.json](./20873-natural-doctrine.json) |
-| Natural Doctrine: Omochidashi Pack | 186918 | [186918-natural-doctrine-omochidashi-pack.json](./186918-natural-doctrine-omochidashi-pack.json) |
 | Natural Fawn killers | 77401 | [77401-natural-fawn-killers.json](./77401-natural-fawn-killers.json) |
 | Natural Habitat | 154261 | [154261-natural-habitat.json](./154261-natural-habitat.json) |
 | Natural Instincts | 126838 | [126838-natural-instincts.json](./126838-natural-instincts.json) |
@@ -723,7 +710,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Natural: Beyond Nature | 30887 | [30887-natural-beyond-nature.json](./30887-natural-beyond-nature.json) |
 | Naturalealia: Forest Determination | 157147 | [157147-naturalealia-forest-determination.json](./157147-naturalealia-forest-determination.json) |
 | Naturalist Stories | 156146 | [156146-naturalist-stories.json](./156146-naturalist-stories.json) |
-| Nature | 186939 | [186939-nature.json](./186939-nature.json) |
 | Nature and Girls | 165815 | [165815-nature-and-girls.json](./165815-nature-and-girls.json) |
 | Nature Challenge | 316017 | [316017-nature-challenge.json](./316017-nature-challenge.json) |
 | Nature Defenders | 33833 | [33833-nature-defenders.json](./33833-nature-defenders.json) |
@@ -877,7 +863,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nazotoki Majou to Himitsu no Hon | 278205 | [278205-nazotoki-majou-to-himitsu-no-hon.json](./278205-nazotoki-majou-to-himitsu-no-hon.json) |
 | Nazotoki Noutore: BrainQuiz | 241190 | [241190-nazotoki-noutore-brainquiz.json](./241190-nazotoki-noutore-brainquiz.json) |
 | Nazotoki Suiri! Yuuzai? Muzai? | 251606 | [251606-nazotoki-suiri-yuuzai-muzai.json](./251606-nazotoki-suiri-yuuzai-muzai.json) |
-| Nb107a | 184572 | [184572-nb107a.json](./184572-nb107a.json) |
 | NBA | 100222 | [100222-nba.json](./100222-nba.json) |
 | NBA | 100272 | [100272-nba.json](./100272-nba.json) |
 | NBA 06 | 24143 | [24143-nba-06.json](./24143-nba-06.json) |
@@ -1115,7 +1100,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Near Earth Objects | 84622 | [84622-near-earth-objects.json](./84622-near-earth-objects.json) |
 | Near Impact | 17782 | [17782-near-impact.json](./17782-near-impact.json) |
 | Near Mint | 315626 | [315626-near-mint.json](./315626-near-mint.json) |
-| Near Site | 189042 | [189042-near-site.json](./189042-near-site.json) |
 | NearEscape | 109685 | [109685-nearescape.json](./109685-nearescape.json) |
 | Nearly Dead | 180352 | [180352-nearly-dead.json](./180352-nearly-dead.json) |
 | Nearly Friendly Tribes | 299685 | [299685-nearly-friendly-tribes.json](./299685-nearly-friendly-tribes.json) |
@@ -1125,7 +1109,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nebel Geisterjäger: The First Lamb | 273596 | [273596-nebel-geisterjager-the-first-lamb.json](./273596-nebel-geisterjager-the-first-lamb.json) |
 | Nebelmer | 319604 | [319604-nebelmer.json](./319604-nebelmer.json) |
 | Nebo | 182927 | [182927-nebo.json](./182927-nebo.json) |
-| Nebraska | 188620 | [188620-nebraska.json](./188620-nebraska.json) |
 | Nebs | 159183 | [159183-nebs.json](./159183-nebs.json) |
 | Nebs 'n Debs | 134460 | [134460-nebs-n-debs.json](./134460-nebs-n-debs.json) |
 | Nebuchadnezzar | 126806 | [126806-nebuchadnezzar.json](./126806-nebuchadnezzar.json) |
@@ -1142,7 +1125,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nebula Commander | 46509 | [46509-nebula-commander.json](./46509-nebula-commander.json) |
 | Nebula Dominion | 426822 | [426822-nebula-dominion.json](./426822-nebula-dominion.json) |
 | Nebula Fighter | 126169 | [126169-nebula-fighter.json](./126169-nebula-fighter.json) |
-| Nebula Invasion | 188845 | [188845-nebula-invasion.json](./188845-nebula-invasion.json) |
 | Nebula Nuker | 75830 | [75830-nebula-nuker.json](./75830-nebula-nuker.json) |
 | Nebula Online | 120181 | [120181-nebula-online.json](./120181-nebula-online.json) |
 | Nebula Realms | 99527 | [99527-nebula-realms.json](./99527-nebula-realms.json) |
@@ -1150,7 +1132,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nebula Within | 137871 | [137871-nebula-within.json](./137871-nebula-within.json) |
 | Nebula: Sole Survivor | 58949 | [58949-nebula-sole-survivor.json](./58949-nebula-sole-survivor.json) |
 | Nebula's Descent | 253893 | [253893-nebulas-descent.json](./253893-nebulas-descent.json) |
-| Nebular Crush | 187659 | [187659-nebular-crush.json](./187659-nebular-crush.json) |
 | Nebulas Lasso | 116898 | [116898-nebulas-lasso.json](./116898-nebulas-lasso.json) |
 | Nebulas ray | 39456 | [39456-nebulas-ray.json](./39456-nebulas-ray.json) |
 | NebulasRay | 39715 | [39715-nebulasray.json](./39715-nebulasray.json) |
@@ -1159,7 +1140,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nebulous: Fleet Command | 185962 | [185962-nebulous-fleet-command.json](./185962-nebulous-fleet-command.json) |
 | Nebulus | 7817 | [7817-nebulus.json](./7817-nebulus.json) |
 | Nebulus 2: Pogo a gogo | 12697 | [12697-nebulus-2-pogo-a-gogo.json](./12697-nebulus-2-pogo-a-gogo.json) |
-| Necessary Bimbos | 185699 | [185699-necessary-bimbos.json](./185699-necessary-bimbos.json) |
 | Necessary Force | 68014 | [68014-necessary-force.json](./68014-necessary-force.json) |
 | Neck-N-Neck | 40381 | [40381-neck-n-neck.json](./40381-neck-n-neck.json) |
 | Neckbeardia | 121288 | [121288-neckbeardia.json](./121288-neckbeardia.json) |
@@ -1234,10 +1214,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Necrosphere Deluxe | 114026 | [114026-necrosphere-deluxe.json](./114026-necrosphere-deluxe.json) |
 | Necrotic Drift | 76179 | [76179-necrotic-drift.json](./76179-necrotic-drift.json) |
 | Necrotic Haze | 256420 | [256420-necrotic-haze.json](./256420-necrotic-haze.json) |
-| Necrotopia | 189087 | [189087-necrotopia.json](./189087-necrotopia.json) |
 | NecroVisioN | 10591 | [10591-necrovision.json](./10591-necrovision.json) |
 | NecroVisioN: Lost Company | 16146 | [16146-necrovision-lost-company.json](./16146-necrovision-lost-company.json) |
-| Necrow Co. | 187735 | [187735-necrow-co.json](./187735-necrow-co.json) |
 | Necrowarp | 129691 | [129691-necrowarp.json](./129691-necrowarp.json) |
 | NecroWorm | 131969 | [131969-necroworm.json](./131969-necroworm.json) |
 | Nectar of the Gods | 142524 | [142524-nectar-of-the-gods.json](./142524-nectar-of-the-gods.json) |
@@ -1267,7 +1245,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Need For Madness | 50247 | [50247-need-for-madness.json](./50247-need-for-madness.json) |
 | Need For Madness 2 | 63232 | [63232-need-for-madness-2.json](./63232-need-for-madness-2.json) |
 | Need For Seed | 76394 | [76394-need-for-seed.json](./76394-need-for-seed.json) |
-| Need For Seed: Undergrowth | 185512 | [185512-need-for-seed-undergrowth.json](./185512-need-for-seed-undergrowth.json) |
 | Need for sharp | 163880 | [163880-need-for-sharp.json](./163880-need-for-sharp.json) |
 | Need for Speed GT | 137897 | [137897-need-for-speed-gt.json](./137897-need-for-speed-gt.json) |
 | Need for Speed II | 91 | [91-need-for-speed-ii.json](./91-need-for-speed-ii.json) |
@@ -1434,7 +1411,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neko Hacker Plus | 169779 | [169779-neko-hacker-plus.json](./169779-neko-hacker-plus.json) |
 | Neko Hentai Girl | 173853 | [173853-neko-hentai-girl.json](./173853-neko-hentai-girl.json) |
 | Neko Hentai Girl: Beach Match-3 | 241280 | [241280-neko-hentai-girl-beach-match-3.json](./241280-neko-hentai-girl-beach-match-3.json) |
-| Neko Journey | 190462 | [190462-neko-journey.json](./190462-neko-journey.json) |
 | Neko Jump | 148640 | [148640-neko-jump.json](./148640-neko-jump.json) |
 | Neko Min | 150196 | [150196-neko-min.json](./150196-neko-min.json) |
 | Neko Narabe | 437647 | [437647-neko-narabe.json](./437647-neko-narabe.json) |
@@ -1448,7 +1424,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neko Secret Homecoming Light | 251450 | [251450-neko-secret-homecoming-light.json](./251450-neko-secret-homecoming-light.json) |
 | Neko Shooters | 249990 | [249990-neko-shooters.json](./249990-neko-shooters.json) |
 | Neko Simulator NekoZ | 297632 | [297632-neko-simulator-nekoz.json](./297632-neko-simulator-nekoz.json) |
-| Neko to Sakana | 188601 | [188601-neko-to-sakana.json](./188601-neko-to-sakana.json) |
 | Neko Tomo | 104255 | [104255-neko-tomo.json](./104255-neko-tomo.json) |
 | Neko Tomo: Smile Mashimashi | 141993 | [141993-neko-tomo-smile-mashimashi.json](./141993-neko-tomo-smile-mashimashi.json) |
 | Neko Yume | 166503 | [166503-neko-yume.json](./166503-neko-yume.json) |
@@ -1468,7 +1443,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NekoBooM! | 102334 | [102334-nekoboom.json](./102334-nekoboom.json) |
 | Nekoburo: Cats Block | 20024 | [20024-nekoburo-cats-block.json](./20024-nekoburo-cats-block.json) |
 | NekoCharm | 111227 | [111227-nekocharm.json](./111227-nekocharm.json) |
-| Nekograms | 187838 | [187838-nekograms.json](./187838-nekograms.json) |
 | Nekojishi | 76075 | [76075-nekojishi.json](./76075-nekojishi.json) |
 | Nekojishi Expansion Pack: A Sunny Day | 167340 | [167340-nekojishi-expansion-pack-a-sunny-day.json](./167340-nekojishi-expansion-pack-a-sunny-day.json) |
 | Nekoland Studio | 119855 | [119855-nekoland-studio.json](./119855-nekoland-studio.json) |
@@ -1500,13 +1474,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nelke & the Legendary Alchemists: Ateliers of the New World | 103335 | [103335-nelke-and-the-legendary-alchemists-ateliers-of-the-new-world.json](./103335-nelke-and-the-legendary-alchemists-ateliers-of-the-new-world.json) |
 | Nell & the Festival of Spooks | 178569 | [178569-nell-and-the-festival-of-spooks.json](./178569-nell-and-the-festival-of-spooks.json) |
 | Nellan is Thirsty | 94440 | [94440-nellan-is-thirsty.json](./94440-nellan-is-thirsty.json) |
-| Nello in Antwerp | 190093 | [190093-nello-in-antwerp.json](./190093-nello-in-antwerp.json) |
 | Nelly Cootalot: Spoonbeaks Ahoy! | 71734 | [71734-nelly-cootalot-spoonbeaks-ahoy.json](./71734-nelly-cootalot-spoonbeaks-ahoy.json) |
 | Nelly Cootalot: Spoonbeaks Ahoy! HD | 90001 | [90001-nelly-cootalot-spoonbeaks-ahoy-hd.json](./90001-nelly-cootalot-spoonbeaks-ahoy-hd.json) |
 | Nelly Cootalot: The Fowl Fleet | 18719 | [18719-nelly-cootalot-the-fowl-fleet.json](./18719-nelly-cootalot-the-fowl-fleet.json) |
 | Nelo | 25534 | [25534-nelo.json](./25534-nelo.json) |
 | Nelson and the Magic Cauldron | 110283 | [110283-nelson-and-the-magic-cauldron.json](./110283-nelson-and-the-magic-cauldron.json) |
-| Nelson and the Magic Cauldron: The Journey | 188494 | [188494-nelson-and-the-magic-cauldron-the-journey.json](./188494-nelson-and-the-magic-cauldron-the-journey.json) |
 | Nelson Piquet's Grand Prix Evolution | 73547 | [73547-nelson-piquets-grand-prix-evolution.json](./73547-nelson-piquets-grand-prix-evolution.json) |
 | Nemac IV | 138259 | [138259-nemac-iv.json](./138259-nemac-iv.json) |
 | Nemesis | 18630 | [18630-nemesis.json](./18630-nemesis.json) |
@@ -1527,7 +1499,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nemesis: Lockdown | 201403 | [201403-nemesis-lockdown.json](./201403-nemesis-lockdown.json) |
 | Nemesis: Race Against the Pandemic | 160063 | [160063-nemesis-race-against-the-pandemic.json](./160063-nemesis-race-against-the-pandemic.json) |
 | Nemesis: The Wizardry Adventure | 2500 | [2500-nemesis-the-wizardry-adventure.json](./2500-nemesis-the-wizardry-adventure.json) |
-| Nemesisters | 184196 | [184196-nemesisters.json](./184196-nemesisters.json) |
 | Nemexia | 142976 | [142976-nemexia.json](./142976-nemexia.json) |
 | Nemezis: Mysterious Journey III | 139607 | [139607-nemezis-mysterious-journey-iii.json](./139607-nemezis-mysterious-journey-iii.json) |
 | Nemezis: Mysterious Journey III - Deluxe Edition | 159692 | [159692-nemezis-mysterious-journey-iii-deluxe-edition.json](./159692-nemezis-mysterious-journey-iii-deluxe-edition.json) |
@@ -1538,7 +1509,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nemo Dungeon | 113316 | [113316-nemo-dungeon.json](./113316-nemo-dungeon.json) |
 | Nemo_DO | 55310 | [55310-nemo-do.json](./55310-nemo-do.json) |
 | Nemo's Reef | 62168 | [62168-nemos-reef.json](./62168-nemos-reef.json) |
-| Nemoral | 184501 | [184501-nemoral.json](./184501-nemoral.json) |
 | Nemulesis | 181433 | [181433-nemulesis.json](./181433-nemulesis.json) |
 | Nemurenu Yoru no Chiisana Ohanashi | 254494 | [254494-nemurenu-yoru-no-chiisana-ohanashi.json](./254494-nemurenu-yoru-no-chiisana-ohanashi.json) |
 | Nemurenu Yoru no Mikaketsu Mystery | 254925 | [254925-nemurenu-yoru-no-mikaketsu-mystery.json](./254925-nemurenu-yoru-no-mikaketsu-mystery.json) |
@@ -1591,9 +1561,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neo Twenty One | 47607 | [47607-neo-twenty-one.json](./47607-neo-twenty-one.json) |
 | Neo XYX | 45814 | [45814-neo-xyx.json](./45814-neo-xyx.json) |
 | Neo-Brutalism of Tomorrow | 176644 | [176644-neo-brutalism-of-tomorrow.json](./176644-neo-brutalism-of-tomorrow.json) |
-| Neo-Gensokyo Zero | 184860 | [184860-neo-gensokyo-zero.json](./184860-neo-gensokyo-zero.json) |
 | Neo-Now! | 31986 | [31986-neo-now.json](./31986-neo-now.json) |
-| Neo-Programs | 186067 | [186067-neo-programs.json](./186067-neo-programs.json) |
 | Neo-Sonic | 436124 | [436124-neo-sonic.json](./436124-neo-sonic.json) |
 | Neo-Zero | 160271 | [160271-neo-zero.json](./160271-neo-zero.json) |
 | Neo: Commanders | 154882 | [154882-neo-commanders.json](./154882-neo-commanders.json) |
@@ -1628,7 +1596,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeoGeometry | 113176 | [113176-neogeometry.json](./113176-neogeometry.json) |
 | NeoHunter | 71651 | [71651-neohunter.json](./71651-neohunter.json) |
 | Neokaiju | 153996 | [153996-neokaiju.json](./153996-neokaiju.json) |
-| NeoLemmix | 189200 | [189200-neolemmix.json](./189200-neolemmix.json) |
 | NeoLite | 134991 | [134991-neolite.json](./134991-neolite.json) |
 | Neolithic Brave Man | 118409 | [118409-neolithic-brave-man.json](./118409-neolithic-brave-man.json) |
 | Neolithic: To the End | 159762 | [159762-neolithic-to-the-end.json](./159762-neolithic-to-the-end.json) |
@@ -1655,7 +1622,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Blight | 114025 | [114025-neon-blight.json](./114025-neon-blight.json) |
 | Neon Blocks 87 | 90814 | [90814-neon-blocks-87.json](./90814-neon-blocks-87.json) |
 | Neon Boost | 117682 | [117682-neon-boost.json](./117682-neon-boost.json) |
-| Neon Bricks | 189786 | [189786-neon-bricks.json](./189786-neon-bricks.json) |
 | Neon Brood | 99599 | [99599-neon-brood.json](./99599-neon-brood.json) |
 | Neon Cat Tickler | 116792 | [116792-neon-cat-tickler.json](./116792-neon-cat-tickler.json) |
 | Neon Caves | 116193 | [116193-neon-caves.json](./116193-neon-caves.json) |
@@ -1675,7 +1641,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon District | 124201 | [124201-neon-district.json](./124201-neon-district.json) |
 | Neon District: Season One | 125039 | [125039-neon-district-season-one.json](./125039-neon-district-season-one.json) |
 | Neon Domes | 436656 | [436656-neon-domes.json](./436656-neon-domes.json) |
-| Neon Dragons | 189870 | [189870-neon-dragons.json](./189870-neon-dragons.json) |
 | Neon Drive | 31180 | [31180-neon-drive.json](./31180-neon-drive.json) |
 | Neon Drive - '80s style arcade | 90749 | [90749-neon-drive-80s-style-arcade.json](./90749-neon-drive-80s-style-arcade.json) |
 | Neon Exile | 120652 | [120652-neon-exile.json](./120652-neon-exile.json) |
@@ -1728,7 +1693,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Knight | 160295 | [160295-neon-knight.json](./160295-neon-knight.json) |
 | Neon Knight: Vengeance from the Grave | 88329 | [88329-neon-knight-vengeance-from-the-grave.json](./88329-neon-knight-vengeance-from-the-grave.json) |
 | Neon Knights | 340110 | [340110-neon-knights.json](./340110-neon-knights.json) |
-| Neon Knights: Humanity Erased | 190484 | [190484-neon-knights-humanity-erased.json](./190484-neon-knights-humanity-erased.json) |
 | Neon Krieger Yamato | 82357 | [82357-neon-krieger-yamato.json](./82357-neon-krieger-yamato.json) |
 | Neon Lancer | 437334 | [437334-neon-lancer.json](./437334-neon-lancer.json) |
 | Neon Life | 279859 | [279859-neon-life.json](./279859-neon-life.json) |
@@ -1769,18 +1733,15 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neon Sling | 242457 | [242457-neon-sling.json](./242457-neon-sling.json) |
 | Neon Snake | 161694 | [161694-neon-snake.json](./161694-neon-snake.json) |
 | Neon Snap | 140597 | [140597-neon-snap.json](./140597-neon-snap.json) |
-| Neon Souls | 189226 | [189226-neon-souls.json](./189226-neon-souls.json) |
 | Neon Space | 19325 | [19325-neon-space.json](./19325-neon-space.json) |
 | Neon Spaceboard | 99597 | [99597-neon-spaceboard.json](./99597-neon-spaceboard.json) |
 | Neon Struct: Carrion Carrier | 158211 | [158211-neon-struct-carrion-carrier.json](./158211-neon-struct-carrion-carrier.json) |
-| Neon Struct: Desperation Column | 187444 | [187444-neon-struct-desperation-column.json](./187444-neon-struct-desperation-column.json) |
 | Neon Survivor | 436357 | [436357-neon-survivor.json](./436357-neon-survivor.json) |
 | Neon Sword | 107169 | [107169-neon-sword.json](./107169-neon-sword.json) |
 | Neon Syntax | 437273 | [437273-neon-syntax.json](./437273-neon-syntax.json) |
 | Neon Tail | 119431 | [119431-neon-tail.json](./119431-neon-tail.json) |
 | Neon Tide | 120912 | [120912-neon-tide.json](./120912-neon-tide.json) |
 | Neon Tower Blast | 120757 | [120757-neon-tower-blast.json](./120757-neon-tower-blast.json) |
-| Neon Trap Defense | 185526 | [185526-neon-trap-defense.json](./185526-neon-trap-defense.json) |
 | Neon Universe | 104433 | [104433-neon-universe.json](./104433-neon-universe.json) |
 | Neon Valley: Revenge | 84098 | [84098-neon-valley-revenge.json](./84098-neon-valley-revenge.json) |
 | Neon Vault Casino | 435884 | [435884-neon-vault-casino.json](./435884-neon-vault-casino.json) |
@@ -1795,9 +1756,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neonexus Wars | 297158 | [297158-neonexus-wars.json](./297158-neonexus-wars.json) |
 | NeonFlight | 130170 | [130170-neonflight.json](./130170-neonflight.json) |
 | NeonGalaxy Wars | 54877 | [54877-neongalaxy-wars.json](./54877-neongalaxy-wars.json) |
-| NeonHat | 187517 | [187517-neonhat.json](./187517-neonhat.json) |
 | Neonicum | 76797 | [76797-neonicum.json](./76797-neonicum.json) |
-| Neonimo | 187797 | [187797-neonimo.json](./187797-neonimo.json) |
 | Neonis | 121190 | [121190-neonis.json](./121190-neonis.json) |
 | Neonix | 436060 | [436060-neonix.json](./436060-neonix.json) |
 | Neonoen | 120782 | [120782-neonoen.json](./120782-neonoen.json) |
@@ -1836,7 +1795,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeoSticks | 97086 | [97086-neosticks.json](./97086-neosticks.json) |
 | Neoteria | 61111 | [61111-neoteria.json](./61111-neoteria.json) |
 | NeoTokyo | 19676 | [19676-neotokyo.json](./19676-neotokyo.json) |
-| NeoTrap | 184112 | [184112-neotrap.json](./184112-neotrap.json) |
 | Neotrie VR | 112706 | [112706-neotrie-vr.json](./112706-neotrie-vr.json) |
 | Neoverse | 113750 | [113750-neoverse.json](./113750-neoverse.json) |
 | Neoverse 2: Companion Star | 436389 | [436389-neoverse-2-companion-star.json](./436389-neoverse-2-companion-star.json) |
@@ -1874,15 +1832,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neptunia x Senran Kagura: Ninja Wars | 146337 | [146337-neptunia-x-senran-kagura-ninja-wars.json](./146337-neptunia-x-senran-kagura-ninja-wars.json) |
 | Neptunia x Senran Kagura: Ninja Wars - Day One Edition | 165097 | [165097-neptunia-x-senran-kagura-ninja-wars-day-one-edition.json](./165097-neptunia-x-senran-kagura-ninja-wars-day-one-edition.json) |
 | Neptunia: Sisters vs. Sisters - Digital Deluxe Edition | 255520 | [255520-neptunia-sisters-vs-sisters-digital-deluxe-edition.json](./255520-neptunia-sisters-vs-sisters-digital-deluxe-edition.json) |
-| Neptunia: Sisters vs. Sisters - Special Limited Edition | 185985 | [185985-neptunia-sisters-vs-sisters-special-limited-edition.json](./185985-neptunia-sisters-vs-sisters-special-limited-edition.json) |
 | Neptunia: Virtual Stars | 135338 | [135338-neptunia-virtual-stars.json](./135338-neptunia-virtual-stars.json) |
 | Neptunia: Virtual Stars - Emotional Limited Edition | 167057 | [167057-neptunia-virtual-stars-emotional-limited-edition.json](./167057-neptunia-virtual-stars-emotional-limited-edition.json) |
-| Neptunia: Virtual Stars - VIP Edition | 186890 | [186890-neptunia-virtual-stars-vip-edition.json](./186890-neptunia-virtual-stars-vip-edition.json) |
 | Neptunian Donut | 72408 | [72408-neptunian-donut.json](./72408-neptunian-donut.json) |
 | Neratte chu | 40989 | [40989-neratte-chu.json](./40989-neratte-chu.json) |
 | Neratte! Tobashite! Rilakkuma GuraGura Sweets Tower | 98177 | [98177-neratte-tobashite-rilakkuma-guragura-sweets-tower.json](./98177-neratte-tobashite-rilakkuma-guragura-sweets-tower.json) |
 | Nerd Blocks | 254673 | [254673-nerd-blocks.json](./254673-nerd-blocks.json) |
-| Nerd Bus | 184264 | [184264-nerd-bus.json](./184264-nerd-bus.json) |
 | Nerd Quiz | 250137 | [250137-nerd-quiz.json](./250137-nerd-quiz.json) |
 | Nerd Survivors | 272740 | [272740-nerd-survivors.json](./272740-nerd-survivors.json) |
 | Nerd: Tracing Dayline | 318273 | [318273-nerd-tracing-dayline.json](./318273-nerd-tracing-dayline.json) |
@@ -1901,7 +1856,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Néro & Sci ∫ Integral Edition | 298470 | [298470-nero-and-sci-integral-edition.json](./298470-nero-and-sci-integral-edition.json) |
 | Nero E Rosso ~Kane no Tame ni Kane wa Naru 2 | 82686 | [82686-nero-e-rosso-kane-no-tame-ni-kane-wa-naru-2.json](./82686-nero-e-rosso-kane-no-tame-ni-kane-wa-naru-2.json) |
 | NERO: Neuro-Evolving Robotic Operatives | 7616 | [7616-nero-neuro-evolving-robotic-operatives.json](./7616-nero-neuro-evolving-robotic-operatives.json) |
-| Nero's Adventure | 189795 | [189795-neros-adventure.json](./189795-neros-adventure.json) |
 | Nerobi | 300485 | [300485-nerobi.json](./300485-nerobi.json) |
 | Nerthus: Einar's Fate | 157256 | [157256-nerthus-einars-fate.json](./157256-nerthus-einars-fate.json) |
 | Nerts Extreme | 107660 | [107660-nerts-extreme.json](./107660-nerts-extreme.json) |
@@ -1914,7 +1868,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nerved | 105226 | [105226-nerved.json](./105226-nerved.json) |
 | Nerves of Steel | 73937 | [73937-nerves-of-steel.json](./73937-nerves-of-steel.json) |
 | Nervous Brickdown | 9507 | [9507-nervous-brickdown.json](./9507-nervous-brickdown.json) |
-| Nervous Granny | 187170 | [187170-nervous-granny.json](./187170-nervous-granny.json) |
 | Nervous Pinguin | 96034 | [96034-nervous-pinguin.json](./96034-nervous-pinguin.json) |
 | NES Classic Edition | 213361 | [213361-nes-classic-edition.json](./213361-nes-classic-edition.json) |
 | NES Open Tournament Golf | 3400 | [3400-nes-open-tournament-golf.json](./3400-nes-open-tournament-golf.json) |
@@ -1934,7 +1887,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nestables | 134029 | [134029-nestables.json](./134029-nestables.json) |
 | NEStalgia | 16650 | [16650-nestalgia.json](./16650-nestalgia.json) |
 | Nested | 274101 | [274101-nested.json](./274101-nested.json) |
-| Nested Rooms | 186812 | [186812-nested-rooms.json](./186812-nested-rooms.json) |
 | Nester's Funky Bowling | 20387 | [20387-nesters-funky-bowling.json](./20387-nesters-funky-bowling.json) |
 | Nestle Close | 97620 | [97620-nestle-close.json](./97620-nestle-close.json) |
 | Nestle Close 2 | 97618 | [97618-nestle-close-2.json](./97618-nestle-close-2.json) |
@@ -1959,7 +1911,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Net Versus Hanafuda | 62387 | [62387-net-versus-hanafuda.json](./62387-net-versus-hanafuda.json) |
 | Net Versus Reversi | 62388 | [62388-net-versus-reversi.json](./62388-net-versus-reversi.json) |
 | Net Versus Shogi | 78078 | [78078-net-versus-shogi.json](./78078-net-versus-shogi.json) |
-| Net_Defender | 186356 | [186356-net-defender.json](./186356-net-defender.json) |
 | Net-tac-toe | 276723 | [276723-net-tac-toe.json](./276723-net-tac-toe.json) |
 | NET:Zone | 92924 | [92924-net-zone.json](./92924-net-zone.json) |
 | Net.Attack(): Code or Die! | 315353 | [315353-net-attack-code-or-die.json](./315353-net-attack-code-or-die.json) |
@@ -1986,8 +1937,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nethercard Kingdom | 182870 | [182870-nethercard-kingdom.json](./182870-nethercard-kingdom.json) |
 | Nethergate | 94652 | [94652-nethergate.json](./94652-nethergate.json) |
 | Netherside | 152364 | [152364-netherside.json](./152364-netherside.json) |
-| Netherspace | 190942 | [190942-netherspace.json](./190942-netherspace.json) |
-| Netherspace 2 | 186474 | [186474-netherspace-2.json](./186474-netherspace-2.json) |
 | Netherworld | 113403 | [113403-netherworld.json](./113403-netherworld.json) |
 | Netherworld | 12451 | [12451-netherworld.json](./12451-netherworld.json) |
 | Netherworld Covenant | 317973 | [317973-netherworld-covenant.json](./317973-netherworld-covenant.json) |
@@ -2028,8 +1977,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Networking Event Simulator | 177799 | [177799-networking-event-simulator.json](./177799-networking-event-simulator.json) |
 | Networm | 34333 | [34333-networm.json](./34333-networm.json) |
 | Neugier: Umi to Kaze no Kodou | 15848 | [15848-neugier-umi-to-kaze-no-kodou.json](./15848-neugier-umi-to-kaze-no-kodou.json) |
-| Neura Mechanicus | 189030 | [189030-neura-mechanicus.json](./189030-neura-mechanicus.json) |
-| NeuraGun | 187699 | [187699-neuragun.json](./187699-neuragun.json) |
 | Neural Defense | 437793 | [437793-neural-defense.json](./437793-neural-defense.json) |
 | Neural Dominion | 318543 | [318543-neural-dominion.json](./318543-neural-dominion.json) |
 | Neural Gear | 93545 | [93545-neural-gear.json](./93545-neural-gear.json) |
@@ -2061,7 +2008,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeuroSlicers | 108179 | [108179-neuroslicers.json](./108179-neuroslicers.json) |
 | NeuroVoider: Deluxe Edition | 53413 | [53413-neurovoider-deluxe-edition.json](./53413-neurovoider-deluxe-edition.json) |
 | Neurowake | 41896 | [41896-neurowake.json](./41896-neurowake.json) |
-| NeuroWorm | 190812 | [190812-neuroworm.json](./190812-neuroworm.json) |
 | Neuroza | 335867 | [335867-neuroza.json](./335867-neuroza.json) |
 | Neutopia | 28524 | [28524-neutopia.json](./28524-neutopia.json) |
 | Neutopia II | 28523 | [28523-neutopia-ii.json](./28523-neutopia-ii.json) |
@@ -2078,7 +2024,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nevaeh | 132962 | [132962-nevaeh.json](./132962-nevaeh.json) |
 | Nevasca | 273547 | [273547-nevasca.json](./273547-nevasca.json) |
 | Neve | 254807 | [254807-neve.json](./254807-neve.json) |
-| Nevedomo | 187193 | [187193-nevedomo.json](./187193-nevedomo.json) |
 | Neven | 75205 | [75205-neven.json](./75205-neven.json) |
 | Never Alone 2 | 296835 | [296835-never-alone-2.json](./296835-never-alone-2.json) |
 | Never Alone: Arctic Collection | 46702 | [46702-never-alone-arctic-collection.json](./46702-never-alone-arctic-collection.json) |
@@ -2125,7 +2070,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NeverEnding Legacy | 96247 | [96247-neverending-legacy.json](./96247-neverending-legacy.json) |
 | Neverending Light | 279906 | [279906-neverending-light.json](./279906-neverending-light.json) |
 | Neverending Nightmares | 8138 | [8138-neverending-nightmares.json](./8138-neverending-nightmares.json) |
-| Neverest | 184161 | [184161-neverest.json](./184161-neverest.json) |
 | Neverfix Station | 148737 | [148737-neverfix-station.json](./148737-neverfix-station.json) |
 | NeverGoingHome | 298064 | [298064-nevergoinghome.json](./298064-nevergoinghome.json) |
 | NeverGone | 39003 | [39003-nevergone.json](./39003-nevergone.json) |
@@ -2152,10 +2096,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Neversong & Pinstripe | 144728 | [144728-neversong-and-pinstripe.json](./144728-neversong-and-pinstripe.json) |
 | Neversong: Collector's Edition | 139840 | [139840-neversong-collectors-edition.json](./139840-neversong-collectors-edition.json) |
 | Neversong: Coma HD | 174462 | [174462-neversong-coma-hd.json](./174462-neversong-coma-hd.json) |
-| Neverspring Chronicles | 188894 | [188894-neverspring-chronicles.json](./188894-neverspring-chronicles.json) |
-| Nevertales: Faryon | 187926 | [187926-nevertales-faryon.json](./187926-nevertales-faryon.json) |
 | Nevertales: Faryon - Collector's Edition | 170190 | [170190-nevertales-faryon-collectors-edition.json](./170190-nevertales-faryon-collectors-edition.json) |
-| Nevertales: Forgotten Pages | 187919 | [187919-nevertales-forgotten-pages.json](./187919-nevertales-forgotten-pages.json) |
 | Nevertales: Hearthbridge Cabinet | 140200 | [140200-nevertales-hearthbridge-cabinet.json](./140200-nevertales-hearthbridge-cabinet.json) |
 | Nevertales: Hearthbridge Cabinet - Collector's Edition | 132557 | [132557-nevertales-hearthbridge-cabinet-collectors-edition.json](./132557-nevertales-hearthbridge-cabinet-collectors-edition.json) |
 | Nevertales: Legends | 103736 | [103736-nevertales-legends.json](./103736-nevertales-legends.json) |
@@ -2166,7 +2107,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nevertales: Smoke and Mirrors | 140202 | [140202-nevertales-smoke-and-mirrors.json](./140202-nevertales-smoke-and-mirrors.json) |
 | Nevertales: Smoke and Mirrors - Collector's Edition | 28615 | [28615-nevertales-smoke-and-mirrors-collectors-edition.json](./28615-nevertales-smoke-and-mirrors-collectors-edition.json) |
 | Nevertales: Smoke and Mirrors HD | 108459 | [108459-nevertales-smoke-and-mirrors-hd.json](./108459-nevertales-smoke-and-mirrors-hd.json) |
-| Nevertales: The Abomination | 187941 | [187941-nevertales-the-abomination.json](./187941-nevertales-the-abomination.json) |
 | Nevertales: The Beauty Within | 140203 | [140203-nevertales-the-beauty-within.json](./140203-nevertales-the-beauty-within.json) |
 | Nevertales: The Beauty Within - Collector's Edition | 32786 | [32786-nevertales-the-beauty-within-collectors-edition.json](./32786-nevertales-the-beauty-within-collectors-edition.json) |
 | Neverwards | 342159 | [342159-neverwards.json](./342159-neverwards.json) |
@@ -2237,7 +2177,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Day | 249973 | [249973-new-day.json](./249973-new-day.json) |
 | New Deal or No Deal | 242375 | [242375-new-deal-or-no-deal.json](./242375-new-deal-or-no-deal.json) |
 | New Earth | 275716 | [275716-new-earth.json](./275716-new-earth.json) |
-| New Eitango Target 1900 DS | 186732 | [186732-new-eitango-target-1900-ds.json](./186732-new-eitango-target-1900-ds.json) |
 | New Empire of Angels | 56123 | [56123-new-empire-of-angels.json](./56123-new-empire-of-angels.json) |
 | New Empire of Angels: Mobile | 56120 | [56120-new-empire-of-angels-mobile.json](./56120-new-empire-of-angels-mobile.json) |
 | New England Detective: Breakfast in Boston | 119002 | [119002-new-england-detective-breakfast-in-boston.json](./119002-new-england-detective-breakfast-in-boston.json) |
@@ -2308,7 +2247,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Rally-X | 341272 | [341272-new-rally-x.json](./341272-new-rally-x.json) |
 | New Rally-X Arrangement | 178411 | [178411-new-rally-x-arrangement.json](./178411-new-rally-x-arrangement.json) |
 | New Retro Arcade: Neon | 22398 | [22398-new-retro-arcade-neon.json](./22398-new-retro-arcade-neon.json) |
-| New Revolution | 188398 | [188398-new-revolution.json](./188398-new-revolution.json) |
 | New Robinson | 117319 | [117319-new-robinson.json](./117319-new-robinson.json) |
 | New Romance of the Three Kingdoms | 111841 | [111841-new-romance-of-the-three-kingdoms.json](./111841-new-romance-of-the-three-kingdoms.json) |
 | New Roommania: Porori Seishun | 66226 | [66226-new-roommania-porori-seishun.json](./66226-new-roommania-porori-seishun.json) |
@@ -2370,10 +2308,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Super Mario World 2 | 438710 | [438710-new-super-mario-world-2.json](./438710-new-super-mario-world-2.json) |
 | New Super Mario World 2: Around the World | 148007 | [148007-new-super-mario-world-2-around-the-world.json](./148007-new-super-mario-world-2-around-the-world.json) |
 | New Survival Shooter! | 75548 | [75548-new-survival-shooter.json](./75548-new-survival-shooter.json) |
-| New Tab | 184587 | [184587-new-tab.json](./184587-new-tab.json) |
 | New Tales from the Borderlands | 214139 | [214139-new-tales-from-the-borderlands.json](./214139-new-tales-from-the-borderlands.json) |
 | New Tap Order 2 | 25748 | [25748-new-tap-order-2.json](./25748-new-tap-order-2.json) |
-| New Terra | 189077 | [189077-new-terra.json](./189077-new-terra.json) |
 | New Vegas Games | 72077 | [72077-new-vegas-games.json](./72077-new-vegas-games.json) |
 | New Warfare | 336830 | [336830-new-warfare.json](./336830-new-warfare.json) |
 | New Wheels John? | 71575 | [71575-new-wheels-john.json](./71575-new-wheels-john.json) |
@@ -2392,9 +2328,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Yankee 6: In Pharaoh's Court | 117096 | [117096-new-yankee-6-in-pharaohs-court.json](./117096-new-yankee-6-in-pharaohs-court.json) |
 | New Yankee 7: Deer Hunters | 117426 | [117426-new-yankee-7-deer-hunters.json](./117426-new-yankee-7-deer-hunters.json) |
 | New Yankee 8: Journey of Odysseus | 132546 | [132546-new-yankee-8-journey-of-odysseus.json](./132546-new-yankee-8-journey-of-odysseus.json) |
-| New Yankee 8: Journey of Odysseus - Collector’s Edition | 186970 | [186970-new-yankee-8-journey-of-odysseus-collector-s-edition.json](./186970-new-yankee-8-journey-of-odysseus-collector-s-edition.json) |
 | New Yankee 9: The Evil Spellbook | 166921 | [166921-new-yankee-9-the-evil-spellbook.json](./166921-new-yankee-9-the-evil-spellbook.json) |
-| New Yankee 9: The Evil Spellbook - Collector's Edition | 186975 | [186975-new-yankee-9-the-evil-spellbook-collectors-edition.json](./186975-new-yankee-9-the-evil-spellbook-collectors-edition.json) |
 | New Yankee in King Arthur's Court | 32989 | [32989-new-yankee-in-king-arthurs-court.json](./32989-new-yankee-in-king-arthurs-court.json) |
 | New Yankee in King Arthur's Court 2 | 31855 | [31855-new-yankee-in-king-arthurs-court-2.json](./31855-new-yankee-in-king-arthurs-court-2.json) |
 | New Yankee in King Arthur's Court 4 | 117825 | [117825-new-yankee-in-king-arthurs-court-4.json](./117825-new-yankee-in-king-arthurs-court-4.json) |
@@ -2408,12 +2342,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Yankee: Under the Genie's Thumb | 170500 | [170500-new-yankee-under-the-genies-thumb.json](./170500-new-yankee-under-the-genies-thumb.json) |
 | New Yatterman: Nandai Kandai Yajirobee | 37908 | [37908-new-yatterman-nandai-kandai-yajirobee.json](./37908-new-yatterman-nandai-kandai-yajirobee.json) |
 | New Year Break | 239726 | [239726-new-year-break.json](./239726-new-year-break.json) |
-| New Year Girls | 191085 | [191085-new-year-girls.json](./191085-new-year-girls.json) |
 | New Year Without Her | 436982 | [436982-new-year-without-her.json](./436982-new-year-without-her.json) |
 | New Year's Eve 2020 | 127187 | [127187-new-years-eve-2020.json](./127187-new-years-eve-2020.json) |
 | New Years 7016 | 137301 | [137301-new-years-7016.json](./137301-new-years-7016.json) |
 | New Years Eve Slaughter 2022 | 257416 | [257416-new-years-eve-slaughter-2022.json](./257416-new-years-eve-slaughter-2022.json) |
-| New York 2017 | 184192 | [184192-new-york-2017.json](./184192-new-york-2017.json) |
 | New York City | 25698 | [25698-new-york-city.json](./25698-new-york-city.json) |
 | New York Collection | 53416 | [53416-new-york-collection.json](./53416-new-york-collection.json) |
 | New York Mysteries | 53417 | [53417-new-york-mysteries.json](./53417-new-york-mysteries.json) |
@@ -2439,7 +2371,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | New Zealand Jigsaw Puzzles: Expansion Pack 3 | 276569 | [276569-new-zealand-jigsaw-puzzles-expansion-pack-3.json](./276569-new-zealand-jigsaw-puzzles-expansion-pack-3.json) |
 | New Zealand Story Revolution | 20666 | [20666-new-zealand-story-revolution.json](./20666-new-zealand-story-revolution.json) |
 | New Zombie | 274473 | [274473-new-zombie.json](./274473-new-zombie.json) |
-| New! SMW2 Yoshi's Island | 186135 | [186135-new-smw2-yoshis-island.json](./186135-new-smw2-yoshis-island.json) |
 | Newbery Winners: Bridge to Terabithia | 339677 | [339677-newbery-winners-bridge-to-terabithia.json](./339677-newbery-winners-bridge-to-terabithia.json) |
 | Newbie Dentist Simulator | 433056 | [433056-newbie-dentist-simulator.json](./433056-newbie-dentist-simulator.json) |
 | NewCity | 137816 | [137816-newcity.json](./137816-newcity.json) |
@@ -2458,7 +2389,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Newer: Summer Sun | 132847 | [132847-newer-summer-sun.json](./132847-newer-summer-sun.json) |
 | Newfound Courage | 107924 | [107924-newfound-courage.json](./107924-newfound-courage.json) |
 | Newfound Courage: Winter's Fair | 151063 | [151063-newfound-courage-winters-fair.json](./151063-newfound-courage-winters-fair.json) |
-| Newgothic Movement 1 | 186762 | [186762-newgothic-movement-1.json](./186762-newgothic-movement-1.json) |
 | Newgothic Movement 2 | 275571 | [275571-newgothic-movement-2.json](./275571-newgothic-movement-2.json) |
 | Newgrounds High Visual Novel | 141429 | [141429-newgrounds-high-visual-novel.json](./141429-newgrounds-high-visual-novel.json) |
 | Newgrounds Rumble | 92467 | [92467-newgrounds-rumble.json](./92467-newgrounds-rumble.json) |
@@ -2477,7 +2407,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Newton | 113932 | [113932-newton.json](./113932-newton.json) |
 | Newton and the Apple Tree | 102449 | [102449-newton-and-the-apple-tree.json](./102449-newton-and-the-apple-tree.json) |
 | Newton Glitch | 436686 | [436686-newton-glitch.json](./436686-newton-glitch.json) |
-| Newton Going Home | 187388 | [187388-newton-going-home.json](./187388-newton-going-home.json) |
 | Newton Museum - Kyouryuu Nendaiki Zenpen | 63961 | [63961-newton-museum-kyouryuu-nendaiki-zenpen.json](./63961-newton-museum-kyouryuu-nendaiki-zenpen.json) |
 | Newton Museum: Kyouryuu Nendaiki Kouhen | 63960 | [63960-newton-museum-kyouryuu-nendaiki-kouhen.json](./63960-newton-museum-kyouryuu-nendaiki-kouhen.json) |
 | Newton vs. The Horde | 84698 | [84698-newton-vs-the-horde.json](./84698-newton-vs-the-horde.json) |
@@ -2486,7 +2415,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Newton's House of Forces | 163948 | [163948-newtons-house-of-forces.json](./163948-newtons-house-of-forces.json) |
 | Newton's Law | 101895 | [101895-newtons-law.json](./101895-newtons-law.json) |
 | Newton's Life at Home: Pixel Art Jigsaw Puzzle | 162219 | [162219-newtons-life-at-home-pixel-art-jigsaw-puzzle.json](./162219-newtons-life-at-home-pixel-art-jigsaw-puzzle.json) |
-| Newtonian Horror | 184486 | [184486-newtonian-horror.json](./184486-newtonian-horror.json) |
 | Newtonian Inversion | 145260 | [145260-newtonian-inversion.json](./145260-newtonian-inversion.json) |
 | Newtonica | 257491 | [257491-newtonica.json](./257491-newtonica.json) |
 | Newtonica2 | 77116 | [77116-newtonica2.json](./77116-newtonica2.json) |
@@ -2505,7 +2433,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nexonauts | 336563 | [336563-nexonauts.json](./336563-nexonauts.json) |
 | Nexoria: Dungeon Rogue Heroes | 128859 | [128859-nexoria-dungeon-rogue-heroes.json](./128859-nexoria-dungeon-rogue-heroes.json) |
 | Next Door | 148067 | [148067-next-door.json](./148067-next-door.json) |
-| Next Door: An Eternal World | 188411 | [188411-next-door-an-eternal-world.json](./188411-next-door-an-eternal-world.json) |
 | Next Earth: The Journey Trilogy | 149568 | [149568-next-earth-the-journey-trilogy.json](./149568-next-earth-the-journey-trilogy.json) |
 | Next Floor | 276974 | [276974-next-floor.json](./276974-next-floor.json) |
 | Next Generation Soccer Coach | 173025 | [173025-next-generation-soccer-coach.json](./173025-next-generation-soccer-coach.json) |
@@ -2521,7 +2448,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Next Player | 337363 | [337363-next-player.json](./337363-next-player.json) |
 | Next Space Rebels | 152256 | [152256-next-space-rebels.json](./152256-next-space-rebels.json) |
 | Next Spades | 88674 | [88674-next-spades.json](./88674-next-spades.json) |
-| Next Station: Jianghu | 188403 | [188403-next-station-jianghu.json](./188403-next-station-jianghu.json) |
 | Next Station: Zombies | 255278 | [255278-next-station-zombies.json](./255278-next-station-zombies.json) |
 | Next Step | 178655 | [178655-next-step.json](./178655-next-step.json) |
 | Next Stop | 87314 | [87314-next-stop.json](./87314-next-stop.json) |
@@ -2797,7 +2723,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ni no Kuni: Wrath of the White Witch | 1864 | [1864-ni-no-kuni-wrath-of-the-white-witch.json](./1864-ni-no-kuni-wrath-of-the-white-witch.json) |
 | Ni no Kuni: Wrath of the White Witch Remastered | 119390 | [119390-ni-no-kuni-wrath-of-the-white-witch-remastered.json](./119390-ni-no-kuni-wrath-of-the-white-witch-remastered.json) |
 | Ni'mRoD | 256818 | [256818-nimrod.json](./256818-nimrod.json) |
-| Nia in Mushroom World | 185511 | [185511-nia-in-mushroom-world.json](./185511-nia-in-mushroom-world.json) |
 | Niara: Rebellion of the King Visual Novel RPG | 118648 | [118648-niara-rebellion-of-the-king-visual-novel-rpg.json](./118648-niara-rebellion-of-the-king-visual-novel-rpg.json) |
 | Nib, the Pen is Mightier AS a Sword | 141011 | [141011-nib-the-pen-is-mightier-as-a-sword.json](./141011-nib-the-pen-is-mightier-as-a-sword.json) |
 | Nibansen Plus | 295470 | [295470-nibansen-plus.json](./295470-nibansen-plus.json) |
@@ -2811,12 +2736,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nibiru | 120155 | [120155-nibiru.json](./120155-nibiru.json) |
 | Nibiru Voyage | 161559 | [161559-nibiru-voyage.json](./161559-nibiru-voyage.json) |
 | Nibiru: Age of Secrets | 24263 | [24263-nibiru-age-of-secrets.json](./24263-nibiru-age-of-secrets.json) |
-| Nibiruman: 2080 | 185503 | [185503-nibiruman-2080.json](./185503-nibiruman-2080.json) |
 | Nibû | 112753 | [112753-nibu.json](./112753-nibu.json) |
 | Nice Bowling | 129953 | [129953-nice-bowling.json](./129953-nice-bowling.json) |
 | Nice de Shot: World Course Selections | 37907 | [37907-nice-de-shot-world-course-selections.json](./37907-nice-de-shot-world-course-selections.json) |
 | Nice Dice - 3D dice roller | 102724 | [102724-nice-dice-3d-dice-roller.json](./102724-nice-dice-3d-dice-roller.json) |
-| Nice Girl Like Me | 187587 | [187587-nice-girl-like-me.json](./187587-nice-girl-like-me.json) |
 | Nice Jumper | 121280 | [121280-nice-jumper.json](./121280-nice-jumper.json) |
 | Nice Mario 75 | 294791 | [294791-nice-mario-75.json](./294791-nice-mario-75.json) |
 | Nice On | 37563 | [37563-nice-on.json](./37563-nice-on.json) |
@@ -2939,7 +2862,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Niffelheim: Odin's Blessing | 167841 | [167841-niffelheim-odins-blessing.json](./167841-niffelheim-odins-blessing.json) |
 | Nifferia | 433816 | [433816-nifferia.json](./433816-nifferia.json) |
 | Niflhel Survival | 152594 | [152594-niflhel-survival.json](./152594-niflhel-survival.json) |
-| Nifty League | 184289 | [184289-nifty-league.json](./184289-nifty-league.json) |
 | NiftyVille | 178174 | [178174-niftyville.json](./178174-niftyville.json) |
 | Nigaoe Artist | 84420 | [84420-nigaoe-artist.json](./84420-nigaoe-artist.json) |
 | Nigate Tale | 139175 | [139175-nigate-tale.json](./139175-nigate-tale.json) |
@@ -2976,7 +2898,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Catcher | 116079 | [116079-night-catcher.json](./116079-night-catcher.json) |
 | Night City | 57600 | [57600-night-city.json](./57600-night-city.json) |
 | Night City Tokyo Drift: Clumsy Ninja Chasing Cars | 102752 | [102752-night-city-tokyo-drift-clumsy-ninja-chasing-cars.json](./102752-night-city-tokyo-drift-clumsy-ninja-chasing-cars.json) |
-| Night Class: A Vampire Story | 184763 | [184763-night-class-a-vampire-story.json](./184763-night-class-a-vampire-story.json) |
 | Night Creatures | 42103 | [42103-night-creatures.json](./42103-night-creatures.json) |
 | Night Creatures | 433925 | [433925-night-creatures.json](./433925-night-creatures.json) |
 | Night Crisis | 113838 | [113838-night-crisis.json](./113838-night-crisis.json) |
@@ -3018,7 +2939,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night in the Woods: Longest Night | 55865 | [55865-night-in-the-woods-longest-night.json](./55865-night-in-the-woods-longest-night.json) |
 | Night in the Woods: Lost Constellation | 60719 | [60719-night-in-the-woods-lost-constellation.json](./60719-night-in-the-woods-lost-constellation.json) |
 | Night in the Woods: Weird Autumn Edition | 75249 | [75249-night-in-the-woods-weird-autumn-edition.json](./75249-night-in-the-woods-weird-autumn-edition.json) |
-| Night Intruders | 184089 | [184089-night-intruders.json](./184089-night-intruders.json) |
 | Night Invasion | 176292 | [176292-night-invasion.json](./176292-night-invasion.json) |
 | Night is Coming | 115576 | [115576-night-is-coming.json](./115576-night-is-coming.json) |
 | Night is Coming: Wrath of the Woods | 336551 | [336551-night-is-coming-wrath-of-the-woods.json](./336551-night-is-coming-wrath-of-the-woods.json) |
@@ -3094,17 +3014,14 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Slave | 45974 | [45974-night-slave.json](./45974-night-slave.json) |
 | Night Spasm | 133049 | [133049-night-spasm.json](./133049-night-spasm.json) |
 | Night Stalker | 5690 | [5690-night-stalker.json](./5690-night-stalker.json) |
-| Night Stalkers | 190128 | [190128-night-stalkers.json](./190128-night-stalkers.json) |
 | Night Star | 83349 | [83349-night-star.json](./83349-night-star.json) |
 | Night Stocker | 37329 | [37329-night-stocker.json](./37329-night-stocker.json) |
 | Night Stones | 239711 | [239711-night-stones.json](./239711-night-stones.json) |
-| Night Strike Infiltrators | 185388 | [185388-night-strike-infiltrators.json](./185388-night-strike-infiltrators.json) |
 | Night Striker | 37324 | [37324-night-striker.json](./37324-night-striker.json) |
 | Night Tail | 150902 | [150902-night-tail.json](./150902-night-tail.json) |
 | Night Terrors | 176555 | [176555-night-terrors.json](./176555-night-terrors.json) |
 | Night Terrors | 252436 | [252436-night-terrors.json](./252436-night-terrors.json) |
 | Night Terrors: Bloody Mary | 111439 | [111439-night-terrors-bloody-mary.json](./111439-night-terrors-bloody-mary.json) |
-| Night Tide | 184323 | [184323-night-tide.json](./184323-night-tide.json) |
 | Night Trap | 179569 | [179569-night-trap.json](./179569-night-trap.json) |
 | Night Trap | 2486 | [2486-night-trap.json](./2486-night-trap.json) |
 | Night Trap | 298556 | [298556-night-trap.json](./298556-night-trap.json) |
@@ -3253,11 +3170,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nightmare Zapping | 252277 | [252277-nightmare-zapping.json](./252277-nightmare-zapping.json) |
 | Nightmare Zone | 143250 | [143250-nightmare-zone.json](./143250-nightmare-zone.json) |
 | Nightmare: The Elemental Curse | 25123 | [25123-nightmare-the-elemental-curse.json](./25123-nightmare-the-elemental-curse.json) |
-| Nightmare: The Lunatic | 186025 | [186025-nightmare-the-lunatic.json](./186025-nightmare-the-lunatic.json) |
 | Nightmare: The Origins | 173218 | [173218-nightmare-the-origins.json](./173218-nightmare-the-origins.json) |
 | Nightmare's Revenge | 322006 | [322006-nightmares-revenge.json](./322006-nightmares-revenge.json) |
 | NightmareBullet | 105364 | [105364-nightmarebullet.json](./105364-nightmarebullet.json) |
-| Nightmares | 191330 | [191330-nightmares.json](./191330-nightmares.json) |
 | Nightmares | 238542 | [238542-nightmares.json](./238542-nightmares.json) |
 | Nightmares Awake | 340279 | [340279-nightmares-awake.json](./340279-nightmares-awake.json) |
 | Nightmares Before Disney | 242467 | [242467-nightmares-before-disney.json](./242467-nightmares-before-disney.json) |
@@ -3352,12 +3267,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nihon Pro Mahjong Kishikai Kanshuu: Pro ni naru Mahjong DS | 131600 | [131600-nihon-pro-mahjong-kishikai-kanshuu-pro-ni-naru-mahjong-ds.json](./131600-nihon-pro-mahjong-kishikai-kanshuu-pro-ni-naru-mahjong-ds.json) |
 | Nihon Pro Mahjong Renmei: Kounin Dojo Yaburi | 82269 | [82269-nihon-pro-mahjong-renmei-kounin-dojo-yaburi.json](./82269-nihon-pro-mahjong-renmei-kounin-dojo-yaburi.json) |
 | Nihon Sumo Kyokai Kounin: Nihon Oozumou Gekitou Honbasho-hen | 318502 | [318502-nihon-sumo-kyokai-kounin-nihon-oozumou-gekitou-honbasho-hen.json](./318502-nihon-sumo-kyokai-kounin-nihon-oozumou-gekitou-honbasho-hen.json) |
-| Nihongo Heroes | 191137 | [191137-nihongo-heroes.json](./191137-nihongo-heroes.json) |
 | Nihongo Quest: N5 | 143704 | [143704-nihongo-quest-n5.json](./143704-nihongo-quest-n5.json) |
 | Nihongo School | 257106 | [257106-nihongo-school.json](./257106-nihongo-school.json) |
 | NiHonGoToKi | 116088 | [116088-nihongotoki.json](./116088-nihongotoki.json) |
 | Nihonkai Daikaisen | 60737 | [60737-nihonkai-daikaisen.json](./60737-nihonkai-daikaisen.json) |
-| Niiikotopia: Sky Fall | 191169 | [191169-niiikotopia-sky-fall.json](./191169-niiikotopia-sky-fall.json) |
 | Niinamigota | 150816 | [150816-niinamigota.json](./150816-niinamigota.json) |
 | Niizuma ha Tifa | 83385 | [83385-niizuma-ha-tifa.json](./83385-niizuma-ha-tifa.json) |
 | Niizuma wa Mahou Shoujo | 77902 | [77902-niizuma-wa-mahou-shoujo.json](./77902-niizuma-wa-mahou-shoujo.json) |
@@ -3369,7 +3282,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nijikoi no Houkakou | 129248 | [129248-nijikoi-no-houkakou.json](./129248-nijikoi-no-houkakou.json) |
 | Nijowari: Where Angels Fall | 126262 | [126262-nijowari-where-angels-fall.json](./126262-nijowari-where-angels-fall.json) |
 | Nijuu Yuumu | 167127 | [167127-nijuu-yuumu.json](./167127-nijuu-yuumu.json) |
-| Nika | 185456 | [185456-nika.json](./185456-nika.json) |
 | Nikakudori Reborn | 87926 | [87926-nikakudori-reborn.json](./87926-nikakudori-reborn.json) |
 | Nikakudori Solitaire | 89851 | [89851-nikakudori-solitaire.json](./89851-nikakudori-solitaire.json) |
 | Nikhil Murthy's Syphilisation | 165742 | [165742-nikhil-murthys-syphilisation.json](./165742-nikhil-murthys-syphilisation.json) |
@@ -3454,7 +3366,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nine Chronicles | 132342 | [132342-nine-chronicles.json](./132342-nine-chronicles.json) |
 | Nine Days | 273811 | [273811-nine-days.json](./273811-nine-days.json) |
 | Nine Errand | 274512 | [274512-nine-errand.json](./274512-nine-errand.json) |
-| Nine Hearts | 187773 | [187773-nine-hearts.json](./187773-nine-hearts.json) |
 | Nine Hole Ninja | 298818 | [298818-nine-hole-ninja.json](./298818-nine-hole-ninja.json) |
 | Nine Hours, Nine Persons, Nine Doors | 9543 | [9543-nine-hours-nine-persons-nine-doors.json](./9543-nine-hours-nine-persons-nine-doors.json) |
 | Nine Lives | 139614 | [139614-nine-lives.json](./139614-nine-lives.json) |
@@ -3484,7 +3395,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninepin Bowling | 54251 | [54251-ninepin-bowling.json](./54251-ninepin-bowling.json) |
 | Nines | 131745 | [131745-nines.json](./131745-nines.json) |
 | Nineteen | 128654 | [128654-nineteen.json](./128654-nineteen.json) |
-| Nineteen | 187712 | [187712-nineteen.json](./187712-nineteen.json) |
 | Ninety Days | 149683 | [149683-ninety-days.json](./149683-ninety-days.json) |
 | Ninety Nine | 28229 | [28229-ninety-nine.json](./28229-ninety-nine.json) |
 | Ninety Thousand Acres | 321499 | [321499-ninety-thousand-acres.json](./321499-ninety-thousand-acres.json) |
@@ -3510,7 +3420,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninja Battle Heroes | 24564 | [24564-ninja-battle-heroes.json](./24564-ninja-battle-heroes.json) |
 | Ninja Blade | 7121 | [7121-ninja-blade.json](./7121-ninja-blade.json) |
 | Ninja Blade: Enhanced Edition | 436590 | [436590-ninja-blade-enhanced-edition.json](./436590-ninja-blade-enhanced-edition.json) |
-| Ninja Blast | 190809 | [190809-ninja-blast.json](./190809-ninja-blast.json) |
 | Ninja Box | 112080 | [112080-ninja-box.json](./112080-ninja-box.json) |
 | Ninja Boy | 48967 | [48967-ninja-boy.json](./48967-ninja-boy.json) |
 | Ninja Boy 2 | 48966 | [48966-ninja-boy-2.json](./48966-ninja-boy-2.json) |
@@ -3616,7 +3525,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninja JaJaMaru-kun | 48455 | [48455-ninja-jajamaru-kun.json](./48455-ninja-jajamaru-kun.json) |
 | Ninja Jajamaru-kun Ranbu | 296027 | [296027-ninja-jajamaru-kun-ranbu.json](./296027-ninja-jajamaru-kun-ranbu.json) |
 | Ninja JaJaMaru-kun: Onigiri Ninpou-chou | 74780 | [74780-ninja-jajamaru-kun-onigiri-ninpou-chou.json](./74780-ninja-jajamaru-kun-onigiri-ninpou-chou.json) |
-| Ninja JaJaMaru-kun: Onigiri Ninpou-chou Gold | 187028 | [187028-ninja-jajamaru-kun-onigiri-ninpou-chou-gold.json](./187028-ninja-jajamaru-kun-onigiri-ninpou-chou-gold.json) |
 | Ninja JaJaMaru-kun: Sakura-hime to Karyu no Himitsu | 62207 | [62207-ninja-jajamaru-kun-sakura-hime-to-karyu-no-himitsu.json](./62207-ninja-jajamaru-kun-sakura-hime-to-karyu-no-himitsu.json) |
 | Ninja JaJaMaru: Ginga Daisakusen | 48454 | [48454-ninja-jajamaru-ginga-daisakusen.json](./48454-ninja-jajamaru-ginga-daisakusen.json) |
 | Ninja JaJaMaru: Retro Collection | 237557 | [237557-ninja-jajamaru-retro-collection.json](./237557-ninja-jajamaru-retro-collection.json) |
@@ -3690,7 +3598,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninja Simulator | 136592 | [136592-ninja-simulator.json](./136592-ninja-simulator.json) |
 | Ninja Slayer: Neo-Saitama In Flames | 298395 | [298395-ninja-slayer-neo-saitama-in-flames.json](./298395-ninja-slayer-neo-saitama-in-flames.json) |
 | Ninja Soldier | 96154 | [96154-ninja-soldier.json](./96154-ninja-soldier.json) |
-| Ninja Soul | 189210 | [189210-ninja-soul.json](./189210-ninja-soul.json) |
 | Ninja SpeedRush | 104930 | [104930-ninja-speedrush.json](./104930-ninja-speedrush.json) |
 | Ninja Spinki Challenges!! | 56904 | [56904-ninja-spinki-challenges.json](./56904-ninja-spinki-challenges.json) |
 | Ninja Spirit | 6819 | [6819-ninja-spirit.json](./6819-ninja-spirit.json) |
@@ -3765,10 +3672,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ninkyo Dantai | 300496 | [300496-ninkyo-dantai.json](./300496-ninkyo-dantai.json) |
 | NinMaki | 149942 | [149942-ninmaki.json](./149942-ninmaki.json) |
 | Ninmarch | 437934 | [437934-ninmarch.json](./437934-ninmarch.json) |
-| Ninneko | 188206 | [188206-ninneko.json](./188206-ninneko.json) |
 | Ninnin | 255491 | [255491-ninnin.json](./255491-ninnin.json) |
 | NinNinDays | 122518 | [122518-ninnindays.json](./122518-ninnindays.json) |
-| NinNinDays2 | 186695 | [186695-ninnindays2.json](./186695-ninnindays2.json) |
 | Nino Maze Lofi | 150934 | [150934-nino-maze-lofi.json](./150934-nino-maze-lofi.json) |
 | Niñoid | 339693 | [339693-ninoid.json](./339693-ninoid.json) |
 | Ninpaw | 296320 | [296320-ninpaw.json](./296320-ninpaw.json) |
@@ -3836,7 +3741,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nioh: Complete Edition - First-Press Limited Edition | 167111 | [167111-nioh-complete-edition-first-press-limited-edition.json](./167111-nioh-complete-edition-first-press-limited-edition.json) |
 | Nioh: Defiant Honor | 46777 | [46777-nioh-defiant-honor.json](./46777-nioh-defiant-honor.json) |
 | Nioh: Dragon of the North | 28366 | [28366-nioh-dragon-of-the-north.json](./28366-nioh-dragon-of-the-north.json) |
-| Nios | 189161 | [189161-nios.json](./189161-nios.json) |
 | Nip for Speed 2: Searching for Pussy | 342067 | [342067-nip-for-speed-2-searching-for-pussy.json](./342067-nip-for-speed-2-searching-for-pussy.json) |
 | NIPA | 336643 | [336643-nipa.json](./336643-nipa.json) |
 | Niplheim's Hunter - Branded Azel | 112834 | [112834-niplheims-hunter-branded-azel.json](./112834-niplheims-hunter-branded-azel.json) |
@@ -3895,14 +3799,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nitro Type | 56235 | [56235-nitro-type.json](./56235-nitro-type.json) |
 | NitroClash.io | 83294 | [83294-nitroclash-io.json](./83294-nitroclash-io.json) |
 | Nitroglycerin | 272104 | [272104-nitroglycerin.json](./272104-nitroglycerin.json) |
-| Nitrojet | 190327 | [190327-nitrojet.json](./190327-nitrojet.json) |
 | Nitrome Must Die | 141775 | [141775-nitrome-must-die.json](./141775-nitrome-must-die.json) |
 | Nitroneers | 120021 | [120021-nitroneers.json](./120021-nitroneers.json) |
 | Nitroplus Blasterz: Heroines Infinite Duel | 13552 | [13552-nitroplus-blasterz-heroines-infinite-duel.json](./13552-nitroplus-blasterz-heroines-infinite-duel.json) |
 | Nitroplus Blasterz: Heroines Infinite Duel - Limited Edition | 167134 | [167134-nitroplus-blasterz-heroines-infinite-duel-limited-edition.json](./167134-nitroplus-blasterz-heroines-infinite-duel-limited-edition.json) |
 | NitroStreet Racing | 433586 | [433586-nitrostreet-racing.json](./433586-nitrostreet-racing.json) |
 | NitroStreet Racing 2 | 433982 | [433982-nitrostreet-racing-2.json](./433982-nitrostreet-racing-2.json) |
-| Nitroverse | 189806 | [189806-nitroverse.json](./189806-nitroverse.json) |
 | Nitto 1320 Legends | 79962 | [79962-nitto-1320-legends.json](./79962-nitto-1320-legends.json) |
 | NiuMa | 339085 | [339085-niuma.json](./339085-niuma.json) |
 | Niut | 340104 | [340104-niut.json](./340104-niut.json) |
@@ -3910,7 +3812,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Niva | 341480 | [341480-niva.json](./341480-niva.json) |
 | Niva | 97303 | [97303-niva.json](./97303-niva.json) |
 | Nivalis Nights | 203301 | [203301-nivalis-nights.json](./203301-nivalis-nights.json) |
-| Nivearum | 184183 | [184183-nivearum.json](./184183-nivearum.json) |
 | Niwa: Japanese Garden Simulator | 275420 | [275420-niwa-japanese-garden-simulator.json](./275420-niwa-japanese-garden-simulator.json) |
 | Nix Umbra | 158504 | [158504-nix-umbra.json](./158504-nix-umbra.json) |
 | Nix: Ashes of the Phoenix | 242601 | [242601-nix-ashes-of-the-phoenix.json](./242601-nix-ashes-of-the-phoenix.json) |
@@ -3942,12 +3843,10 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Chance | 146866 | [146866-no-chance.json](./146866-no-chance.json) |
 | No Clue VR | 28669 | [28669-no-clue-vr.json](./28669-no-clue-vr.json) |
 | No Cortarás a tu Hermana con el Filo de Esta Espada | 135690 | [135690-no-cortaras-a-tu-hermana-con-el-filo-de-esta-espada.json](./135690-no-cortaras-a-tu-hermana-con-el-filo-de-esta-espada.json) |
-| No Crooks on Christmas | 184537 | [184537-no-crooks-on-christmas.json](./184537-no-crooks-on-christmas.json) |
 | No Crossing | 111855 | [111855-no-crossing.json](./111855-no-crossing.json) |
 | No Crying in Baseball | 180514 | [180514-no-crying-in-baseball.json](./180514-no-crying-in-baseball.json) |
 | No Cure | 150291 | [150291-no-cure.json](./150291-no-cure.json) |
 | No Cure 2 | 158195 | [158195-no-cure-2.json](./158195-no-cure-2.json) |
-| No Deck? No Dice? | 184471 | [184471-no-deck-no-dice.json](./184471-no-deck-no-dice.json) |
 | No Delivery | 126150 | [126150-no-delivery.json](./126150-no-delivery.json) |
 | No Destination | 135941 | [135941-no-destination.json](./135941-no-destination.json) |
 | No Ducks Given | 317707 | [317707-no-ducks-given.json](./317707-no-ducks-given.json) |
@@ -3957,7 +3856,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Escape | 76746 | [76746-no-escape.json](./76746-no-escape.json) |
 | No Escape Saga | 146540 | [146540-no-escape-saga.json](./146540-no-escape-saga.json) |
 | No Escape! | 18672 | [18672-no-escape.json](./18672-no-escape.json) |
-| No Excavation Needed | 184552 | [184552-no-excavation-needed.json](./184552-no-excavation-needed.json) |
 | No Exit | 370749 | [370749-no-exit.json](./370749-no-exit.json) |
 | No Exit | 374356 | [374356-no-exit.json](./374356-no-exit.json) |
 | No Exit | 93334 | [93334-no-exit.json](./93334-no-exit.json) |
@@ -3980,7 +3878,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Gravity | 72869 | [72869-no-gravity.json](./72869-no-gravity.json) |
 | No Gravity: The Plague Of Mind | 42846 | [42846-no-gravity-the-plague-of-mind.json](./42846-no-gravity-the-plague-of-mind.json) |
 | No Greater Glory: The American Civil War | 72017 | [72017-no-greater-glory-the-american-civil-war.json](./72017-no-greater-glory-the-american-civil-war.json) |
-| No Haste | 186510 | [186510-no-haste.json](./186510-no-haste.json) |
 | No Heroes | 62814 | [62814-no-heroes.json](./62814-no-heroes.json) |
 | No Heroes Allowed: No Puzzles Either! | 8663 | [8663-no-heroes-allowed-no-puzzles-either.json](./8663-no-heroes-allowed-no-puzzles-either.json) |
 | No Heroes Allowed! | 67381 | [67381-no-heroes-allowed.json](./67381-no-heroes-allowed.json) |
@@ -3990,10 +3887,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Hope | 149685 | [149685-no-hope.json](./149685-no-hope.json) |
 | No Horizon | 109572 | [109572-no-horizon.json](./109572-no-horizon.json) |
 | No Humanity | 152015 | [152015-no-humanity.json](./152015-no-humanity.json) |
-| No Internet Connection | 185315 | [185315-no-internet-connection.json](./185315-no-internet-connection.json) |
 | No King No Kingdom | 75606 | [75606-no-king-no-kingdom.json](./75606-no-king-no-kingdom.json) |
 | No King No Kingdom II | 272964 | [272964-no-king-no-kingdom-ii.json](./272964-no-king-no-kingdom-ii.json) |
-| No Leg Lenny | 187612 | [187612-no-leg-lenny.json](./187612-no-leg-lenny.json) |
 | No Light | 150684 | [150684-no-light.json](./150684-no-light.json) |
 | No Light | 155932 | [155932-no-light.json](./155932-no-light.json) |
 | No Limite | 140882 | [140882-no-limite.json](./140882-no-limite.json) |
@@ -4015,11 +3910,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No mans land | 37327 | [37327-no-mans-land.json](./37327-no-mans-land.json) |
 | No Mario's Sky | 23328 | [23328-no-marios-sky.json](./23328-no-marios-sky.json) |
 | No Me: The Future is Ours | 276753 | [276753-no-me-the-future-is-ours.json](./276753-no-me-the-future-is-ours.json) |
-| No Means No | 184688 | [184688-no-means-no.json](./184688-no-means-no.json) |
 | No Mercy | 431067 | [431067-no-mercy.json](./431067-no-mercy.json) |
 | No Meteors | 146070 | [146070-no-meteors.json](./146070-no-meteors.json) |
 | No Mice in Heaven | 438918 | [438918-no-mice-in-heaven.json](./438918-no-mice-in-heaven.json) |
-| No Momentum | 190979 | [190979-no-momentum.json](./190979-no-momentum.json) |
 | No More Buttons | 100695 | [100695-no-more-buttons.json](./100695-no-more-buttons.json) |
 | No More BzZz | 435429 | [435429-no-more-bzzz.json](./435429-no-more-bzzz.json) |
 | No More Future | 177912 | [177912-no-more-future.json](./177912-no-more-future.json) |
@@ -4034,7 +3927,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No More Inputs | 164913 | [164913-no-more-inputs.json](./164913-no-more-inputs.json) |
 | No More Kings | 134963 | [134963-no-more-kings.json](./134963-no-more-kings.json) |
 | No More Light | 151479 | [151479-no-more-light.json](./151479-no-more-light.json) |
-| No More Papers Please | 185237 | [185237-no-more-papers-please.json](./185237-no-more-papers-please.json) |
 | No More Plumbers | 65684 | [65684-no-more-plumbers.json](./65684-no-more-plumbers.json) |
 | No More Pop Music - Annihilation | 113145 | [113145-no-more-pop-music-annihilation.json](./113145-no-more-pop-music-annihilation.json) |
 | No More Rainbows | 168672 | [168672-no-more-rainbows.json](./168672-no-more-rainbows.json) |
@@ -4057,7 +3949,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No One Lives in Heaven: Digital Deluxe Edition | 167182 | [167182-no-one-lives-in-heaven-digital-deluxe-edition.json](./167182-no-one-lives-in-heaven-digital-deluxe-edition.json) |
 | No One Prays In Ovruch | 433652 | [433652-no-one-prays-in-ovruch.json](./433652-no-one-prays-in-ovruch.json) |
 | No One Survived: Military clothing | 337766 | [337766-no-one-survived-military-clothing.json](./337766-no-one-survived-military-clothing.json) |
-| No One's Earth | 189850 | [189850-no-ones-earth.json](./189850-no-ones-earth.json) |
 | No One's Escaped | 337886 | [337886-no-ones-escaped.json](./337886-no-ones-escaped.json) |
 | No Ordinary Elevator | 76666 | [76666-no-ordinary-elevator.json](./76666-no-ordinary-elevator.json) |
 | No Paint | 241813 | [241813-no-paint.json](./241813-no-paint.json) |
@@ -4075,7 +3966,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Pressure: Hive War | 274961 | [274961-no-pressure-hive-war.json](./274961-no-pressure-hive-war.json) |
 | No Prey, No Pay | 176458 | [176458-no-prey-no-pay.json](./176458-no-prey-no-pay.json) |
 | No Prospect Company | 99087 | [99087-no-prospect-company.json](./99087-no-prospect-company.json) |
-| No Rage Quit Dude | 190180 | [190180-no-rage-quit-dude.json](./190180-no-rage-quit-dude.json) |
 | No Reality | 130307 | [130307-no-reality.json](./130307-no-reality.json) |
 | No Recollection: Swimsuit DLC! | 315486 | [315486-no-recollection-swimsuit-dlc.json](./315486-no-recollection-swimsuit-dlc.json) |
 | No Report | 295503 | [295503-no-report.json](./295503-no-report.json) |
@@ -4116,7 +4006,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | No Transmission | 183070 | [183070-no-transmission.json](./183070-no-transmission.json) |
 | No Turning Back: The Pixel Art Action-Adventure Roguelike | 35547 | [35547-no-turning-back-the-pixel-art-action-adventure-roguelike.json](./35547-no-turning-back-the-pixel-art-action-adventure-roguelike.json) |
 | No Turning Back: The Pixel Art Action-Adventure Roguelike - Potions Starter Pack | 155266 | [155266-no-turning-back-the-pixel-art-action-adventure-roguelike-potions-starter-pack.json](./155266-no-turning-back-the-pixel-art-action-adventure-roguelike-potions-starter-pack.json) |
-| No Tyrant | 190119 | [190119-no-tyrant.json](./190119-no-tyrant.json) |
 | No Umbrellas Allowed | 137436 | [137436-no-umbrellas-allowed.json](./137436-no-umbrellas-allowed.json) |
 | No Water in Hell | 176714 | [176714-no-water-in-hell.json](./176714-no-water-in-hell.json) |
 | No Wave | 128583 | [128583-no-wave.json](./128583-no-wave.json) |
@@ -4178,7 +4067,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Noble's Life: Kingdom Reborn | 173301 | [173301-nobles-life-kingdom-reborn.json](./173301-nobles-life-kingdom-reborn.json) |
 | NobleEscape | 149953 | [149953-nobleescape.json](./149953-nobleescape.json) |
 | Noblemen: 1896 | 87611 | [87611-noblemen-1896.json](./87611-noblemen-1896.json) |
-| Nobodies: After Death | 190162 | [190162-nobodies-after-death.json](./190162-nobodies-after-death.json) |
 | Nobody Expects Exploding Immortal Pigeon | 337326 | [337326-nobody-expects-exploding-immortal-pigeon.json](./337326-nobody-expects-exploding-immortal-pigeon.json) |
 | Nobody Hotel | 409919 | [409919-nobody-hotel.json](./409919-nobody-hotel.json) |
 | Nobody Knows | 93797 | [93797-nobody-knows.json](./93797-nobody-knows.json) |
@@ -4293,14 +4181,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nocturne | 229636 | [229636-nocturne.json](./229636-nocturne.json) |
 | Nocturne | 4850 | [4850-nocturne.json](./4850-nocturne.json) |
 | Nocturne | 80411 | [80411-nocturne.json](./80411-nocturne.json) |
-| Nocturne 191 | 186712 | [186712-nocturne-191.json](./186712-nocturne-191.json) |
 | Nocturne in Yellow | 141870 | [141870-nocturne-in-yellow.json](./141870-nocturne-in-yellow.json) |
 | Nocturne of Nightmares | 299043 | [299043-nocturne-of-nightmares.json](./299043-nocturne-of-nightmares.json) |
 | Nocturne of Steel | 107893 | [107893-nocturne-of-steel.json](./107893-nocturne-of-steel.json) |
 | Nocturne: Prelude | 129986 | [129986-nocturne-prelude.json](./129986-nocturne-prelude.json) |
 | Nocturne: Rebirth | 122548 | [122548-nocturne-rebirth.json](./122548-nocturne-rebirth.json) |
 | Nocturnous | 128149 | [128149-nocturnous.json](./128149-nocturnous.json) |
-| Nod | 184700 | [184700-nod.json](./184700-nod.json) |
 | Nod If You Can Hear Me | 177824 | [177824-nod-if-you-can-hear-me.json](./177824-nod-if-you-can-hear-me.json) |
 | Nod: A Meditation on the Existential Pain of Becoming | 178941 | [178941-nod-a-meditation-on-the-existential-pain-of-becoming.json](./178941-nod-a-meditation-on-the-existential-pain-of-becoming.json) |
 | Nod3s | 23857 | [23857-nod3s.json](./23857-nod3s.json) |
@@ -4359,10 +4245,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nohra | 156659 | [156659-nohra.json](./156659-nohra.json) |
 | Nohzdyve | 123624 | [123624-nohzdyve.json](./123624-nohzdyve.json) |
 | Noir Chronicles: City of Crime | 83606 | [83606-noir-chronicles-city-of-crime.json](./83606-noir-chronicles-city-of-crime.json) |
-| Noir Detective | 185411 | [185411-noir-detective.json](./185411-noir-detective.json) |
 | Noir Fury | 138969 | [138969-noir-fury.json](./138969-noir-fury.json) |
 | Noir Punk | 150240 | [150240-noir-punk.json](./150240-noir-punk.json) |
-| Noir RPG | 188244 | [188244-noir-rpg.json](./188244-noir-rpg.json) |
 | Noir Syndrome | 17380 | [17380-noir-syndrome.json](./17380-noir-syndrome.json) |
 | Noir: A Shadowy Thriller | 3228 | [3228-noir-a-shadowy-thriller.json](./3228-noir-a-shadowy-thriller.json) |
 | Noiramore Academy | 317543 | [317543-noiramore-academy.json](./317543-noiramore-academy.json) |
@@ -4383,7 +4267,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Noisz: DM Ashura Level Pack | 317032 | [317032-noisz-dm-ashura-level-pack.json](./317032-noisz-dm-ashura-level-pack.json) |
 | Noisz: Episode G | 277681 | [277681-noisz-episode-g.json](./277681-noisz-episode-g.json) |
 | Noisz: Hyun Level Pack | 317031 | [317031-noisz-hyun-level-pack.json](./317031-noisz-hyun-level-pack.json) |
-| Noitanigami | 184184 | [184184-noitanigami.json](./184184-noitanigami.json) |
 | Noite Animal | 65627 | [65627-noite-animal.json](./65627-noite-animal.json) |
 | Noitu Love 2: Devolution | 16347 | [16347-noitu-love-2-devolution.json](./16347-noitu-love-2-devolution.json) |
 | Noitu Love and the Army of Grinning Darns | 87799 | [87799-noitu-love-and-the-army-of-grinning-darns.json](./87799-noitu-love-and-the-army-of-grinning-darns.json) |
@@ -4396,7 +4279,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NokNok | 341484 | [341484-noknok.json](./341484-noknok.json) |
 | NokNok Invasion! | 183505 | [183505-noknok-invasion.json](./183505-noknok-invasion.json) |
 | Nokosu | 148293 | [148293-nokosu.json](./148293-nokosu.json) |
-| Nokta | 188171 | [188171-nokta.json](./188171-nokta.json) |
 | NOLA is Burning | 76112 | [76112-nola-is-burning.json](./76112-nola-is-burning.json) |
 | Nola1 | 299853 | [299853-nola1.json](./299853-nola1.json) |
 | Nolan Ryan's Baseball | 42477 | [42477-nolan-ryans-baseball.json](./42477-nolan-ryans-baseball.json) |
@@ -4466,7 +4348,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nonogram: Master's Legacy | 111030 | [111030-nonogram-masters-legacy.json](./111030-nonogram-masters-legacy.json) |
 | Nonogram: Master's Legacy - The Greatest Pack | 161739 | [161739-nonogram-masters-legacy-the-greatest-pack.json](./161739-nonogram-masters-legacy-the-greatest-pack.json) |
 | Nonogram.com | 238851 | [238851-nonogram-com.json](./238851-nonogram-com.json) |
-| Nonograms 22 | 188983 | [188983-nonograms-22.json](./188983-nonograms-22.json) |
 | Nonograms Prophecy | 81020 | [81020-nonograms-prophecy.json](./81020-nonograms-prophecy.json) |
 | Nonograms: Ammunition | 297730 | [297730-nonograms-ammunition.json](./297730-nonograms-ammunition.json) |
 | Nonograms: Wolf's Stories | 53422 | [53422-nonograms-wolfs-stories.json](./53422-nonograms-wolfs-stories.json) |
@@ -4478,7 +4359,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nonsense Asteroid | 134327 | [134327-nonsense-asteroid.json](./134327-nonsense-asteroid.json) |
 | Nonsense at Nightfall | 134775 | [134775-nonsense-at-nightfall.json](./134775-nonsense-at-nightfall.json) |
 | Nonsense Soccer | 156874 | [156874-nonsense-soccer.json](./156874-nonsense-soccer.json) |
-| Nonstop | 188427 | [188427-nonstop.json](./188427-nonstop.json) |
 | Nonstop Chuck Norris | 75402 | [75402-nonstop-chuck-norris.json](./75402-nonstop-chuck-norris.json) |
 | Nonstop Knight | 57367 | [57367-nonstop-knight.json](./57367-nonstop-knight.json) |
 | Nonstop Knight 2 | 119432 | [119432-nonstop-knight-2.json](./119432-nonstop-knight-2.json) |
@@ -4506,7 +4386,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Noora and the Time Studio | 137517 | [137517-noora-and-the-time-studio.json](./137517-noora-and-the-time-studio.json) |
 | Noosphere | 123845 | [123845-noosphere.json](./123845-noosphere.json) |
 | Noozh: Deep in Nightmares | 58551 | [58551-noozh-deep-in-nightmares.json](./58551-noozh-deep-in-nightmares.json) |
-| Nope | 184468 | [184468-nope.json](./184468-nope.json) |
 | Nope Challenge | 279400 | [279400-nope-challenge.json](./279400-nope-challenge.json) |
 | Nope Nope Nurses | 215754 | [215754-nope-nope-nurses.json](./215754-nope-nope-nurses.json) |
 | Nopperabou | 155698 | [155698-nopperabou.json](./155698-nopperabou.json) |
@@ -4517,7 +4396,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nora to Oujo to Noraneko Heart HD Version | 104996 | [104996-nora-to-oujo-to-noraneko-heart-hd-version.json](./104996-nora-to-oujo-to-noraneko-heart-hd-version.json) |
 | Nora to Toki no Koubou: Kiri no Mori no Majo | 65848 | [65848-nora-to-toki-no-koubou-kiri-no-mori-no-majo.json](./65848-nora-to-toki-no-koubou-kiri-no-mori-no-majo.json) |
 | Nora: Forest Nights | 298654 | [298654-nora-forest-nights.json](./298654-nora-forest-nights.json) |
-| Nora's AdventurEscape | 188227 | [188227-noras-adventurescape.json](./188227-noras-adventurescape.json) |
 | Noragami Aragoto | 174843 | [174843-noragami-aragoto.json](./174843-noragami-aragoto.json) |
 | Norah's Song | 298655 | [298655-norahs-song.json](./298655-norahs-song.json) |
 | Nord | 18949 | [18949-nord.json](./18949-nord.json) |
@@ -4581,7 +4459,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Norr part I: Ace Shot | 120828 | [120828-norr-part-i-ace-shot.json](./120828-norr-part-i-ace-shot.json) |
 | Norr part II: Will Walker | 173178 | [173178-norr-part-ii-will-walker.json](./173178-norr-part-ii-will-walker.json) |
 | Norrland | 9127 | [9127-norrland.json](./9127-norrland.json) |
-| Norse | 188562 | [188562-norse.json](./188562-norse.json) |
 | Norse by Norse West: The Return of the Lost Vikings | 2615 | [2615-norse-by-norse-west-the-return-of-the-lost-vikings.json](./2615-norse-by-norse-west-the-return-of-the-lost-vikings.json) |
 | Norse Noir: Loki's Exile | 19264 | [19264-norse-noir-lokis-exile.json](./19264-norse-noir-lokis-exile.json) |
 | Norseman | 41560 | [41560-norseman.json](./41560-norseman.json) |
@@ -4606,7 +4483,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Northanda Chronicles | 277294 | [277294-northanda-chronicles.json](./277294-northanda-chronicles.json) |
 | Northbound: Long Road Ahead | 133014 | [133014-northbound-long-road-ahead.json](./133014-northbound-long-road-ahead.json) |
 | Northbury Grove | 112217 | [112217-northbury-grove.json](./112217-northbury-grove.json) |
-| Northbury Grove: Entity | 187605 | [187605-northbury-grove-entity.json](./187605-northbury-grove-entity.json) |
 | Northbury Grove: King's Comfort | 125492 | [125492-northbury-grove-kings-comfort.json](./125492-northbury-grove-kings-comfort.json) |
 | Northbury Grove: Walls Closing In | 183062 | [183062-northbury-grove-walls-closing-in.json](./183062-northbury-grove-walls-closing-in.json) |
 | Northend Tower Defense | 159733 | [159733-northend-tower-defense.json](./159733-northend-tower-defense.json) |
@@ -4628,7 +4504,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Northgard | 18918 | [18918-northgard.json](./18918-northgard.json) |
 | Northgard: Brundr & Kaelinn, Clan of the Lynx | 154200 | [154200-northgard-brundr-and-kaelinn-clan-of-the-lynx.json](./154200-northgard-brundr-and-kaelinn-clan-of-the-lynx.json) |
 | Northgard: Clan of the Kraken | 121162 | [121162-northgard-clan-of-the-kraken.json](./121162-northgard-clan-of-the-kraken.json) |
-| Northgard: Dodsvagr, Clan of the Rat | 188083 | [188083-northgard-dodsvagr-clan-of-the-rat.json](./188083-northgard-dodsvagr-clan-of-the-rat.json) |
 | Northgard: Himminbrjotir, Clan of the Ox | 154197 | [154197-northgard-himminbrjotir-clan-of-the-ox.json](./154197-northgard-himminbrjotir-clan-of-the-ox.json) |
 | Northgard: Lyngbakr, Clan of the Kraken | 154198 | [154198-northgard-lyngbakr-clan-of-the-kraken.json](./154198-northgard-lyngbakr-clan-of-the-kraken.json) |
 | Northgard: Nidhogg, Clan of the Dragon | 154201 | [154201-northgard-nidhogg-clan-of-the-dragon.json](./154201-northgard-nidhogg-clan-of-the-dragon.json) |
@@ -4638,7 +4513,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Northgard: The Viking Age Edition | 145535 | [145535-northgard-the-viking-age-edition.json](./145535-northgard-the-viking-age-edition.json) |
 | Northgard: Vordr, Clan of the Owl | 276976 | [276976-northgard-vordr-clan-of-the-owl.json](./276976-northgard-vordr-clan-of-the-owl.json) |
 | NorthStar | 55207 | [55207-northstar.json](./55207-northstar.json) |
-| Northwind | 190958 | [190958-northwind.json](./190958-northwind.json) |
 | Northwyn | 433525 | [433525-northwyn.json](./433525-northwyn.json) |
 | Nortinium | 122791 | [122791-nortinium.json](./122791-nortinium.json) |
 | Nortopia | 318256 | [318256-nortopia.json](./318256-nortopia.json) |
@@ -4691,16 +4565,13 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Not a Bug | 433798 | [433798-not-a-bug.json](./433798-not-a-bug.json) |
 | Not a Bug: Idle Defense | 439782 | [439782-not-a-bug-idle-defense.json](./439782-not-a-bug-idle-defense.json) |
 | Not a Creature Was Stirring... | 177435 | [177435-not-a-creature-was-stirring.json](./177435-not-a-creature-was-stirring.json) |
-| Not A Donut | 185423 | [185423-not-a-donut.json](./185423-not-a-donut.json) |
 | Not a Happy Family | 143342 | [143342-not-a-happy-family.json](./143342-not-a-happy-family.json) |
 | Not a Hero | 6045 | [6045-not-a-hero.json](./6045-not-a-hero.json) |
 | Not a Hero - Me, Myself & Bunnylord | 140548 | [140548-not-a-hero-me-myself-and-bunnylord.json](./140548-not-a-hero-me-myself-and-bunnylord.json) |
 | Not A Hero: Global MegaLord Edition | 51866 | [51866-not-a-hero-global-megalord-edition.json](./51866-not-a-hero-global-megalord-edition.json) |
 | Not a Penny More, Not a Penny Less | 54595 | [54595-not-a-penny-more-not-a-penny-less.json](./54595-not-a-penny-more-not-a-penny-less.json) |
 | Not a Prank | 118977 | [118977-not-a-prank.json](./118977-not-a-prank.json) |
-| Not Actually A DOS Game | 184181 | [184181-not-actually-a-dos-game.json](./184181-not-actually-a-dos-game.json) |
 | Not Alone | 108847 | [108847-not-alone.json](./108847-not-alone.json) |
-| Not Alone | 184094 | [184094-not-alone.json](./184094-not-alone.json) |
 | Not Alone | 297861 | [297861-not-alone.json](./297861-not-alone.json) |
 | Not An Angels: Erotic Puzzle | 161540 | [161540-not-an-angels-erotic-puzzle.json](./161540-not-an-angels-erotic-puzzle.json) |
 | Not Another Advent Story | 210496 | [210496-not-another-advent-story.json](./210496-not-another-advent-story.json) |
@@ -4797,7 +4668,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Notice Period | 177785 | [177785-notice-period.json](./177785-notice-period.json) |
 | Notified | 107728 | [107728-notified.json](./107728-notified.json) |
 | Notmycar | 85834 | [85834-notmycar.json](./85834-notmycar.json) |
-| Notoris: The Goblin War | 191174 | [191174-notoris-the-goblin-war.json](./191174-notoris-the-goblin-war.json) |
 | Notre-Dame de Paris: Journey Back in Time | 151074 | [151074-notre-dame-de-paris-journey-back-in-time.json](./151074-notre-dame-de-paris-journey-back-in-time.json) |
 | Nótt & Dagr | 135039 | [135039-nott-and-dagr.json](./135039-nott-and-dagr.json) |
 | Nott Longa | 181090 | [181090-nott-longa.json](./181090-nott-longa.json) |
@@ -4884,7 +4754,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Now Streaming | 122351 | [122351-now-streaming.json](./122351-now-streaming.json) |
 | Now Sweeping | 437612 | [437612-now-sweeping.json](./437612-now-sweeping.json) |
 | Now Testing: 407 | 148885 | [148885-now-testing-407.json](./148885-now-testing-407.json) |
-| Now That's Sport! | 184179 | [184179-now-thats-sport.json](./184179-now-thats-sport.json) |
 | Now That's What I Call Games | 131874 | [131874-now-thats-what-i-call-games.json](./131874-now-thats-what-i-call-games.json) |
 | Now That's What I Call Games 2 | 131738 | [131738-now-thats-what-i-call-games-2.json](./131738-now-thats-what-i-call-games-2.json) |
 | Now That's What I Call Games 3 | 125283 | [125283-now-thats-what-i-call-games-3.json](./125283-now-thats-what-i-call-games-3.json) |
@@ -4961,14 +4830,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nuclear 2050 | 90269 | [90269-nuclear-2050.json](./90269-nuclear-2050.json) |
 | Nuclear Apocalypse 101 | 110032 | [110032-nuclear-apocalypse-101.json](./110032-nuclear-apocalypse-101.json) |
 | Nuclear Arms Race | 127600 | [127600-nuclear-arms-race.json](./127600-nuclear-arms-race.json) |
-| Nuclear Assault | 188846 | [188846-nuclear-assault.json](./188846-nuclear-assault.json) |
 | Nuclear Bike | 273695 | [273695-nuclear-bike.json](./273695-nuclear-bike.json) |
 | Nuclear Bowls | 272502 | [272502-nuclear-bowls.json](./272502-nuclear-bowls.json) |
 | Nuclear Bunker | 273540 | [273540-nuclear-bunker.json](./273540-nuclear-bunker.json) |
 | Nuclear Cheetah | 265958 | [265958-nuclear-cheetah.json](./265958-nuclear-cheetah.json) |
 | Nuclear Combat Ship | 252714 | [252714-nuclear-combat-ship.json](./252714-nuclear-combat-ship.json) |
 | Nuclear Contingency | 30963 | [30963-nuclear-contingency.json](./30963-nuclear-contingency.json) |
-| Nuclear Corps | 187519 | [187519-nuclear-corps.json](./187519-nuclear-corps.json) |
 | Nuclear Dawn | 5055 | [5055-nuclear-dawn.json](./5055-nuclear-dawn.json) |
 | Nuclear Drifter | 173068 | [173068-nuclear-drifter.json](./173068-nuclear-drifter.json) |
 | Nuclear Embargo | 31182 | [31182-nuclear-embargo.json](./31182-nuclear-embargo.json) |
@@ -4983,7 +4850,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nuclear Pizza War | 63200 | [63200-nuclear-pizza-war.json](./63200-nuclear-pizza-war.json) |
 | Nuclear Platypus Adventure | 179141 | [179141-nuclear-platypus-adventure.json](./179141-nuclear-platypus-adventure.json) |
 | Nuclear Powered Toaster | 107484 | [107484-nuclear-powered-toaster.json](./107484-nuclear-powered-toaster.json) |
-| Nuclear Reaction | 184502 | [184502-nuclear-reaction.json](./184502-nuclear-reaction.json) |
 | Nuclear Shot | 34510 | [34510-nuclear-shot.json](./34510-nuclear-shot.json) |
 | Nuclear Strike | 51274 | [51274-nuclear-strike.json](./51274-nuclear-strike.json) |
 | Nuclear Strike 64 | 47755 | [47755-nuclear-strike-64.json](./47755-nuclear-strike-64.json) |
@@ -5024,7 +4890,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nuke Bomberman | 336681 | [336681-nuke-bomberman.json](./336681-nuke-bomberman.json) |
 | Nuke Destroyer | 97158 | [97158-nuke-destroyer.json](./97158-nuke-destroyer.json) |
 | Nuke It | 119931 | [119931-nuke-it.json](./119931-nuke-it.json) |
-| Nuke Land | 188961 | [188961-nuke-land.json](./188961-nuke-land.json) |
 | Nuke the Dinosaurs Blueprint Prototype | 63197 | [63197-nuke-the-dinosaurs-blueprint-prototype.json](./63197-nuke-the-dinosaurs-blueprint-prototype.json) |
 | Nuke Them All | 250513 | [250513-nuke-them-all.json](./250513-nuke-them-all.json) |
 | Nuke Your Neighbor | 68535 | [68535-nuke-your-neighbor.json](./68535-nuke-your-neighbor.json) |
@@ -5055,7 +4920,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | NullStar | 144360 | [144360-nullstar.json](./144360-nullstar.json) |
 | Nullum | 147708 | [147708-nullum.json](./147708-nullum.json) |
 | Nullysun | 74478 | [74478-nullysun.json](./74478-nullysun.json) |
-| Num One: Revised Edition | 187504 | [187504-num-one-revised-edition.json](./187504-num-one-revised-edition.json) |
 | Num Yumms | 252143 | [252143-num-yumms.json](./252143-num-yumms.json) |
 | Numan Athletics | 39966 | [39966-numan-athletics.json](./39966-numan-athletics.json) |
 | Numb | 127444 | [127444-numb.json](./127444-numb.json) |
@@ -5143,7 +5007,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nurikabe by Nikoli | 64556 | [64556-nurikabe-by-nikoli.json](./64556-nurikabe-by-nikoli.json) |
 | Nurose | 149176 | [149176-nurose.json](./149176-nurose.json) |
 | Nurse Boy 0 | 335764 | [335764-nurse-boy-0.json](./335764-nurse-boy-0.json) |
-| Nurse Enjoy Gyaru Pack | 186233 | [186233-nurse-enjoy-gyaru-pack.json](./186233-nurse-enjoy-gyaru-pack.json) |
 | Nurse Love Addiction | 32511 | [32511-nurse-love-addiction.json](./32511-nurse-love-addiction.json) |
 | Nurse Love Obsession | 131557 | [131557-nurse-love-obsession.json](./131557-nurse-love-obsession.json) |
 | Nurse Love Syndrome | 116660 | [116660-nurse-love-syndrome.json](./116660-nurse-love-syndrome.json) |
@@ -5235,7 +5098,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Nyghtmare: The Ninth King | 300969 | [300969-nyghtmare-the-ninth-king.json](./300969-nyghtmare-the-ninth-king.json) |
 | Nyjah Huston: #Skatelife | 105907 | [105907-nyjah-huston-skatelife.json](./105907-nyjah-huston-skatelife.json) |
 | Nykra | 102195 | [102195-nykra.json](./102195-nykra.json) |
-| Nykrig | 184646 | [184646-nykrig.json](./184646-nykrig.json) |
 | Nym: Path of the Skycaster | 164224 | [164224-nym-path-of-the-skycaster.json](./164224-nym-path-of-the-skycaster.json) |
 | Nymble | 178815 | [178815-nymble.json](./178815-nymble.json) |
 | Nymph's Tower | 183647 | [183647-nymphs-tower.json](./183647-nymphs-tower.json) |
