@@ -9186,7 +9186,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Crossing Man | 102960 | [102960-crossing-man.json](./102960-crossing-man.json) |
 | Crossing Souls | 11176 | [11176-crossing-souls.json](./11176-crossing-souls.json) |
 | Crossing the Line | 61690 | [61690-crossing-the-line.json](./61690-crossing-the-line.json) |
-| Crossing the Sands | 261842 | [261842-crossing-the-sands.json](./261842-crossing-the-sands.json) |
 | Crossing to the Cold Valley | 178327 | [178327-crossing-to-the-cold-valley.json](./178327-crossing-to-the-cold-valley.json) |
 | Crossing Void - Global | 130700 | [130700-crossing-void-global.json](./130700-crossing-void-global.json) |
 | CrossKrush | 140788 | [140788-crosskrush.json](./140788-crosskrush.json) |
