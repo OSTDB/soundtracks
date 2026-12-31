@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T00:56:19.291Z",
-  "total_missing": 206704,
+  "generated_at": "2026-12-31T01:07:02.034Z",
+  "total_missing": 206701,
   "games": [
     {
       "igdb_id": 176875,
@@ -162745,11 +162745,6 @@
       "igdb_id": 61710,
       "game_name": "Cryptic Sea EP",
       "file": "missing/C/61710-cryptic-sea-ep.json"
-    },
-    {
-      "igdb_id": 270542,
-      "game_name": "Cryptical Path",
-      "file": "missing/C/270542-cryptical-path.json"
     },
     {
       "igdb_id": 207474,
@@ -605937,11 +605932,6 @@
       "file": "missing/P/67794-project-wiki.json"
     },
     {
-      "igdb_id": 270216,
-      "game_name": "Project Wingman: Frontline 59",
-      "file": "missing/P/270216-project-wingman-frontline-59.json"
-    },
-    {
       "igdb_id": 164817,
       "game_name": "Project Winter: Blackout",
       "file": "missing/P/164817-project-winter-blackout.json"
@@ -606165,11 +606155,6 @@
       "igdb_id": 122158,
       "game_name": "Project: Gemini",
       "file": "missing/P/122158-project-gemini.json"
-    },
-    {
-      "igdb_id": 270195,
-      "game_name": "Project: Genesis",
-      "file": "missing/P/270195-project-genesis.json"
     },
     {
       "igdb_id": 26836,
