@@ -2378,7 +2378,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Schreckenstein | 91582 | [91582-schreckenstein.json](./91582-schreckenstein.json) |
 | Schrödinger no Neko: Die Katze von Schrödinger | 230513 | [230513-schrodinger-no-neko-die-katze-von-schrodinger.json](./230513-schrodinger-no-neko-die-katze-von-schrodinger.json) |
 | Schrödinger's Cat and the Raiders of the Lost Quark | 10815 | [10815-schrodingers-cat-and-the-raiders-of-the-lost-quark.json](./10815-schrodingers-cat-and-the-raiders-of-the-lost-quark.json) |
-| Schrodinger's Cat Burglar | 270929 | [270929-schrodingers-cat-burglar.json](./270929-schrodingers-cat-burglar.json) |
 | Schrodinger's cat simulator | 127819 | [127819-schrodingers-cat-simulator.json](./127819-schrodingers-cat-simulator.json) |
 | Schrodinger's Catgirl | 158341 | [158341-schrodingers-catgirl.json](./158341-schrodingers-catgirl.json) |
 | Schrott | 250820 | [250820-schrott.json](./250820-schrott.json) |
@@ -23136,7 +23135,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Super "Mario" World 2 | 297496 | [297496-super-mario-world-2.json](./297496-super-mario-world-2.json) |
 | Super "Sonic Saves the World" World | 278828 | [278828-super-sonic-saves-the-world-world.json](./278828-super-sonic-saves-the-world-world.json) |
 | Super 1 Karting Simulation | 94949 | [94949-super-1-karting-simulation.json](./94949-super-1-karting-simulation.json) |
-| Super 10 Pin | 270885 | [270885-super-10-pin.json](./270885-super-10-pin.json) |
 | Super 10 VR Bundle | 300275 | [300275-super-10-vr-bundle.json](./300275-super-10-vr-bundle.json) |
 | Super 190-in-1 | 137388 | [137388-super-190-in-1.json](./137388-super-190-in-1.json) |
 | Super 2048 | 99983 | [99983-super-2048.json](./99983-super-2048.json) |
