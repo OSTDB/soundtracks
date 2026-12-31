@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T03:06:17.944Z",
-  "total_soundtracks": 5546,
+  "generated_at": "2026-12-31T03:15:57.408Z",
+  "total_soundtracks": 5547,
   "games": [
     {
       "igdb_id": 292844,
@@ -16151,6 +16151,19 @@
           "album_name": "Downtown Club (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5iS0Vb0tf4cl6DlPL3KqMH",
           "apple_music_url": "https://music.apple.com/us/album/downtown-club-original-game-soundtrack/1747583070",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 265376,
+      "game_name": "Draco and the Seven Scales",
+      "game_url": "https://ostdb.net/games/draco-and-the-seven-scales",
+      "albums": [
+        {
+          "album_name": "Draco and the Seven Scales Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/42VE2r7Hi2lSpUzO85cCzR",
+          "apple_music_url": "https://music.apple.com/us/album/draco-and-the-seven-scales-original-soundtrack/6815114140",
           "album_link_url": ""
         }
       ]
