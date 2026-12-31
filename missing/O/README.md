@@ -1098,7 +1098,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Omega Strike | 39752 | [39752-omega-strike.json](./39752-omega-strike.json) |
 | Omega Strike: Deluxe Edition | 120798 | [120798-omega-strike-deluxe-edition.json](./120798-omega-strike-deluxe-edition.json) |
 | Omega Strikers | 212878 | [212878-omega-strikers.json](./212878-omega-strikers.json) |
-| Omega Tower | 263112 | [263112-omega-tower.json](./263112-omega-tower.json) |
 | Omega Vampire | 136834 | [136834-omega-vampire.json](./136834-omega-vampire.json) |
 | Omega Zone | 237833 | [237833-omega-zone.json](./237833-omega-zone.json) |
 | Omega-Altro | 156117 | [156117-omega-altro.json](./156117-omega-altro.json) |
