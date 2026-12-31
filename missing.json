@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T06:09:23.502Z",
-  "total_missing": 206603,
+  "generated_at": "2026-12-31T06:16:58.316Z",
+  "total_missing": 206600,
   "games": [
     {
       "igdb_id": 176875,
@@ -101450,11 +101450,6 @@
       "igdb_id": 116995,
       "game_name": "Borderlands 3: Deluxe Edition",
       "file": "missing/B/116995-borderlands-3-deluxe-edition.json"
-    },
-    {
-      "igdb_id": 259759,
-      "game_name": "Borderlands 3: Designer's Cut",
-      "file": "missing/B/259759-borderlands-3-designers-cut.json"
     },
     {
       "igdb_id": 136268,
@@ -279300,11 +279295,6 @@
       "igdb_id": 128083,
       "game_name": "Frog X Log",
       "file": "missing/F/128083-frog-x-log.json"
-    },
-    {
-      "igdb_id": 259738,
-      "game_name": "Frog's Adventure",
-      "file": "missing/F/259738-frogs-adventure.json"
     },
     {
       "igdb_id": 171822,
@@ -871125,11 +871115,6 @@
       "igdb_id": 123625,
       "game_name": "The Shape You Make When You Want Your Bones to Be Closest to the Surface",
       "file": "missing/T/123625-the-shape-you-make-when-you-want-your-bones-to-be-closest-to-the-surface.json"
-    },
-    {
-      "igdb_id": 259640,
-      "game_name": "The Shapeshifter",
-      "file": "missing/T/259640-the-shapeshifter.json"
     },
     {
       "igdb_id": 105629,
