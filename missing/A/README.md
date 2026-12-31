@@ -9276,7 +9276,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Atria Valkyrie | 159806 | [159806-atria-valkyrie.json](./159806-atria-valkyrie.json) |
 | Atriage | 33219 | [33219-atriage.json](./33219-atriage.json) |
 | Atrio: The Dark Wild | 121637 | [121637-atrio-the-dark-wild.json](./121637-atrio-the-dark-wild.json) |
-| Atrion Project | 261732 | [261732-atrion-project.json](./261732-atrion-project.json) |
 | Atrium | 116674 | [116674-atrium.json](./116674-atrium.json) |
 | Atrium Invasion | 165360 | [165360-atrium-invasion.json](./165360-atrium-invasion.json) |
 | Atrius Star | 149673 | [149673-atrius-star.json](./149673-atrius-star.json) |
