@@ -9502,7 +9502,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Cryptic Passage for Blood | 18499 | [18499-cryptic-passage-for-blood.json](./18499-cryptic-passage-for-blood.json) |
 | Cryptic Rooms | 132468 | [132468-cryptic-rooms.json](./132468-cryptic-rooms.json) |
 | Cryptic Sea EP | 61710 | [61710-cryptic-sea-ep.json](./61710-cryptic-sea-ep.json) |
-| Cryptical Path | 270542 | [270542-cryptical-path.json](./270542-cryptical-path.json) |
 | Cryptid Coffeehouse | 207474 | [207474-cryptid-coffeehouse.json](./207474-cryptid-coffeehouse.json) |
 | Cryptid Crew | 169634 | [169634-cryptid-crew.json](./169634-cryptid-crew.json) |
 | Cryptid Crush | 154624 | [154624-cryptid-crush.json](./154624-cryptid-crush.json) |
