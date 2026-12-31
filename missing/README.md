@@ -61,21 +61,21 @@ The most popular games still missing a soundtrack. Click **Add it**, fill in the
 | 47 | **The Room** | [🔎 Find on Spotify](https://open.spotify.com/search/The%20Room%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/T/11625-the-room.json) |
 | 48 | **Deadpool** | [🔎 Find on Spotify](https://open.spotify.com/search/Deadpool%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/D/1919-deadpool.json) |
 | 49 | **Life is Strange: True Colors** | [🔎 Find on Spotify](https://open.spotify.com/search/Life%20is%20Strange%3A%20True%20Colors%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/L/144765-life-is-strange-true-colors.json) |
-| 50 | **Resident Evil 0** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%200%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/15108-resident-evil-0.json) |
+| 50 | **Sifu** | [🔎 Find on Spotify](https://open.spotify.com/search/Sifu%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/S/144022-sifu.json) |
 
 ## Pick a letter
 
 | **[A](./A/README.md)** | **[B](./B/README.md)** | **[C](./C/README.md)** | **[D](./D/README.md)** | **[E](./E/README.md)** | **[F](./F/README.md)** | **[G](./G/README.md)** |
 | --- | --- | --- | --- | --- | --- | --- |
-| 10524 games | 10232 games | 11121 games | 11058 games | 4751 games | 8117 games | 7097 games |
+| 10524 games | 10230 games | 11121 games | 11058 games | 4751 games | 8118 games | 7097 games |
 
 | **[H](./H/README.md)** | **[I](./I/README.md)** | **[J](./J/README.md)** | **[K](./K/README.md)** | **[L](./L/README.md)** | **[M](./M/README.md)** | **[N](./N/README.md)** |
 | --- | --- | --- | --- | --- | --- | --- |
-| 7888 games | 4242 games | 2740 games | 4176 games | 6330 games | 13419 games | 5252 games |
+| 7888 games | 4242 games | 2740 games | 4176 games | 6330 games | 13420 games | 5252 games |
 
 | **[O](./O/README.md)** | **[P](./P/README.md)** | **[Q](./Q/README.md)** | **[R](./R/README.md)** | **[S](./S/README.md)** | **[T](./T/README.md)** | **[U](./U/README.md)** |
 | --- | --- | --- | --- | --- | --- | --- |
-| 4063 games | 12875 games | 880 games | 9933 games | 28706 games | 27933 games | 2878 games |
+| 4063 games | 12875 games | 879 games | 9932 games | 28707 games | 27933 games | 2878 games |
 
 | **[V](./V/README.md)** | **[W](./W/README.md)** | **[X](./X/README.md)** | **[Y](./Y/README.md)** | **[Z](./Z/README.md)** | **[0-9](./0-9/README.md)** |
 | --- | --- | --- | --- | --- | --- |
@@ -83,4 +83,4 @@ The most popular games still missing a soundtrack. Click **Add it**, fill in the
 
 ---
 
-_213201 games missing a soundtrack · last updated 2026-12-30T18:28:21.305Z_
+_213200 games missing a soundtrack · last updated 2026-12-31T00:07:11.827Z_
