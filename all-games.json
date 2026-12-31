@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T03:15:57.408Z",
-  "total_soundtracks": 5547,
+  "generated_at": "2026-12-31T03:36:12.576Z",
+  "total_soundtracks": 5552,
   "games": [
     {
       "igdb_id": 292844,
@@ -3645,6 +3645,19 @@
           "album_name": "Ascend from Nine Mountains (Game Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3N3P4MEEwRBUKFcDbAcv5H",
           "apple_music_url": "https://music.apple.com/us/album/ascend-from-nine-mountains-game-original-soundtrack/6787673045",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 264917,
+      "game_name": "Ascendant",
+      "game_url": "https://ostdb.net/games/ascendant",
+      "albums": [
+        {
+          "album_name": "Ascendant Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5pajdBwI5YmXJEVVJY2wPh",
+          "apple_music_url": "https://music.apple.com/us/album/ascendant-soundtrack/1794253113",
           "album_link_url": ""
         }
       ]
@@ -28923,6 +28936,19 @@
       ]
     },
     {
+      "igdb_id": 264680,
+      "game_name": "Island Master",
+      "game_url": "https://ostdb.net/games/island-master",
+      "albums": [
+        {
+          "album_name": "Island Master (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/28VHc1FWZan7eb78ShkvX0",
+          "apple_music_url": "https://music.apple.com/us/album/island-master-original-soundtrack/1706573095",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 22947,
       "game_name": "Islands of Wakfu",
       "game_url": "https://ostdb.net/games/islands-of-wakfu",
@@ -33032,6 +33058,19 @@
           "album_name": "Mable and the Wood (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4MYc7XEgUB2SVvtkN0Wdc8",
           "apple_music_url": "https://music.apple.com/us/album/mable-and-the-wood-original-game-soundtrack/1479598847",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 264876,
+      "game_name": "Machinarium",
+      "game_url": "https://ostdb.net/games/machinarium",
+      "albums": [
+        {
+          "album_name": "Machinarium (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7BryuFkpsiLeQctgE88Yas",
+          "apple_music_url": "https://music.apple.com/us/album/machinarium-original-game-soundtrack/6769500855",
           "album_link_url": ""
         }
       ]
@@ -48351,6 +48390,19 @@
       ]
     },
     {
+      "igdb_id": 264928,
+      "game_name": "Sect-Machina",
+      "game_url": "https://ostdb.net/games/sect-machina",
+      "albums": [
+        {
+          "album_name": "Sect-Machina (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5SDcNHCgJ4ZzpOgcuuZEyu",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 33008,
       "game_name": "Seduce Me 2: The Demon War",
       "game_url": "https://ostdb.net/games/seduce-me-2-the-demon-war",
@@ -61254,6 +61306,19 @@
           "album_name": "Tom Clancy's Ghost Recon Wildlands (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/070T6VGF62h9yxjyZpBBAe",
           "apple_music_url": "https://music.apple.com/us/album/tom-clancys-ghost-recon-wildlands-original-game-soundtrack/1594419715",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 264874,
+      "game_name": "Tom Clancy's H.A.W.X",
+      "game_url": "https://ostdb.net/games/tom-clancys-h-a-w-x",
+      "albums": [
+        {
+          "album_name": "Tom Clancy's H.A.W.X. (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2KfLxQQsJITzPKJm2yuWNY",
+          "apple_music_url": "https://music.apple.com/us/album/tom-clancys-h-a-w-x-original-game-soundtrack/308106368",
           "album_link_url": ""
         }
       ]
