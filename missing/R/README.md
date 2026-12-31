@@ -4255,7 +4255,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Resonance: The Lost Score | 150064 | [150064-resonance-the-lost-score.json](./150064-resonance-the-lost-score.json) |
 | Resonant | 168973 | [168973-resonant.json](./168973-resonant.json) |
 | Resonant Blade | 140792 | [140792-resonant-blade.json](./140792-resonant-blade.json) |
-| Resonant Tale | 266481 | [266481-resonant-tale.json](./266481-resonant-tale.json) |
 | Resonark X | 141900 | [141900-resonark-x.json](./141900-resonark-x.json) |
 | Resonating Cords | 357412 | [357412-resonating-cords.json](./357412-resonating-cords.json) |
 | Resonite | 269473 | [269473-resonite.json](./269473-resonite.json) |
