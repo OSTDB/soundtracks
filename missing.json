@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T01:27:36.772Z",
-  "total_missing": 206691,
+  "generated_at": "2026-12-31T01:37:05.101Z",
+  "total_missing": 206687,
   "games": [
     {
       "igdb_id": 176875,
@@ -43817,11 +43817,6 @@
       "file": "missing/A/86874-animatch-animal-matching-game.json"
     },
     {
-      "igdb_id": 269286,
-      "game_name": "Animated Jigsaw Puzzles",
-      "file": "missing/A/269286-animated-jigsaw-puzzles.json"
-    },
-    {
       "igdb_id": 119512,
       "game_name": "Animated Jigsaws Collection",
       "file": "missing/A/119512-animated-jigsaws-collection.json"
@@ -63305,11 +63300,6 @@
       "igdb_id": 23068,
       "game_name": "Avalon",
       "file": "missing/A/23068-avalon.json"
-    },
-    {
-      "igdb_id": 269110,
-      "game_name": "Avalon",
-      "file": "missing/A/269110-avalon.json"
     },
     {
       "igdb_id": 95494,
@@ -671992,11 +671982,6 @@
       "file": "missing/S/298714-salvatorem.json"
     },
     {
-      "igdb_id": 268952,
-      "game_name": "Salvo Shuffle",
-      "file": "missing/S/268952-salvo-shuffle.json"
-    },
-    {
       "igdb_id": 316386,
       "game_name": "Salvo Subs",
       "file": "missing/S/316386-salvo-subs.json"
@@ -841915,11 +841900,6 @@
       "igdb_id": 81249,
       "game_name": "The Elder Scrolls VI",
       "file": "missing/T/81249-the-elder-scrolls-vi.json"
-    },
-    {
-      "igdb_id": 269138,
-      "game_name": "The Elder Scrolls: Castles",
-      "file": "missing/T/269138-the-elder-scrolls-castles.json"
     },
     {
       "igdb_id": 438877,
