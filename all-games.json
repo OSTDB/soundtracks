@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T07:55:54.907Z",
-  "total_soundtracks": 5488,
+  "generated_at": "2026-12-31T00:06:11.102Z",
+  "total_soundtracks": 5492,
   "games": [
     {
       "igdb_id": 292844,
@@ -6904,6 +6904,19 @@
       ]
     },
     {
+      "igdb_id": 271672,
+      "game_name": "Blagmoz",
+      "game_url": "https://ostdb.net/games/blagmoz",
+      "albums": [
+        {
+          "album_name": "Blagmoz Original Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/3BxSFdkCWjyUHejgwaON64",
+          "apple_music_url": "https://music.apple.com/us/album/blagmoz-original-soundtrack-ep/1838840155",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 366054,
       "game_name": "Blanky",
       "game_url": "https://ostdb.net/games/blanky",
@@ -7094,6 +7107,19 @@
           "album_name": "Blitzstrike: The Soundtrack",
           "spotify_url": "https://open.spotify.com/album/71Xgnt4pO2vmRoZbbPaJZI",
           "apple_music_url": "https://music.apple.com/us/album/blitzstrike-the-soundtrack/1842636333",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 271879,
+      "game_name": "Block Strategy",
+      "game_url": "https://ostdb.net/games/block-strategy",
+      "albums": [
+        {
+          "album_name": "Block Strategy (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0MmJAcjlCibEm6bcDpZHRd",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -43185,6 +43211,19 @@
       ]
     },
     {
+      "igdb_id": 271917,
+      "game_name": "Quest Giver",
+      "game_url": "https://ostdb.net/games/quest-giver",
+      "albums": [
+        {
+          "album_name": "Quest Giver (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4zvoOIG4Fg0Poh8jIZlgKL",
+          "apple_music_url": "https://music.apple.com/us/album/quest-giver-original-game-soundtrack/1744079190",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 225779,
       "game_name": "R-Type Final 3 Evolved",
       "game_url": "https://ostdb.net/games/r-type-final-3-evolved",
@@ -45189,6 +45228,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/return-to-monkey-island-original-video-game-soundtrack/1706182743?uo=4",
           "album_link_url": "https://album.link/i/1706182743"
+        }
+      ]
+    },
+    {
+      "igdb_id": 271602,
+      "game_name": "Return to Northbury Grove",
+      "game_url": "https://ostdb.net/games/return-to-northbury-grove",
+      "albums": [
+        {
+          "album_name": "Return to Northbury Grove (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3rfWIVeMPi0cZIrCe6Lwqw",
+          "apple_music_url": "https://music.apple.com/us/album/return-to-northbury-grove-original-video-game-soundtrack/1712176071",
+          "album_link_url": ""
         }
       ]
     },
