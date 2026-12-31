@@ -5367,7 +5367,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Greena | 434534 | [434534-greena.json](./434534-greena.json) |
 | GreenChess | 87293 | [87293-greenchess.json](./87293-greenchess.json) |
 | Greendog: The Beached Surfer Dude! | 45792 | [45792-greendog-the-beached-surfer-dude.json](./45792-greendog-the-beached-surfer-dude.json) |
-| Greener Grass Awaits | 266490 | [266490-greener-grass-awaits.json](./266490-greener-grass-awaits.json) |
 | GreenFace | 79361 | [79361-greenface.json](./79361-greenface.json) |
 | Greenfinger! | 252129 | [252129-greenfinger.json](./252129-greenfinger.json) |
 | GreenFlame | 76656 | [76656-greenflame.json](./76656-greenflame.json) |
