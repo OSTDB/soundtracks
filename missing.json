@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T05:26:27.548Z",
-  "total_missing": 206617,
+  "generated_at": "2026-12-31T05:46:51.675Z",
+  "total_missing": 206610,
   "games": [
     {
       "igdb_id": 176875,
@@ -270192,11 +270192,6 @@
       "file": "missing/F/101982-flying-superhero-captain-robot-crime-city-battle.json"
     },
     {
-      "igdb_id": 260602,
-      "game_name": "Flying Tank",
-      "file": "missing/F/260602-flying-tank.json"
-    },
-    {
       "igdb_id": 151402,
       "game_name": "Flying Things",
       "file": "missing/F/151402-flying-things.json"
@@ -286380,11 +286375,6 @@
       "igdb_id": 176351,
       "game_name": "Galactic Wars EX",
       "file": "missing/G/176351-galactic-wars-ex.json"
-    },
-    {
-      "igdb_id": 260297,
-      "game_name": "Galactic Warship",
-      "file": "missing/G/260297-galactic-warship.json"
     },
     {
       "igdb_id": 43679,
@@ -302680,11 +302670,6 @@
       "igdb_id": 126276,
       "game_name": "Godstruction",
       "file": "missing/G/126276-godstruction.json"
-    },
-    {
-      "igdb_id": 260518,
-      "game_name": "Godsvivors",
-      "file": "missing/G/260518-godsvivors.json"
     },
     {
       "igdb_id": 67726,
@@ -425330,11 +425315,6 @@
       "igdb_id": 55022,
       "game_name": "Lifeforce",
       "file": "missing/L/55022-lifeforce.json"
-    },
-    {
-      "igdb_id": 260281,
-      "game_name": "Lifeforms: Binary Fission",
-      "file": "missing/L/260281-lifeforms-binary-fission.json"
     },
     {
       "igdb_id": 102328,
@@ -583662,11 +583642,6 @@
       "file": "missing/P/132521-plant-revenge.json"
     },
     {
-      "igdb_id": 260565,
-      "game_name": "Plant Therapy",
-      "file": "missing/P/260565-plant-therapy.json"
-    },
-    {
       "igdb_id": 274603,
       "game_name": "Plant Therapy: Cat Art Pack",
       "file": "missing/P/274603-plant-therapy-cat-art-pack.json"
@@ -606110,11 +606085,6 @@
       "igdb_id": 297190,
       "game_name": "Project0",
       "file": "missing/P/297190-project0.json"
-    },
-    {
-      "igdb_id": 260268,
-      "game_name": "Projected Dreams",
-      "file": "missing/P/260268-projected-dreams.json"
     },
     {
       "igdb_id": 138511,
@@ -852600,11 +852570,6 @@
       "igdb_id": 12588,
       "game_name": "The King of Fighters '96",
       "file": "missing/T/12588-the-king-of-fighters-96.json"
-    },
-    {
-      "igdb_id": 261014,
-      "game_name": "The King of Fighters '96",
-      "file": "missing/T/261014-the-king-of-fighters-96.json"
     },
     {
       "igdb_id": 75462,
