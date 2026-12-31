@@ -4547,7 +4547,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Circuit | 97944 | [97944-circuit.json](./97944-circuit.json) |
 | Circuit Beat | 58960 | [58960-circuit-beat.json](./58960-circuit-beat.json) |
 | Circuit Breaker | 195301 | [195301-circuit-breaker.json](./195301-circuit-breaker.json) |
-| Circuit Breaker | 261233 | [261233-circuit-breaker.json](./261233-circuit-breaker.json) |
 | Circuit Breaker | 364570 | [364570-circuit-breaker.json](./364570-circuit-breaker.json) |
 | Circuit Breakers | 135771 | [135771-circuit-breakers.json](./135771-circuit-breakers.json) |
 | Circuit Breakers | 34753 | [34753-circuit-breakers.json](./34753-circuit-breakers.json) |
