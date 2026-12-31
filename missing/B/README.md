@@ -2714,7 +2714,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bearsus | 95083 | [95083-bearsus.json](./95083-bearsus.json) |
 | Beartopia | 182089 | [182089-beartopia.json](./182089-beartopia.json) |
 | Beartopia | 27502 | [27502-beartopia.json](./27502-beartopia.json) |
-| Beary the Hatchet | 269679 | [269679-beary-the-hatchet.json](./269679-beary-the-hatchet.json) |
 | Bearzerkers | 17881 | [17881-bearzerkers.json](./17881-bearzerkers.json) |
 | Beasley's Deathtrap | 56079 | [56079-beasleys-deathtrap.json](./56079-beasleys-deathtrap.json) |
 | Beast | 121907 | [121907-beast.json](./121907-beast.json) |
