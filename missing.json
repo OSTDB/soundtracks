@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T02:57:12.800Z",
-  "total_missing": 206668,
+  "generated_at": "2026-12-31T03:06:55.209Z",
+  "total_missing": 206662,
   "games": [
     {
       "igdb_id": 176875,
@@ -83912,11 +83912,6 @@
       "file": "missing/B/20437-beyond-good-and-evil-hd.json"
     },
     {
-      "igdb_id": 265409,
-      "game_name": "Beyond Hanwell",
-      "file": "missing/B/265409-beyond-hanwell.json"
-    },
-    {
       "igdb_id": 137253,
       "game_name": "Beyond Hope",
       "file": "missing/B/137253-beyond-hope.json"
@@ -105582,11 +105577,6 @@
       "file": "missing/B/30812-break-arts-ii.json"
     },
     {
-      "igdb_id": 265210,
-      "game_name": "Break Arts III",
-      "file": "missing/B/265210-break-arts-iii.json"
-    },
-    {
       "igdb_id": 65111,
       "game_name": "Break Blocks",
       "file": "missing/B/65111-break-blocks.json"
@@ -118920,11 +118910,6 @@
       "igdb_id": 105565,
       "game_name": "Candy Raid: The Factory",
       "file": "missing/C/105565-candy-raid-the-factory.json"
-    },
-    {
-      "igdb_id": 265694,
-      "game_name": "Candy Rangers",
-      "file": "missing/C/265694-candy-rangers.json"
     },
     {
       "igdb_id": 177508,
@@ -350010,11 +349995,6 @@
       "igdb_id": 163894,
       "game_name": "Hot Honey",
       "file": "missing/H/163894-hot-honey.json"
-    },
-    {
-      "igdb_id": 265779,
-      "game_name": "Hot Lap Racing",
-      "file": "missing/H/265779-hot-lap-racing.json"
     },
     {
       "igdb_id": 20149,
@@ -652212,11 +652192,6 @@
       "file": "missing/R/177124-roborazzi.json"
     },
     {
-      "igdb_id": 265508,
-      "game_name": "Roborne",
-      "file": "missing/R/265508-roborne.json"
-    },
-    {
       "igdb_id": 357808,
       "game_name": "Roborobi",
       "file": "missing/R/357808-roborobi.json"
@@ -906650,11 +906625,6 @@
       "igdb_id": 46252,
       "game_name": "Tom Mason's Dinosaurs for Hire",
       "file": "missing/T/46252-tom-masons-dinosaurs-for-hire.json"
-    },
-    {
-      "igdb_id": 265267,
-      "game_name": "Tom the Postgirl",
-      "file": "missing/T/265267-tom-the-postgirl.json"
     },
     {
       "igdb_id": 269769,
