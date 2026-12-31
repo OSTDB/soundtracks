@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T03:46:42.803Z",
-  "total_missing": 206651,
+  "generated_at": "2026-12-31T03:56:40.871Z",
+  "total_missing": 206650,
   "games": [
     {
       "igdb_id": 176875,
@@ -286345,11 +286345,6 @@
       "igdb_id": 150944,
       "game_name": "Galactic Speed Legends",
       "file": "missing/G/150944-galactic-speed-legends.json"
-    },
-    {
-      "igdb_id": 264082,
-      "game_name": "Galactic Storm",
-      "file": "missing/G/264082-galactic-storm.json"
     },
     {
       "igdb_id": 31460,
