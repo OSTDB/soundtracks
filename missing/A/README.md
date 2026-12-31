@@ -6781,7 +6781,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Arapuca | 183727 | [183727-arapuca.json](./183727-arapuca.json) |
 | Arashi | 183332 | [183332-arashi.json](./183332-arashi.json) |
 | Arashi Gaiden | 307254 | [307254-arashi-gaiden.json](./307254-arashi-gaiden.json) |
-| Arashi no Yoru ni | 269645 | [269645-arashi-no-yoru-ni.json](./269645-arashi-no-yoru-ni.json) |
 | Arashi: Castles of Sin | 159109 | [159109-arashi-castles-of-sin.json](./159109-arashi-castles-of-sin.json) |
 | Arashi: Castles of Sin - Final Cut | 253196 | [253196-arashi-castles-of-sin-final-cut.json](./253196-arashi-castles-of-sin-final-cut.json) |
 | Arauco Saga | 112672 | [112672-arauco-saga.json](./112672-arauco-saga.json) |
