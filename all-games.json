@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T05:56:19.415Z",
-  "total_soundtracks": 5604,
+  "generated_at": "2026-12-31T06:06:13.531Z",
+  "total_soundtracks": 5605,
   "games": [
     {
       "igdb_id": 292844,
@@ -623,6 +623,19 @@
           "album_name": "A Short Hike",
           "spotify_url": "https://open.spotify.com/album/2JshDNPO0R0OrXRqO7oIIB",
           "apple_music_url": "https://music.apple.com/us/album/a-short-hike/1473635430",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 260220,
+      "game_name": "A Step From Insanity",
+      "game_url": "https://ostdb.net/games/a-step-from-insanity",
+      "albums": [
+        {
+          "album_name": "A Step From Insanity (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0T6QrP58DvD5VOo91gI2d9",
+          "apple_music_url": "https://music.apple.com/us/album/a-step-from-insanity-original-game-soundtrack/1740377970",
           "album_link_url": ""
         }
       ]
