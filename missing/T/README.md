@@ -7020,7 +7020,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Elder Scrolls V: Skyrim - Premium Edition | 44556 | [44556-the-elder-scrolls-v-skyrim-premium-edition.json](./44556-the-elder-scrolls-v-skyrim-premium-edition.json) |
 | The Elder Scrolls V: Skyrim VR | 37088 | [37088-the-elder-scrolls-v-skyrim-vr.json](./37088-the-elder-scrolls-v-skyrim-vr.json) |
 | The Elder Scrolls VI | 81249 | [81249-the-elder-scrolls-vi.json](./81249-the-elder-scrolls-vi.json) |
-| The Elder Scrolls: Castles | 269138 | [269138-the-elder-scrolls-castles.json](./269138-the-elder-scrolls-castles.json) |
 | The Elder Scrolls: Legends - Alliance War | 438877 | [438877-the-elder-scrolls-legends-alliance-war.json](./438877-the-elder-scrolls-legends-alliance-war.json) |
 | The Elder Scrolls: Legends - Fall of the Dark Brotherhood | 113954 | [113954-the-elder-scrolls-legends-fall-of-the-dark-brotherhood.json](./113954-the-elder-scrolls-legends-fall-of-the-dark-brotherhood.json) |
 | The Elder Scrolls: Legends - Heroes of Skyrim | 37033 | [37033-the-elder-scrolls-legends-heroes-of-skyrim.json](./37033-the-elder-scrolls-legends-heroes-of-skyrim.json) |
