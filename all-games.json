@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T00:25:59.730Z",
-  "total_soundtracks": 5495,
+  "generated_at": "2026-12-31T00:36:03.796Z",
+  "total_soundtracks": 5498,
   "games": [
     {
       "igdb_id": 292844,
@@ -13889,6 +13889,19 @@
       ]
     },
     {
+      "igdb_id": 271073,
+      "game_name": "Deer Hunt",
+      "game_url": "https://ostdb.net/games/deer-hunt",
+      "albums": [
+        {
+          "album_name": "Deer Hunt (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7fzCH3QXh1gfEEtdYSUyDd",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 287421,
       "game_name": "Defender Bros",
       "game_url": "https://ostdb.net/games/defender-bros",
@@ -15358,6 +15371,19 @@
           "album_name": "Devil May Cry (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1FKr0dY4TzPeJ0m3V5u76k",
           "apple_music_url": "https://music.apple.com/us/album/devil-may-cry-original-game-soundtrack/1129246139",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 271076,
+      "game_name": "Doctor Arcana and The Secret of Shadowspire",
+      "game_url": "https://ostdb.net/games/doctor-arcana-and-the-secret-of-shadowspire",
+      "albums": [
+        {
+          "album_name": "Doctor Arcana and The Secret of Shadowspire (Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/36QjWdg1kzxulS2IloPGwB",
+          "apple_music_url": "https://music.apple.com/us/album/doctor-arcana-and-the-secret-of/1762451840",
           "album_link_url": ""
         }
       ]
@@ -25814,6 +25840,19 @@
           "album_name": "HELL WAIT (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/30Z2g09Vk1smaodfbPWVEh",
           "apple_music_url": "https://music.apple.com/us/album/hell-wait-original-soundtrack/6833795823",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 271033,
+      "game_name": "Hell Well",
+      "game_url": "https://ostdb.net/games/hell-well",
+      "albums": [
+        {
+          "album_name": "Hell Well (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4HzaD1Du8eVZLCPsVay7Dv",
+          "apple_music_url": "https://music.apple.com/us/album/hell-well-original-game-soundtrack/1692222796",
           "album_link_url": ""
         }
       ]
