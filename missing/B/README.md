@@ -3630,7 +3630,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Beyond Galaxyland | 296381 | [296381-beyond-galaxyland.json](./296381-beyond-galaxyland.json) |
 | Beyond Good & Evil 2 | 1936 | [1936-beyond-good-and-evil-2.json](./1936-beyond-good-and-evil-2.json) |
 | Beyond Good & Evil HD | 20437 | [20437-beyond-good-and-evil-hd.json](./20437-beyond-good-and-evil-hd.json) |
-| Beyond Hanwell | 265409 | [265409-beyond-hanwell.json](./265409-beyond-hanwell.json) |
 | Beyond Hope | 137253 | [137253-beyond-hope.json](./137253-beyond-hope.json) |
 | Beyond Horizon | 159482 | [159482-beyond-horizon.json](./159482-beyond-horizon.json) |
 | Beyond Horror: Episode One - A Father's Journey | 170925 | [170925-beyond-horror-episode-one-a-fathers-journey.json](./170925-beyond-horror-episode-one-a-fathers-journey.json) |
@@ -7964,7 +7963,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Break 'Em All | 20534 | [20534-break-em-all.json](./20534-break-em-all.json) |
 | Break a Leg | 119934 | [119934-break-a-leg.json](./119934-break-a-leg.json) |
 | Break Arts II | 30812 | [30812-break-arts-ii.json](./30812-break-arts-ii.json) |
-| Break Arts III | 265210 | [265210-break-arts-iii.json](./265210-break-arts-iii.json) |
 | Break Blocks | 65111 | [65111-break-blocks.json](./65111-break-blocks.json) |
 | Break Brick Out | 175742 | [175742-break-brick-out.json](./175742-break-brick-out.json) |
 | Break Dot | 147574 | [147574-break-dot.json](./147574-break-dot.json) |
