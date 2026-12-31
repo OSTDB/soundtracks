@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T05:35:55.415Z",
-  "total_soundtracks": 5592,
+  "generated_at": "2026-12-31T05:46:17.458Z",
+  "total_soundtracks": 5598,
   "games": [
     {
       "igdb_id": 292844,
@@ -21345,6 +21345,19 @@
       ]
     },
     {
+      "igdb_id": 260602,
+      "game_name": "Flying Tank",
+      "game_url": "https://ostdb.net/games/flying-tank",
+      "albums": [
+        {
+          "album_name": "Flying Tank (Hexage Games Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0fQ1gRUiaKHgj4mMhDP7Gg",
+          "apple_music_url": "https://music.apple.com/us/album/flying-tank-hexage-games-original-soundtrack/1702858821",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 310121,
       "game_name": "FlyKnight",
       "game_url": "https://ostdb.net/games/flyknight",
@@ -22476,6 +22489,19 @@
           "album_name": "Galactic Storm (Original Soundtrack)",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/galactic-storm-original-soundtrack/734332975",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 260297,
+      "game_name": "Galactic Warship",
+      "game_url": "https://ostdb.net/games/galactic-warship",
+      "albums": [
+        {
+          "album_name": "Galactic Warship, Vol. 1 (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2p9zX02cuAo0UCmqiTBIRb",
+          "apple_music_url": "https://music.apple.com/us/album/galactic-warship-vol-1-original-soundtrack/1817448900",
           "album_link_url": ""
         }
       ]
@@ -23713,6 +23739,19 @@
           "album_name": "Gods Will Be Watching Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7iDzJ4BkWfskgXHCdItu5c",
           "apple_music_url": "https://music.apple.com/us/album/gods-will-be-watching-original-game-soundtrack/943258804",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 260518,
+      "game_name": "Godsvivors",
+      "game_url": "https://ostdb.net/games/godsvivors",
+      "albums": [
+        {
+          "album_name": "GODSVIVORS - Original Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/0a25HbXTvv3KsXXMYAowTs",
+          "apple_music_url": "https://music.apple.com/us/album/godsvivors-original-soundtrack-ep/1727216855",
           "album_link_url": ""
         }
       ]
@@ -31982,6 +32021,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/life-is-strange-reunion-original-game-soundtrack/1884158728?uo=4",
           "album_link_url": "https://album.link/i/1884158728"
+        }
+      ]
+    },
+    {
+      "igdb_id": 260281,
+      "game_name": "Lifeforms: Binary Fission",
+      "game_url": "https://ostdb.net/games/lifeforms-binary-fission",
+      "albums": [
+        {
+          "album_name": "Lifeforms: Binary Fission (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/04kVojuXrKbqMVb4kApxxO",
+          "apple_music_url": "https://music.apple.com/us/album/lifeforms-binary-fission-original-game-soundtrack-ep/1759650746",
+          "album_link_url": ""
         }
       ]
     },
@@ -42306,6 +42358,19 @@
       ]
     },
     {
+      "igdb_id": 260565,
+      "game_name": "Plant Therapy",
+      "game_url": "https://ostdb.net/games/plant-therapy",
+      "albums": [
+        {
+          "album_name": "Plant Therapy (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/62ijw0nO3ijRNxHVcVqH4I",
+          "apple_music_url": "https://music.apple.com/us/album/plant-therapy-original-game-soundtrack/1739301565",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 333098,
       "game_name": "Plantasia",
       "game_url": "https://ostdb.net/games/plantasia",
@@ -43454,6 +43519,19 @@
           "album_name": "Project Genesis (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3iinH25hgD8yuIiwF3nTfD",
           "apple_music_url": "https://music.apple.com/us/album/project-genesis-original-game-soundtrack/1507115321",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 260268,
+      "game_name": "Projected Dreams",
+      "game_url": "https://ostdb.net/games/projected-dreams",
+      "albums": [
+        {
+          "album_name": "Projected Dreams (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4yVnwJR5RFi6mIVYyA704a",
+          "apple_music_url": "https://music.apple.com/us/album/projected-dreams-original-soundtrack/1816065182",
           "album_link_url": ""
         }
       ]
