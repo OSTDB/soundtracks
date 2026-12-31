@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T01:26:25.150Z",
-  "total_soundtracks": 5517,
+  "generated_at": "2026-12-31T01:36:10.862Z",
+  "total_soundtracks": 5521,
   "games": [
     {
       "igdb_id": 292844,
@@ -2705,6 +2705,19 @@
       ]
     },
     {
+      "igdb_id": 269286,
+      "game_name": "Animated Jigsaw Puzzles",
+      "game_url": "https://ostdb.net/games/animated-jigsaw-puzzles",
+      "albums": [
+        {
+          "album_name": "Animated Jigsaw Puzzles (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/49eCLDBSLb631Pp7z0jmqR",
+          "apple_music_url": "https://music.apple.com/us/album/animated-jigsaw-puzzles-original-soundtrack/1730647823",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 368167,
       "game_name": "Ankora",
       "game_url": "https://ostdb.net/games/ankora",
@@ -4558,6 +4571,19 @@
           "album_name": "Automaton Heart (Official Soundtrack) [Side-B]",
           "spotify_url": "https://open.spotify.com/album/6edwg1w2SAT7H1cVZ04oPJ",
           "apple_music_url": "https://music.apple.com/us/album/automaton-heart-official-soundtrack-side-b/6812507345",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 269110,
+      "game_name": "Avalon",
+      "game_url": "https://ostdb.net/games/avalon",
+      "albums": [
+        {
+          "album_name": "Avalon (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4o6fnuLogHzngzRnAEkMoL",
+          "apple_music_url": "https://music.apple.com/us/album/avalon-original-game-soundtrack-ep/1869400929",
           "album_link_url": ""
         }
       ]
@@ -47302,6 +47328,19 @@
       ]
     },
     {
+      "igdb_id": 268952,
+      "game_name": "Salvo Shuffle",
+      "game_url": "https://ostdb.net/games/salvo-shuffle",
+      "albums": [
+        {
+          "album_name": "Salvo Shuffle (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1XTH0d9DTKZgQGkND1NLGw",
+          "apple_music_url": "https://music.apple.com/us/album/salvo-shuffle-original-soundtrack/1762822643",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 313767,
       "game_name": "Sammy Jukes: Twin Lakes",
       "game_url": "https://ostdb.net/games/sammy-jukes-twin-lakes",
@@ -57344,6 +57383,19 @@
           "album_name": "The Elder Scrolls Blades (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5mZZ07PWIsF1qpyz8HIeLX",
           "apple_music_url": "https://music.apple.com/us/album/the-elder-scrolls-blades-original-game-soundtrack/1876511850",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 269138,
+      "game_name": "The Elder Scrolls: Castles",
+      "game_url": "https://ostdb.net/games/the-elder-scrolls-castles",
+      "albums": [
+        {
+          "album_name": "The Elder Scrolls Castles (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3L1x2gsrfy4n6Xf8xiqpKo",
+          "apple_music_url": "https://music.apple.com/us/album/the-elder-scrolls-castles-original-game-soundtrack/1850973891",
           "album_link_url": ""
         }
       ]
