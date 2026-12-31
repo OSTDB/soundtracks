@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T04:06:16.952Z",
-  "total_soundtracks": 5564,
+  "generated_at": "2026-12-31T04:16:06.515Z",
+  "total_soundtracks": 5568,
   "games": [
     {
       "igdb_id": 292844,
@@ -6826,6 +6826,19 @@
       ]
     },
     {
+      "igdb_id": 263289,
+      "game_name": "Bit.Trip Rerunner",
+      "game_url": "https://ostdb.net/games/bit-trip-rerunner",
+      "albums": [
+        {
+          "album_name": "BIT.Trip Rerunner (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5oKL8wXNL9ZH8Z4PYqYxeJ",
+          "apple_music_url": "https://music.apple.com/us/album/bit-trip-rerunner-original-soundtrack/1711277552",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 6246,
       "game_name": "Bit.Trip Runner",
       "game_url": "https://ostdb.net/games/bit-trip-runner",
@@ -7354,6 +7367,19 @@
           "album_name": "Blood Money (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/76BInk7Ffxdif9zweU30Qu",
           "apple_music_url": "https://music.apple.com/us/album/blood-money-original-soundtrack/1725464347",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 263377,
+      "game_name": "Blood Orange",
+      "game_url": "https://ostdb.net/games/blood-orange",
+      "albums": [
+        {
+          "album_name": "Blood Orange (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7kld1etcG6CQYOMwXFuPr4",
+          "apple_music_url": "https://music.apple.com/us/album/blood-orange-original-game-soundtrack-ep/1667640034",
           "album_link_url": ""
         }
       ]
@@ -36216,6 +36242,19 @@
       ]
     },
     {
+      "igdb_id": 263375,
+      "game_name": "Monstro Giganto",
+      "game_url": "https://ostdb.net/games/monstro-giganto",
+      "albums": [
+        {
+          "album_name": "Monstro Giganto (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7b5DROFzVJoC6eMRsCAgNh",
+          "apple_music_url": "https://music.apple.com/us/album/monstro-giganto-original-game-soundtrack/1684563504",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 382763,
       "game_name": "Monstro Maestro",
       "game_url": "https://ostdb.net/games/monstro-maestro",
@@ -38198,6 +38237,19 @@
           "album_name": "Night Feeder Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/3m3RZW49BTuehAbqhcJMQC",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 263430,
+      "game_name": "Night Freak",
+      "game_url": "https://ostdb.net/games/night-freak",
+      "albums": [
+        {
+          "album_name": "Night Freak (Original Spring Rabbit Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/79z3nfeg2eyvoNtv4IxfT4",
+          "apple_music_url": "https://music.apple.com/us/album/night-freak-original-spring-rabbit-game-soundtrack/1731649564",
           "album_link_url": ""
         }
       ]
