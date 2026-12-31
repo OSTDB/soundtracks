@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dust-raiders"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/coa10n.jpg" width="120" alt="" /></a><br /><sub><b>Dust Raiders</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tomorrow-is-my-birthday"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7wxp.jpg" width="120" alt="" /></a><br /><sub><b>Tomorrow is my Birthday</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/servonauts"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co99l8.jpg" width="120" alt="" /></a><br /><sub><b>Servonauts</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/juna-the-dreamwalker"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6wbw.jpg" width="120" alt="" /></a><br /><sub><b>Juna: The Dreamwalker</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/tethergeist"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8yck.jpg" width="120" alt="" /></a><br /><sub><b>TetherGeist</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/suborbital"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6wdu.jpg" width="120" alt="" /></a><br /><sub><b>Suborbital</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/soulbind-tales-of-the-underworld"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8tmz.jpg" width="120" alt="" /></a><br /><sub><b>Soulbind: Tales of the Underworld</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/clonizer"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7ojp.jpg" width="120" alt="" /></a><br /><sub><b>Clonizer</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/let-them-come-onslaught"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/coatyj.jpg" width="120" alt="" /></a><br /><sub><b>Let Them Come: Onslaught</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/monochrome-heights"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co80wt.jpg" width="120" alt="" /></a><br /><sub><b>Monochrome Heights</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dont-drown"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8rcw.jpg" width="120" alt="" /></a><br /><sub><b>Don't Drown</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/witchhand"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6xx4.jpg" width="120" alt="" /></a><br /><sub><b>WitchHand</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/flying-tank"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co70k2.jpg" width="120" alt="" /></a><br /><sub><b>Flying Tank</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/projected-dreams"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co94wk.jpg" width="120" alt="" /></a><br /><sub><b>Projected Dreams</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/galactic-warship"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co99iw.jpg" width="120" alt="" /></a><br /><sub><b>Galactic Warship</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lifeforms-binary-fission"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7mzh.jpg" width="120" alt="" /></a><br /><sub><b>Lifeforms: Binary Fission</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/plant-therapy"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co77tk.jpg" width="120" alt="" /></a><br /><sub><b>Plant Therapy</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/godsvivors"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7rtu.jpg" width="120" alt="" /></a><br /><sub><b>Godsvivors</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/par-for-the-dungeon"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co749r.jpg" width="120" alt="" /></a><br /><sub><b>Par for the Dungeon</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dungeons-anima"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6twg.jpg" width="120" alt="" /></a><br /><sub><b>Dungeon's Anima</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/parkour-labs"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7yd9.jpg" width="120" alt="" /></a><br /><sub><b>Parkour Labs</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/exorcizamuste"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8tmk.jpg" width="120" alt="" /></a><br /><sub><b>Exorcizamuste</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/heroes-suck"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co873s.jpg" width="120" alt="" /></a><br /><sub><b>Heroes Suck</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/arie-moonprayer"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cobsfu.jpg" width="120" alt="" /></a><br /><sub><b>Arie: Moonprayer</b></sub></td>
 </tr>
 </table>
 
@@ -62,9 +62,9 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 8 | **Torchlight** | [🔎 Find on Spotify](https://open.spotify.com/search/Torchlight%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/T/2480-torchlight.json) |
 | 9 | **Europa Universalis IV** | [🔎 Find on Spotify](https://open.spotify.com/search/Europa%20Universalis%20IV%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/E/1904-europa-universalis-iv.json) |
 | 10 | **Sid Meier's Civilization** | [🔎 Find on Spotify](https://open.spotify.com/search/Sid%20Meier's%20Civilization%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/S/902-sid-meiers-civilization.json) |
-| 11 | **LEGO Star Wars: The Video Game** | [🔎 Find on Spotify](https://open.spotify.com/search/LEGO%20Star%20Wars%3A%20The%20Video%20Game%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/L/2681-lego-star-wars-the-video-game.json) |
-| 12 | **Tomb Raider: Anniversary** | [🔎 Find on Spotify](https://open.spotify.com/search/Tomb%20Raider%3A%20Anniversary%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/T/1162-tomb-raider-anniversary.json) |
-| 13 | **Divinity: Original Sin** | [🔎 Find on Spotify](https://open.spotify.com/search/Divinity%3A%20Original%20Sin%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/D/5082-divinity-original-sin.json) |
+| 11 | **Divinity: Original Sin** | [🔎 Find on Spotify](https://open.spotify.com/search/Divinity%3A%20Original%20Sin%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/D/5082-divinity-original-sin.json) |
+| 12 | **LEGO Star Wars: The Video Game** | [🔎 Find on Spotify](https://open.spotify.com/search/LEGO%20Star%20Wars%3A%20The%20Video%20Game%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/L/2681-lego-star-wars-the-video-game.json) |
+| 13 | **Tomb Raider: Anniversary** | [🔎 Find on Spotify](https://open.spotify.com/search/Tomb%20Raider%3A%20Anniversary%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/T/1162-tomb-raider-anniversary.json) |
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
@@ -105,4 +105,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,638 soundtracks &middot; last updated 2026-12-31T07:26:25.660Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,638 soundtracks &middot; last updated 2026-12-31T12:41:04.179Z</sub>
