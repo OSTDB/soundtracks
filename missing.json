@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T03:06:55.209Z",
-  "total_missing": 206662,
+  "generated_at": "2026-12-31T03:16:48.323Z",
+  "total_missing": 206661,
   "games": [
     {
       "igdb_id": 176875,
@@ -208430,11 +208430,6 @@
       "igdb_id": 151163,
       "game_name": "Draco",
       "file": "missing/D/151163-draco.json"
-    },
-    {
-      "igdb_id": 265376,
-      "game_name": "Draco and the Seven Scales",
-      "file": "missing/D/265376-draco-and-the-seven-scales.json"
     },
     {
       "igdb_id": 33069,
