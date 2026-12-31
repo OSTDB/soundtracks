@@ -7995,7 +7995,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Break the Game | 74983 | [74983-break-the-game.json](./74983-break-the-game.json) |
 | Break the Ice (Cubes) | 436442 | [436442-break-the-ice-cubes.json](./436442-break-the-ice-cubes.json) |
 | Break the Ice Sushi Pack | 77610 | [77610-break-the-ice-sushi-pack.json](./77610-break-the-ice-sushi-pack.json) |
-| Break the Loop | 267161 | [267161-break-the-loop.json](./267161-break-the-loop.json) |
 | Break the Sky | 182688 | [182688-break-the-sky.json](./182688-break-the-sky.json) |
 | Break the Targets | 75226 | [75226-break-the-targets.json](./75226-break-the-targets.json) |
 | Break the Wall | 41116 | [41116-break-the-wall.json](./41116-break-the-wall.json) |
