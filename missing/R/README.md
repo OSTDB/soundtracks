@@ -4792,7 +4792,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Return to Mysterious Island | 17052 | [17052-return-to-mysterious-island.json](./17052-return-to-mysterious-island.json) |
 | Return to Mysterious Island 2 | 17058 | [17058-return-to-mysterious-island-2.json](./17058-return-to-mysterious-island-2.json) |
 | Return to Nangrim | 116280 | [116280-return-to-nangrim.json](./116280-return-to-nangrim.json) |
-| Return to Northbury Grove | 271602 | [271602-return-to-northbury-grove.json](./271602-return-to-northbury-grove.json) |
 | Return to Paradise | 294066 | [294066-return-to-paradise.json](./294066-return-to-paradise.json) |
 | Return to Paradise Heights | 71644 | [71644-return-to-paradise-heights.json](./71644-return-to-paradise-heights.json) |
 | Return to Pirate's Island 2 | 72537 | [72537-return-to-pirates-island-2.json](./72537-return-to-pirates-island-2.json) |
