@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T06:36:12.590Z",
-  "total_soundtracks": 5614,
+  "generated_at": "2026-12-31T06:46:11.532Z",
+  "total_soundtracks": 5619,
   "games": [
     {
       "igdb_id": 292844,
@@ -17699,6 +17699,19 @@
       ]
     },
     {
+      "igdb_id": 259108,
+      "game_name": "EcoGnomix",
+      "game_url": "https://ostdb.net/games/ecognomix",
+      "albums": [
+        {
+          "album_name": "EcoGnomix (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2XbgsDNuF156hdrJJHxcg1",
+          "apple_music_url": "https://music.apple.com/us/album/ecognomix-original-video-game-soundtrack/1768589246",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 19008,
       "game_name": "Ecotone",
       "game_url": "https://ostdb.net/games/ecotone",
@@ -33602,6 +33615,19 @@
       ]
     },
     {
+      "igdb_id": 258799,
+      "game_name": "Magic Inn",
+      "game_url": "https://ostdb.net/games/magic-inn",
+      "albums": [
+        {
+          "album_name": "Magic Inn (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0uoE2XzR8C9Ayu6kZl9vT1",
+          "apple_music_url": "https://music.apple.com/us/album/magic-inn-original-soundtrack/1831705777",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 238948,
       "game_name": "Magical Delicacy",
       "game_url": "https://ostdb.net/games/magical-delicacy",
@@ -37238,6 +37264,19 @@
           "album_name": "Muscle March Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/57t6gEWodU4RMcMfceKuA8",
           "apple_music_url": "https://music.apple.com/us/album/muscle-march-original-soundtrack/1775132786",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 258763,
+      "game_name": "Mushroom Picnic Party",
+      "game_url": "https://ostdb.net/games/mushroom-picnic-party",
+      "albums": [
+        {
+          "album_name": "Mushroom Picnic Party (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/02I03APlUpPRM63vmL3sbj",
+          "apple_music_url": "https://music.apple.com/us/album/mushroom-picnic-party-original-video-game-soundtrack-ep/6838145358",
           "album_link_url": ""
         }
       ]
@@ -55664,6 +55703,19 @@
       ]
     },
     {
+      "igdb_id": 258801,
+      "game_name": "Sushi Ben",
+      "game_url": "https://ostdb.net/games/sushi-ben",
+      "albums": [
+        {
+          "album_name": "Sushi Ben (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0d3HqxaVExA5LMOFDsAotM",
+          "apple_music_url": "https://music.apple.com/us/album/sushi-ben-original-video-game-soundtrack/1874507521",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 386292,
       "game_name": "Sushi on Wheels",
       "game_url": "https://ostdb.net/games/sushi-on-wheels",
@@ -56166,6 +56218,19 @@
           "album_name": "Takeover 2 (Original Soundtrack) Steam Demo",
           "spotify_url": "https://open.spotify.com/album/4y0hQa1QfZct6qbtdmF0Dq",
           "apple_music_url": "https://music.apple.com/us/album/takeover-2-original-soundtrack-steam-demo/6791900980",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 258779,
+      "game_name": "Takoyaki Surprise",
+      "game_url": "https://ostdb.net/games/takoyaki-surprise",
+      "albums": [
+        {
+          "album_name": "Takoyaki Surprise (Computer Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7MJcCowK54esoOuiBXP2si",
+          "apple_music_url": "https://music.apple.com/us/album/takoyaki-surprise-computer-game-soundtrack/1753321638",
           "album_link_url": ""
         }
       ]
