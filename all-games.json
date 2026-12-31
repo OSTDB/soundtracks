@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T07:16:21.014Z",
-  "total_soundtracks": 5632,
+  "generated_at": "2026-12-31T07:26:30.688Z",
+  "total_soundtracks": 5638,
   "games": [
     {
       "igdb_id": 292844,
@@ -11102,6 +11102,19 @@
       ]
     },
     {
+      "igdb_id": 257887,
+      "game_name": "Clonizer",
+      "game_url": "https://ostdb.net/games/clonizer",
+      "albums": [
+        {
+          "album_name": "Clonizer (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1XYQuP9KGOduwWVrexzFuv",
+          "apple_music_url": "https://music.apple.com/us/album/clonizer-original-soundtrack/1818287506",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 55027,
       "game_name": "Close to the Sun",
       "game_url": "https://ostdb.net/games/close-to-the-sun",
@@ -16021,6 +16034,19 @@
           "album_name": "Don't Die, Mr Robot! DX (The Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/66ST6zAw6nePaph8I2Dzs4",
           "apple_music_url": "https://music.apple.com/us/album/dont-die-mr-robot-dx-the-soundtrack/1363031229",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 258098,
+      "game_name": "Don't Drown",
+      "game_url": "https://ostdb.net/games/dont-drown",
+      "albums": [
+        {
+          "album_name": "Don't Drown (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/30ZVpASol9kuMuBn1LAH3t",
+          "apple_music_url": "https://music.apple.com/us/album/dont-drown-original-video-game-soundtrack/1788600700",
           "album_link_url": ""
         }
       ]
@@ -32006,6 +32032,19 @@
       ]
     },
     {
+      "igdb_id": 257928,
+      "game_name": "Let Them Come: Onslaught",
+      "game_url": "https://ostdb.net/games/let-them-come-onslaught",
+      "albums": [
+        {
+          "album_name": "Let Them Come: Onslaught (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1xQxZY2ziuzxqN26BTL0y7",
+          "apple_music_url": "https://music.apple.com/us/album/let-them-come-onslaught-original-soundtrack/6773219940",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 279431,
       "game_name": "Let's Find Larry!",
       "game_url": "https://ostdb.net/games/lets-find-larry",
@@ -36510,6 +36549,19 @@
           "album_name": "Monochroma (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3KQ7C2J7f6ZrF2c5G5y72k",
           "apple_music_url": "https://music.apple.com/us/album/monochroma-original-soundtrack-ep/877701924",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 258053,
+      "game_name": "Monochrome Heights",
+      "game_url": "https://ostdb.net/games/monochrome-heights",
+      "albums": [
+        {
+          "album_name": "Monochrome Heights Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0msGMaY95W8ZzzMXeOJlGR",
+          "apple_music_url": "https://music.apple.com/us/album/monochrome-heights-original-soundtrack/1844808335",
           "album_link_url": ""
         }
       ]
@@ -52365,6 +52417,19 @@
       ]
     },
     {
+      "igdb_id": 257866,
+      "game_name": "Soulbind: Tales of the Underworld",
+      "game_url": "https://ostdb.net/games/soulbind-tales-of-the-underworld",
+      "albums": [
+        {
+          "album_name": "Soulbind: Tales of the Underworld (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1QGWcmXZVI0ZiEkRmWixvF",
+          "apple_music_url": "https://music.apple.com/us/album/soulbind-tales-of-the-underworld-original/1743682255",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1565,
       "game_name": "SoulCalibur II",
       "game_url": "https://ostdb.net/games/soulcalibur-ii",
@@ -67580,6 +67645,19 @@
           "album_name": "Witch It (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/54F8ungfCxeSRGW299Cvuw",
           "apple_music_url": "https://music.apple.com/us/album/witch-it-original-video-game-soundtrack/6770727229",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 258057,
+      "game_name": "WitchHand",
+      "game_url": "https://ostdb.net/games/witchhand",
+      "albums": [
+        {
+          "album_name": "WitchHand (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0OrIlK5PBemOnwj0AG8o9p",
+          "apple_music_url": "https://music.apple.com/us/album/witchhand-original-soundtrack/1726253410",
           "album_link_url": ""
         }
       ]
