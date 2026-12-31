@@ -420,7 +420,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xanniban | 231495 | [231495-xanniban.json](./231495-xanniban.json) |
 | Xanthaphobia | 266789 | [266789-xanthaphobia.json](./266789-xanthaphobia.json) |
 | Xanthiom | 311973 | [311973-xanthiom.json](./311973-xanthiom.json) |
-| Xanthiom 2 | 263718 | [263718-xanthiom-2.json](./263718-xanthiom-2.json) |
 | Xanthiom Zero | 240815 | [240815-xanthiom-zero.json](./240815-xanthiom-zero.json) |
 | Xanthius | 54665 | [54665-xanthius.json](./54665-xanthius.json) |
 | Xanxillium | 110232 | [110232-xanxillium.json](./110232-xanxillium.json) |
