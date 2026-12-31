@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T02:36:11.709Z",
-  "total_soundtracks": 5533,
+  "generated_at": "2026-12-31T02:46:08.746Z",
+  "total_soundtracks": 5537,
   "games": [
     {
       "igdb_id": 292844,
@@ -559,6 +559,19 @@
           "album_name": "A Night at the Races (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5xWQFTJSUisTReJH4OCX7E",
           "apple_music_url": "https://music.apple.com/us/album/a-night-at-the-races-original-game-soundtrack/1494601205",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 266072,
+      "game_name": "A Night at the Watermill",
+      "game_url": "https://ostdb.net/games/a-night-at-the-watermill",
+      "albums": [
+        {
+          "album_name": "A Night at the Watermill Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5vvyAXNIcTe4oDJI14KL05",
+          "apple_music_url": "https://music.apple.com/us/album/a-night-at-the-watermill-soundtrack/1725169401",
           "album_link_url": ""
         }
       ]
@@ -46938,6 +46951,19 @@
       ]
     },
     {
+      "igdb_id": 265796,
+      "game_name": "Rubinite",
+      "game_url": "https://ostdb.net/games/rubinite",
+      "albums": [
+        {
+          "album_name": "Rubinite (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3Zfenk9PG0MyDHlNoB0F5T",
+          "apple_music_url": "https://music.apple.com/us/album/rubinite-original-video-game-soundtrack/6787692507",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 99004,
       "game_name": "Ruler by Default",
       "game_url": "https://ostdb.net/games/ruler-by-default",
@@ -56905,6 +56931,19 @@
       ]
     },
     {
+      "igdb_id": 266018,
+      "game_name": "The Blogger",
+      "game_url": "https://ostdb.net/games/the-blogger",
+      "albums": [
+        {
+          "album_name": "The Blogger (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0aikiiNQZrj1DNfhPFVhL3",
+          "apple_music_url": "https://music.apple.com/us/album/the-blogger-original-game-soundtrack/1771284993",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 282831,
       "game_name": "The Blood of Dawnwalker",
       "game_url": "https://ostdb.net/games/the-blood-of-dawnwalker",
@@ -64346,6 +64385,19 @@
           "album_name": "Visual Out Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7EwUS2LqwULPwisyZJCYrT",
           "apple_music_url": "https://music.apple.com/us/album/visual-out-original-soundtrack/1359380051",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 266274,
+      "game_name": "Vivid World",
+      "game_url": "https://ostdb.net/games/vivid-world",
+      "albums": [
+        {
+          "album_name": "VIVID WORLD ORIGINAL SOUNDTRACK",
+          "spotify_url": "https://open.spotify.com/album/1yg5VlbZVzzBBMG4lMngqu",
+          "apple_music_url": "https://music.apple.com/us/album/vivid-world-original-soundtrack/1849086787",
           "album_link_url": ""
         }
       ]
