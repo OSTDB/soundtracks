@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T01:37:05.101Z",
-  "total_missing": 206687,
+  "generated_at": "2026-12-31T01:46:17.613Z",
+  "total_missing": 206686,
   "games": [
     {
       "igdb_id": 176875,
@@ -386955,11 +386955,6 @@
       "igdb_id": 76996,
       "game_name": "Jubeat Plus",
       "file": "missing/J/76996-jubeat-plus.json"
-    },
-    {
-      "igdb_id": 268568,
-      "game_name": "Jubeat Prop",
-      "file": "missing/J/268568-jubeat-prop.json"
     },
     {
       "igdb_id": 163657,
