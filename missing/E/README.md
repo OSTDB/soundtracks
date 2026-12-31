@@ -299,7 +299,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Eastside Hockey Manager | 71414 | [71414-eastside-hockey-manager.json](./71414-eastside-hockey-manager.json) |
 | Eastville Chronicles: The Drama Queen Murder | 122438 | [122438-eastville-chronicles-the-drama-queen-murder.json](./122438-eastville-chronicles-the-drama-queen-murder.json) |
 | Eastward Legend: The Empyrean | 119414 | [119414-eastward-legend-the-empyrean.json](./119414-eastward-legend-the-empyrean.json) |
-| Eastward: Octopia! | 266688 | [266688-eastward-octopia.json](./266688-eastward-octopia.json) |
 | EastwoodVR | 28868 | [28868-eastwoodvr.json](./28868-eastwoodvr.json) |
 | Easy Aces | 84371 | [84371-easy-aces.json](./84371-easy-aces.json) |
 | Easy Adventure | 434843 | [434843-easy-adventure.json](./434843-easy-adventure.json) |
