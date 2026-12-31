@@ -1585,7 +1585,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Rat's Contracts | 357262 | [357262-rats-contracts.json](./357262-rats-contracts.json) |
 | Rat's Lair | 356766 | [356766-rats-lair.json](./356766-rats-lair.json) |
 | Rata2ouille: The Perfect Dish | 424140 | [424140-rata2ouille-the-perfect-dish.json](./424140-rata2ouille-the-perfect-dish.json) |
-| Ratano | 269853 | [269853-ratano.json](./269853-ratano.json) |
 | Ratatan | 259339 | [259339-ratatan.json](./259339-ratatan.json) |
 | Ratatouille | 230446 | [230446-ratatouille.json](./230446-ratatouille.json) |
 | Ratatouille | 230461 | [230461-ratatouille.json](./230461-ratatouille.json) |
