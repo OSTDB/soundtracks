@@ -3715,7 +3715,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Island Life | 92439 | [92439-island-life.json](./92439-island-life.json) |
 | Island M | 142516 | [142516-island-m.json](./142516-island-m.json) |
 | Island Marauder | 126371 | [126371-island-marauder.json](./126371-island-marauder.json) |
-| Island Master | 264680 | [264680-island-master.json](./264680-island-master.json) |
 | Island Maze | 110918 | [110918-island-maze.json](./110918-island-maze.json) |
 | Island Mirrorge VR | 151291 | [151291-island-mirrorge-vr.json](./151291-island-mirrorge-vr.json) |
 | Island Notes | 253465 | [253465-island-notes.json](./253465-island-notes.json) |
