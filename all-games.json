@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T06:56:14.084Z",
-  "total_soundtracks": 5625,
+  "generated_at": "2026-12-31T07:06:04.154Z",
+  "total_soundtracks": 5628,
   "games": [
     {
       "igdb_id": 292844,
@@ -3355,6 +3355,19 @@
           "album_name": "Aria Skies (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3lElDNDz84G9ARdD88xqQJ",
           "apple_music_url": "https://music.apple.com/us/album/aria-skies-original-game-soundtrack/1797519204",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 258534,
+      "game_name": "Arie: Moonprayer",
+      "game_url": "https://ostdb.net/games/arie-moonprayer",
+      "albums": [
+        {
+          "album_name": "Arie: Moonprayer Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7Ml8dhQ2zZ8Lairk9pfi1q",
+          "apple_music_url": "https://music.apple.com/us/album/arie-moonprayer-original-soundtrack/1892633440",
           "album_link_url": ""
         }
       ]
@@ -26767,6 +26780,19 @@
       ]
     },
     {
+      "igdb_id": 258747,
+      "game_name": "Heroes Suck",
+      "game_url": "https://ostdb.net/games/heroes-suck",
+      "albums": [
+        {
+          "album_name": "Heroes Suck (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4voV8kDAhPjozck3qwXRUq",
+          "apple_music_url": "https://music.apple.com/us/album/heroes-suck-original-video-game-soundtrack-ep/6804769380",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 207215,
       "game_name": "Heroish",
       "game_url": "https://ostdb.net/games/heroish",
@@ -45322,6 +45348,19 @@
           "spotify_url": "https://open.spotify.com/album/4oDKarFLFHmhtrOkrxM2CV",
           "apple_music_url": "https://music.apple.com/us/album/red-faction-guerrilla-original-soundtrack/1725361977",
           "album_link_url": "https://album.link/i/1725361977"
+        }
+      ]
+    },
+    {
+      "igdb_id": 258737,
+      "game_name": "Red Genie: An Eidola Tale",
+      "game_url": "https://ostdb.net/games/red-genie-an-eidola-tale",
+      "albums": [
+        {
+          "album_name": "Red Genie: An Eidola Tale Official Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5UuRfwz3a3E17fYZAn30oV",
+          "apple_music_url": "https://music.apple.com/us/album/red-genie-an-eidola-tale-official-soundtrack/1727538759",
+          "album_link_url": ""
         }
       ]
     },
