@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T00:07:11.827Z",
-  "total_missing": 213200,
+  "generated_at": "2026-12-31T00:16:15.699Z",
+  "total_missing": 213199,
   "games": [
     {
       "igdb_id": 186066,
@@ -966955,11 +966955,6 @@
       "igdb_id": 249519,
       "game_name": "Tunnel Vision",
       "file": "missing/T/249519-tunnel-vision.json"
-    },
-    {
-      "igdb_id": 271425,
-      "game_name": "Tunnel Vision",
-      "file": "missing/T/271425-tunnel-vision.json"
     },
     {
       "igdb_id": 273873,
