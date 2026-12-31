@@ -550,7 +550,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Quest For Wartorn Brotherhood | 118389 | [118389-quest-for-wartorn-brotherhood.json](./118389-quest-for-wartorn-brotherhood.json) |
 | Quest for Yrolg | 57098 | [57098-quest-for-yrolg.json](./57098-quest-for-yrolg.json) |
 | Quest Forge: By Order of Kings | 48889 | [48889-quest-forge-by-order-of-kings.json](./48889-quest-forge-by-order-of-kings.json) |
-| Quest Giver | 271917 | [271917-quest-giver.json](./271917-quest-giver.json) |
 | Quest Hunter | 32396 | [32396-quest-hunter.json](./32396-quest-hunter.json) |
 | Quest II | 93202 | [93202-quest-ii.json](./93202-quest-ii.json) |
 | Quest Industries | 293573 | [293573-quest-industries.json](./293573-quest-industries.json) |
