@@ -6651,7 +6651,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Dojo Corridor | 147350 | [147350-dojo-corridor.json](./147350-dojo-corridor.json) |
 | Dojo Dan | 12573 | [12573-dojo-dan.json](./12573-dojo-dan.json) |
 | Dojo Fight Club | 174951 | [174951-dojo-fight-club.json](./174951-dojo-fight-club.json) |
-| Dojo Masters | 261608 | [261608-dojo-masters.json](./261608-dojo-masters.json) |
 | Dojoran | 139593 | [139593-dojoran.json](./139593-dojoran.json) |
 | Doka 2 Trade | 126439 | [126439-doka-2-trade.json](./126439-doka-2-trade.json) |
 | Doka 2: Guts Out Ninja | 114386 | [114386-doka-2-guts-out-ninja.json](./114386-doka-2-guts-out-ninja.json) |
