@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T03:16:48.323Z",
-  "total_missing": 206661,
+  "generated_at": "2026-12-31T03:37:16.595Z",
+  "total_missing": 206656,
   "games": [
     {
       "igdb_id": 176875,
@@ -55370,11 +55370,6 @@
       "igdb_id": 50089,
       "game_name": "Ascendancy",
       "file": "missing/A/50089-ascendancy.json"
-    },
-    {
-      "igdb_id": 264917,
-      "game_name": "Ascendant",
-      "file": "missing/A/264917-ascendant.json"
     },
     {
       "igdb_id": 9222,
@@ -375777,11 +375772,6 @@
       "file": "missing/I/126371-island-marauder.json"
     },
     {
-      "igdb_id": 264680,
-      "game_name": "Island Master",
-      "file": "missing/I/264680-island-master.json"
-    },
-    {
       "igdb_id": 110918,
       "game_name": "Island Maze",
       "file": "missing/I/110918-island-maze.json"
@@ -442480,11 +442470,6 @@
       "igdb_id": 59940,
       "game_name": "Machina of the Planet Tree: Flying Dreamer",
       "file": "missing/M/59940-machina-of-the-planet-tree-flying-dreamer.json"
-    },
-    {
-      "igdb_id": 264876,
-      "game_name": "Machinarium",
-      "file": "missing/M/264876-machinarium.json"
     },
     {
       "igdb_id": 164571,
@@ -685522,11 +685507,6 @@
       "file": "missing/S/434839-sect-master.json"
     },
     {
-      "igdb_id": 264928,
-      "game_name": "Sect-Machina",
-      "file": "missing/S/264928-sect-machina.json"
-    },
-    {
       "igdb_id": 144259,
       "game_name": "Sectant",
       "file": "missing/S/144259-sectant.json"
@@ -905980,11 +905960,6 @@
       "igdb_id": 118900,
       "game_name": "Tom Clancy's Ghost Recon: Wildlands - Year 2 Gold Edition",
       "file": "missing/T/118900-tom-clancys-ghost-recon-wildlands-year-2-gold-edition.json"
-    },
-    {
-      "igdb_id": 264874,
-      "game_name": "Tom Clancy's H.A.W.X",
-      "file": "missing/T/264874-tom-clancys-h-a-w-x.json"
     },
     {
       "igdb_id": 983,
