@@ -2516,7 +2516,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | WeJam | 119678 | [119678-wejam.json](./119678-wejam.json) |
 | WekaInvaders | 233320 | [233320-wekainvaders.json](./233320-wekainvaders.json) |
 | Wekele Wordle | 329557 | [329557-wekele-wordle.json](./329557-wekele-wordle.json) |
-| Wéko The Mask Gatherer | 270724 | [270724-weko-the-mask-gatherer.json](./270724-weko-the-mask-gatherer.json) |
 | Welcome | 183928 | [183928-welcome.json](./183928-welcome.json) |
 | Welcome | 92277 | [92277-welcome.json](./92277-welcome.json) |
 | Welcome Aboard: A Muppet Cruise to Computer Literacy | 137163 | [137163-welcome-aboard-a-muppet-cruise-to-computer-literacy.json](./137163-welcome-aboard-a-muppet-cruise-to-computer-literacy.json) |
