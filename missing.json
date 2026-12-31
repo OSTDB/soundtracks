@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T04:17:00.596Z",
-  "total_missing": 206640,
+  "generated_at": "2026-12-31T04:26:39.900Z",
+  "total_missing": 206636,
   "games": [
     {
       "igdb_id": 176875,
@@ -427287,11 +427287,6 @@
       "file": "missing/L/62215-lindsi-luna-blast.json"
     },
     {
-      "igdb_id": 262827,
-      "game_name": "Lindwyrm",
-      "file": "missing/L/262827-lindwyrm.json"
-    },
-    {
       "igdb_id": 4971,
       "game_name": "Line Attack Heroes",
       "file": "missing/L/4971-line-attack-heroes.json"
@@ -502547,11 +502542,6 @@
       "file": "missing/M/132573-my-lovely-wife.json"
     },
     {
-      "igdb_id": 262790,
-      "game_name": "My Lovey-Dovey Demon",
-      "file": "missing/M/262790-my-lovey-dovey-demon.json"
-    },
-    {
       "igdb_id": 179263,
       "game_name": "My Loving Wife",
       "file": "missing/M/179263-my-loving-wife.json"
@@ -537802,11 +537792,6 @@
       "file": "missing/O/212878-omega-strikers.json"
     },
     {
-      "igdb_id": 263112,
-      "game_name": "Omega Tower",
-      "file": "missing/O/263112-omega-tower.json"
-    },
-    {
       "igdb_id": 136834,
       "game_name": "Omega Vampire",
       "file": "missing/O/136834-omega-vampire.json"
@@ -558140,11 +558125,6 @@
       "igdb_id": 311733,
       "game_name": "Paper Nomad: Master Edition",
       "file": "missing/P/311733-paper-nomad-master-edition.json"
-    },
-    {
-      "igdb_id": 262865,
-      "game_name": "Paper Perjury",
-      "file": "missing/P/262865-paper-perjury.json"
     },
     {
       "igdb_id": 140629,
