@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T05:26:00.619Z",
-  "total_soundtracks": 5591,
+  "generated_at": "2026-12-31T05:35:55.415Z",
+  "total_soundtracks": 5592,
   "games": [
     {
       "igdb_id": 292844,
@@ -58802,6 +58802,19 @@
           "album_name": "The King Is Watching (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0BgBbm5K48A6BnEVCTY0O2",
           "apple_music_url": "https://music.apple.com/us/album/the-king-is-watching-original-game-soundtrack/6806990409",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 261014,
+      "game_name": "The King of Fighters '96",
+      "game_url": "https://ostdb.net/games/the-king-of-fighters-96",
+      "albums": [
+        {
+          "album_name": "The King of Fighters '96 (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/the-king-of-fighters-96-original-soundtrack/1142072799",
           "album_link_url": ""
         }
       ]
