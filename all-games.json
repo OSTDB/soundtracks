@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T04:45:54.669Z",
-  "total_soundtracks": 5575,
+  "generated_at": "2026-12-31T04:56:00.569Z",
+  "total_soundtracks": 5577,
   "games": [
     {
       "igdb_id": 292844,
@@ -4571,6 +4571,19 @@
           "album_name": "ATRI -My Dear Moments- (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1hgeQ5e1RfYp39XHgK2GU3",
           "apple_music_url": "https://music.apple.com/us/album/atri-my-dear-moments-original-soundtrack/1535970026",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 261732,
+      "game_name": "Atrion Project",
+      "game_url": "https://ostdb.net/games/atrion-project",
+      "albums": [
+        {
+          "album_name": "Atrion Project (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1czhJcoKQPNA3a7h1vo8BH",
+          "apple_music_url": "https://music.apple.com/us/album/atrion-project-original-game-soundtrack/6826769134",
           "album_link_url": ""
         }
       ]
@@ -42288,6 +42301,19 @@
           "album_name": "PlayStation Move Heroes (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4fV9dHXwZs98vudc4l6Q4n",
           "apple_music_url": "https://music.apple.com/us/album/playstation-move-heroes-original-video-game-soundtrack/1795969141",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 262278,
+      "game_name": "Playtime with Percy",
+      "game_url": "https://ostdb.net/games/playtime-with-percy",
+      "albums": [
+        {
+          "album_name": "Playtime with Percy (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5Sg5Hc5oNYYcuXD61LaNTH",
+          "apple_music_url": "https://music.apple.com/us/album/playtime-with-percy-original-game-soundtrack/1800546288",
           "album_link_url": ""
         }
       ]
