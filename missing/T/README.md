@@ -3928,7 +3928,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tethered | 25336 | [25336-tethered.json](./25336-tethered.json) |
 | Tethered Dread: The Blind Spot | 433574 | [433574-tethered-dread-the-blind-spot.json](./433574-tethered-dread-the-blind-spot.json) |
 | Tethered: Deluxe Edition | 53715 | [53715-tethered-deluxe-edition.json](./53715-tethered-deluxe-edition.json) |
-| TetherGeist | 260343 | [260343-tethergeist.json](./260343-tethergeist.json) |
 | Tethernum | 60407 | [60407-tethernum.json](./60407-tethernum.json) |
 | Tetjis | 361756 | [361756-tetjis.json](./361756-tetjis.json) |
 | Tetnis | 93522 | [93522-tetnis.json](./93522-tetnis.json) |
@@ -20165,7 +20164,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tomorrow | 171070 | [171070-tomorrow.json](./171070-tomorrow.json) |
 | Tomorrow | 34383 | [34383-tomorrow.json](./34383-tomorrow.json) |
 | Tomorrow Don't Come: Vicious Cycle | 172124 | [172124-tomorrow-dont-come-vicious-cycle.json](./172124-tomorrow-dont-come-vicious-cycle.json) |
-| Tomorrow is my Birthday | 260088 | [260088-tomorrow-is-my-birthday.json](./260088-tomorrow-is-my-birthday.json) |
 | Tomorrow Will Be Dying | 177874 | [177874-tomorrow-will-be-dying.json](./177874-tomorrow-will-be-dying.json) |
 | Tomorrow Won't Come For Those Without | 135658 | [135658-tomorrow-wont-come-for-those-without.json](./135658-tomorrow-wont-come-for-those-without.json) |
 | Tomorrow, You Won’t Remember Me | 436996 | [436996-tomorrow-you-won-t-remember-me.json](./436996-tomorrow-you-won-t-remember-me.json) |
