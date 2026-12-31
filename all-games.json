@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T04:56:00.569Z",
-  "total_soundtracks": 5577,
+  "generated_at": "2026-12-31T05:06:11.546Z",
+  "total_soundtracks": 5582,
   "games": [
     {
       "igdb_id": 292844,
@@ -6449,6 +6449,19 @@
       ]
     },
     {
+      "igdb_id": 261866,
+      "game_name": "Beneath the Bleeding Moon",
+      "game_url": "https://ostdb.net/games/beneath-the-bleeding-moon",
+      "albums": [
+        {
+          "album_name": "Beneath the Bleeding Moon Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6zFuZebGhu8cKgF6zfGMV1",
+          "apple_music_url": "https://music.apple.com/us/album/beneath-the-bleeding-moon-original-soundtrack/1821359971",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 381488,
       "game_name": "Beneath the Quiet: Where It Ends",
       "game_url": "https://ostdb.net/games/beneath-the-quiet-where-it-ends",
@@ -12272,6 +12285,19 @@
           "album_name": "Crop Crusaders Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6HUbZAJ4AB2jLOqNkv6nrj",
           "apple_music_url": "https://music.apple.com/us/album/crop-crusaders-soundtrack/1869072599",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 261842,
+      "game_name": "Crossing the Sands",
+      "game_url": "https://ostdb.net/games/crossing-the-sands",
+      "albums": [
+        {
+          "album_name": "Crossing the Sands (Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2iwrhIKeCR04HnA38LZKJN",
+          "apple_music_url": "https://music.apple.com/us/album/crossing-the-sands-game-soundtrack/1738353705",
           "album_link_url": ""
         }
       ]
@@ -20040,6 +20066,19 @@
           "album_name": "Fights in Tight Spaces (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2lbLJ5XZcwGyFczi9CCuNF",
           "apple_music_url": "https://music.apple.com/us/album/fights-in-tight-spaces-original-soundtrack/1596604990",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 261775,
+      "game_name": "Fights in Tight Spaces: Weapon of Choice",
+      "game_url": "https://ostdb.net/games/fights-in-tight-spaces-weapon-of-choice",
+      "albums": [
+        {
+          "album_name": "Fights in Tight Spaces: Weapon of Choice (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0JD4pkYxOlbl8JZSot3wXI",
+          "apple_music_url": "https://music.apple.com/us/album/fights-in-tight-spaces-weapon-of-choice-original/1740844213",
           "album_link_url": ""
         }
       ]
@@ -38542,6 +38581,19 @@
           "album_name": "NIRAVASI (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1311pM2w4b2IRYG8OyoKPz",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 261519,
+      "game_name": "Nitro Nation World Tour",
+      "game_url": "https://ostdb.net/games/nitro-nation-world-tour",
+      "albums": [
+        {
+          "album_name": "Nitro Nation: World Tour (Original Video Game Soundtrack, Vol. 1)",
+          "spotify_url": "https://open.spotify.com/album/5QXU2Z8nkfVcwSRIJvOmnc",
+          "apple_music_url": "https://music.apple.com/us/album/nitro-nation-world-tour-original-video-game-soundtrack/1689622088",
           "album_link_url": ""
         }
       ]
@@ -64372,6 +64424,19 @@
           "album_name": "Vanquish The Eternal (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2q45EMJpEcqW5taBDIdX5W",
           "apple_music_url": "https://music.apple.com/us/album/vanquish-the-eternal-original-video-game-soundtrack/1837175013",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 261786,
+      "game_name": "Vapor Tanks",
+      "game_url": "https://ostdb.net/games/vapor-tanks",
+      "albums": [
+        {
+          "album_name": "Vapor Tanks (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7bQ0K6C2CdVmlpYjJ4tJlh",
+          "apple_music_url": "https://music.apple.com/us/album/vapor-tanks-original-video-game-soundtrack/1764935157",
           "album_link_url": ""
         }
       ]
