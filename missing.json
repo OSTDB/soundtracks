@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T01:17:13.766Z",
-  "total_missing": 206696,
+  "generated_at": "2026-12-31T01:27:36.772Z",
+  "total_missing": 206691,
   "games": [
     {
       "igdb_id": 176875,
@@ -48682,11 +48682,6 @@
       "file": "missing/A/307254-arashi-gaiden.json"
     },
     {
-      "igdb_id": 269645,
-      "game_name": "Arashi no Yoru ni",
-      "file": "missing/A/269645-arashi-no-yoru-ni.json"
-    },
-    {
       "igdb_id": 159109,
       "game_name": "Arashi: Castles of Sin",
       "file": "missing/A/159109-arashi-castles-of-sin.json"
@@ -79350,11 +79345,6 @@
       "igdb_id": 27502,
       "game_name": "Beartopia",
       "file": "missing/B/27502-beartopia.json"
-    },
-    {
-      "igdb_id": 269679,
-      "game_name": "Beary the Hatchet",
-      "file": "missing/B/269679-beary-the-hatchet.json"
     },
     {
       "igdb_id": 17881,
@@ -186505,11 +186495,6 @@
       "igdb_id": 21238,
       "game_name": "Dementium: The Ward",
       "file": "missing/D/21238-dementium-the-ward.json"
-    },
-    {
-      "igdb_id": 269363,
-      "game_name": "Dementium: The Ward",
-      "file": "missing/D/269363-dementium-the-ward.json"
     },
     {
       "igdb_id": 144763,
@@ -939822,11 +939807,6 @@
       "file": "missing/T/309529-twisted-to-the-roots.json"
     },
     {
-      "igdb_id": 269507,
-      "game_name": "Twisted Tower",
-      "file": "missing/T/269507-twisted-tower.json"
-    },
-    {
       "igdb_id": 295283,
       "game_name": "Twisted Waters",
       "file": "missing/T/295283-twisted-waters.json"
@@ -947500,11 +947480,6 @@
       "igdb_id": 106724,
       "game_name": "Undead Walking Experiment",
       "file": "missing/U/106724-undead-walking-experiment.json"
-    },
-    {
-      "igdb_id": 269587,
-      "game_name": "Undead West",
-      "file": "missing/U/269587-undead-west.json"
     },
     {
       "igdb_id": 257257,
