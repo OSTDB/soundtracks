@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T02:46:08.746Z",
-  "total_soundtracks": 5537,
+  "generated_at": "2026-12-31T02:56:09.529Z",
+  "total_soundtracks": 5540,
   "games": [
     {
       "igdb_id": 292844,
@@ -15805,6 +15805,19 @@
       ]
     },
     {
+      "igdb_id": 265689,
+      "game_name": "Donny Donut: Dokrats",
+      "game_url": "https://ostdb.net/games/donny-donut-dokrats",
+      "albums": [
+        {
+          "album_name": "Donny Donut: Dokrats, Vol. 1 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5ftunSkud9cyDKcALdNgTd",
+          "apple_music_url": "https://music.apple.com/us/album/donny-donut-dokrats-vol-1-original-game-soundtrack/1727545280",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 55080,
       "game_name": "Donut County",
       "game_url": "https://ostdb.net/games/donut-county",
@@ -29805,6 +29818,19 @@
       ]
     },
     {
+      "igdb_id": 265955,
+      "game_name": "KilaFlow",
+      "game_url": "https://ostdb.net/games/kilaflow",
+      "albums": [
+        {
+          "album_name": "Kilaflow Original Game Soundtrack (Streaming Release)",
+          "spotify_url": "https://open.spotify.com/album/1TaCYSEtAqf6hC2rt7dqtK",
+          "apple_music_url": "https://music.apple.com/us/album/kilaflow-original-game-soundtrack-streaming-release/6774413248",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 130508,
       "game_name": "Kill It With Fire",
       "game_url": "https://ostdb.net/games/kill-it-with-fire",
@@ -38690,6 +38716,19 @@
           "album_name": "Nuclear Blaze (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/17eqQokJultMTXTVMKTJ9Q",
           "apple_music_url": "https://music.apple.com/us/album/nuclear-blaze-original-game-soundtrack/1591090727",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 265958,
+      "game_name": "Nuclear Cheetah",
+      "game_url": "https://ostdb.net/games/nuclear-cheetah",
+      "albums": [
+        {
+          "album_name": "Nuclear Cheetah (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0tpkZFs7vtmjI4H6RbkBC3",
+          "apple_music_url": "https://music.apple.com/us/album/nuclear-cheetah-original-game-soundtrack/1803534299",
           "album_link_url": ""
         }
       ]
