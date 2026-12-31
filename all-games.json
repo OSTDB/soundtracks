@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T04:35:57.350Z",
-  "total_soundtracks": 5574,
+  "generated_at": "2026-12-31T04:45:54.669Z",
+  "total_soundtracks": 5575,
   "games": [
     {
       "igdb_id": 292844,
@@ -59047,6 +59047,19 @@
           "album_name": "The Lord of the Rings: Adventure Card Game (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/70icfdfx3i3LVvzLLFDEI4",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 262226,
+      "game_name": "The Lost Glitches",
+      "game_url": "https://ostdb.net/games/the-lost-glitches",
+      "albums": [
+        {
+          "album_name": "The Lost Glitches (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/597MuZiyZkp0gypyaZB2oK",
+          "apple_music_url": "https://music.apple.com/us/album/the-lost-glitches-original-game-soundtrack/1840093345",
           "album_link_url": ""
         }
       ]
