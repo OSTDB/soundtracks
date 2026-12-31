@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T04:46:20.354Z",
-  "total_missing": 206633,
+  "generated_at": "2026-12-31T04:56:55.651Z",
+  "total_missing": 206631,
   "games": [
     {
       "igdb_id": 176875,
@@ -61160,11 +61160,6 @@
       "igdb_id": 121637,
       "game_name": "Atrio: The Dark Wild",
       "file": "missing/A/121637-atrio-the-dark-wild.json"
-    },
-    {
-      "igdb_id": 261732,
-      "game_name": "Atrion Project",
-      "file": "missing/A/261732-atrion-project.json"
     },
     {
       "igdb_id": 116674,
@@ -585425,11 +585420,6 @@
       "igdb_id": 170847,
       "game_name": "Playtime",
       "file": "missing/P/170847-playtime.json"
-    },
-    {
-      "igdb_id": 262278,
-      "game_name": "Playtime with Percy",
-      "file": "missing/P/262278-playtime-with-percy.json"
     },
     {
       "igdb_id": 265825,
