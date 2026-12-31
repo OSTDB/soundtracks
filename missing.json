@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T04:26:39.900Z",
-  "total_missing": 206636,
+  "generated_at": "2026-12-31T04:36:48.402Z",
+  "total_missing": 206634,
   "games": [
     {
       "igdb_id": 176875,
@@ -467062,11 +467062,6 @@
       "file": "missing/M/118663-mena-speed.json"
     },
     {
-      "igdb_id": 262664,
-      "game_name": "Menace",
-      "file": "missing/M/262664-menace.json"
-    },
-    {
       "igdb_id": 8064,
       "game_name": "Menace",
       "file": "missing/M/8064-menace.json"
@@ -566735,11 +566730,6 @@
       "igdb_id": 219368,
       "game_name": "Penrose",
       "file": "missing/P/219368-penrose.json"
-    },
-    {
-      "igdb_id": 262681,
-      "game_name": "Penrose",
-      "file": "missing/P/262681-penrose.json"
     },
     {
       "igdb_id": 181880,
