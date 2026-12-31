@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T05:06:11.546Z",
-  "total_soundtracks": 5582,
+  "generated_at": "2026-12-31T05:16:42.733Z",
+  "total_soundtracks": 5589,
   "games": [
     {
       "igdb_id": 292844,
@@ -10868,6 +10868,19 @@
       ]
     },
     {
+      "igdb_id": 261674,
+      "game_name": "Claws & Chaos",
+      "game_url": "https://ostdb.net/games/claws-and-chaos",
+      "albums": [
+        {
+          "album_name": "Claws & Chaos (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4UimcI2QvJPYtDYqiRS4v2",
+          "apple_music_url": "https://music.apple.com/us/album/claws-chaos-original-video-game-soundtrack/1771198025",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 189246,
       "game_name": "Cleared Hot",
       "game_url": "https://ostdb.net/games/cleared-hot",
@@ -15722,6 +15735,19 @@
           "album_name": "Dodgeball Academia (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6vxFKziencnwybmKwFGXQ6",
           "apple_music_url": "https://music.apple.com/us/album/dodgeball-academia-original-game-soundtrack/1746357586",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 261608,
+      "game_name": "Dojo Masters",
+      "game_url": "https://ostdb.net/games/dojo-masters",
+      "albums": [
+        {
+          "album_name": "Dojo Masters Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6OcMMqXI8AtV6Q8p3Qsbnm",
+          "apple_music_url": "https://music.apple.com/us/album/dojo-masters-original-soundtrack/1838708705",
           "album_link_url": ""
         }
       ]
@@ -27611,6 +27637,19 @@
       ]
     },
     {
+      "igdb_id": 261397,
+      "game_name": "Hynpytol",
+      "game_url": "https://ostdb.net/games/hynpytol",
+      "albums": [
+        {
+          "album_name": "HYNPYTOL (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/03gRvxQo5qxRV5ZIFjG9Ea",
+          "apple_music_url": "https://music.apple.com/us/album/hynpytol-original-game-soundtrack/1735638318",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 9806,
       "game_name": "Hyper Light Drifter",
       "game_url": "https://ostdb.net/games/hyper-light-drifter",
@@ -31520,6 +31559,19 @@
           "album_name": "Legends of Eisenwald (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6SdN0Ag1GQjXL1CfC2yOR1",
           "apple_music_url": "https://music.apple.com/us/album/legends-of-eisenwald-original-game-soundtrack/1050010512",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 261599,
+      "game_name": "Legends of Savvarah: Children of the Sun",
+      "game_url": "https://ostdb.net/games/legends-of-savvarah-children-of-the-sun",
+      "albums": [
+        {
+          "album_name": "Legends of Savvarah: Children of the Sun (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4mgniqHGZDZ25dgXHUaCbl",
+          "apple_music_url": "https://music.apple.com/us/album/legends-of-savvarah-children-of-the-sun-original/1794129034",
           "album_link_url": ""
         }
       ]
@@ -43025,6 +43077,19 @@
           "album_name": "PRAGMATA - The Bounded Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2YvAJG1RdeIPgWOhbwvrmg",
           "apple_music_url": "https://music.apple.com/us/album/pragmata-the-bounded-soundtrack-ep/1860840113",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 261574,
+      "game_name": "Preserve",
+      "game_url": "https://ostdb.net/games/preserve",
+      "albums": [
+        {
+          "album_name": "Preserve (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1GPc1xKb6n8XciiaUurdso",
+          "apple_music_url": "https://music.apple.com/us/album/preserve-original-game-soundtrack/1807749180",
           "album_link_url": ""
         }
       ]
@@ -57477,6 +57542,19 @@
       ]
     },
     {
+      "igdb_id": 261683,
+      "game_name": "The Cable Guy",
+      "game_url": "https://ostdb.net/games/the-cable-guy",
+      "albums": [
+        {
+          "album_name": "The Cable Guy (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0GOEF2l5UgFVCBZgybhWSO",
+          "apple_music_url": "https://music.apple.com/us/album/the-cable-guy-original-soundtrack-ep/1738155877",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 141538,
       "game_name": "The Callisto Protocol",
       "game_url": "https://ostdb.net/games/the-callisto-protocol",
@@ -58438,6 +58516,19 @@
           "album_name": "The Home County (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6k7ACYxlRT9gCDu1LbNUdI",
           "apple_music_url": "https://music.apple.com/us/album/the-home-county-original-game-soundtrack/1844443367",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 261670,
+      "game_name": "The Hookmarine",
+      "game_url": "https://ostdb.net/games/the-hookmarine",
+      "albums": [
+        {
+          "album_name": "The Hookmarine (Videogame Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1BBmzdAUuVW0bqa82wtLhv",
+          "apple_music_url": "https://music.apple.com/us/album/the-hookmarine-videogame-soundtrack-ep/1769861414",
           "album_link_url": ""
         }
       ]
