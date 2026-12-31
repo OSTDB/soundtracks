@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T02:37:12.331Z",
-  "total_missing": 206675,
+  "generated_at": "2026-12-31T02:47:07.698Z",
+  "total_missing": 206671,
   "games": [
     {
       "igdb_id": 176875,
@@ -16900,11 +16900,6 @@
       "igdb_id": 178826,
       "game_name": "A Night at Manster Mansion",
       "file": "missing/A/178826-a-night-at-manster-mansion.json"
-    },
-    {
-      "igdb_id": 266072,
-      "game_name": "A Night at the Watermill",
-      "file": "missing/A/266072-a-night-at-the-watermill.json"
     },
     {
       "igdb_id": 145625,
@@ -662872,11 +662867,6 @@
       "file": "missing/R/103712-rubiks-unboxed-a-cube-in-2d.json"
     },
     {
-      "igdb_id": 265796,
-      "game_name": "Rubinite",
-      "file": "missing/R/265796-rubinite.json"
-    },
-    {
       "igdb_id": 153821,
       "game_name": "Rubix Roller",
       "file": "missing/R/153821-rubix-roller.json"
@@ -833457,11 +833447,6 @@
       "file": "missing/T/298826-the-blocks-returneth.json"
     },
     {
-      "igdb_id": 266018,
-      "game_name": "The Blogger",
-      "file": "missing/T/266018-the-blogger.json"
-    },
-    {
       "igdb_id": 107704,
       "game_name": "The Bloobles and the Quest for Chocolate",
       "file": "missing/T/107704-the-bloobles-and-the-quest-for-chocolate.json"
@@ -967520,11 +967505,6 @@
       "igdb_id": 235817,
       "game_name": "Vivid Tale",
       "file": "missing/V/235817-vivid-tale.json"
-    },
-    {
-      "igdb_id": 266274,
-      "game_name": "Vivid World",
-      "file": "missing/V/266274-vivid-world.json"
     },
     {
       "igdb_id": 206513,
