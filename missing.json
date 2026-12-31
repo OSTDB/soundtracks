@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T03:37:16.595Z",
-  "total_missing": 206656,
+  "generated_at": "2026-12-31T03:46:42.803Z",
+  "total_missing": 206651,
   "games": [
     {
       "igdb_id": 176875,
@@ -40707,11 +40707,6 @@
       "file": "missing/A/177305-an-empty-castle-laputa.json"
     },
     {
-      "igdb_id": 264789,
-      "game_name": "An Engineer and the Great Machine",
-      "file": "missing/A/264789-an-engineer-and-the-great-machine.json"
-    },
-    {
       "igdb_id": 258723,
       "game_name": "An English Haunting",
       "file": "missing/A/258723-an-english-haunting.json"
@@ -42685,11 +42680,6 @@
       "igdb_id": 87865,
       "game_name": "Angry Birds Champions",
       "file": "missing/A/87865-angry-birds-champions.json"
-    },
-    {
-      "igdb_id": 264224,
-      "game_name": "Angry Birds Dice",
-      "file": "missing/A/264224-angry-birds-dice.json"
     },
     {
       "igdb_id": 114424,
@@ -59655,11 +59645,6 @@
       "igdb_id": 382376,
       "game_name": "At What Cost",
       "file": "missing/A/382376-at-what-cost.json"
-    },
-    {
-      "igdb_id": 264698,
-      "game_name": "At Winter's End",
-      "file": "missing/A/264698-at-winters-end.json"
     },
     {
       "igdb_id": 150897,
@@ -847502,11 +847487,6 @@
       "file": "missing/T/73519-the-great-battles-of-hannibal.json"
     },
     {
-      "igdb_id": 264180,
-      "game_name": "The Great Below",
-      "file": "missing/T/264180-the-great-below.json"
-    },
-    {
       "igdb_id": 321890,
       "game_name": "The Great Castle Adventure",
       "file": "missing/T/321890-the-great-castle-adventure.json"
@@ -969170,11 +969150,6 @@
       "igdb_id": 335216,
       "game_name": "VonGarland Castle: Beyond Blood",
       "file": "missing/V/335216-vongarland-castle-beyond-blood.json"
-    },
-    {
-      "igdb_id": 264526,
-      "game_name": "VonGarland Castle: Sacrilege of the Night",
-      "file": "missing/V/264526-vongarland-castle-sacrilege-of-the-night.json"
     },
     {
       "igdb_id": 18517,
