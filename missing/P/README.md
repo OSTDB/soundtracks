@@ -10745,7 +10745,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project Wasteland: The Mythiclands | 120077 | [120077-project-wasteland-the-mythiclands.json](./120077-project-wasteland-the-mythiclands.json) |
 | Project Waves | 114434 | [114434-project-waves.json](./114434-project-waves.json) |
 | Project Wiki | 67794 | [67794-project-wiki.json](./67794-project-wiki.json) |
-| Project Wingman: Frontline 59 | 270216 | [270216-project-wingman-frontline-59.json](./270216-project-wingman-frontline-59.json) |
 | Project Winter: Blackout | 164817 | [164817-project-winter-blackout.json](./164817-project-winter-blackout.json) |
 | Project Wormhole | 72800 | [72800-project-wormhole.json](./72800-project-wormhole.json) |
 | Project Wunderwaffe | 151085 | [151085-project-wunderwaffe.json](./151085-project-wunderwaffe.json) |
@@ -10791,7 +10790,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project: G-216 | 313480 | [313480-project-g-216.json](./313480-project-g-216.json) |
 | Project: Gaia | 174980 | [174980-project-gaia.json](./174980-project-gaia.json) |
 | Project: Gemini | 122158 | [122158-project-gemini.json](./122158-project-gemini.json) |
-| Project: Genesis | 270195 | [270195-project-genesis.json](./270195-project-genesis.json) |
 | Project: Gorgon | 26836 | [26836-project-gorgon.json](./26836-project-gorgon.json) |
 | Project: Gorgon - Extra Character Slots Pack | 316389 | [316389-project-gorgon-extra-character-slots-pack.json](./316389-project-gorgon-extra-character-slots-pack.json) |
 | Project: Icarus | 336862 | [336862-project-icarus.json](./336862-project-icarus.json) |
