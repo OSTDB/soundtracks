@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T00:55:53.526Z",
-  "total_soundtracks": 5504,
+  "generated_at": "2026-12-31T01:06:09.176Z",
+  "total_soundtracks": 5507,
   "games": [
     {
       "igdb_id": 292844,
@@ -12259,6 +12259,19 @@
           "album_name": "Cryptark Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/3tv36VVTuoENWVIbhNmOSZ",
           "apple_music_url": "https://music.apple.com/us/album/cryptark-original-soundtrack/1247610711",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 270542,
+      "game_name": "Cryptical Path",
+      "game_url": "https://ostdb.net/games/cryptical-path",
+      "albums": [
+        {
+          "album_name": "Cryptical Path (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7q5X6KR16nUql32snpsM0Q",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -42705,6 +42718,19 @@
       ]
     },
     {
+      "igdb_id": 270216,
+      "game_name": "Project Wingman: Frontline 59",
+      "game_url": "https://ostdb.net/games/project-wingman-frontline-59",
+      "albums": [
+        {
+          "album_name": "Project Wingman : Frontline 59 (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/44EzVXExiIDp4iA5oq9rqL",
+          "apple_music_url": "https://music.apple.com/us/album/project-wingman-frontline-59-original-soundtrack/1710763348",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 111033,
       "game_name": "Project Winter",
       "game_url": "https://ostdb.net/games/project-winter",
@@ -42713,6 +42739,19 @@
           "album_name": "Project Winter (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1pEgXxg4kIIdS2Xrt9Ua0Z",
           "apple_music_url": "https://music.apple.com/us/album/project-winter-original-game-soundtrack/1498369545",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 270195,
+      "game_name": "Project: Genesis",
+      "game_url": "https://ostdb.net/games/project-genesis",
+      "albums": [
+        {
+          "album_name": "Project Genesis (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3iinH25hgD8yuIiwF3nTfD",
+          "apple_music_url": "https://music.apple.com/us/album/project-genesis-original-game-soundtrack/1507115321",
           "album_link_url": ""
         }
       ]
