@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T03:55:52.494Z",
-  "total_soundtracks": 5558,
+  "generated_at": "2026-12-31T04:06:16.952Z",
+  "total_soundtracks": 5564,
   "games": [
     {
       "igdb_id": 292844,
@@ -46977,6 +46977,19 @@
       ]
     },
     {
+      "igdb_id": 263758,
+      "game_name": "Ronnarium",
+      "game_url": "https://ostdb.net/games/ronnarium",
+      "albums": [
+        {
+          "album_name": "Ronnarium (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7kiZQVNEe8qUfjqTzSfkcf",
+          "apple_music_url": "https://music.apple.com/us/album/ronnarium-original-game-soundtrack/1729252238",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 291079,
       "game_name": "Ronny's Climb",
       "game_url": "https://ostdb.net/games/ronnys-climb",
@@ -56960,6 +56973,19 @@
       ]
     },
     {
+      "igdb_id": 263834,
+      "game_name": "The Barkless Doctrine",
+      "game_url": "https://ostdb.net/games/the-barkless-doctrine",
+      "albums": [
+        {
+          "album_name": "The Barkless Doctrine (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0xKOE4OFOWtyMo4snLOfkl",
+          "apple_music_url": "https://music.apple.com/us/album/the-barkless-doctrine-original-soundtrack/1737261400",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 144274,
       "game_name": "The Bazaar",
       "game_url": "https://ostdb.net/games/the-bazaar",
@@ -62253,6 +62279,19 @@
       ]
     },
     {
+      "igdb_id": 263835,
+      "game_name": "Treasure Chasers",
+      "game_url": "https://ostdb.net/games/treasure-chasers",
+      "albums": [
+        {
+          "album_name": "Treasure Chasers (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3DExHqjVkmbJ7013HkkYbn",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 382400,
       "game_name": "Trees Hate You",
       "game_url": "https://ostdb.net/games/trees-hate-you",
@@ -65177,6 +65216,19 @@
       ]
     },
     {
+      "igdb_id": 263563,
+      "game_name": "Warframe: 1999",
+      "game_url": "https://ostdb.net/games/warframe-1999",
+      "albums": [
+        {
+          "album_name": "Warframe: 1999 (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/71dhew1LFp3MIXdLXEphOb",
+          "apple_music_url": "https://music.apple.com/us/album/warframe-1999-official-soundtrack/6847351718",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 419360,
       "game_name": "Warframe: Iceblade of Narin",
       "game_url": "https://ostdb.net/games/warframe-iceblade-of-narin",
@@ -65250,6 +65302,19 @@
           "album_name": "Warframe: The Vallis Undermind (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7kGjrVVBxeICr2MhoeIVmq",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 263560,
+      "game_name": "Warframe: Whispers in the Walls",
+      "game_url": "https://ostdb.net/games/warframe-whispers-in-the-walls",
+      "albums": [
+        {
+          "album_name": "Warframe: Whispers in the Walls (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/12vxhOhmNHkJUNAkZfrpTc",
+          "apple_music_url": "https://music.apple.com/us/album/warframe-whispers-in-the-walls-official-soundtrack/1792077187",
           "album_link_url": ""
         }
       ]
@@ -67643,6 +67708,19 @@
           "album_name": "X4: Timelines (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6a82VIYsXE2V5ph2hQUQU8",
           "apple_music_url": "https://music.apple.com/us/album/x4-timelines-original-soundtrack/1753453126",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 263718,
+      "game_name": "Xanthiom 2",
+      "game_url": "https://ostdb.net/games/xanthiom-2",
+      "albums": [
+        {
+          "album_name": "Xanthiom 2 (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4wIVo2vDUMt3sXtpLk7OY5",
+          "apple_music_url": "https://music.apple.com/us/album/xanthiom-2-original-soundtrack/1844974686",
           "album_link_url": ""
         }
       ]
