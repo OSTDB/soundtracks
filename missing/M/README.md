@@ -5069,7 +5069,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Men vs Machines | 65228 | [65228-men-vs-machines.json](./65228-men-vs-machines.json) |
 | Men's Room Mayhem | 52590 | [52590-mens-room-mayhem.json](./52590-mens-room-mayhem.json) |
 | MENA Speed | 118663 | [118663-mena-speed.json](./118663-mena-speed.json) |
-| Menace | 262664 | [262664-menace.json](./262664-menace.json) |
 | Menace | 8064 | [8064-menace.json](./8064-menace.json) |
 | Menace Beach | 11167 | [11167-menace-beach.json](./11167-menace-beach.json) |
 | Menace from the Deep | 276632 | [276632-menace-from-the-deep.json](./276632-menace-from-the-deep.json) |
