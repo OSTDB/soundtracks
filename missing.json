@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T05:18:01.145Z",
-  "total_missing": 206619,
+  "generated_at": "2026-12-31T05:26:27.548Z",
+  "total_missing": 206617,
   "games": [
     {
       "igdb_id": 176875,
@@ -137880,11 +137880,6 @@
       "igdb_id": 195301,
       "game_name": "Circuit Breaker",
       "file": "missing/C/195301-circuit-breaker.json"
-    },
-    {
-      "igdb_id": 261233,
-      "game_name": "Circuit Breaker",
-      "file": "missing/C/261233-circuit-breaker.json"
     },
     {
       "igdb_id": 364570,
@@ -852790,11 +852785,6 @@
       "igdb_id": 126461,
       "game_name": "The King of Fighters XIII: Galaxy Edition",
       "file": "missing/T/126461-the-king-of-fighters-xiii-galaxy-edition.json"
-    },
-    {
-      "igdb_id": 261086,
-      "game_name": "The King of Fighters XIII: Global Match",
-      "file": "missing/T/261086-the-king-of-fighters-xiii-global-match.json"
     },
     {
       "igdb_id": 276942,
