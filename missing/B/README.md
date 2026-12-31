@@ -1023,7 +1023,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bandits at 3 O'Clock | 15659 | [15659-bandits-at-3-oclock.json](./15659-bandits-at-3-oclock.json) |
 | Bandits at Zero | 12933 | [12933-bandits-at-zero.json](./12933-bandits-at-zero.json) |
 | Bandits: Phoenix Rising | 3207 | [3207-bandits-phoenix-rising.json](./3207-bandits-phoenix-rising.json) |
-| Bane Murrain | 271080 | [271080-bane-murrain.json](./271080-bane-murrain.json) |
 | Bane of Asphodel | 27962 | [27962-bane-of-asphodel.json](./27962-bane-of-asphodel.json) |
 | Bang | 38547 | [38547-bang.json](./38547-bang.json) |
 | Bang 2 Busters | 40189 | [40189-bang-2-busters.json](./40189-bang-2-busters.json) |
@@ -2656,7 +2655,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bean | 370205 | [370205-bean.json](./370205-bean.json) |
 | Bean and Nothingness | 171204 | [171204-bean-and-nothingness.json](./171204-bean-and-nothingness.json) |
 | Bean Battles | 106556 | [106556-bean-battles.json](./106556-bean-battles.json) |
-| Bean Beasts | 271099 | [271099-bean-beasts.json](./271099-bean-beasts.json) |
 | Bean Climb | 138576 | [138576-bean-climb.json](./138576-bean-climb.json) |
 | Bean Dreams | 60630 | [60630-bean-dreams.json](./60630-bean-dreams.json) |
 | Bean Heroes | 438362 | [438362-bean-heroes.json](./438362-bean-heroes.json) |
