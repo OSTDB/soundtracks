@@ -9212,7 +9212,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The King of Fighters '95 | 15427 | [15427-the-king-of-fighters-95.json](./15427-the-king-of-fighters-95.json) |
 | The King of Fighters '95 | 191473 | [191473-the-king-of-fighters-95.json](./191473-the-king-of-fighters-95.json) |
 | The King of Fighters '96 | 12588 | [12588-the-king-of-fighters-96.json](./12588-the-king-of-fighters-96.json) |
-| The King of Fighters '96 | 261014 | [261014-the-king-of-fighters-96.json](./261014-the-king-of-fighters-96.json) |
 | The King of Fighters '96 Collection | 75462 | [75462-the-king-of-fighters-96-collection.json](./75462-the-king-of-fighters-96-collection.json) |
 | The King of Fighters '97 | 15428 | [15428-the-king-of-fighters-97.json](./15428-the-king-of-fighters-97.json) |
 | The King of Fighters '97 OL | 80566 | [80566-the-king-of-fighters-97-ol.json](./80566-the-king-of-fighters-97-ol.json) |
