@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T05:46:17.458Z",
-  "total_soundtracks": 5598,
+  "generated_at": "2026-12-31T05:56:19.415Z",
+  "total_soundtracks": 5604,
   "games": [
     {
       "igdb_id": 292844,
@@ -17156,6 +17156,19 @@
       ]
     },
     {
+      "igdb_id": 260175,
+      "game_name": "Dust Raiders",
+      "game_url": "https://ostdb.net/games/dust-raiders",
+      "albums": [
+        {
+          "album_name": "Dust Raiders (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4UW2kkA01kzob9IcqIUFjp",
+          "apple_music_url": "https://music.apple.com/us/album/dust-raiders-original-game-soundtrack/1829173627",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 134816,
       "game_name": "Dustborn",
       "game_url": "https://ostdb.net/games/dustborn",
@@ -29672,6 +29685,19 @@
           "album_name": "Jumanji: The Curse Returns (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7H7TpmrL4luDjbYeXbnVNh",
           "apple_music_url": "https://music.apple.com/us/album/jumanji-the-curse-returns-original-game-soundtrack-ep/1816021041",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 260315,
+      "game_name": "Juna: The Dreamwalker",
+      "game_url": "https://ostdb.net/games/juna-the-dreamwalker",
+      "albums": [
+        {
+          "album_name": "Juna - The Dreamwalker (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6ldgCni0YzUsUpDn54lgP7",
+          "apple_music_url": "https://music.apple.com/us/album/juna-the-dreamwalker-original-game-soundtrack/1752650660",
           "album_link_url": ""
         }
       ]
@@ -49144,6 +49170,19 @@
       ]
     },
     {
+      "igdb_id": 260339,
+      "game_name": "Servonauts",
+      "game_url": "https://ostdb.net/games/servonauts",
+      "albums": [
+        {
+          "album_name": "Servonauts Original Soundtrack (Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4QnaOjBWkZtWBtS1Kqflgm",
+          "apple_music_url": "https://music.apple.com/us/album/servonauts-original-soundtrack-video-game-soundtrack-ep/1782640592",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 302897,
       "game_name": "Set Sail! Arena",
       "game_url": "https://ostdb.net/games/set-sail-arena",
@@ -54775,6 +54814,19 @@
       ]
     },
     {
+      "igdb_id": 260386,
+      "game_name": "Suborbital",
+      "game_url": "https://ostdb.net/games/suborbital",
+      "albums": [
+        {
+          "album_name": "Suborbital (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3I0WhyXU1EOmNpMQZEfgjb",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 269204,
       "game_name": "Subpar Pool",
       "game_url": "https://ostdb.net/games/subpar-pool",
@@ -57027,6 +57079,19 @@
           "album_name": "Teslapunk Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6yy1z0VRPDcSOuIaskRQvA",
           "apple_music_url": "https://music.apple.com/us/album/teslapunk-soundtrack/929568066",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 260343,
+      "game_name": "TetherGeist",
+      "game_url": "https://ostdb.net/games/tethergeist",
+      "albums": [
+        {
+          "album_name": "Tethergeist (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0EKUeIvmSMq83ZCDDYczQV",
+          "apple_music_url": "https://music.apple.com/us/album/tethergeist-original-soundtrack/1895672999",
           "album_link_url": ""
         }
       ]
@@ -61956,6 +62021,19 @@
           "album_name": "Tomb Raider - The Last Revelation (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0TXwhsqSzBnIvr0SVNJaew",
           "apple_music_url": "https://music.apple.com/us/album/tomb-raider-the-last-revelation-original-game-soundtrack/1567565260",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 260088,
+      "game_name": "Tomorrow is my Birthday",
+      "game_url": "https://ostdb.net/games/tomorrow-is-my-birthday",
+      "albums": [
+        {
+          "album_name": "tomorrow is my birthday (Official Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/69mQ6qyV8T1blaSQsJpz1j",
+          "apple_music_url": "https://music.apple.com/us/album/tomorrow-is-my-birthday-official-soundtrack-ep/1749385948",
           "album_link_url": ""
         }
       ]
