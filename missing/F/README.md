@@ -6864,7 +6864,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Frog Struggles | 129432 | [129432-frog-struggles.json](./129432-frog-struggles.json) |
 | Frog X Bird | 55642 | [55642-frog-x-bird.json](./55642-frog-x-bird.json) |
 | Frog X Log | 128083 | [128083-frog-x-log.json](./128083-frog-x-log.json) |
-| Frog's Adventure | 259738 | [259738-frogs-adventure.json](./259738-frogs-adventure.json) |
 | Frog's Princess | 171822 | [171822-frogs-princess.json](./171822-frogs-princess.json) |
 | Frogar.io | 35154 | [35154-frogar-io.json](./35154-frogar-io.json) |
 | Frogatto | 92280 | [92280-frogatto.json](./92280-frogatto.json) |
