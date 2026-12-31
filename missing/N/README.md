@@ -2921,7 +2921,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Night Flight | 42137 | [42137-night-flight.json](./42137-night-flight.json) |
 | Night Fly | 81598 | [81598-night-fly.json](./81598-night-fly.json) |
 | Night Flyer: A Bat's Journey | 180440 | [180440-night-flyer-a-bats-journey.json](./180440-night-flyer-a-bats-journey.json) |
-| Night Freak | 263430 | [263430-night-freak.json](./263430-night-freak.json) |
 | Night Fright | 318402 | [318402-night-fright.json](./318402-night-fright.json) |
 | Night Grove | 273601 | [273601-night-grove.json](./273601-night-grove.json) |
 | Night Guard: The Last Shift | 177533 | [177533-night-guard-the-last-shift.json](./177533-night-guard-the-last-shift.json) |
