@@ -6684,7 +6684,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plaything | 342120 | [342120-plaything.json](./342120-plaything.json) |
 | Playthings: VR Music Vacation | 32881 | [32881-playthings-vr-music-vacation.json](./32881-playthings-vr-music-vacation.json) |
 | Playtime | 170847 | [170847-playtime.json](./170847-playtime.json) |
-| Playtime with Percy | 262278 | [262278-playtime-with-percy.json](./262278-playtime-with-percy.json) |
 | Playtown | 265825 | [265825-playtown.json](./265825-playtown.json) |
 | Playtown 3 | 342289 | [342289-playtown-3.json](./342289-playtown-3.json) |
 | Playtown Genesis | 319376 | [319376-playtown-genesis.json](./319376-playtown-genesis.json) |
