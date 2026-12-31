@@ -8118,7 +8118,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ascendance | 178456 | [178456-ascendance.json](./178456-ascendance.json) |
 | Ascendance | 258241 | [258241-ascendance.json](./258241-ascendance.json) |
 | Ascendancy | 50089 | [50089-ascendancy.json](./50089-ascendancy.json) |
-| Ascendant | 264917 | [264917-ascendant.json](./264917-ascendant.json) |
 | Ascendant | 9222 | [9222-ascendant.json](./9222-ascendant.json) |
 | Ascendant Hearts | 75760 | [75760-ascendant-hearts.json](./75760-ascendant-hearts.json) |
 | Ascendant One | 107613 | [107613-ascendant-one.json](./107613-ascendant-one.json) |
