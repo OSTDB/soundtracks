@@ -2945,7 +2945,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pennylooter | 337864 | [337864-pennylooter.json](./337864-pennylooter.json) |
 | Pennzoil Build-N-Race: Speed Demons | 69092 | [69092-pennzoil-build-n-race-speed-demons.json](./69092-pennzoil-build-n-race-speed-demons.json) |
 | Penrose | 219368 | [219368-penrose.json](./219368-penrose.json) |
-| Penrose | 262681 | [262681-penrose.json](./262681-penrose.json) |
 | Penroses | 181880 | [181880-penroses.json](./181880-penroses.json) |
 | Pensate | 117025 | [117025-pensate.json](./117025-pensate.json) |
 | Penta Dragon | 49139 | [49139-penta-dragon.json](./49139-penta-dragon.json) |
