@@ -1822,7 +1822,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Legends of Oz: Dorothy's Return | 57055 | [57055-legends-of-oz-dorothys-return.json](./57055-legends-of-oz-dorothys-return.json) |
 | Legends of Persia | 10390 | [10390-legends-of-persia.json](./10390-legends-of-persia.json) |
 | Legends of Runeterra | 124701 | [124701-legends-of-runeterra.json](./124701-legends-of-runeterra.json) |
-| Legends of Savvarah: Children of the Sun | 261599 | [261599-legends-of-savvarah-children-of-the-sun.json](./261599-legends-of-savvarah-children-of-the-sun.json) |
 | Legends of Snooker: One Shot | 170937 | [170937-legends-of-snooker-one-shot.json](./170937-legends-of-snooker-one-shot.json) |
 | Legends of Solitaire: Diamond Relic | 138396 | [138396-legends-of-solitaire-diamond-relic.json](./138396-legends-of-solitaire-diamond-relic.json) |
 | Legends of the Diamond | 48253 | [48253-legends-of-the-diamond.json](./48253-legends-of-the-diamond.json) |
