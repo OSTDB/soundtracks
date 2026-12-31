@@ -7988,7 +7988,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Ronister Adventure | 164898 | [164898-ronister-adventure.json](./164898-ronister-adventure.json) |
 | Roniu's Tale | 161178 | [161178-ronius-tale.json](./161178-ronius-tale.json) |
 | Ronja Rövardotter | 62947 | [62947-ronja-rovardotter.json](./62947-ronja-rovardotter.json) |
-| Ronnarium | 263758 | [263758-ronnarium.json](./263758-ronnarium.json) |
 | Ronnie O'Sullivan's Snooker | 312350 | [312350-ronnie-osullivans-snooker.json](./312350-ronnie-osullivans-snooker.json) |
 | Ronnie O'Sullivan's Snooker | 64669 | [64669-ronnie-osullivans-snooker.json](./64669-ronnie-osullivans-snooker.json) |
 | Ronny Runs Around Robots | 53526 | [53526-ronny-runs-around-robots.json](./53526-ronny-runs-around-robots.json) |
