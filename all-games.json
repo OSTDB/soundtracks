@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T01:16:14.108Z",
-  "total_soundtracks": 5512,
+  "generated_at": "2026-12-31T01:26:25.150Z",
+  "total_soundtracks": 5517,
   "games": [
     {
       "igdb_id": 292844,
@@ -3081,6 +3081,19 @@
       ]
     },
     {
+      "igdb_id": 269645,
+      "game_name": "Arashi no Yoru ni",
+      "game_url": "https://ostdb.net/games/arashi-no-yoru-ni",
+      "albums": [
+        {
+          "album_name": "Arashi No Yoru Ni (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/arashi-no-yoru-ni-original-soundtrack/281112728",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 185258,
       "game_name": "ARC Raiders",
       "game_url": "https://ostdb.net/games/arc-raiders",
@@ -5963,6 +5976,19 @@
           "album_name": "Bear and Breakfast (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0nSslwvwaUOqEpJQKCxGWk",
           "apple_music_url": "https://music.apple.com/us/album/bear-and-breakfast-original-game-soundtrack/1689141488",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 269679,
+      "game_name": "Beary the Hatchet",
+      "game_url": "https://ostdb.net/games/beary-the-hatchet",
+      "albums": [
+        {
+          "album_name": "Beary The Hatchet (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/65oveZubtgzWNc5NXRMMkb",
+          "apple_music_url": "https://music.apple.com/us/album/beary-the-hatchet-original-soundtrack/1820731174",
           "album_link_url": ""
         }
       ]
@@ -14148,6 +14174,19 @@
           "album_name": "Delving The Depths (Game Soundtrack)",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/delving-the-depths-game-soundtrack/6851372605",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 269363,
+      "game_name": "Dementium: The Ward",
+      "game_url": "https://ostdb.net/games/dementium-the-ward",
+      "albums": [
+        {
+          "album_name": "Dementium: The Ward Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4BCb7GrHKtlnO1kp8p2deg",
+          "apple_music_url": "https://music.apple.com/us/album/dementium-the-ward-original-soundtrack/1715407502",
           "album_link_url": ""
         }
       ]
@@ -62284,6 +62323,19 @@
       ]
     },
     {
+      "igdb_id": 269507,
+      "game_name": "Twisted Tower",
+      "game_url": "https://ostdb.net/games/twisted-tower",
+      "albums": [
+        {
+          "album_name": "Twisted Tower (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2Kgn6VOAgEMGyoi6ys4sTU",
+          "apple_music_url": "https://music.apple.com/us/album/twisted-tower-original-game-soundtrack/6808533415",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 269911,
       "game_name": "Typecast",
       "game_url": "https://ostdb.net/games/typecast",
@@ -62662,6 +62714,19 @@
           "album_name": "Undead Horde 2: Necropolis (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1qOfFA9iQlLeyDrWu2UwEW",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 269587,
+      "game_name": "Undead West",
+      "game_url": "https://ostdb.net/games/undead-west",
+      "albums": [
+        {
+          "album_name": "Undead West (Official Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0v7chkW9OXo99vd7rJwJBh",
+          "apple_music_url": "https://music.apple.com/us/album/undead-west-official-videogame-soundtrack/1784115177",
           "album_link_url": ""
         }
       ]
