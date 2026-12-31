@@ -5812,7 +5812,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Animastar | 6712 | [6712-animastar.json](./6712-animastar.json) |
 | Animastar GB | 49972 | [49972-animastar-gb.json](./49972-animastar-gb.json) |
 | AniMatch: Animal Matching Game | 86874 | [86874-animatch-animal-matching-game.json](./86874-animatch-animal-matching-game.json) |
-| Animated Jigsaw Puzzles | 269286 | [269286-animated-jigsaw-puzzles.json](./269286-animated-jigsaw-puzzles.json) |
 | Animated Jigsaws Collection | 119512 | [119512-animated-jigsaws-collection.json](./119512-animated-jigsaws-collection.json) |
 | Animated Jigsaws: Beautiful Japanese Scenery | 97009 | [97009-animated-jigsaws-beautiful-japanese-scenery.json](./97009-animated-jigsaws-beautiful-japanese-scenery.json) |
 | Animated Jigsaws: Japanese Women | 110734 | [110734-animated-jigsaws-japanese-women.json](./110734-animated-jigsaws-japanese-women.json) |
@@ -9705,7 +9704,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Avalom: Ancestral Heroes | 144671 | [144671-avalom-ancestral-heroes.json](./144671-avalom-ancestral-heroes.json) |
 | Avalon | 229775 | [229775-avalon.json](./229775-avalon.json) |
 | Avalon | 23068 | [23068-avalon.json](./23068-avalon.json) |
-| Avalon | 269110 | [269110-avalon.json](./269110-avalon.json) |
 | Avalon | 95494 | [95494-avalon.json](./95494-avalon.json) |
 | Avalon / Dragontorc | 137854 | [137854-avalon-dragontorc.json](./137854-avalon-dragontorc.json) |
 | Avalon Code | 21206 | [21206-avalon-code.json](./21206-avalon-code.json) |
