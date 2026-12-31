@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T01:46:17.613Z",
-  "total_missing": 206686,
+  "generated_at": "2026-12-31T02:19:18.070Z",
+  "total_missing": 206681,
   "games": [
     {
       "igdb_id": 176875,
@@ -105740,11 +105740,6 @@
       "igdb_id": 77610,
       "game_name": "Break the Ice Sushi Pack",
       "file": "missing/B/77610-break-the-ice-sushi-pack.json"
-    },
-    {
-      "igdb_id": 267161,
-      "game_name": "Break the Loop",
-      "file": "missing/B/267161-break-the-loop.json"
     },
     {
       "igdb_id": 182688,
@@ -232317,11 +232312,6 @@
       "file": "missing/E/279990-endowed.json"
     },
     {
-      "igdb_id": 266860,
-      "game_name": "Endrays",
-      "file": "missing/E/266860-endrays.json"
-    },
-    {
       "igdb_id": 164971,
       "game_name": "Endro",
       "file": "missing/E/164971-endro.json"
@@ -242420,11 +242410,6 @@
       "igdb_id": 276014,
       "game_name": "Excuse Me Sir",
       "file": "missing/E/276014-excuse-me-sir.json"
-    },
-    {
-      "igdb_id": 266864,
-      "game_name": "Excycle",
-      "file": "missing/E/266864-excycle.json"
     },
     {
       "igdb_id": 111760,
@@ -418142,11 +418127,6 @@
       "file": "missing/L/319763-leap-of-sins.json"
     },
     {
-      "igdb_id": 267077,
-      "game_name": "Leap to the Top+",
-      "file": "missing/L/267077-leap-to-the-top.json"
-    },
-    {
       "igdb_id": 278410,
       "game_name": "Leap up no Justu: Double",
       "file": "missing/L/278410-leap-up-no-justu-double.json"
@@ -439820,11 +439800,6 @@
       "igdb_id": 87201,
       "game_name": "Luge Crush 2018",
       "file": "missing/L/87201-luge-crush-2018.json"
-    },
-    {
-      "igdb_id": 267171,
-      "game_name": "Lugh World",
-      "file": "missing/L/267171-lugh-world.json"
     },
     {
       "igdb_id": 94408,
