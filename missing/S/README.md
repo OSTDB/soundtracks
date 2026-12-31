@@ -3608,7 +3608,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Secrets Untold | 182750 | [182750-secrets-untold.json](./182750-secrets-untold.json) |
 | Sect And Monsters | 291492 | [291492-sect-and-monsters.json](./291492-sect-and-monsters.json) |
 | Sect Master | 434839 | [434839-sect-master.json](./434839-sect-master.json) |
-| Sect-Machina | 264928 | [264928-sect-machina.json](./264928-sect-machina.json) |
 | Sectant | 144259 | [144259-sectant.json](./144259-sectant.json) |
 | Sectant 2 | 144392 | [144392-sectant-2.json](./144392-sectant-2.json) |
 | Section 8 | 7184 | [7184-section-8.json](./7184-section-8.json) |
