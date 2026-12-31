@@ -14,7 +14,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X Defense: Timing TD | 288436 | [288436-x-defense-timing-td.json](./288436-x-defense-timing-td.json) |
 | X Drive | 40537 | [40537-x-drive.json](./40537-x-drive.json) |
 | X Falling Sand | 152039 | [152039-x-falling-sand.json](./152039-x-falling-sand.json) |
-| X Fugitive | 190341 | [190341-x-fugitive.json](./190341-x-fugitive.json) |
 | X Games Snow Boarder | 125783 | [125783-x-games-snow-boarder.json](./125783-x-games-snow-boarder.json) |
 | X Japan - Virtual Shock 001 | 94710 | [94710-x-japan-virtual-shock-001.json](./94710-x-japan-virtual-shock-001.json) |
 | X Multiply | 12271 | [12271-x-multiply.json](./12271-x-multiply.json) |
@@ -34,7 +33,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X Space | 435210 | [435210-x-space.json](./435210-x-space.json) |
 | X Stacking | 89545 | [89545-x-stacking.json](./89545-x-stacking.json) |
 | X the Hyper Ball | 73983 | [73983-x-the-hyper-ball.json](./73983-x-the-hyper-ball.json) |
-| X Virus | 190742 | [190742-x-virus.json](./190742-x-virus.json) |
 | X Wars Deluxe | 121554 | [121554-x-wars-deluxe.json](./121554-x-wars-deluxe.json) |
 | X_Purrsonline_X | 176734 | [176734-x-purrsonline-x.json](./176734-x-purrsonline-x.json) |
 | X-15 Alpha Mission | 40934 | [40934-x-15-alpha-mission.json](./40934-x-15-alpha-mission.json) |
@@ -392,7 +390,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X4: Cradle of Humanity | 155196 | [155196-x4-cradle-of-humanity.json](./155196-x4-cradle-of-humanity.json) |
 | X4: Foundations - Collector's Edition | 124803 | [124803-x4-foundations-collectors-edition.json](./124803-x4-foundations-collectors-edition.json) |
 | X4: Foundations - Diplomacy Update | 339616 | [339616-x4-foundations-diplomacy-update.json](./339616-x4-foundations-diplomacy-update.json) |
-| X4: Foundations - Tides of Avarice | 186900 | [186900-x4-foundations-tides-of-avarice.json](./186900-x4-foundations-tides-of-avarice.json) |
 | X4: Kingdom End | 230806 | [230806-x4-kingdom-end.json](./230806-x4-kingdom-end.json) |
 | X4: Split Vendetta | 124814 | [124814-x4-split-vendetta.json](./124814-x4-split-vendetta.json) |
 | X8: Japan Only Version | 277508 | [277508-x8-japan-only-version.json](./277508-x8-japan-only-version.json) |
@@ -478,7 +475,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XDefiant | 159029 | [159029-xdefiant.json](./159029-xdefiant.json) |
 | XDefiant: Season 2 - Highwayman | 317698 | [317698-xdefiant-season-2-highwayman.json](./317698-xdefiant-season-2-highwayman.json) |
 | XDR: X-Dazedly-Ray | 59760 | [59760-xdr-x-dazedly-ray.json](./59760-xdr-x-dazedly-ray.json) |
-| xDx Ball Shooter | 186050 | [186050-xdx-ball-shooter.json](./186050-xdx-ball-shooter.json) |
 | Xecryst Remains | 115208 | [115208-xecryst-remains.json](./115208-xecryst-remains.json) |
 | Xecuter | 133346 | [133346-xecuter.json](./133346-xecuter.json) |
 | Xecutor | 55021 | [55021-xecutor.json](./55021-xecutor.json) |
@@ -681,7 +677,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xiānyù | 113647 | [113647-xianyu.json](./113647-xianyu.json) |
 | Xiānzōng Lù | 288437 | [288437-xianzong-lu.json](./288437-xianzong-lu.json) |
 | Xiào Ào Jiānghú | 79062 | [79062-xiao-ao-jianghu.json](./79062-xiao-ao-jianghu.json) |
-| Xiào Ào Jiānghú 2 Wàizhuàn: Dōngfāng Zàiqǐ | 184095 | [184095-xiao-ao-jianghu-2-waizhuan-dongfang-zaiqi.json](./184095-xiao-ao-jianghu-2-waizhuan-dongfang-zaiqi.json) |
 | Xiào Ào Jiānghú 2: Wǔyuè Jiàn Pài | 93117 | [93117-xiao-ao-jianghu-2-wuyue-jian-pai.json](./93117-xiao-ao-jianghu-2-wuyue-jian-pai.json) |
 | Xiǎo Bāngdí de Qímiào Màoxiǎn | 157887 | [157887-xiao-bangdi-de-qimiao-maoxian.json](./157887-xiao-bangdi-de-qimiao-maoxian.json) |
 | Xiao La: Fantasy Dream | 272365 | [272365-xiao-la-fantasy-dream.json](./272365-xiao-la-fantasy-dream.json) |
@@ -693,7 +688,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xiǎohēihé Jiāsùqì | 147369 | [147369-xiaoheihe-jiasuqi.json](./147369-xiaoheihe-jiasuqi.json) |
 | Xiaolin Showdown | 5742 | [5742-xiaolin-showdown.json](./5742-xiaolin-showdown.json) |
 | Xiaomei and the Flame Dragon's Fist | 242398 | [242398-xiaomei-and-the-flame-dragons-fist.json](./242398-xiaomei-and-the-flame-dragons-fist.json) |
-| Xiaoxiao No. 9: Fight Man | 185777 | [185777-xiaoxiao-no-9-fight-man.json](./185777-xiaoxiao-no-9-fight-man.json) |
 | Xiaoyao Kezhan | 279183 | [279183-xiaoyao-kezhan.json](./279183-xiaoyao-kezhan.json) |
 | Xiǎoyuán Kǒusuàn | 333446 | [333446-xiaoyuan-kousuan.json](./333446-xiaoyuan-kousuan.json) |
 | Xiǎozhèn Fàngzhì Xiūxiān | 129347 | [129347-xiaozhen-fangzhi-xiuxian.json](./129347-xiaozhen-fangzhi-xiuxian.json) |
@@ -761,7 +755,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xmas Tripeaks | 95661 | [95661-xmas-tripeaks.json](./95661-xmas-tripeaks.json) |
 | Xmas Zombie Rampage 2 | 81802 | [81802-xmas-zombie-rampage-2.json](./81802-xmas-zombie-rampage-2.json) |
 | Xmas, Super Puzzles Dream | 358013 | [358013-xmas-super-puzzles-dream.json](./358013-xmas-super-puzzles-dream.json) |
-| Xmasss Terror | 184503 | [184503-xmasss-terror.json](./184503-xmasss-terror.json) |
 | XMinutes: Wings | 47132 | [47132-xminutes-wings.json](./47132-xminutes-wings.json) |
 | XModule | 31495 | [31495-xmodule.json](./31495-xmodule.json) |
 | xMoon | 116946 | [116946-xmoon.json](./116946-xmoon.json) |
@@ -804,7 +797,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xorple | 86555 | [86555-xorple.json](./86555-xorple.json) |
 | Xoru | 324973 | [324973-xoru.json](./324973-xoru.json) |
 | Xotic | 15085 | [15085-xotic.json](./15085-xotic.json) |
-| Xoxo Academy | 184314 | [184314-xoxo-academy.json](./184314-xoxo-academy.json) |
 | XOXO Blood Droplets | 111606 | [111606-xoxo-blood-droplets.json](./111606-xoxo-blood-droplets.json) |
 | XOXO Droplets | 28678 | [28678-xoxo-droplets.json](./28678-xoxo-droplets.json) |
 | XOXO Droplets: Full Version Extension | 168203 | [168203-xoxo-droplets-full-version-extension.json](./168203-xoxo-droplets-full-version-extension.json) |
@@ -827,7 +819,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xplosiv Top Ten: Second Edition | 73169 | [73169-xplosiv-top-ten-second-edition.json](./73169-xplosiv-top-ten-second-edition.json) |
 | XPock | 159775 | [159775-xpock.json](./159775-xpock.json) |
 | Xposed | 151907 | [151907-xposed.json](./151907-xposed.json) |
-| Xposed Reloaded | 187746 | [187746-xposed-reloaded.json](./187746-xposed-reloaded.json) |
 | Xposed Switched | 232562 | [232562-xposed-switched.json](./232562-xposed-switched.json) |
 | XQuest | 79503 | [79503-xquest.json](./79503-xquest.json) |
 | XR-35 | 55210 | [55210-xr-35.json](./55210-xr-35.json) |
@@ -855,7 +846,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xtraction Royale | 115728 | [115728-xtraction-royale.json](./115728-xtraction-royale.json) |
 | Xtractor Defender | 111672 | [111672-xtractor-defender.json](./111672-xtractor-defender.json) |
 | Xtrek | 93368 | [93368-xtrek.json](./93368-xtrek.json) |
-| Xtreme Aces Racing | 186928 | [186928-xtreme-aces-racing.json](./186928-xtreme-aces-racing.json) |
 | Xtreme Air Racing | 61165 | [61165-xtreme-air-racing.json](./61165-xtreme-air-racing.json) |
 | Xtreme Air Racing 2 | 24110 | [24110-xtreme-air-racing-2.json](./24110-xtreme-air-racing-2.json) |
 | Xtreme Break Chain Rivals | 96319 | [96319-xtreme-break-chain-rivals.json](./96319-xtreme-break-chain-rivals.json) |
@@ -907,7 +897,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xump: The Final Run | 138434 | [138434-xump-the-final-run.json](./138434-xump-the-final-run.json) |
 | Xump: The Final Run | 153828 | [153828-xump-the-final-run.json](./153828-xump-the-final-run.json) |
 | Xurb | 292382 | [292382-xurb.json](./292382-xurb.json) |
-| Xuxa e os Duendes 2: No Caminho das Fadas | 185904 | [185904-xuxa-e-os-duendes-2-no-caminho-das-fadas.json](./185904-xuxa-e-os-duendes-2-no-caminho-das-fadas.json) |
 | XVM | 277404 | [277404-xvm.json](./277404-xvm.json) |
 | XVTM | 288457 | [288457-xvtm.json](./288457-xvtm.json) |
 | XWing Fighter | 25158 | [25158-xwing-fighter.json](./25158-xwing-fighter.json) |
@@ -924,7 +913,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XXX Puzzle: Expansion Pack 3 | 163512 | [163512-xxx-puzzle-expansion-pack-3.json](./163512-xxx-puzzle-expansion-pack-3.json) |
 | XXX Puzzle: Expansion Pack 4 | 163514 | [163514-xxx-puzzle-expansion-pack-4.json](./163514-xxx-puzzle-expansion-pack-4.json) |
 | XXX, I Want You to Keep Fighting | 294385 | [294385-xxx-i-want-you-to-keep-fighting.json](./294385-xxx-i-want-you-to-keep-fighting.json) |
-| Xxxy | 184861 | [184861-xxxy.json](./184861-xxxy.json) |
 | XXZ | 55272 | [55272-xxz.json](./55272-xxz.json) |
 | XXZ 2 | 97177 | [97177-xxz-2.json](./97177-xxz-2.json) |
 | XXZ: Strip Club | 54848 | [54848-xxz-strip-club.json](./54848-xxz-strip-club.json) |
@@ -945,7 +933,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xyphr | 71812 | [71812-xyphr.json](./71812-xyphr.json) |
 | Xyphus | 25231 | [25231-xyphus.json](./25231-xyphus.json) |
 | Xyzolog | 41766 | [41766-xyzolog.json](./41766-xyzolog.json) |
-| Xyzygy | 184075 | [184075-xyzygy.json](./184075-xyzygy.json) |
 | XZ: XL | 102291 | [102291-xz-xl.json](./102291-xz-xl.json) |
 | XZR: Hakai no Guuzou | 70299 | [70299-xzr-hakai-no-guuzou.json](./70299-xzr-hakai-no-guuzou.json) |
 | X遊戲 | 163986 | [163986-x.json](./163986-x.json) |
