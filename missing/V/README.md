@@ -2414,7 +2414,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vivid Spirit | 122012 | [122012-vivid-spirit.json](./122012-vivid-spirit.json) |
 | Vivid Surf | 171315 | [171315-vivid-surf.json](./171315-vivid-surf.json) |
 | Vivid Tale | 235817 | [235817-vivid-tale.json](./235817-vivid-tale.json) |
-| Vivid World | 266274 | [266274-vivid-world.json](./266274-vivid-world.json) |
 | Vivid/Stasis | 206513 | [206513-vivid-stasis.json](./206513-vivid-stasis.json) |
 | ViviDex | 182983 | [182983-vividex.json](./182983-vividex.json) |
 | Vividred Operation: Hyper Intimate Power | 63500 | [63500-vividred-operation-hyper-intimate-power.json](./63500-vividred-operation-hyper-intimate-power.json) |
