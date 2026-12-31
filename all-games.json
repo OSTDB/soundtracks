@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T02:25:54.553Z",
-  "total_soundtracks": 5528,
+  "generated_at": "2026-12-31T02:36:11.709Z",
+  "total_soundtracks": 5533,
   "games": [
     {
       "igdb_id": 292844,
@@ -7250,6 +7250,19 @@
           "album_name": "Blood Gauntlet (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/60yR20jIh7zz1296fBvlws",
           "apple_music_url": "https://music.apple.com/us/album/blood-gauntlet-original-game-soundtrack/6767937858",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 266614,
+      "game_name": "Blood Knuckle: Rooftop of The Impossible Skyscraper",
+      "game_url": "https://ostdb.net/games/blood-knuckle-rooftop-of-the-impossible-skyscraper",
+      "albums": [
+        {
+          "album_name": "Blood Knuckle: Rooftop of the Impossible Skyscraper (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/55U2I4LHVnTgJhJjVucZBF",
+          "apple_music_url": "https://music.apple.com/us/album/blood-knuckle-rooftop-of-the-impossible/1690382861",
           "album_link_url": ""
         }
       ]
@@ -24160,6 +24173,19 @@
           "album_name": "Green Thing From The Planet Jupiter (Original Video Game Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/5Wle7xalf9FezEQgyGDTz2",
           "apple_music_url": "https://music.apple.com/us/album/green-thing-from-the-planet-jupiter-original-video/1815901219",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 266490,
+      "game_name": "Greener Grass Awaits",
+      "game_url": "https://ostdb.net/games/greener-grass-awaits",
+      "albums": [
+        {
+          "album_name": "GREENER GRASS AWAITS (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/07tAKfIMSkV5HXbtGlJAJl",
+          "apple_music_url": "https://music.apple.com/us/album/greener-grass-awaits-original-game-soundtrack/1704944271",
           "album_link_url": ""
         }
       ]
@@ -45492,6 +45518,19 @@
       ]
     },
     {
+      "igdb_id": 266481,
+      "game_name": "Resonant Tale",
+      "game_url": "https://ostdb.net/games/resonant-tale",
+      "albums": [
+        {
+          "album_name": "Resonant Tale (Original Playdate Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7dM6ZvUlLgEanPw89GaSZJ",
+          "apple_music_url": "https://music.apple.com/us/album/resonant-tale-original-playdate-soundtrack/1703792299",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 388784,
       "game_name": "Resultare",
       "game_url": "https://ostdb.net/games/resultare",
@@ -64442,6 +64481,19 @@
       ]
     },
     {
+      "igdb_id": 266585,
+      "game_name": "Voin",
+      "game_url": "https://ostdb.net/games/voin",
+      "albums": [
+        {
+          "album_name": "VOIN (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6XQmIKV7TPCwe8B2DIK1Q8",
+          "apple_music_url": "https://music.apple.com/us/album/voin-original-game-soundtrack/6814578768",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 347170,
       "game_name": "Volontés",
       "game_url": "https://ostdb.net/games/volontes",
@@ -65891,6 +65943,19 @@
           "album_name": "Whisker Squadron: Survivor (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3iX2Fbuu3uOXAXjhVWu1XR",
           "apple_music_url": "https://music.apple.com/us/album/whisker-squadron-survivor-original-game-soundtrack/6813364011",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 266497,
+      "game_name": "Whisker Waters",
+      "game_url": "https://ostdb.net/games/whisker-waters",
+      "albums": [
+        {
+          "album_name": "Whisker Waters (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3pTYIRuzg2DN017KYNtFY1",
+          "apple_music_url": "https://music.apple.com/us/album/whisker-waters-original-game-soundtrack/1743111288",
           "album_link_url": ""
         }
       ]
