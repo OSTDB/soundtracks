@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T06:46:11.532Z",
-  "total_soundtracks": 5619,
+  "generated_at": "2026-12-31T06:56:14.084Z",
+  "total_soundtracks": 5625,
   "games": [
     {
       "igdb_id": 292844,
@@ -1291,6 +1291,19 @@
       ]
     },
     {
+      "igdb_id": 258803,
+      "game_name": "After Light Fades",
+      "game_url": "https://ostdb.net/games/after-light-fades",
+      "albums": [
+        {
+          "album_name": "After Light Fades (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/after-light-fades-original-soundtrack/1837879255",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 119330,
       "game_name": "After the Fall",
       "game_url": "https://ostdb.net/games/after-the-fall",
@@ -1480,6 +1493,19 @@
           "album_name": "Age of Wonders 4: Archon Prophecy (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6uwAw5HCaSTKwk6vTIes5G",
           "apple_music_url": "https://music.apple.com/us/album/age-of-wonders-4-archon-prophecy-original-game/1833003278",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 258839,
+      "game_name": "Age of Wonders 4: Eldritch Realms",
+      "game_url": "https://ostdb.net/games/age-of-wonders-4-eldritch-realms",
+      "albums": [
+        {
+          "album_name": "Age of Wonders 4: Eldritch Realms (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/35p7DJz64d8SNx0Tfn2qMj",
+          "apple_music_url": "https://music.apple.com/us/album/age-of-wonders-4-eldritch-realms-original-game/1759102177",
           "album_link_url": ""
         }
       ]
@@ -29008,6 +29034,19 @@
       ]
     },
     {
+      "igdb_id": 258629,
+      "game_name": "Into the Inferno",
+      "game_url": "https://ostdb.net/games/into-the-inferno",
+      "albums": [
+        {
+          "album_name": "Into the Inferno (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3inRsI9ZywqYseq0RfYI8m",
+          "apple_music_url": "https://music.apple.com/us/album/into-the-inferno-original-game-soundtrack/1717724119",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 165318,
       "game_name": "Into the Pit",
       "game_url": "https://ostdb.net/games/into-the-pit",
@@ -48069,6 +48108,19 @@
       ]
     },
     {
+      "igdb_id": 258823,
+      "game_name": "Saeko: Giantess Dating Sim",
+      "game_url": "https://ostdb.net/games/saeko-giantess-dating-sim",
+      "albums": [
+        {
+          "album_name": "SAEKO: Giantess Dating Sim (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4Yk1uexyGxmoBlFOWETPRC",
+          "apple_music_url": "https://music.apple.com/us/album/saeko-giantess-dating-sim-original-game-soundtrack/1834247370",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 11310,
       "game_name": "SaGa Frontier",
       "game_url": "https://ostdb.net/games/saga-frontier",
@@ -55976,6 +56028,19 @@
       ]
     },
     {
+      "igdb_id": 258815,
+      "game_name": "Sym.Bios: Torn Asunder",
+      "game_url": "https://ostdb.net/games/sym-bios-torn-asunder",
+      "albums": [
+        {
+          "album_name": "Sym.BIOS: Torn Asunder (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2IKBtFN89IGDzKVzTzTt9W",
+          "apple_music_url": "https://music.apple.com/us/album/sym-bios-torn-asunder-original-soundtrack/1713607598",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 430910,
       "game_name": "Syncope",
       "game_url": "https://ostdb.net/games/syncope",
@@ -57222,6 +57287,19 @@
           "album_name": "Terrible Lizards (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0b0rCR6EA7jD4p0K5hECjz",
           "apple_music_url": "https://music.apple.com/us/album/terrible-lizards-original-soundtrack/6827788875",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 258945,
+      "game_name": "Terror at Oakheart",
+      "game_url": "https://ostdb.net/games/terror-at-oakheart",
+      "albums": [
+        {
+          "album_name": "Terror At Oakheart (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3Ap81HCvwunpdrh8XVLzRb",
+          "apple_music_url": "https://music.apple.com/us/album/terror-at-oakheart-original-video-game-soundtrack/1852523428",
           "album_link_url": ""
         }
       ]
