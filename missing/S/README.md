@@ -879,7 +879,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Salvation: Immortale | 309791 | [309791-salvation-immortale.json](./309791-salvation-immortale.json) |
 | Salvator | 86530 | [86530-salvator.json](./86530-salvator.json) |
 | Salvatorem | 298714 | [298714-salvatorem.json](./298714-salvatorem.json) |
-| Salvo Shuffle | 268952 | [268952-salvo-shuffle.json](./268952-salvo-shuffle.json) |
 | Salvo Subs | 316386 | [316386-salvo-subs.json](./316386-salvo-subs.json) |
 | Salvo! | 80055 | [80055-salvo.json](./80055-salvo.json) |
 | Salyut π | 157803 | [157803-salyut.json](./157803-salyut.json) |
