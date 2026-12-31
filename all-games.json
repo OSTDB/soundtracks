@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T02:16:22.016Z",
-  "total_soundtracks": 5527,
+  "generated_at": "2026-12-31T02:25:54.553Z",
+  "total_soundtracks": 5528,
   "games": [
     {
       "igdb_id": 292844,
@@ -17195,6 +17195,19 @@
           "album_name": "Eastward (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5zS310jZ6ZSimY2npbzJg4",
           "apple_music_url": "https://music.apple.com/us/album/eastward-original-soundtrack/1584549540",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 266688,
+      "game_name": "Eastward: Octopia!",
+      "game_url": "https://ostdb.net/games/eastward-octopia",
+      "albums": [
+        {
+          "album_name": "Eastward: Octopia (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0djYPnkhc7nn1V7lCOPyqv",
+          "apple_music_url": "https://music.apple.com/us/album/eastward-octopia-original-soundtrack/1727702191",
           "album_link_url": ""
         }
       ]
