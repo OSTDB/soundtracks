@@ -8165,7 +8165,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Great Battles of Alexander | 72222 | [72222-the-great-battles-of-alexander.json](./72222-the-great-battles-of-alexander.json) |
 | The Great Battles of Caesar | 69819 | [69819-the-great-battles-of-caesar.json](./69819-the-great-battles-of-caesar.json) |
 | The Great Battles of Hannibal | 73519 | [73519-the-great-battles-of-hannibal.json](./73519-the-great-battles-of-hannibal.json) |
-| The Great Below | 264180 | [264180-the-great-below.json](./264180-the-great-below.json) |
 | The Great Castle Adventure | 321890 | [321890-the-great-castle-adventure.json](./321890-the-great-castle-adventure.json) |
 | The Great Cave Offensive | 271262 | [271262-the-great-cave-offensive.json](./271262-the-great-cave-offensive.json) |
 | The Great Cave Offensive | 271405 | [271405-the-great-cave-offensive.json](./271405-the-great-cave-offensive.json) |
