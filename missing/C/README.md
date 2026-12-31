@@ -746,7 +746,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Candy Noox | 26934 | [26934-candy-noox.json](./26934-candy-noox.json) |
 | Candy Patrol: Lollipop Defense | 108621 | [108621-candy-patrol-lollipop-defense.json](./108621-candy-patrol-lollipop-defense.json) |
 | Candy Raid: The Factory | 105565 | [105565-candy-raid-the-factory.json](./105565-candy-raid-the-factory.json) |
-| Candy Rangers | 265694 | [265694-candy-rangers.json](./265694-candy-rangers.json) |
 | Candy Scabs | 177508 | [177508-candy-scabs.json](./177508-candy-scabs.json) |
 | Candy Show: Sweet Easter | 89619 | [89619-candy-show-sweet-easter.json](./89619-candy-show-sweet-easter.json) |
 | Candy Smash Factory | 96484 | [96484-candy-smash-factory.json](./96484-candy-smash-factory.json) |
