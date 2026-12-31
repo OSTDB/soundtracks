@@ -9283,7 +9283,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Present Quest | 183176 | [183176-present-quest.json](./183176-present-quest.json) |
 | Presentiment of Death | 241650 | [241650-presentiment-of-death.json](./241650-presentiment-of-death.json) |
 | Presents to the Metal | 307601 | [307601-presents-to-the-metal.json](./307601-presents-to-the-metal.json) |
-| Preserve | 261574 | [261574-preserve.json](./261574-preserve.json) |
 | President | 93038 | [93038-president.json](./93038-president.json) |
 | Président | 434924 | [434924-president.json](./434924-president.json) |
 | President 47 | 318435 | [318435-president-47.json](./318435-president-47.json) |
