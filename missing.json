@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-30T18:28:21.305Z",
-  "total_missing": 213201,
+  "generated_at": "2026-12-31T00:07:11.827Z",
+  "total_missing": 213200,
   "games": [
     {
       "igdb_id": 186066,
@@ -93832,11 +93832,6 @@
       "file": "missing/B/125596-blagger-goes-to-hollywood.json"
     },
     {
-      "igdb_id": 271672,
-      "game_name": "Blagmoz",
-      "file": "missing/B/271672-blagmoz.json"
-    },
-    {
       "igdb_id": 97458,
       "game_name": "Blaine Bananatree",
       "file": "missing/B/97458-blaine-bananatree.json"
@@ -96575,11 +96570,6 @@
       "igdb_id": 9175,
       "game_name": "Block Story",
       "file": "missing/B/9175-block-story.json"
-    },
-    {
-      "igdb_id": 271879,
-      "game_name": "Block Strategy",
-      "file": "missing/B/271879-block-strategy.json"
     },
     {
       "igdb_id": 28898,
@@ -289000,6 +288990,11 @@
       "igdb_id": 6795,
       "game_name": "Frogger",
       "file": "missing/F/6795-frogger.json"
+    },
+    {
+      "igdb_id": 394320,
+      "game_name": "Frogger '93",
+      "file": "missing/F/394320-frogger-93.json"
     },
     {
       "igdb_id": 111559,
@@ -497477,6 +497472,11 @@
       "file": "missing/M/19173-missing-translation.json"
     },
     {
+      "igdb_id": 397242,
+      "game_name": "Missing-X-Link: Ten no Yurikago, Togi no Hana",
+      "file": "missing/M/397242-missing-x-link-ten-no-yurikago-togi-no-hana.json"
+    },
+    {
       "igdb_id": 24592,
       "game_name": "Missing: An Interactive Thriller",
       "file": "missing/M/24592-missing-an-interactive-thriller.json"
@@ -637332,11 +637332,6 @@
       "file": "missing/Q/48889-quest-forge-by-order-of-kings.json"
     },
     {
-      "igdb_id": 271917,
-      "game_name": "Quest Giver",
-      "file": "missing/Q/271917-quest-giver.json"
-    },
-    {
       "igdb_id": 32396,
       "game_name": "Quest Hunter",
       "file": "missing/Q/32396-quest-hunter.json"
@@ -662940,11 +662935,6 @@
       "igdb_id": 116280,
       "game_name": "Return to Nangrim",
       "file": "missing/R/116280-return-to-nangrim.json"
-    },
-    {
-      "igdb_id": 271602,
-      "game_name": "Return to Northbury Grove",
-      "file": "missing/R/271602-return-to-northbury-grove.json"
     },
     {
       "igdb_id": 294066,
@@ -776640,6 +776630,11 @@
       "igdb_id": 293737,
       "game_name": "SpongeBob Laptop",
       "file": "missing/S/293737-spongebob-laptop.json"
+    },
+    {
+      "igdb_id": 396065,
+      "game_name": "SpongeBob Love Hamburger",
+      "file": "missing/S/396065-spongebob-love-hamburger.json"
     },
     {
       "igdb_id": 97200,
