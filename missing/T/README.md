@@ -5578,7 +5578,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Cabin | 171837 | [171837-the-cabin.json](./171837-the-cabin.json) |
 | The Cabin Factory | 325273 | [325273-the-cabin-factory.json](./325273-the-cabin-factory.json) |
 | The Cable Center: Virtual Archive | 29025 | [29025-the-cable-center-virtual-archive.json](./29025-the-cable-center-virtual-archive.json) |
-| The Cable Guy | 261683 | [261683-the-cable-guy.json](./261683-the-cable-guy.json) |
 | The Cadaver Synod | 171838 | [171838-the-cadaver-synod.json](./171838-the-cadaver-synod.json) |
 | The Cadet Files: Scene Unseen | 278685 | [278685-the-cadet-files-scene-unseen.json](./278685-the-cadet-files-scene-unseen.json) |
 | The Caffeine Chronicles | 435555 | [435555-the-caffeine-chronicles.json](./435555-the-caffeine-chronicles.json) |
@@ -8545,7 +8544,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Honeypot Murders | 250850 | [250850-the-honeypot-murders.json](./250850-the-honeypot-murders.json) |
 | The Hong Kong Massacre | 27069 | [27069-the-hong-kong-massacre.json](./27069-the-hong-kong-massacre.json) |
 | The Hoobs | 44961 | [44961-the-hoobs.json](./44961-the-hoobs.json) |
-| The Hookmarine | 261670 | [261670-the-hookmarine.json](./261670-the-hookmarine.json) |
 | The Hope | 310839 | [310839-the-hope.json](./310839-the-hope.json) |
 | The Hopebringer | 151114 | [151114-the-hopebringer.json](./151114-the-hopebringer.json) |
 | The Horde | 4263 | [4263-the-horde.json](./4263-the-horde.json) |
