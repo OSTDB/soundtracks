@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T02:26:47.866Z",
-  "total_missing": 206680,
+  "generated_at": "2026-12-31T02:37:12.331Z",
+  "total_missing": 206675,
   "games": [
     {
       "igdb_id": 176875,
@@ -95090,11 +95090,6 @@
       "igdb_id": 150578,
       "game_name": "Blood Knot",
       "file": "missing/B/150578-blood-knot.json"
-    },
-    {
-      "igdb_id": 266614,
-      "game_name": "Blood Knuckle: Rooftop of The Impossible Skyscraper",
-      "file": "missing/B/266614-blood-knuckle-rooftop-of-the-impossible-skyscraper.json"
     },
     {
       "igdb_id": 155862,
@@ -311265,11 +311260,6 @@
       "igdb_id": 45792,
       "game_name": "Greendog: The Beached Surfer Dude!",
       "file": "missing/G/45792-greendog-the-beached-surfer-dude.json"
-    },
-    {
-      "igdb_id": 266490,
-      "game_name": "Greener Grass Awaits",
-      "file": "missing/G/266490-greener-grass-awaits.json"
     },
     {
       "igdb_id": 79361,
@@ -640372,11 +640362,6 @@
       "file": "missing/R/140792-resonant-blade.json"
     },
     {
-      "igdb_id": 266481,
-      "game_name": "Resonant Tale",
-      "file": "missing/R/266481-resonant-tale.json"
-    },
-    {
       "igdb_id": 141900,
       "game_name": "Resonark X",
       "file": "missing/R/141900-resonark-x.json"
@@ -968697,11 +968682,6 @@
       "file": "missing/V/171108-voidwalkers-the-gates-of-hell.json"
     },
     {
-      "igdb_id": 266585,
-      "game_name": "Voin",
-      "file": "missing/V/266585-voin.json"
-    },
-    {
       "igdb_id": 115556,
       "game_name": "Voipas",
       "file": "missing/V/115556-voipas.json"
@@ -989235,11 +989215,6 @@
       "igdb_id": 145504,
       "game_name": "Whisker Squadron",
       "file": "missing/W/145504-whisker-squadron.json"
-    },
-    {
-      "igdb_id": 266497,
-      "game_name": "Whisker Waters",
-      "file": "missing/W/266497-whisker-waters.json"
     },
     {
       "igdb_id": 105385,
