@@ -5040,7 +5040,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Flying Squadron | 43889 | [43889-flying-squadron.json](./43889-flying-squadron.json) |
 | Flying Stunt Simulator | 278156 | [278156-flying-stunt-simulator.json](./278156-flying-stunt-simulator.json) |
 | Flying Superhero Captain Robot Crime City Battle | 101982 | [101982-flying-superhero-captain-robot-crime-city-battle.json](./101982-flying-superhero-captain-robot-crime-city-battle.json) |
-| Flying Tank | 260602 | [260602-flying-tank.json](./260602-flying-tank.json) |
 | Flying Things | 151402 | [151402-flying-things.json](./151402-flying-things.json) |
 | Flying Tickets | 130873 | [130873-flying-tickets.json](./130873-flying-tickets.json) |
 | Flying Tiger | 46828 | [46828-flying-tiger.json](./46828-flying-tiger.json) |
