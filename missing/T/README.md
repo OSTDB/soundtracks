@@ -26951,7 +26951,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tunnel Vision | 146523 | [146523-tunnel-vision.json](./146523-tunnel-vision.json) |
 | Tunnel Vision | 172303 | [172303-tunnel-vision.json](./172303-tunnel-vision.json) |
 | Tunnel Vision | 249519 | [249519-tunnel-vision.json](./249519-tunnel-vision.json) |
-| Tunnel Vision | 271425 | [271425-tunnel-vision.json](./271425-tunnel-vision.json) |
 | Tunnel Vision | 273873 | [273873-tunnel-vision.json](./273873-tunnel-vision.json) |
 | Tunnel Vision | 54624 | [54624-tunnel-vision.json](./54624-tunnel-vision.json) |
 | Tunnel VR | 125699 | [125699-tunnel-vr.json](./125699-tunnel-vr.json) |
