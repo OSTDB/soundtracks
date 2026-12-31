@@ -7944,7 +7944,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Drachen Zor | 94011 | [94011-drachen-zor.json](./94011-drachen-zor.json) |
 | Draco | 130248 | [130248-draco.json](./130248-draco.json) |
 | Draco | 151163 | [151163-draco.json](./151163-draco.json) |
-| Draco and the Seven Scales | 265376 | [265376-draco-and-the-seven-scales.json](./265376-draco-and-the-seven-scales.json) |
 | Draco Dux | 33069 | [33069-draco-dux.json](./33069-draco-dux.json) |
 | Draco Knight | 129333 | [129333-draco-knight.json](./129333-draco-knight.json) |
 | Draco Space X | 151620 | [151620-draco-space-x.json](./151620-draco-space-x.json) |
