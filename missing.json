@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T01:07:02.034Z",
-  "total_missing": 206701,
+  "generated_at": "2026-12-31T01:17:13.766Z",
+  "total_missing": 206696,
   "games": [
     {
       "igdb_id": 176875,
@@ -71855,11 +71855,6 @@
       "igdb_id": 102655,
       "game_name": "Bardbarian: Premium Edition",
       "file": "missing/B/102655-bardbarian-premium-edition.json"
-    },
-    {
-      "igdb_id": 270100,
-      "game_name": "Bardic: Quest for Love",
-      "file": "missing/B/270100-bardic-quest-for-love.json"
     },
     {
       "igdb_id": 109727,
@@ -248415,11 +248410,6 @@
       "igdb_id": 26886,
       "game_name": "Fallen Sanctum",
       "file": "missing/F/26886-fallen-sanctum.json"
-    },
-    {
-      "igdb_id": 270112,
-      "game_name": "Fallen Seeds",
-      "file": "missing/F/270112-fallen-seeds.json"
     },
     {
       "igdb_id": 437838,
@@ -627092,11 +627082,6 @@
       "file": "missing/R/424140-rata2ouille-the-perfect-dish.json"
     },
     {
-      "igdb_id": 269853,
-      "game_name": "Ratano",
-      "file": "missing/R/269853-ratano.json"
-    },
-    {
       "igdb_id": 259339,
       "game_name": "Ratatan",
       "file": "missing/R/259339-ratatan.json"
@@ -940967,11 +940952,6 @@
       "file": "missing/T/180822-type-unstable-vampire.json"
     },
     {
-      "igdb_id": 269911,
-      "game_name": "Typecast",
-      "file": "missing/T/269911-typecast.json"
-    },
-    {
       "igdb_id": 156765,
       "game_name": "Typed82",
       "file": "missing/T/156765-typed82.json"
@@ -994260,11 +994240,6 @@
       "igdb_id": 70387,
       "game_name": "Windowframe",
       "file": "missing/W/70387-windowframe.json"
-    },
-    {
-      "igdb_id": 269953,
-      "game_name": "Windowkill",
-      "file": "missing/W/269953-windowkill.json"
     },
     {
       "igdb_id": 438065,
