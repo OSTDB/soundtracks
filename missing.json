@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T04:06:45.405Z",
-  "total_missing": 206644,
+  "generated_at": "2026-12-31T04:17:00.596Z",
+  "total_missing": 206640,
   "games": [
     {
       "igdb_id": 176875,
@@ -88592,11 +88592,6 @@
       "file": "missing/B/5592-bit-trip-presents-runner2-future-legend-of-rhythm-alien.json"
     },
     {
-      "igdb_id": 263289,
-      "game_name": "Bit.Trip Rerunner",
-      "file": "missing/B/263289-bit-trip-rerunner.json"
-    },
-    {
       "igdb_id": 21894,
       "game_name": "Bit.Trip Saga",
       "file": "missing/B/21894-bit-trip-saga.json"
@@ -95205,11 +95200,6 @@
       "igdb_id": 120693,
       "game_name": "Blood Opera Crescendo",
       "file": "missing/B/120693-blood-opera-crescendo.json"
-    },
-    {
-      "igdb_id": 263377,
-      "game_name": "Blood Orange",
-      "file": "missing/B/263377-blood-orange.json"
     },
     {
       "igdb_id": 140937,
@@ -489562,11 +489552,6 @@
       "file": "missing/M/83802-monstress-academy.json"
     },
     {
-      "igdb_id": 263375,
-      "game_name": "Monstro Giganto",
-      "file": "missing/M/263375-monstro-giganto.json"
-    },
-    {
       "igdb_id": 179554,
       "game_name": "Monstrocity",
       "file": "missing/M/179554-monstrocity.json"
@@ -521350,11 +521335,6 @@
       "igdb_id": 180440,
       "game_name": "Night Flyer: A Bat's Journey",
       "file": "missing/N/180440-night-flyer-a-bats-journey.json"
-    },
-    {
-      "igdb_id": 263430,
-      "game_name": "Night Freak",
-      "file": "missing/N/263430-night-freak.json"
     },
     {
       "igdb_id": 318402,
