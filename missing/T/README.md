@@ -26822,7 +26822,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Type: Jump | 242076 | [242076-type-jump.json](./242076-type-jump.json) |
 | Type: Rider | 16765 | [16765-type-rider.json](./16765-type-rider.json) |
 | Type: Unstable Vampire | 180822 | [180822-type-unstable-vampire.json](./180822-type-unstable-vampire.json) |
-| Typecast | 269911 | [269911-typecast.json](./269911-typecast.json) |
 | Typed82 | 156765 | [156765-typed82.json](./156765-typed82.json) |
 | Typeds | 181542 | [181542-typeds.json](./181542-typeds.json) |
 | Typer Hero | 173013 | [173013-typer-hero.json](./173013-typer-hero.json) |
