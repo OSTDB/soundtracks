@@ -7140,7 +7140,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Donna Matrix | 60956 | [60956-donna-matrix.json](./60956-donna-matrix.json) |
 | Donna: Avenger of Blood | 69438 | [69438-donna-avenger-of-blood.json](./69438-donna-avenger-of-blood.json) |
 | Donnie Darko: The Adventure Game | 77539 | [77539-donnie-darko-the-adventure-game.json](./77539-donnie-darko-the-adventure-game.json) |
-| Donny Donut: Dokrats | 265689 | [265689-donny-donut-dokrats.json](./265689-donny-donut-dokrats.json) |
 | Dono's Tale | 182194 | [182194-donos-tale.json](./182194-donos-tale.json) |
 | DoNor - Onna Tantei Ryoujoku | 131380 | [131380-donor-onna-tantei-ryoujoku.json](./131380-donor-onna-tantei-ryoujoku.json) |
 | DoNotOpenTheBox | 437866 | [437866-donotopenthebox.json](./437866-donotopenthebox.json) |
