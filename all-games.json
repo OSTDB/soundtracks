@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T04:26:08.483Z",
-  "total_soundtracks": 5572,
+  "generated_at": "2026-12-31T04:35:57.350Z",
+  "total_soundtracks": 5574,
   "games": [
     {
       "igdb_id": 292844,
@@ -34657,6 +34657,19 @@
       ]
     },
     {
+      "igdb_id": 262664,
+      "game_name": "Menace",
+      "game_url": "https://ostdb.net/games/menace",
+      "albums": [
+        {
+          "album_name": "MENACE (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6he5ZFYmAOloXU4nMlLqby",
+          "apple_music_url": "https://music.apple.com/us/album/menace-original-game-soundtrack/1873102072",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 333316,
       "game_name": "Menes: The Chainbreaker",
       "game_url": "https://ostdb.net/games/menes-the-chainbreaker",
@@ -41224,6 +41237,19 @@
           "album_name": "Penny's Big Breakaway (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6Eam7aXtPs6Wus2tkaCXf9",
           "apple_music_url": "https://music.apple.com/us/album/pennys-big-breakaway-original-game-soundtrack/1730971624",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 262681,
+      "game_name": "Penrose",
+      "game_url": "https://ostdb.net/games/penrose",
+      "albums": [
+        {
+          "album_name": "Penrose Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3uB5bVaYQChtUWjQNg9xgM",
+          "apple_music_url": "https://music.apple.com/us/album/penrose-original-soundtrack/1538372291",
           "album_link_url": ""
         }
       ]
