@@ -15483,7 +15483,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Wicked West | 296465 | [296465-the-wicked-west.json](./296465-the-wicked-west.json) |
 | The Wicked Witch of the West | 314766 | [314766-the-wicked-witch-of-the-west.json](./314766-the-wicked-witch-of-the-west.json) |
 | The Wickie | 157131 | [157131-the-wickie.json](./157131-the-wickie.json) |
-| The Widow's Shadow | 271212 | [271212-the-widows-shadow.json](./271212-the-widows-shadow.json) |
 | The Wiki Game | 130699 | [130699-the-wiki-game.json](./130699-the-wiki-game.json) |
 | The Wild | 49282 | [49282-the-wild.json](./49282-the-wild.json) |
 | The Wild | 64971 | [64971-the-wild.json](./64971-the-wild.json) |
@@ -21639,7 +21638,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Torq's Late to the Grand Prix in the Attic Upstairs | 315747 | [315747-torqs-late-to-the-grand-prix-in-the-attic-upstairs.json](./315747-torqs-late-to-the-grand-prix-in-the-attic-upstairs.json) |
 | Torque | 179604 | [179604-torque.json](./179604-torque.json) |
 | Torque Drift | 95835 | [95835-torque-drift.json](./95835-torque-drift.json) |
-| Torque Drift 2 | 271277 | [271277-torque-drift-2.json](./271277-torque-drift-2.json) |
 | Torque Trails: Beyond Limits | 437595 | [437595-torque-trails-beyond-limits.json](./437595-torque-trails-beyond-limits.json) |
 | Torque: Simulation Begins | 90266 | [90266-torque-simulation-begins.json](./90266-torque-simulation-begins.json) |
 | Torqued Up Legends | 141879 | [141879-torqued-up-legends.json](./141879-torqued-up-legends.json) |
