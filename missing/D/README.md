@@ -3138,7 +3138,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Deer Drive Legends | 44012 | [44012-deer-drive-legends.json](./44012-deer-drive-legends.json) |
 | Deer Force: The Sequence Breaker | 137182 | [137182-deer-force-the-sequence-breaker.json](./137182-deer-force-the-sequence-breaker.json) |
 | Deer God | 278527 | [278527-deer-god.json](./278527-deer-god.json) |
-| Deer Hunt | 271073 | [271073-deer-hunt.json](./271073-deer-hunt.json) |
 | Deer Hunt Challenge | 78044 | [78044-deer-hunt-challenge.json](./78044-deer-hunt-challenge.json) |
 | Deer Hunt X | 437370 | [437370-deer-hunt-x.json](./437370-deer-hunt-x.json) |
 | Deer Hunter | 49896 | [49896-deer-hunter.json](./49896-deer-hunter.json) |
@@ -6406,7 +6405,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | DockYard | 161524 | [161524-dockyard.json](./161524-dockyard.json) |
 | Docomodake Boing! | 72973 | [72973-docomodake-boing.json](./72973-docomodake-boing.json) |
 | Doctor | 437724 | [437724-doctor.json](./437724-doctor.json) |
-| Doctor Arcana and The Secret of Shadowspire | 271076 | [271076-doctor-arcana-and-the-secret-of-shadowspire.json](./271076-doctor-arcana-and-the-secret-of-shadowspire.json) |
 | Doctor Braces | 95698 | [95698-doctor-braces.json](./95698-doctor-braces.json) |
 | Doctor Bunny | 141127 | [141127-doctor-bunny.json](./141127-doctor-bunny.json) |
 | Doctor Detective | 90758 | [90758-doctor-detective.json](./90758-doctor-detective.json) |
