@@ -2853,7 +2853,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Lifeboat | 363308 | [363308-lifeboat.json](./363308-lifeboat.json) |
 | Lifeflame Compendium | 150040 | [150040-lifeflame-compendium.json](./150040-lifeflame-compendium.json) |
 | Lifeforce | 55022 | [55022-lifeforce.json](./55022-lifeforce.json) |
-| Lifeforms: Binary Fission | 260281 | [260281-lifeforms-binary-fission.json](./260281-lifeforms-binary-fission.json) |
 | LifeGameSimulator | 102328 | [102328-lifegamesimulator.json](./102328-lifegamesimulator.json) |
 | LifeGen | 434261 | [434261-lifegen.json](./434261-lifegen.json) |
 | Lifeguard | 61576 | [61576-lifeguard.json](./61576-lifeguard.json) |
