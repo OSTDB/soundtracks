@@ -4407,7 +4407,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Window Seat | 409643 | [409643-window-seat.json](./409643-window-seat.json) |
 | Window Wizard | 68352 | [68352-window-wizard.json](./68352-window-wizard.json) |
 | Windowframe | 70387 | [70387-windowframe.json](./70387-windowframe.json) |
-| Windowkill | 269953 | [269953-windowkill.json](./269953-windowkill.json) |
 | Windowlight | 438065 | [438065-windowlight.json](./438065-windowlight.json) |
 | Windows 95 Spiele | 323647 | [323647-windows-95-spiele.json](./323647-windows-95-spiele.json) |
 | Windows Mario World | 256297 | [256297-windows-mario-world.json](./256297-windows-mario-world.json) |
