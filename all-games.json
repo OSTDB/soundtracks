@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T06:06:13.531Z",
-  "total_soundtracks": 5605,
+  "generated_at": "2026-12-31T06:16:05.216Z",
+  "total_soundtracks": 5608,
   "games": [
     {
       "igdb_id": 292844,
@@ -8028,6 +8028,19 @@
           "album_name": "Borderlands 3 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1evb6oJiL4jNcBCXdg8UTR",
           "apple_music_url": "https://music.apple.com/us/album/borderlands-3-original-soundtrack/1745115013",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 259759,
+      "game_name": "Borderlands 3: Designer's Cut",
+      "game_url": "https://ostdb.net/games/borderlands-3-designers-cut",
+      "albums": [
+        {
+          "album_name": "Borderlands 3: Designer's Cut (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5AfQSc8ZXP1GtBiDFLvQdO",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -22080,6 +22093,19 @@
           "album_name": "Fright Train (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2gWiXU66862EDYWjMszLbx",
           "apple_music_url": "https://music.apple.com/us/album/fright-train-original-soundtrack/6817176634",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 259738,
+      "game_name": "Frog's Adventure",
+      "game_url": "https://ostdb.net/games/frogs-adventure",
+      "albums": [
+        {
+          "album_name": "Frog's Adventure (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/6TNNlghku5S3YrXHWvdVSW",
+          "apple_music_url": "https://music.apple.com/us/album/frogs-adventure-original-game-soundtrack-ep/1703440569",
           "album_link_url": ""
         }
       ]
@@ -60172,6 +60198,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/%E4%B8%83%E3%81%A4%E3%81%AE%E5%A4%A7%E7%BD%AA-%E3%82%AA%E3%83%AA%E3%82%B8%E3%83%8A%E3%83%AB-%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E3%83%88%E3%83%A9%E3%83%83%E3%82%AF-2/1537791355?uo=4",
           "album_link_url": "https://album.link/i/1537791355"
+        }
+      ]
+    },
+    {
+      "igdb_id": 259640,
+      "game_name": "The Shapeshifter",
+      "game_url": "https://ostdb.net/games/the-shapeshifter",
+      "albums": [
+        {
+          "album_name": "The Shapeshifter (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5uJu2h5a6MfuIv8ssDhMvn",
+          "apple_music_url": "https://music.apple.com/us/album/the-shapeshifter-original-game-soundtrack/1597519920",
+          "album_link_url": ""
         }
       ]
     },
