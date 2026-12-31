@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T01:45:53.383Z",
-  "total_soundtracks": 5522,
+  "generated_at": "2026-12-31T02:16:22.016Z",
+  "total_soundtracks": 5527,
   "games": [
     {
       "igdb_id": 292844,
@@ -8222,6 +8222,19 @@
           "album_name": "Bread & Fred (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4irHZA3NlUHdwCKsK4FUIu",
           "apple_music_url": "https://music.apple.com/us/album/bread-fred-original-game-soundtrack/6813336804",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 267161,
+      "game_name": "Break the Loop",
+      "game_url": "https://ostdb.net/games/break-the-loop",
+      "albums": [
+        {
+          "album_name": "Break the Loop (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2VxM4rjvR57dqc94EbtZrx",
+          "apple_music_url": "https://music.apple.com/us/album/break-the-loop-original-game-soundtrack/1739898946",
           "album_link_url": ""
         }
       ]
@@ -17971,6 +17984,19 @@
       ]
     },
     {
+      "igdb_id": 266860,
+      "game_name": "Endrays",
+      "game_url": "https://ostdb.net/games/endrays",
+      "albums": [
+        {
+          "album_name": "ENDRAYS Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3usci56HdG2GBTURje7Wyf",
+          "apple_music_url": "https://music.apple.com/us/album/endrays-original-soundtrack/1735664372",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 262528,
       "game_name": "Endzone 2",
       "game_url": "https://ostdb.net/games/endzone-2",
@@ -18777,6 +18803,19 @@
           "album_name": "Exark (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1DdhG3Z8lETvd21rWyNZzA",
           "apple_music_url": "https://music.apple.com/us/album/exark-original-game-soundtrack/6800987093",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 266864,
+      "game_name": "Excycle",
+      "game_url": "https://ostdb.net/games/excycle",
+      "albums": [
+        {
+          "album_name": "EXCYCLE Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1UfyufB0cOlJQTp8NLU5Fm",
+          "apple_music_url": "https://music.apple.com/us/album/excycle-original-soundtrack/1735671526",
           "album_link_url": ""
         }
       ]
@@ -31018,6 +31057,19 @@
       ]
     },
     {
+      "igdb_id": 267077,
+      "game_name": "Leap to the Top+",
+      "game_url": "https://ostdb.net/games/leap-to-the-top",
+      "albums": [
+        {
+          "album_name": "Leap to the Top+ (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0aSvfqmkvjizZCkyySPUaC",
+          "apple_music_url": "https://music.apple.com/us/album/leap-to-the-top-original-video-game-soundtrack/1706580798",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 27139,
       "game_name": "Leaving Lyndow",
       "game_url": "https://ostdb.net/games/leaving-lyndow",
@@ -32577,6 +32629,19 @@
           "album_name": "Luckslinger Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1n5QXIHcfpNEmCRdpKEIcj",
           "apple_music_url": "https://music.apple.com/us/album/luckslinger-original-soundtrack/6775567791",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 267171,
+      "game_name": "Lugh World",
+      "game_url": "https://ostdb.net/games/lugh-world",
+      "albums": [
+        {
+          "album_name": "Lugh World (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/71SijpmYDutmBZyJ7BOjA6",
+          "apple_music_url": "https://music.apple.com/us/album/lugh-world-original-game-soundtrack/6812864451",
           "album_link_url": ""
         }
       ]
