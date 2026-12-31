@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T03:36:12.576Z",
-  "total_soundtracks": 5552,
+  "generated_at": "2026-12-31T03:46:13.375Z",
+  "total_soundtracks": 5557,
   "games": [
     {
       "igdb_id": 292844,
@@ -2406,6 +2406,19 @@
       ]
     },
     {
+      "igdb_id": 264789,
+      "game_name": "An Engineer and the Great Machine",
+      "game_url": "https://ostdb.net/games/an-engineer-and-the-great-machine",
+      "albums": [
+        {
+          "album_name": "An Engineer and the Great Machine (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7sPIy55QS0wRHd0dOUweIN",
+          "apple_music_url": "https://music.apple.com/us/album/an-engineer-and-the-great-machine-original-game-soundtrack/1772040896",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 294276,
       "game_name": "An Eternity Gone By",
       "game_url": "https://ostdb.net/games/an-eternity-gone-by",
@@ -2557,6 +2570,19 @@
           "album_name": "Angry Birds Bounce (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4uRhxplKB3vanckoM1pLOS",
           "apple_music_url": "https://music.apple.com/us/album/angry-birds-bounce-original-game-soundtrack/1819667024",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 264224,
+      "game_name": "Angry Birds Dice",
+      "game_url": "https://ostdb.net/games/angry-birds-dice",
+      "albums": [
+        {
+          "album_name": "Angry Birds Dice (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3LsMg7sDhTUGHb9ECgbyee",
+          "apple_music_url": "https://music.apple.com/us/album/angry-birds-dice-original-game-soundtrack-ep/1738050946",
           "album_link_url": ""
         }
       ]
@@ -4300,6 +4326,19 @@
           "album_name": "AstroScaper (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7ixSDTenYlEMOBmgoz7OzJ",
           "apple_music_url": "https://music.apple.com/us/album/astroscaper-original-game-soundtrack/6803694423",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 264698,
+      "game_name": "At Winter's End",
+      "game_url": "https://ostdb.net/games/at-winters-end",
+      "albums": [
+        {
+          "album_name": "At Winter's End (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6AVP0s9HT6DWvTLSbB1dHe",
+          "apple_music_url": "https://music.apple.com/us/album/at-winters-end-original-soundtrack/1816349204",
           "album_link_url": ""
         }
       ]
@@ -58053,6 +58092,19 @@
       ]
     },
     {
+      "igdb_id": 264180,
+      "game_name": "The Great Below",
+      "game_url": "https://ostdb.net/games/the-great-below",
+      "albums": [
+        {
+          "album_name": "The Great Below (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6FKSujeFAR53L5bXDp16PV",
+          "apple_music_url": "https://music.apple.com/us/album/the-great-below-original-soundtrack/1731106991",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 5853,
       "game_name": "The Great Escape",
       "game_url": "https://ostdb.net/games/the-great-escape",
@@ -64749,6 +64801,19 @@
           "album_name": "Volontés (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1hMMkcQLa92sXCangalavB",
           "apple_music_url": "https://music.apple.com/us/album/volont%C3%A9s-original-video-game-soundtrack/1807520181",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 264526,
+      "game_name": "VonGarland Castle: Sacrilege of the Night",
+      "game_url": "https://ostdb.net/games/vongarland-castle-sacrilege-of-the-night",
+      "albums": [
+        {
+          "album_name": "VonGarland Castle : Sacrilege of the Night (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2t0qqtre6WgXZ80uwZTHWl",
+          "apple_music_url": "https://music.apple.com/us/album/vongarland-castle-sacrilege-of-the-night-original/1752322968",
           "album_link_url": ""
         }
       ]
