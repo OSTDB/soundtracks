@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T04:56:55.651Z",
-  "total_missing": 206631,
+  "generated_at": "2026-12-31T05:18:01.145Z",
+  "total_missing": 206619,
   "games": [
     {
       "igdb_id": 176875,
@@ -82422,11 +82422,6 @@
       "file": "missing/B/177625-beneath-steel-clouds.json"
     },
     {
-      "igdb_id": 261866,
-      "game_name": "Beneath the Bleeding Moon",
-      "file": "missing/B/261866-beneath-the-bleeding-moon.json"
-    },
-    {
       "igdb_id": 90567,
       "game_name": "Beneath the Cherry Trees",
       "file": "missing/B/90567-beneath-the-cherry-trees.json"
@@ -140742,11 +140737,6 @@
       "file": "missing/C/152190-clawfish.json"
     },
     {
-      "igdb_id": 261674,
-      "game_name": "Claws & Chaos",
-      "file": "missing/C/261674-claws-and-chaos.json"
-    },
-    {
       "igdb_id": 30159,
       "game_name": "Claws & Feathers 2",
       "file": "missing/C/30159-claws-and-feathers-2.json"
@@ -161080,11 +161070,6 @@
       "igdb_id": 61690,
       "game_name": "Crossing the Line",
       "file": "missing/C/61690-crossing-the-line.json"
-    },
-    {
-      "igdb_id": 261842,
-      "game_name": "Crossing the Sands",
-      "file": "missing/C/261842-crossing-the-sands.json"
     },
     {
       "igdb_id": 178327,
@@ -201930,11 +201915,6 @@
       "igdb_id": 174951,
       "game_name": "Dojo Fight Club",
       "file": "missing/D/174951-dojo-fight-club.json"
-    },
-    {
-      "igdb_id": 261608,
-      "game_name": "Dojo Masters",
-      "file": "missing/D/261608-dojo-masters.json"
     },
     {
       "igdb_id": 139593,
@@ -259105,11 +259085,6 @@
       "igdb_id": 120224,
       "game_name": "Fightmons",
       "file": "missing/F/120224-fightmons.json"
-    },
-    {
-      "igdb_id": 261775,
-      "game_name": "Fights in Tight Spaces: Weapon of Choice",
-      "file": "missing/F/261775-fights-in-tight-spaces-weapon-of-choice.json"
     },
     {
       "igdb_id": 113162,
@@ -355632,11 +355607,6 @@
       "file": "missing/H/183937-hymn.json"
     },
     {
-      "igdb_id": 261397,
-      "game_name": "Hynpytol",
-      "file": "missing/H/261397-hynpytol.json"
-    },
-    {
       "igdb_id": 46070,
       "game_name": "Hyokkori Hyoutan-jima: Daitouryou wo Mezase!",
       "file": "missing/H/46070-hyokkori-hyoutan-jima-daitouryou-wo-mezase.json"
@@ -420210,11 +420180,6 @@
       "igdb_id": 124701,
       "game_name": "Legends of Runeterra",
       "file": "missing/L/124701-legends-of-runeterra.json"
-    },
-    {
-      "igdb_id": 261599,
-      "game_name": "Legends of Savvarah: Children of the Sun",
-      "file": "missing/L/261599-legends-of-savvarah-children-of-the-sun.json"
     },
     {
       "igdb_id": 170937,
@@ -525662,11 +525627,6 @@
       "file": "missing/N/39222-nitro-nation-stories.json"
     },
     {
-      "igdb_id": 261519,
-      "game_name": "Nitro Nation World Tour",
-      "file": "missing/N/261519-nitro-nation-world-tour.json"
-    },
-    {
       "igdb_id": 175114,
       "game_name": "Nitro Rally",
       "file": "missing/N/175114-nitro-rally.json"
@@ -598415,11 +598375,6 @@
       "igdb_id": 307601,
       "game_name": "Presents to the Metal",
       "file": "missing/P/307601-presents-to-the-metal.json"
-    },
-    {
-      "igdb_id": 261574,
-      "game_name": "Preserve",
-      "file": "missing/P/261574-preserve.json"
     },
     {
       "igdb_id": 93038,
@@ -834482,11 +834437,6 @@
       "file": "missing/T/29025-the-cable-center-virtual-archive.json"
     },
     {
-      "igdb_id": 261683,
-      "game_name": "The Cable Guy",
-      "file": "missing/T/261683-the-cable-guy.json"
-    },
-    {
       "igdb_id": 171838,
       "game_name": "The Cadaver Synod",
       "file": "missing/T/171838-the-cadaver-synod.json"
@@ -849315,11 +849265,6 @@
       "igdb_id": 44961,
       "game_name": "The Hoobs",
       "file": "missing/T/44961-the-hoobs.json"
-    },
-    {
-      "igdb_id": 261670,
-      "game_name": "The Hookmarine",
-      "file": "missing/T/261670-the-hookmarine.json"
     },
     {
       "igdb_id": 310839,
@@ -958585,11 +958530,6 @@
       "igdb_id": 160172,
       "game_name": "Vapor Music Tour",
       "file": "missing/V/160172-vapor-music-tour.json"
-    },
-    {
-      "igdb_id": 261786,
-      "game_name": "Vapor Tanks",
-      "file": "missing/V/261786-vapor-tanks.json"
     },
     {
       "igdb_id": 39996,
