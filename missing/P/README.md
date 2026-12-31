@@ -6341,7 +6341,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Plant Gallery: A Short Botanic Experience | 267437 | [267437-plant-gallery-a-short-botanic-experience.json](./267437-plant-gallery-a-short-botanic-experience.json) |
 | Plant Mall | 314836 | [314836-plant-mall.json](./314836-plant-mall.json) |
 | Plant Revenge | 132521 | [132521-plant-revenge.json](./132521-plant-revenge.json) |
-| Plant Therapy | 260565 | [260565-plant-therapy.json](./260565-plant-therapy.json) |
 | Plant Therapy: Cat Art Pack | 274603 | [274603-plant-therapy-cat-art-pack.json](./274603-plant-therapy-cat-art-pack.json) |
 | Plant Therapy: Coney Island Plus | 337834 | [337834-plant-therapy-coney-island-plus.json](./337834-plant-therapy-coney-island-plus.json) |
 | Plant Therapy: Plush and Pots Pack | 316403 | [316403-plant-therapy-plush-and-pots-pack.json](./316403-plant-therapy-plush-and-pots-pack.json) |
@@ -10831,7 +10830,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Project:Pong | 149440 | [149440-project-pong.json](./149440-project-pong.json) |
 | Project+ | 131887 | [131887-project.json](./131887-project.json) |
 | Project0 | 297190 | [297190-project0.json](./297190-project0.json) |
-| Projected Dreams | 260268 | [260268-projected-dreams.json](./260268-projected-dreams.json) |
 | Projectile Dysfunction | 138511 | [138511-projectile-dysfunction.json](./138511-projectile-dysfunction.json) |
 | Projectile Fighter | 109490 | [109490-projectile-fighter.json](./109490-projectile-fighter.json) |
 | Projectile Guardian | 54923 | [54923-projectile-guardian.json](./54923-projectile-guardian.json) |
