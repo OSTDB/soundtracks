@@ -5236,7 +5236,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Bladestorm: The Hundred Years' War | 6919 | [6919-bladestorm-the-hundred-years-war.json](./6919-bladestorm-the-hundred-years-war.json) |
 | Blagger | 8527 | [8527-blagger.json](./8527-blagger.json) |
 | Blagger Goes to Hollywood | 125596 | [125596-blagger-goes-to-hollywood.json](./125596-blagger-goes-to-hollywood.json) |
-| Blagmoz | 271672 | [271672-blagmoz.json](./271672-blagmoz.json) |
 | Blaine Bananatree | 97458 | [97458-blaine-bananatree.json](./97458-blaine-bananatree.json) |
 | Blair Witch | 119298 | [119298-blair-witch.json](./119298-blair-witch.json) |
 | Blair Witch Volume 1: Rustin Parr | 18489 | [18489-blair-witch-volume-1-rustin-parr.json](./18489-blair-witch-volume-1-rustin-parr.json) |
@@ -5785,7 +5784,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Block Smashers | 96473 | [96473-block-smashers.json](./96473-block-smashers.json) |
 | Block Sport | 83369 | [83369-block-sport.json](./83369-block-sport.json) |
 | Block Story | 9175 | [9175-block-story.json](./9175-block-story.json) |
-| Block Strategy | 271879 | [271879-block-strategy.json](./271879-block-strategy.json) |
 | Block Strike | 28898 | [28898-block-strike.json](./28898-block-strike.json) |
 | Block Sumo | 157237 | [157237-block-sumo.json](./157237-block-sumo.json) |
 | Block Survival: Legend of the Lost Islands | 37041 | [37041-block-survival-legend-of-the-lost-islands.json](./37041-block-survival-legend-of-the-lost-islands.json) |
