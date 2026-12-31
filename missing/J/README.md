@@ -2217,7 +2217,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Jumpy Truck | 98393 | [98393-jumpy-truck.json](./98393-jumpy-truck.json) |
 | Jumpy: A Very Hard Game | 28098 | [28098-jumpy-a-very-hard-game.json](./28098-jumpy-a-very-hard-game.json) |
 | Jun Classic C.C. & Rope Club | 108149 | [108149-jun-classic-c-c-and-rope-club.json](./108149-jun-classic-c-c-and-rope-club.json) |
-| Juna: The Dreamwalker | 260315 | [260315-juna-the-dreamwalker.json](./260315-juna-the-dreamwalker.json) |
 | Junction | 109032 | [109032-junction.json](./109032-junction.json) |
 | June | 147218 | [147218-june.json](./147218-june.json) |
 | june 18 2024 (White people in China) | 318232 | [318232-june-18-2024-white-people-in-china.json](./318232-june-18-2024-white-people-in-china.json) |
