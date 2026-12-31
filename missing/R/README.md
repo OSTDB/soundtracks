@@ -6629,7 +6629,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Roboquest VR | 313774 | [313774-roboquest-vr.json](./313774-roboquest-vr.json) |
 | Roboquest: Deluxe Edition | 335623 | [335623-roboquest-deluxe-edition.json](./335623-roboquest-deluxe-edition.json) |
 | Roborazzi | 177124 | [177124-roborazzi.json](./177124-roborazzi.json) |
-| Roborne | 265508 | [265508-roborne.json](./265508-roborne.json) |
 | Roborobi | 357808 | [357808-roborobi.json](./357808-roborobi.json) |
 | RoBoRumble | 26485 | [26485-roborumble.json](./26485-roborumble.json) |
 | Roboshark Rampage | 132345 | [132345-roboshark-rampage.json](./132345-roboshark-rampage.json) |
