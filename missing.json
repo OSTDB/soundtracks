@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T00:30:29.994Z",
-  "total_missing": 206713,
+  "generated_at": "2026-12-31T00:36:55.230Z",
+  "total_missing": 206710,
   "games": [
     {
       "igdb_id": 176875,
@@ -184472,11 +184472,6 @@
       "file": "missing/D/278527-deer-god.json"
     },
     {
-      "igdb_id": 271073,
-      "game_name": "Deer Hunt",
-      "file": "missing/D/271073-deer-hunt.json"
-    },
-    {
       "igdb_id": 78044,
       "game_name": "Deer Hunt Challenge",
       "file": "missing/D/78044-deer-hunt-challenge.json"
@@ -200810,11 +200805,6 @@
       "igdb_id": 437724,
       "game_name": "Doctor",
       "file": "missing/D/437724-doctor.json"
-    },
-    {
-      "igdb_id": 271076,
-      "game_name": "Doctor Arcana and The Secret of Shadowspire",
-      "file": "missing/D/271076-doctor-arcana-and-the-secret-of-shadowspire.json"
     },
     {
       "igdb_id": 95698,
@@ -331765,11 +331755,6 @@
       "igdb_id": 114502,
       "game_name": "Hell Wedding",
       "file": "missing/H/114502-hell-wedding.json"
-    },
-    {
-      "igdb_id": 271033,
-      "game_name": "Hell Well",
-      "file": "missing/H/271033-hell-well.json"
     },
     {
       "igdb_id": 78672,
