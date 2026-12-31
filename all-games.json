@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T06:16:05.216Z",
-  "total_soundtracks": 5608,
+  "generated_at": "2026-12-31T06:25:55.346Z",
+  "total_soundtracks": 5609,
   "games": [
     {
       "igdb_id": 292844,
@@ -1894,6 +1894,19 @@
           "album_name": "Aldo: Memory of the Kingdom (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5GT8xhwlN6XLhIZXXuQHAv",
           "apple_music_url": "https://music.apple.com/us/album/aldo-memory-of-the-kingdom-original-video-game-soundtrack/1805864152",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 259184,
+      "game_name": "Aleph",
+      "game_url": "https://ostdb.net/games/aleph",
+      "albums": [
+        {
+          "album_name": "Aleph (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3VtqZaO2N7faCvxnF8m0i9",
+          "apple_music_url": "https://music.apple.com/us/album/aleph-original-soundtrack/1880606979",
           "album_link_url": ""
         }
       ]
