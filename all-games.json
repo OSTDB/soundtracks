@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T00:15:54.878Z",
-  "total_soundtracks": 5493,
+  "generated_at": "2026-12-31T00:25:59.730Z",
+  "total_soundtracks": 5495,
   "games": [
     {
       "igdb_id": 292844,
@@ -59571,6 +59571,19 @@
       ]
     },
     {
+      "igdb_id": 271212,
+      "game_name": "The Widow's Shadow",
+      "game_url": "https://ostdb.net/games/the-widows-shadow",
+      "albums": [
+        {
+          "album_name": "The Widow's Shadow (Original Visual Novel Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1a7hfMxhuuvF4Dmwo4W8tR",
+          "apple_music_url": "https://music.apple.com/us/album/the-widows-shadow-original-visual-novel-soundtrack/1711496630",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 116522,
       "game_name": "The Wild at Heart",
       "game_url": "https://ostdb.net/games/the-wild-at-heart",
@@ -60929,6 +60942,19 @@
           "album_name": "TORO 2 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7DgMIhaDJ2zX7uSjyRypCT",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 271277,
+      "game_name": "Torque Drift 2",
+      "game_url": "https://ostdb.net/games/torque-drift-2",
+      "albums": [
+        {
+          "album_name": "Torque Drift 2 (Original Video Game Soundtrack), Vol. 1",
+          "spotify_url": "https://open.spotify.com/album/1ekqntFgm2XlTNVBAw7bnQ",
+          "apple_music_url": "https://music.apple.com/us/album/torque-drift-2-original-video-game-soundtrack-vol-1/1698081147",
           "album_link_url": ""
         }
       ]
