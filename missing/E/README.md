@@ -2030,7 +2030,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Endorlight | 16280 | [16280-endorlight.json](./16280-endorlight.json) |
 | Endorlight: Deluxe Edition | 52948 | [52948-endorlight-deluxe-edition.json](./52948-endorlight-deluxe-edition.json) |
 | Endowed | 279990 | [279990-endowed.json](./279990-endowed.json) |
-| Endrays | 266860 | [266860-endrays.json](./266860-endrays.json) |
 | Endro | 164971 | [164971-endro.json](./164971-endro.json) |
 | Endurance | 13642 | [13642-endurance.json](./13642-endurance.json) |
 | Endurance | 204680 | [204680-endurance.json](./204680-endurance.json) |
@@ -4048,7 +4047,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Excursion | 108635 | [108635-excursion.json](./108635-excursion.json) |
 | Excursus | 177025 | [177025-excursus.json](./177025-excursus.json) |
 | Excuse Me Sir | 276014 | [276014-excuse-me-sir.json](./276014-excuse-me-sir.json) |
-| Excycle | 266864 | [266864-excycle.json](./266864-excycle.json) |
 | EXE: Mainframe | 111760 | [111760-exe-mainframe.json](./111760-exe-mainframe.json) |
 | Exector | 43797 | [43797-exector.json](./43797-exector.json) |
 | Execution | 13650 | [13650-execution.json](./13650-execution.json) |
