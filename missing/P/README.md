@@ -2805,7 +2805,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Pelican and Medjed | 122471 | [122471-pelican-and-medjed.json](./122471-pelican-and-medjed.json) |
 | Pelican Post | 338966 | [338966-pelican-post.json](./338966-pelican-post.json) |
 | Pelicook | 436738 | [436738-pelicook.json](./436738-pelicook.json) |
-| Pellet Packer: Cookie Crunch | 270965 | [270965-pellet-packer-cookie-crunch.json](./270965-pellet-packer-cookie-crunch.json) |
 | Pellet Packer: Micro Munch | 270956 | [270956-pellet-packer-micro-munch.json](./270956-pellet-packer-micro-munch.json) |
 | Pellet Quest | 65426 | [65426-pellet-quest.json](./65426-pellet-quest.json) |
 | Pelmesh | 122583 | [122583-pelmesh.json](./122583-pelmesh.json) |
