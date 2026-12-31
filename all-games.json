@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T06:25:55.346Z",
-  "total_soundtracks": 5609,
+  "generated_at": "2026-12-31T06:36:12.590Z",
+  "total_soundtracks": 5614,
   "games": [
     {
       "igdb_id": 292844,
@@ -927,6 +927,19 @@
       ]
     },
     {
+      "igdb_id": 259022,
+      "game_name": "Across Kiloparsecs",
+      "game_url": "https://ostdb.net/games/across-kiloparsecs",
+      "albums": [
+        {
+          "album_name": "Across Kiloparsecs (Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4M8UT60vmzGJ1MKgpDSB9v",
+          "apple_music_url": "https://music.apple.com/us/album/across-kiloparsecs-game-soundtrack/1732521753",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 121711,
       "game_name": "Across the Grooves",
       "game_url": "https://ostdb.net/games/across-the-grooves",
@@ -1467,6 +1480,19 @@
           "album_name": "Age of Wonders 4: Archon Prophecy (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6uwAw5HCaSTKwk6vTIes5G",
           "apple_music_url": "https://music.apple.com/us/album/age-of-wonders-4-archon-prophecy-original-game/1833003278",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 259051,
+      "game_name": "Age of Wonders 4: Empires & Ashes",
+      "game_url": "https://ostdb.net/games/age-of-wonders-4-empires-and-ashes",
+      "albums": [
+        {
+          "album_name": "Age of Wonders 4: Empires & Ashes (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/4IQf9l7QkAYfnTeudxqSwU",
+          "apple_music_url": "https://music.apple.com/us/album/age-of-wonders-4-empires-ashes-original-game-soundtrack-ep/1759100547",
           "album_link_url": ""
         }
       ]
@@ -3463,6 +3489,19 @@
           "album_name": "Arma 3 Creator DLC: Reaction Forces (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0xKjUUy6nfRbPxNdLsOYgc",
           "apple_music_url": "https://music.apple.com/us/album/arma-3-creator-dlc-reaction-forces-original-game-soundtrack/1783091436",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 259281,
+      "game_name": "Arma 3: Creator DLC - Spearhead 1944",
+      "game_url": "https://ostdb.net/games/arma-3-creator-dlc-spearhead-1944",
+      "albums": [
+        {
+          "album_name": "Arma 3 Creator Dlc: Spearhead 1944 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4fxUGtSEfmiDM6cz7jQOkG",
+          "apple_music_url": "https://music.apple.com/us/album/arma-3-creator-dlc-spearhead-1944-original-game-soundtrack/1762240055",
           "album_link_url": ""
         }
       ]
@@ -24931,6 +24970,19 @@
           "album_name": "Gun Godz Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6qrtNl0i27kJp3kxg45CYc",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 259277,
+      "game_name": "Gun Trails",
+      "game_url": "https://ostdb.net/games/gun-trails",
+      "albums": [
+        {
+          "album_name": "Gun Trails (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/45kv5v27c4ol7xj5eN9vi6",
+          "apple_music_url": "https://music.apple.com/us/album/gun-trails-original-game-soundtrack/1723534303",
           "album_link_url": ""
         }
       ]
@@ -49542,6 +49594,19 @@
           "album_name": "Shantae and the Seven Sirens (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2mwCmhrwmzayrQ4M2ilXql",
           "apple_music_url": "https://music.apple.com/us/album/shantae-and-the-seven-sirens-original-video/1515807366",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 258979,
+      "game_name": "ShantyTown",
+      "game_url": "https://ostdb.net/games/shantytown",
+      "albums": [
+        {
+          "album_name": "ShantyTown (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3SKyN35oxt4K53v9a9k5yt",
+          "apple_music_url": "https://music.apple.com/us/album/shantytown-original-game-soundtrack/1894938403",
           "album_link_url": ""
         }
       ]
