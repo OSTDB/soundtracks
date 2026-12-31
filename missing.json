@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T00:47:10.121Z",
-  "total_missing": 206705,
+  "generated_at": "2026-12-31T00:56:19.291Z",
+  "total_missing": 206704,
   "games": [
     {
       "igdb_id": 176875,
@@ -984820,11 +984820,6 @@
       "igdb_id": 329557,
       "game_name": "Wekele Wordle",
       "file": "missing/W/329557-wekele-wordle.json"
-    },
-    {
-      "igdb_id": 270724,
-      "game_name": "Wéko The Mask Gatherer",
-      "file": "missing/W/270724-weko-the-mask-gatherer.json"
     },
     {
       "igdb_id": 183928,
