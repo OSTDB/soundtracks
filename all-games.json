@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T04:16:06.515Z",
-  "total_soundtracks": 5568,
+  "generated_at": "2026-12-31T04:26:08.483Z",
+  "total_soundtracks": 5572,
   "games": [
     {
       "igdb_id": 292844,
@@ -32025,6 +32025,19 @@
       ]
     },
     {
+      "igdb_id": 262827,
+      "game_name": "Lindwyrm",
+      "game_url": "https://ostdb.net/games/lindwyrm",
+      "albums": [
+        {
+          "album_name": "Lindwyrm (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1ibTbTbo8UOb8fzRHs2bF7",
+          "apple_music_url": "https://music.apple.com/us/album/lindwyrm-original-soundtrack/1801427262",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 365512,
       "game_name": "Line Defense",
       "game_url": "https://ostdb.net/games/line-defense",
@@ -37048,6 +37061,19 @@
       ]
     },
     {
+      "igdb_id": 262790,
+      "game_name": "My Lovey-Dovey Demon",
+      "game_url": "https://ostdb.net/games/my-lovey-dovey-demon",
+      "albums": [
+        {
+          "album_name": "My Lovey-Dovey Demon (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4WHS8a5kkSc9hGXRTAwR4l",
+          "apple_music_url": "https://music.apple.com/us/album/my-lovey-dovey-demon-original-game-soundtrack/1762852555",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 27192,
       "game_name": "My Memory of Us",
       "game_url": "https://ostdb.net/games/my-memory-of-us",
@@ -39421,6 +39447,19 @@
       ]
     },
     {
+      "igdb_id": 263112,
+      "game_name": "Omega Tower",
+      "game_url": "https://ostdb.net/games/omega-tower",
+      "albums": [
+        {
+          "album_name": "Omega Tower Original Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/6J7aaw3096NInR3bTcdFQc",
+          "apple_music_url": "https://music.apple.com/us/album/omega-tower-original-soundtrack-ep/1710057452",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 333100,
       "game_name": "Omelet You Cook",
       "game_url": "https://ostdb.net/games/omelet-you-cook",
@@ -40712,6 +40751,19 @@
           "album_name": "Paper Beast (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4zoeBz3Bx5tav4JGE64ap2",
           "apple_music_url": "https://music.apple.com/us/album/paper-beast-original-game-soundtrack/1555729464",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 262865,
+      "game_name": "Paper Perjury",
+      "game_url": "https://ostdb.net/games/paper-perjury",
+      "albums": [
+        {
+          "album_name": "Paper Perjury (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/57krOhKJD2vrhArLDpr0l9",
+          "apple_music_url": "https://music.apple.com/us/album/paper-perjury-original-game-soundtrack/1782236846",
           "album_link_url": ""
         }
       ]
