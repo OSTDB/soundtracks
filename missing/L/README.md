@@ -3236,7 +3236,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Linda's Cases: Brighton Secrets | 87925 | [87925-lindas-cases-brighton-secrets.json](./87925-lindas-cases-brighton-secrets.json) |
 | LindaBee | 179313 | [179313-lindabee.json](./179313-lindabee.json) |
 | Lindsi Luna Blast | 62215 | [62215-lindsi-luna-blast.json](./62215-lindsi-luna-blast.json) |
-| Lindwyrm | 262827 | [262827-lindwyrm.json](./262827-lindwyrm.json) |
 | Line Attack Heroes | 4971 | [4971-line-attack-heroes.json](./4971-line-attack-heroes.json) |
 | Line Bender | 275329 | [275329-line-bender.json](./275329-line-bender.json) |
 | Line Crossing | 128580 | [128580-line-crossing.json](./128580-line-crossing.json) |
