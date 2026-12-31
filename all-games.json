@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T07:06:04.154Z",
-  "total_soundtracks": 5628,
+  "generated_at": "2026-12-31T07:16:21.014Z",
+  "total_soundtracks": 5632,
   "games": [
     {
       "igdb_id": 292844,
@@ -17208,6 +17208,19 @@
       ]
     },
     {
+      "igdb_id": 258284,
+      "game_name": "Dungeon's Anima",
+      "game_url": "https://ostdb.net/games/dungeons-anima",
+      "albums": [
+        {
+          "album_name": "Dungeon's Anima (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6sJqdhB7rRmCQMuKVbrhpR",
+          "apple_music_url": "https://music.apple.com/us/album/dungeons-anima-original-soundtrack/1719334685",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 17192,
       "game_name": "Dungeonmans",
       "game_url": "https://ostdb.net/games/dungeonmans",
@@ -19310,6 +19323,19 @@
           "album_name": "Exographer (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1KYkpBrTKp47CpUQvLEvBv",
           "apple_music_url": "https://music.apple.com/us/album/exographer-original-game-soundtrack/1768814735",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 258537,
+      "game_name": "Exorcizamuste",
+      "game_url": "https://ostdb.net/games/exorcizamuste",
+      "albums": [
+        {
+          "album_name": "Exorcizamuste (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/14o3jhj8JGCsirD3U9vL4V",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -41250,6 +41276,19 @@
       ]
     },
     {
+      "igdb_id": 258280,
+      "game_name": "Par for the Dungeon",
+      "game_url": "https://ostdb.net/games/par-for-the-dungeon",
+      "albums": [
+        {
+          "album_name": "Par for the Dungeon (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0WtNKXDN3joy7MtopvaeJH",
+          "apple_music_url": "https://music.apple.com/us/album/par-for-the-dungeon-original-soundtrack/1789227996",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 285166,
       "game_name": "Parallel Experiment",
       "game_url": "https://ostdb.net/games/parallel-experiment",
@@ -41336,6 +41375,19 @@
           "album_name": "Parking Garage Rally Circuit: European Tour (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3d59ml6hK8hRweV3hlrgri",
           "apple_music_url": "https://music.apple.com/us/album/parking-garage-rally-circuit-european-tour-original/1872589846",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 258335,
+      "game_name": "Parkour Labs",
+      "game_url": "https://ostdb.net/games/parkour-labs",
+      "albums": [
+        {
+          "album_name": "Parkour Labs (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5smnPT8LJW4MXpC42oepm8",
+          "apple_music_url": "https://music.apple.com/us/album/parkour-labs-original-game-soundtrack-ep/1751036696",
           "album_link_url": ""
         }
       ]
