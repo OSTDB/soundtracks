@@ -5038,7 +5038,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Bard’s Tale: Warlocks of Largefearn | 335042 | [335042-the-bard-s-tale-warlocks-of-largefearn.json](./335042-the-bard-s-tale-warlocks-of-largefearn.json) |
 | The Bardic Rites | 58856 | [58856-the-bardic-rites.json](./58856-the-bardic-rites.json) |
 | The Barkeeper | 332847 | [332847-the-barkeeper.json](./332847-the-barkeeper.json) |
-| The Barkless Doctrine | 263834 | [263834-the-barkless-doctrine.json](./263834-the-barkless-doctrine.json) |
 | The Barnacle Squad | 265284 | [265284-the-barnacle-squad.json](./265284-the-barnacle-squad.json) |
 | The Barney Fun Page! | 338038 | [338038-the-barney-fun-page.json](./338038-the-barney-fun-page.json) |
 | The Barnhouse Killer | 336277 | [336277-the-barnhouse-killer.json](./336277-the-barnhouse-killer.json) |
@@ -24271,7 +24270,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Treasure Cave | 176399 | [176399-treasure-cave.json](./176399-treasure-cave.json) |
 | Treasure Chamber! Idle Mining Adventure | 101870 | [101870-treasure-chamber-idle-mining-adventure.json](./101870-treasure-chamber-idle-mining-adventure.json) |
 | Treasure Chase | 47713 | [47713-treasure-chase.json](./47713-treasure-chase.json) |
-| Treasure Chasers | 263835 | [263835-treasure-chasers.json](./263835-treasure-chasers.json) |
 | Treasure Chest Clicker | 250852 | [250852-treasure-chest-clicker.json](./250852-treasure-chest-clicker.json) |
 | Treasure Chest Corps: Fight Demons to Restore the Barrier | 118392 | [118392-treasure-chest-corps-fight-demons-to-restore-the-barrier.json](./118392-treasure-chest-corps-fight-demons-to-restore-the-barrier.json) |
 | Treasure Conflix | 42258 | [42258-treasure-conflix.json](./42258-treasure-conflix.json) |
