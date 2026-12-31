@@ -1216,7 +1216,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Undead vs. Plants | 18120 | [18120-undead-vs-plants.json](./18120-undead-vs-plants.json) |
 | Undead vs. Plants War - Fun Ricochet Shooter | 93861 | [93861-undead-vs-plants-war-fun-ricochet-shooter.json](./93861-undead-vs-plants-war-fun-ricochet-shooter.json) |
 | Undead Walking Experiment | 106724 | [106724-undead-walking-experiment.json](./106724-undead-walking-experiment.json) |
-| Undead West | 269587 | [269587-undead-west.json](./269587-undead-west.json) |
 | Undead Wilderness | 257257 | [257257-undead-wilderness.json](./257257-undead-wilderness.json) |
 | Undead zombies | 127765 | [127765-undead-zombies.json](./127765-undead-zombies.json) |
 | Undead Zone | 241828 | [241828-undead-zone.json](./241828-undead-zone.json) |
