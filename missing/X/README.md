@@ -58,7 +58,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Day 2 | 140495 | [140495-x-day-2.json](./140495-x-day-2.json) |
 | X-Drive | 277055 | [277055-x-drive.json](./277055-x-drive.json) |
 | X-Files: Resist or Serve | 24136 | [24136-x-files-resist-or-serve.json](./24136-x-files-resist-or-serve.json) |
-| X-Force Genesis | 165652 | [165652-x-force-genesis.json](./165652-x-force-genesis.json) |
 | X-Force Under Attack | 251694 | [251694-x-force-under-attack.json](./251694-x-force-under-attack.json) |
 | X-Games: Pro Boarder | 44844 | [44844-x-games-pro-boarder.json](./44844-x-games-pro-boarder.json) |
 | X-Girl: Cyber Punk Adventure | 52331 | [52331-x-girl-cyber-punk-adventure.json](./52331-x-girl-cyber-punk-adventure.json) |
@@ -174,7 +173,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Morph: Defense | 27663 | [27663-x-morph-defense.json](./27663-x-morph-defense.json) |
 | X-Morph: Defense - European Assault | 170773 | [170773-x-morph-defense-european-assault.json](./170773-x-morph-defense-european-assault.json) |
 | X-Morph: Defense - Last Bastion | 170774 | [170774-x-morph-defense-last-bastion.json](./170774-x-morph-defense-last-bastion.json) |
-| X-Morph: Defense - Limited Edition | 166262 | [166262-x-morph-defense-limited-edition.json](./166262-x-morph-defense-limited-edition.json) |
 | X-Morph: Defense - Survival of the Fittest | 170775 | [170775-x-morph-defense-survival-of-the-fittest.json](./170775-x-morph-defense-survival-of-the-fittest.json) |
 | X-Morph: Defense Complete Edition | 111838 | [111838-x-morph-defense-complete-edition.json](./111838-x-morph-defense-complete-edition.json) |
 | X-Moto | 122757 | [122757-x-moto.json](./122757-x-moto.json) |
@@ -187,146 +185,15 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Piratez | 277100 | [277100-x-piratez.json](./277100-x-piratez.json) |
 | X-Plane | 22644 | [22644-x-plane.json](./22644-x-plane.json) |
 | X-Plane 10 | 79940 | [79940-x-plane-10.json](./79940-x-plane-10.json) |
-| X-Plane 10 Global: Aerosoft - Airport Dusseldorf | 162828 | [162828-x-plane-10-global-aerosoft-airport-dusseldorf.json](./162828-x-plane-10-global-aerosoft-airport-dusseldorf.json) |
-| X-Plane 10 Global: Aerosoft - Airport London-Heathrow | 162827 | [162827-x-plane-10-global-aerosoft-airport-london-heathrow.json](./162827-x-plane-10-global-aerosoft-airport-london-heathrow.json) |
-| X-Plane 10 Global: Aerosoft - Airport Manchester | 162829 | [162829-x-plane-10-global-aerosoft-airport-manchester.json](./162829-x-plane-10-global-aerosoft-airport-manchester.json) |
-| X-Plane 10 Global: Aerosoft - Airport Mykonos | 162825 | [162825-x-plane-10-global-aerosoft-airport-mykonos.json](./162825-x-plane-10-global-aerosoft-airport-mykonos.json) |
-| X-Plane 10 Global: Aerosoft - Airport Pullman-Moscow | 162826 | [162826-x-plane-10-global-aerosoft-airport-pullman-moscow.json](./162826-x-plane-10-global-aerosoft-airport-pullman-moscow.json) |
-| X-Plane 10 Global: Aerosoft - CZST Stewart | 168802 | [168802-x-plane-10-global-aerosoft-czst-stewart.json](./168802-x-plane-10-global-aerosoft-czst-stewart.json) |
-| X-Plane 10 Global: Africa Scenery | 168801 | [168801-x-plane-10-global-africa-scenery.json](./168801-x-plane-10-global-africa-scenery.json) |
-| X-Plane 10 Global: Asia Scenery | 168800 | [168800-x-plane-10-global-asia-scenery.json](./168800-x-plane-10-global-asia-scenery.json) |
-| X-Plane 10 Global: Carenado - A36 Bonanza | 168810 | [168810-x-plane-10-global-carenado-a36-bonanza.json](./168810-x-plane-10-global-carenado-a36-bonanza.json) |
-| X-Plane 10 Global: Carenado - B200 King Air | 168806 | [168806-x-plane-10-global-carenado-b200-king-air.json](./168806-x-plane-10-global-carenado-b200-king-air.json) |
-| X-Plane 10 Global: Carenado - B58 Baron | 168797 | [168797-x-plane-10-global-carenado-b58-baron.json](./168797-x-plane-10-global-carenado-b58-baron.json) |
-| X-Plane 10 Global: Carenado - C152 II | 168799 | [168799-x-plane-10-global-carenado-c152-ii.json](./168799-x-plane-10-global-carenado-c152-ii.json) |
-| X-Plane 10 Global: Carenado - C172N Skyhawk II | 168804 | [168804-x-plane-10-global-carenado-c172n-skyhawk-ii.json](./168804-x-plane-10-global-carenado-c172n-skyhawk-ii.json) |
-| X-Plane 10 Global: Carenado - C185F Skywagon | 168798 | [168798-x-plane-10-global-carenado-c185f-skywagon.json](./168798-x-plane-10-global-carenado-c185f-skywagon.json) |
-| X-Plane 10 Global: Carenado - C208B Grand Caravan | 168813 | [168813-x-plane-10-global-carenado-c208b-grand-caravan.json](./168813-x-plane-10-global-carenado-c208b-grand-caravan.json) |
-| X-Plane 10 Global: Carenado - C340 II | 168807 | [168807-x-plane-10-global-carenado-c340-ii.json](./168807-x-plane-10-global-carenado-c340-ii.json) |
-| X-Plane 10 Global: Carenado - CT206H Stationair | 168803 | [168803-x-plane-10-global-carenado-ct206h-stationair.json](./168803-x-plane-10-global-carenado-ct206h-stationair.json) |
-| X-Plane 10 Global: Carenado - CT210M Centurion II | 168811 | [168811-x-plane-10-global-carenado-ct210m-centurion-ii.json](./168811-x-plane-10-global-carenado-ct210m-centurion-ii.json) |
-| X-Plane 10 Global: Carenado - F33A Bonanza | 168812 | [168812-x-plane-10-global-carenado-f33a-bonanza.json](./168812-x-plane-10-global-carenado-f33a-bonanza.json) |
-| X-Plane 10 Global: Carenado - M20J 201 | 168808 | [168808-x-plane-10-global-carenado-m20j-201.json](./168808-x-plane-10-global-carenado-m20j-201.json) |
-| X-Plane 10 Global: Carenado - PA28 181 Archer II | 168815 | [168815-x-plane-10-global-carenado-pa28-181-archer-ii.json](./168815-x-plane-10-global-carenado-pa28-181-archer-ii.json) |
-| X-Plane 10 Global: Carenado - PA32R 301 Saratoga SP | 168805 | [168805-x-plane-10-global-carenado-pa32r-301-saratoga-sp.json](./168805-x-plane-10-global-carenado-pa32r-301-saratoga-sp.json) |
-| X-Plane 10 Global: Carenado - PA34 200T Seneca II | 168795 | [168795-x-plane-10-global-carenado-pa34-200t-seneca-ii.json](./168795-x-plane-10-global-carenado-pa34-200t-seneca-ii.json) |
-| X-Plane 10 Global: Carenado - V35 Bonanza | 168816 | [168816-x-plane-10-global-carenado-v35-bonanza.json](./168816-x-plane-10-global-carenado-v35-bonanza.json) |
-| X-Plane 10 Global: Europe Scenery | 168796 | [168796-x-plane-10-global-europe-scenery.json](./168796-x-plane-10-global-europe-scenery.json) |
-| X-Plane 10 Global: North America Scenery | 168809 | [168809-x-plane-10-global-north-america-scenery.json](./168809-x-plane-10-global-north-america-scenery.json) |
-| X-Plane 10 Global: South America Scenery | 168814 | [168814-x-plane-10-global-south-america-scenery.json](./168814-x-plane-10-global-south-america-scenery.json) |
 | X-Plane 11 | 25136 | [25136-x-plane-11.json](./25136-x-plane-11.json) |
 | X-Plane 11 + Aerosoft Airport Collection | 135974 | [135974-x-plane-11-aerosoft-airport-collection.json](./135974-x-plane-11-aerosoft-airport-collection.json) |
-| X-Plane 11: 29 Palms/Captain7 - EDDN: Nuernberg XP | 168419 | [168419-x-plane-11-29-palms-captain7-eddn-nuernberg-xp.json](./168419-x-plane-11-29-palms-captain7-eddn-nuernberg-xp.json) |
-| X-Plane 11: Add-on - Aerosoft Aspen XP | 168410 | [168410-x-plane-11-add-on-aerosoft-aspen-xp.json](./168410-x-plane-11-add-on-aerosoft-aspen-xp.json) |
-| X-Plane 11: Add-on - Aerosoft Dortmund XP | 168412 | [168412-x-plane-11-add-on-aerosoft-dortmund-xp.json](./168412-x-plane-11-add-on-aerosoft-dortmund-xp.json) |
-| X-Plane 11: Add-on - Aerosoft Helgoland XP | 168407 | [168407-x-plane-11-add-on-aerosoft-helgoland-xp.json](./168407-x-plane-11-add-on-aerosoft-helgoland-xp.json) |
-| X-Plane 11: Add-on - Aerosoft Reggio Calabria XP | 168395 | [168395-x-plane-11-add-on-aerosoft-reggio-calabria-xp.json](./168395-x-plane-11-add-on-aerosoft-reggio-calabria-xp.json) |
-| X-Plane 11: Add-on - JustAsia: Real World Malaysia | 168400 | [168400-x-plane-11-add-on-justasia-real-world-malaysia.json](./168400-x-plane-11-add-on-justasia-real-world-malaysia.json) |
-| X-Plane 11: Add-on - SAM FollowMe | 168396 | [168396-x-plane-11-add-on-sam-followme.json](./168396-x-plane-11-add-on-sam-followme.json) |
-| X-Plane 11: Add-on - SAM WorldJetways | 168418 | [168418-x-plane-11-add-on-sam-worldjetways.json](./168418-x-plane-11-add-on-sam-worldjetways.json) |
-| X-Plane 11: Aerosoft - Airport Alta | 162780 | [162780-x-plane-11-aerosoft-airport-alta.json](./162780-x-plane-11-aerosoft-airport-alta.json) |
-| X-Plane 11: Aerosoft - Airport Amsterdam | 162796 | [162796-x-plane-11-aerosoft-airport-amsterdam.json](./162796-x-plane-11-aerosoft-airport-amsterdam.json) |
-| X-Plane 11: Aerosoft - Airport Anchorage | 162784 | [162784-x-plane-11-aerosoft-airport-anchorage.json](./162784-x-plane-11-aerosoft-airport-anchorage.json) |
-| X-Plane 11: Aerosoft - Airport Antalya | 162756 | [162756-x-plane-11-aerosoft-airport-antalya.json](./162756-x-plane-11-aerosoft-airport-antalya.json) |
-| X-Plane 11: Aerosoft - Airport Bali | 162787 | [162787-x-plane-11-aerosoft-airport-bali.json](./162787-x-plane-11-aerosoft-airport-bali.json) |
-| X-Plane 11: Aerosoft - Airport Bergen | 162759 | [162759-x-plane-11-aerosoft-airport-bergen.json](./162759-x-plane-11-aerosoft-airport-bergen.json) |
-| X-Plane 11: Aerosoft - Airport Berlin Brandenburg V2 | 162762 | [162762-x-plane-11-aerosoft-airport-berlin-brandenburg-v2.json](./162762-x-plane-11-aerosoft-airport-berlin-brandenburg-v2.json) |
 | X-Plane 11: Aerosoft - Airport Berlin-Brandenburg | 238541 | [238541-x-plane-11-aerosoft-airport-berlin-brandenburg.json](./238541-x-plane-11-aerosoft-airport-berlin-brandenburg.json) |
-| X-Plane 11: Aerosoft - Airport Berlin-Tegel | 162808 | [162808-x-plane-11-aerosoft-airport-berlin-tegel.json](./162808-x-plane-11-aerosoft-airport-berlin-tegel.json) |
-| X-Plane 11: Aerosoft - Airport Bonaire Flamingo | 162777 | [162777-x-plane-11-aerosoft-airport-bonaire-flamingo.json](./162777-x-plane-11-aerosoft-airport-bonaire-flamingo.json) |
-| X-Plane 11: Aerosoft - Airport Calvi | 162782 | [162782-x-plane-11-aerosoft-airport-calvi.json](./162782-x-plane-11-aerosoft-airport-calvi.json) |
-| X-Plane 11: Aerosoft - Airport Chania: Ioannis Daskalogiannis | 162820 | [162820-x-plane-11-aerosoft-airport-chania-ioannis-daskalogiannis.json](./162820-x-plane-11-aerosoft-airport-chania-ioannis-daskalogiannis.json) |
-| X-Plane 11: Aerosoft - Airport Dallas/Fort Worth International | 162774 | [162774-x-plane-11-aerosoft-airport-dallas-fort-worth-international.json](./162774-x-plane-11-aerosoft-airport-dallas-fort-worth-international.json) |
-| X-Plane 11: Aerosoft - Airport Daytona Beach International XP | 162760 | [162760-x-plane-11-aerosoft-airport-daytona-beach-international-xp.json](./162760-x-plane-11-aerosoft-airport-daytona-beach-international-xp.json) |
-| X-Plane 11: Aerosoft - Airport Dublin V2.0 | 162806 | [162806-x-plane-11-aerosoft-airport-dublin-v2-0.json](./162806-x-plane-11-aerosoft-airport-dublin-v2-0.json) |
-| X-Plane 11: Aerosoft - Airport Frankfurt-Egelsbach | 162786 | [162786-x-plane-11-aerosoft-airport-frankfurt-egelsbach.json](./162786-x-plane-11-aerosoft-airport-frankfurt-egelsbach.json) |
-| X-Plane 11: Aerosoft - Airport Friedrichshafen | 162803 | [162803-x-plane-11-aerosoft-airport-friedrichshafen.json](./162803-x-plane-11-aerosoft-airport-friedrichshafen.json) |
-| X-Plane 11: Aerosoft - Airport Istanbul | 162758 | [162758-x-plane-11-aerosoft-airport-istanbul.json](./162758-x-plane-11-aerosoft-airport-istanbul.json) |
-| X-Plane 11: Aerosoft - Airport John F. Kennedy International | 162801 | [162801-x-plane-11-aerosoft-airport-john-f-kennedy-international.json](./162801-x-plane-11-aerosoft-airport-john-f-kennedy-international.json) |
-| X-Plane 11: Aerosoft - Airport Lugano | 162765 | [162765-x-plane-11-aerosoft-airport-lugano.json](./162765-x-plane-11-aerosoft-airport-lugano.json) |
-| X-Plane 11: Aerosoft - Airport Maastricht-Aachen | 162789 | [162789-x-plane-11-aerosoft-airport-maastricht-aachen.json](./162789-x-plane-11-aerosoft-airport-maastricht-aachen.json) |
-| X-Plane 11: Aerosoft - Airport Milano Malpensa | 162814 | [162814-x-plane-11-aerosoft-airport-milano-malpensa.json](./162814-x-plane-11-aerosoft-airport-milano-malpensa.json) |
-| X-Plane 11: Aerosoft - Airport Newcastle | 162819 | [162819-x-plane-11-aerosoft-airport-newcastle.json](./162819-x-plane-11-aerosoft-airport-newcastle.json) |
-| X-Plane 11: Aerosoft - Airport Southwest Florida Intl. | 162763 | [162763-x-plane-11-aerosoft-airport-southwest-florida-intl.json](./162763-x-plane-11-aerosoft-airport-southwest-florida-intl.json) |
-| X-Plane 11: Aerosoft - Airport Split | 162775 | [162775-x-plane-11-aerosoft-airport-split.json](./162775-x-plane-11-aerosoft-airport-split.json) |
-| X-Plane 11: Aerosoft - Airport Wilmington | 162800 | [162800-x-plane-11-aerosoft-airport-wilmington.json](./162800-x-plane-11-aerosoft-airport-wilmington.json) |
-| X-Plane 11: Aerosoft - Airport Zurich V2 | 162781 | [162781-x-plane-11-aerosoft-airport-zurich-v2.json](./162781-x-plane-11-aerosoft-airport-zurich-v2.json) |
-| X-Plane 11: Aerosoft - CRJ 200 | 168401 | [168401-x-plane-11-aerosoft-crj-200.json](./168401-x-plane-11-aerosoft-crj-200.json) |
-| X-Plane 11: Aerosoft - Faroe Islands XP | 168398 | [168398-x-plane-11-aerosoft-faroe-islands-xp.json](./168398-x-plane-11-aerosoft-faroe-islands-xp.json) |
-| X-Plane 11: Aerosoft - German Islands 1: East Frisia | 168409 | [168409-x-plane-11-aerosoft-german-islands-1-east-frisia.json](./168409-x-plane-11-aerosoft-german-islands-1-east-frisia.json) |
-| X-Plane 11: Aerosoft - Ibiza XP | 168408 | [168408-x-plane-11-aerosoft-ibiza-xp.json](./168408-x-plane-11-aerosoft-ibiza-xp.json) |
-| X-Plane 11: Aerosoft - KTNP: Airport Twentynine Palms | 162785 | [162785-x-plane-11-aerosoft-ktnp-airport-twentynine-palms.json](./162785-x-plane-11-aerosoft-ktnp-airport-twentynine-palms.json) |
-| X-Plane 11: Aerosoft - Paderborn XP | 168411 | [168411-x-plane-11-aerosoft-paderborn-xp.json](./168411-x-plane-11-aerosoft-paderborn-xp.json) |
-| X-Plane 11: Aerosoft - SCEL Intl. Airport & Santiago City 2020 | 162816 | [162816-x-plane-11-aerosoft-scel-intl-airport-and-santiago-city-2020.json](./162816-x-plane-11-aerosoft-scel-intl-airport-and-santiago-city-2020.json) |
 | X-Plane 11: Aerosoft - Society Islands XP: Bora Bora & Leeward Islands | 174137 | [174137-x-plane-11-aerosoft-society-islands-xp-bora-bora-and-leeward-islands.json](./174137-x-plane-11-aerosoft-society-islands-xp-bora-bora-and-leeward-islands.json) |
 | X-Plane 11: Aerosoft - Society Islands XP: Tahiti & Windward Islands | 289892 | [289892-x-plane-11-aerosoft-society-islands-xp-tahiti-and-windward-islands.json](./289892-x-plane-11-aerosoft-society-islands-xp-tahiti-and-windward-islands.json) |
-| X-Plane 11: Aerosoft - St. Tropez | 168417 | [168417-x-plane-11-aerosoft-st-tropez.json](./168417-x-plane-11-aerosoft-st-tropez.json) |
 | X-Plane 11: Aerosoft - Tromsø XP | 238471 | [238471-x-plane-11-aerosoft-troms-xp.json](./238471-x-plane-11-aerosoft-troms-xp.json) |
-| X-Plane 11: Aerosoft - XPRealistic v.2 | 168422 | [168422-x-plane-11-aerosoft-xprealistic-v-2.json](./168422-x-plane-11-aerosoft-xprealistic-v-2.json) |
-| X-Plane 11: Aerosoft Airport Barcelona | 162824 | [162824-x-plane-11-aerosoft-airport-barcelona.json](./162824-x-plane-11-aerosoft-airport-barcelona.json) |
-| X-Plane 11: Aerosoft Airport Bergamo | 162793 | [162793-x-plane-11-aerosoft-airport-bergamo.json](./162793-x-plane-11-aerosoft-airport-bergamo.json) |
-| X-Plane 11: Aerosoft Airport Frankfurt V2 | 162767 | [162767-x-plane-11-aerosoft-airport-frankfurt-v2.json](./162767-x-plane-11-aerosoft-airport-frankfurt-v2.json) |
-| X-Plane 11: Aerosoft Airport Genf | 162817 | [162817-x-plane-11-aerosoft-airport-genf.json](./162817-x-plane-11-aerosoft-airport-genf.json) |
-| X-Plane 11: Aerosoft Airport Genoa | 162799 | [162799-x-plane-11-aerosoft-airport-genoa.json](./162799-x-plane-11-aerosoft-airport-genoa.json) |
-| X-Plane 11: Aerosoft Airport Greater Moncton International | 162795 | [162795-x-plane-11-aerosoft-airport-greater-moncton-international.json](./162795-x-plane-11-aerosoft-airport-greater-moncton-international.json) |
-| X-Plane 11: Aerosoft Airport Koeln/Bonn | 162792 | [162792-x-plane-11-aerosoft-airport-koeln-bonn.json](./162792-x-plane-11-aerosoft-airport-koeln-bonn.json) |
-| X-Plane 11: Aerosoft Airport London-Heathrow | 162805 | [162805-x-plane-11-aerosoft-airport-london-heathrow.json](./162805-x-plane-11-aerosoft-airport-london-heathrow.json) |
-| X-Plane 11: Aerosoft Airport Madrid | 162804 | [162804-x-plane-11-aerosoft-airport-madrid.json](./162804-x-plane-11-aerosoft-airport-madrid.json) |
-| X-Plane 11: Aerosoft Airport Malaga XP | 162823 | [162823-x-plane-11-aerosoft-airport-malaga-xp.json](./162823-x-plane-11-aerosoft-airport-malaga-xp.json) |
-| X-Plane 11: Aerosoft Airport Manchester | 162788 | [162788-x-plane-11-aerosoft-airport-manchester.json](./162788-x-plane-11-aerosoft-airport-manchester.json) |
-| X-Plane 11: Aerosoft Airport Oslo | 162810 | [162810-x-plane-11-aerosoft-airport-oslo.json](./162810-x-plane-11-aerosoft-airport-oslo.json) |
-| X-Plane 11: Aerosoft Airport Rio de Janeiro - Santos Dumont | 162797 | [162797-x-plane-11-aerosoft-airport-rio-de-janeiro-santos-dumont.json](./162797-x-plane-11-aerosoft-airport-rio-de-janeiro-santos-dumont.json) |
-| X-Plane 11: Aerosoft Airport Rio de Janeiro Intl V2.0 | 162769 | [162769-x-plane-11-aerosoft-airport-rio-de-janeiro-intl-v2-0.json](./162769-x-plane-11-aerosoft-airport-rio-de-janeiro-intl-v2-0.json) |
-| X-Plane 11: Aerosoft Airport Rom | 162778 | [162778-x-plane-11-aerosoft-airport-rom.json](./162778-x-plane-11-aerosoft-airport-rom.json) |
-| X-Plane 11: Aerosoft Airport Salvador International | 162773 | [162773-x-plane-11-aerosoft-airport-salvador-international.json](./162773-x-plane-11-aerosoft-airport-salvador-international.json) |
-| X-Plane 11: Aerosoft Airport Stuttgart | 162783 | [162783-x-plane-11-aerosoft-airport-stuttgart.json](./162783-x-plane-11-aerosoft-airport-stuttgart.json) |
-| X-Plane 11: Aerosoft Airport Svolvaer | 162798 | [162798-x-plane-11-aerosoft-airport-svolvaer.json](./162798-x-plane-11-aerosoft-airport-svolvaer.json) |
-| X-Plane 11: Aerosoft Airport Vaeroy | 162770 | [162770-x-plane-11-aerosoft-airport-vaeroy.json](./162770-x-plane-11-aerosoft-airport-vaeroy.json) |
-| X-Plane 11: Aerosoft Airport Vitoria-Foronda XP | 162811 | [162811-x-plane-11-aerosoft-airport-vitoria-foronda-xp.json](./162811-x-plane-11-aerosoft-airport-vitoria-foronda-xp.json) |
-| X-Plane 11: Aerosoft Airport Zagreb | 162776 | [162776-x-plane-11-aerosoft-airport-zagreb.json](./162776-x-plane-11-aerosoft-airport-zagreb.json) |
-| X-Plane 11: Aerosoft Seychelles XP | 168367 | [168367-x-plane-11-aerosoft-seychelles-xp.json](./168367-x-plane-11-aerosoft-seychelles-xp.json) |
-| X-Plane 11: Aerosoft Svalbard4XPlane | 168413 | [168413-x-plane-11-aerosoft-svalbard4xplane.json](./168413-x-plane-11-aerosoft-svalbard4xplane.json) |
-| X-Plane 11: Airfield Canada - CYHZ: Halifax Stanfield International Airport | 162790 | [162790-x-plane-11-airfield-canada-cyhz-halifax-stanfield-international-airport.json](./162790-x-plane-11-airfield-canada-cyhz-halifax-stanfield-international-airport.json) |
-| X-Plane 11: Airfield Canada - CYQY: J.A. Douglas McCurdy Sydney Airport | 162809 | [162809-x-plane-11-airfield-canada-cyqy-j-a-douglas-mccurdy-sydney-airport.json](./162809-x-plane-11-airfield-canada-cyqy-j-a-douglas-mccurdy-sydney-airport.json) |
-| X-Plane 11: FACO Simulations - F-15C Eagle | 168416 | [168416-x-plane-11-faco-simulations-f-15c-eagle.json](./168416-x-plane-11-faco-simulations-f-15c-eagle.json) |
 | X-Plane 11: FeelThere - KLGA: La Guardia Airport | 174391 | [174391-x-plane-11-feelthere-klga-la-guardia-airport.json](./174391-x-plane-11-feelthere-klga-la-guardia-airport.json) |
 | X-Plane 11: FeelThere - TIST: St. Thomas International Airport | 174393 | [174393-x-plane-11-feelthere-tist-st-thomas-international-airport.json](./174393-x-plane-11-feelthere-tist-st-thomas-international-airport.json) |
-| X-Plane 11: FlyLogic Airport Bern-Belp | 162768 | [162768-x-plane-11-flylogic-airport-bern-belp.json](./162768-x-plane-11-flylogic-airport-bern-belp.json) |
-| X-Plane 11: FSDG - Agadir | 168406 | [168406-x-plane-11-fsdg-agadir.json](./168406-x-plane-11-fsdg-agadir.json) |
-| X-Plane 11: FSDG - Bremen XP | 168427 | [168427-x-plane-11-fsdg-bremen-xp.json](./168427-x-plane-11-fsdg-bremen-xp.json) |
-| X-Plane 11: FSDG - Dakar | 168426 | [168426-x-plane-11-fsdg-dakar.json](./168426-x-plane-11-fsdg-dakar.json) |
-| X-Plane 11: FSDG - Graz | 168423 | [168423-x-plane-11-fsdg-graz.json](./168423-x-plane-11-fsdg-graz.json) |
-| X-Plane 11: FSDG - Kapstadt XP | 168424 | [168424-x-plane-11-fsdg-kapstadt-xp.json](./168424-x-plane-11-fsdg-kapstadt-xp.json) |
-| X-Plane 11: FSDG - Mauritius | 168402 | [168402-x-plane-11-fsdg-mauritius.json](./168402-x-plane-11-fsdg-mauritius.json) |
-| X-Plane 11: FSDG - Sharm El-Sheikh XP | 168399 | [168399-x-plane-11-fsdg-sharm-el-sheikh-xp.json](./168399-x-plane-11-fsdg-sharm-el-sheikh-xp.json) |
-| X-Plane 11: FunnerFlight - Airport Los Angeles International V2 | 162737 | [162737-x-plane-11-funnerflight-airport-los-angeles-international-v2.json](./162737-x-plane-11-funnerflight-airport-los-angeles-international-v2.json) |
-| X-Plane 11: FunnerFlight PHNL - Honolulu International Airport + Pearl Harbor | 162738 | [162738-x-plane-11-funnerflight-phnl-honolulu-international-airport-pearl-harbor.json](./162738-x-plane-11-funnerflight-phnl-honolulu-international-airport-pearl-harbor.json) |
-| X-Plane 11: Global Scenery - Africa | 168403 | [168403-x-plane-11-global-scenery-africa.json](./168403-x-plane-11-global-scenery-africa.json) |
-| X-Plane 11: Global Scenery - Asia | 168421 | [168421-x-plane-11-global-scenery-asia.json](./168421-x-plane-11-global-scenery-asia.json) |
-| X-Plane 11: Global Scenery - Europe | 168414 | [168414-x-plane-11-global-scenery-europe.json](./168414-x-plane-11-global-scenery-europe.json) |
-| X-Plane 11: Global Scenery - North America | 168425 | [168425-x-plane-11-global-scenery-north-america.json](./168425-x-plane-11-global-scenery-north-america.json) |
-| X-Plane 11: Global Scenery - South America | 168420 | [168420-x-plane-11-global-scenery-south-america.json](./168420-x-plane-11-global-scenery-south-america.json) |
-| X-Plane 11: Globall Art - CYYZ: Toronto Pearson International | 168415 | [168415-x-plane-11-globall-art-cyyz-toronto-pearson-international.json](./168415-x-plane-11-globall-art-cyyz-toronto-pearson-international.json) |
-| X-Plane 11: Globall Art CYUL - Montreal International Airport | 162794 | [162794-x-plane-11-globall-art-cyul-montreal-international-airport.json](./162794-x-plane-11-globall-art-cyul-montreal-international-airport.json) |
 | X-Plane 11: Globall Art SBSP - Congonhas Airport | 174392 | [174392-x-plane-11-globall-art-sbsp-congonhas-airport.json](./174392-x-plane-11-globall-art-sbsp-congonhas-airport.json) |
-| X-Plane 11: JustAsia - CYYT: St. John's International Airport | 162821 | [162821-x-plane-11-justasia-cyyt-st-johns-international-airport.json](./162821-x-plane-11-justasia-cyyt-st-johns-international-airport.json) |
-| X-Plane 11: JustAsia - LIEE: Cagliari Elmas Airport | 162812 | [162812-x-plane-11-justasia-liee-cagliari-elmas-airport.json](./162812-x-plane-11-justasia-liee-cagliari-elmas-airport.json) |
-| X-Plane 11: JustAsia - OBBI: Bahrain Intl Airport & City | 162818 | [162818-x-plane-11-justasia-obbi-bahrain-intl-airport-and-city.json](./162818-x-plane-11-justasia-obbi-bahrain-intl-airport-and-city.json) |
-| X-Plane 11: JustAsia - VCBI: Sri Lanka Intl Airport | 162822 | [162822-x-plane-11-justasia-vcbi-sri-lanka-intl-airport.json](./162822-x-plane-11-justasia-vcbi-sri-lanka-intl-airport.json) |
-| X-Plane 11: JustAsia - WBKK: Kota Kinabalu Airport | 162815 | [162815-x-plane-11-justasia-wbkk-kota-kinabalu-airport.json](./162815-x-plane-11-justasia-wbkk-kota-kinabalu-airport.json) |
-| X-Plane 11: MSK Productions - Jinnah Intl Airport | 162772 | [162772-x-plane-11-msk-productions-jinnah-intl-airport.json](./162772-x-plane-11-msk-productions-jinnah-intl-airport.json) |
-| X-Plane 11: MSK Productions - New Islamabad Intl Airport | 162771 | [162771-x-plane-11-msk-productions-new-islamabad-intl-airport.json](./162771-x-plane-11-msk-productions-new-islamabad-intl-airport.json) |
-| X-Plane 11: MSK Productions - Sharjah Intl Airport | 162764 | [162764-x-plane-11-msk-productions-sharjah-intl-airport.json](./162764-x-plane-11-msk-productions-sharjah-intl-airport.json) |
-| X-Plane 11: Pilot's - LEAM: Almeria Airport | 162802 | [162802-x-plane-11-pilots-leam-almeria-airport.json](./162802-x-plane-11-pilots-leam-almeria-airport.json) |
-| X-Plane 11: SAM Airport Vehicles | 162779 | [162779-x-plane-11-sam-airport-vehicles.json](./162779-x-plane-11-sam-airport-vehicles.json) |
-| X-Plane 11: Skyline Simulations - KCVG: Cincinnati/Northern Kentucky International XP | 168405 | [168405-x-plane-11-skyline-simulations-kcvg-cincinnati-northern-kentucky-international-xp.json](./168405-x-plane-11-skyline-simulations-kcvg-cincinnati-northern-kentucky-international-xp.json) |
-| X-Plane 11: Skyline Simulations - KLGB: Long Beach Airport XP | 162813 | [162813-x-plane-11-skyline-simulations-klgb-long-beach-airport-xp.json](./162813-x-plane-11-skyline-simulations-klgb-long-beach-airport-xp.json) |
-| X-Plane 11: Skyline Simulations - KSNA: John Wayne International | 168404 | [168404-x-plane-11-skyline-simulations-ksna-john-wayne-international.json](./168404-x-plane-11-skyline-simulations-ksna-john-wayne-international.json) |
-| X-Plane 11: Skyline Simulations - LGSM: Samos Airport | 162757 | [162757-x-plane-11-skyline-simulations-lgsm-samos-airport.json](./162757-x-plane-11-skyline-simulations-lgsm-samos-airport.json) |
-| X-Plane 11: Skyline Simulations - LIAA: Terni Alvaro Leonardi Airport | 162791 | [162791-x-plane-11-skyline-simulations-liaa-terni-alvaro-leonardi-airport.json](./162791-x-plane-11-skyline-simulations-liaa-terni-alvaro-leonardi-airport.json) |
-| X-Plane 11: Skyline Simulations - LXGB: Gibraltar Airport | 162761 | [162761-x-plane-11-skyline-simulations-lxgb-gibraltar-airport.json](./162761-x-plane-11-skyline-simulations-lxgb-gibraltar-airport.json) |
-| X-Plane 11: Skyline Simulations - MKJS: Montego Bay Jamaica | 168397 | [168397-x-plane-11-skyline-simulations-mkjs-montego-bay-jamaica.json](./168397-x-plane-11-skyline-simulations-mkjs-montego-bay-jamaica.json) |
-| X-Plane 11: Skyline Simulations CYTZ - Billy Bishop Toronto City Airport | 162807 | [162807-x-plane-11-skyline-simulations-cytz-billy-bishop-toronto-city-airport.json](./162807-x-plane-11-skyline-simulations-cytz-billy-bishop-toronto-city-airport.json) |
 | X-Plane 12: Aerosoft - Airport Madrid | 312521 | [312521-x-plane-12-aerosoft-airport-madrid.json](./312521-x-plane-12-aerosoft-airport-madrid.json) |
 | X-Plane 12: Aerosoft - Airport Marseille | 252227 | [252227-x-plane-12-aerosoft-airport-marseille.json](./252227-x-plane-12-aerosoft-airport-marseille.json) |
 | X-Plane 12: Aerosoft - Airport Menorca | 266303 | [266303-x-plane-12-aerosoft-airport-menorca.json](./266303-x-plane-12-aerosoft-airport-menorca.json) |
@@ -414,7 +281,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xanadu Scenario II | 62583 | [62583-xanadu-scenario-ii.json](./62583-xanadu-scenario-ii.json) |
 | Xander the Monster Morpher: Universe Breaker | 120983 | [120983-xander-the-monster-morpher-universe-breaker.json](./120983-xander-the-monster-morpher-universe-breaker.json) |
 | Xander: 7-Shot | 337108 | [337108-xander-7-shot.json](./337108-xander-7-shot.json) |
-| Xando: Xtreme & Over the Top | 163707 | [163707-xando-xtreme-and-over-the-top.json](./163707-xando-xtreme-and-over-the-top.json) |
 | Xangel | 181044 | [181044-xangel.json](./181044-xangel.json) |
 | Xanguito Aventura | 150763 | [150763-xanguito-aventura.json](./150763-xanguito-aventura.json) |
 | Xanniban | 231495 | [231495-xanniban.json](./231495-xanniban.json) |
@@ -481,7 +347,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XeeWar | 242450 | [242450-xeewar.json](./242450-xeewar.json) |
 | Xega Brain Trainer | 241534 | [241534-xega-brain-trainer.json](./241534-xega-brain-trainer.json) |
 | XeGrader | 352364 | [352364-xegrader.json](./352364-xegrader.json) |
-| Xel | 164866 | [164866-xel.json](./164866-xel.json) |
 | Xelan Force | 277340 | [277340-xelan-force.json](./277340-xelan-force.json) |
 | Xemo: Robot Sim | 30939 | [30939-xemo-robot-sim.json](./30939-xemo-robot-sim.json) |
 | Xen | 312536 | [312536-xen.json](./312536-xen.json) |
@@ -489,7 +354,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xena: Warrior Princess | 80369 | [80369-xena-warrior-princess.json](./80369-xena-warrior-princess.json) |
 | Xena: Warrior Princess | 80370 | [80370-xena-warrior-princess.json](./80370-xena-warrior-princess.json) |
 | Xena: Warrior Princess - The Talisman of Fate | 3647 | [3647-xena-warrior-princess-the-talisman-of-fate.json](./3647-xena-warrior-princess-the-talisman-of-fate.json) |
-| Xendless | 164069 | [164069-xendless.json](./164069-xendless.json) |
 | Xenia's Ark | 110535 | [110535-xenias-ark.json](./110535-xenias-ark.json) |
 | Xenic | 74059 | [74059-xenic.json](./74059-xenic.json) |
 | Xenimus | 66968 | [66968-xenimus.json](./66968-xenimus.json) |
@@ -549,7 +413,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XenoGrove | 113555 | [113555-xenogrove.json](./113555-xenogrove.json) |
 | Xenogunner | 98587 | [98587-xenogunner.json](./98587-xenogunner.json) |
 | Xenogunner Returns: Rule of Chaos | 316693 | [316693-xenogunner-returns-rule-of-chaos.json](./316693-xenogunner-returns-rule-of-chaos.json) |
-| Xenomare | 168624 | [168624-xenomare.json](./168624-xenomare.json) |
 | Xenomia | 57308 | [57308-xenomia.json](./57308-xenomia.json) |
 | XenoMiner | 62728 | [62728-xenominer.json](./62728-xenominer.json) |
 | Xenomorph | 2281 | [2281-xenomorph.json](./2281-xenomorph.json) |
@@ -624,7 +487,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xeroes | 312527 | [312527-xeroes.json](./312527-xeroes.json) |
 | Xerxes | 295671 | [295671-xerxes.json](./295671-xerxes.json) |
 | Xerxesia | 267998 | [267998-xerxesia.json](./267998-xerxesia.json) |
-| Xess | 165253 | [165253-xess.json](./165253-xess.json) |
 | Xess: The New Revolution | 39933 | [39933-xess-the-new-revolution.json](./39933-xess-the-new-revolution.json) |
 | Xeta | 274283 | [274283-xeta.json](./274283-xeta.json) |
 | Xetanon | 289685 | [289685-xetanon.json](./289685-xetanon.json) |
@@ -656,21 +518,18 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xi (sai) Little | 37314 | [37314-xi-sai-little.json](./37314-xi-sai-little.json) |
 | Xi Coliseum | 334216 | [334216-xi-coliseum.json](./334216-xi-coliseum.json) |
 | XI O'Clock | 341878 | [341878-xi-oclock.json](./341878-xi-oclock.json) |
-| XI Sai Jumbo | 165156 | [165156-xi-sai-jumbo.json](./165156-xi-sai-jumbo.json) |
 | Xī Yóujì | 64043 | [64043-xi-youji.json](./64043-xi-youji.json) |
 | Xi-7 Colony | 439814 | [439814-xi-7-colony.json](./439814-xi-7-colony.json) |
 | Xia-Xia | 9745 | [9745-xia-xia.json](./9745-xia-xia.json) |
 | Xiákè Yīngxióng Zhuán | 86019 | [86019-xiake-yingxiong-zhuan.json](./86019-xiake-yingxiong-zhuan.json) |
 | Xiama | 69813 | [69813-xiama.json](./69813-xiama.json) |
 | Xiáng de Duòluò Rénshēng | 115982 | [115982-xiang-de-duoluo-rensheng.json](./115982-xiang-de-duoluo-rensheng.json) |
-| Xiāngjiān | 164251 | [164251-xiangjian.json](./164251-xiangjian.json) |
 | Xiangqi: The Chinese Chess | 266301 | [266301-xiangqi-the-chinese-chess.json](./266301-xiangqi-the-chinese-chess.json) |
 | Xiāngshān 31 Hào | 120938 | [120938-xiangshan-31-hao.json](./120938-xiangshan-31-hao.json) |
 | Xiàngsù Nányǒu Yǔyīn: Wánzhěng Bǎn | 161382 | [161382-xiangsu-nanyou-yuyin-wanzheng-ban.json](./161382-xiangsu-nanyou-yuyin-wanzheng-ban.json) |
 | Xiàngzhe Xīngchén yǔ Shēnyuān | 269475 | [269475-xiangzhe-xingchen-yu-shenyuan.json](./269475-xiangzhe-xingchen-yu-shenyuan.json) |
 | Xiānjiànjué Wǎngluòbǎn | 161328 | [161328-xianjianjue-wangluoban.json](./161328-xianjianjue-wangluoban.json) |
 | Xiānjiè Chuánshuō | 99294 | [99294-xianjie-chuanshuo.json](./99294-xianjie-chuanshuo.json) |
-| Xiānlù Zhìyì | 164060 | [164060-xianlu-zhiyi.json](./164060-xianlu-zhiyi.json) |
 | Xiānmó Lìng zhī Xuānyuán Jiàn | 154146 | [154146-xianmo-ling-zhi-xuanyuan-jian.json](./154146-xianmo-ling-zhi-xuanyuan-jian.json) |
 | Xiānxiá Díchén Lù | 316674 | [316674-xianxia-dichen-lu.json](./316674-xianxia-dichen-lu.json) |
 | Xiānyù | 113647 | [113647-xianyu.json](./113647-xianyu.json) |
@@ -690,7 +549,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xiaoyao Kezhan | 279183 | [279183-xiaoyao-kezhan.json](./279183-xiaoyao-kezhan.json) |
 | Xiǎoyuán Kǒusuàn | 333446 | [333446-xiaoyuan-kousuan.json](./333446-xiaoyuan-kousuan.json) |
 | Xiǎozhèn Fàngzhì Xiūxiān | 129347 | [129347-xiaozhen-fangzhi-xiuxian.json](./129347-xiaozhen-fangzhi-xiuxian.json) |
-| Xiàrì de Huíyì | 163905 | [163905-xiari-de-huiyi.json](./163905-xiari-de-huiyi.json) |
 | Xiàyīzhàn Jiānghú II | 150380 | [150380-xiayizhan-jianghu-ii.json](./150380-xiayizhan-jianghu-ii.json) |
 | Xibalba | 61156 | [61156-xibalba.json](./61156-xibalba.json) |
 | Xìbāo Zhànzhēng | 116112 | [116112-xibao-zhanzheng.json](./116112-xibao-zhanzheng.json) |
@@ -715,7 +573,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xin Juedai Shuangjiao 2 | 78051 | [78051-xin-juedai-shuangjiao-2.json](./78051-xin-juedai-shuangjiao-2.json) |
 | Xin Juedai Shuangjiao 3 | 68688 | [68688-xin-juedai-shuangjiao-3.json](./68688-xin-juedai-shuangjiao-3.json) |
 | Xin Juedai Shuangjiao: Qianzhuan | 85754 | [85754-xin-juedai-shuangjiao-qianzhuan.json](./85754-xin-juedai-shuangjiao-qianzhuan.json) |
-| Xīn Qīngguó zhī Nù | 165777 | [165777-xin-qingguo-zhi-nu.json](./165777-xin-qingguo-zhi-nu.json) |
 | Xīn Shéndiāo Xiálǚ zhī Wánjiépiān | 295240 | [295240-xin-shendiao-xialu-zhi-wanjiepian.json](./295240-xin-shendiao-xialu-zhi-wanjiepian.json) |
 | Xin Yi Tian Tu Long Ji | 314545 | [314545-xin-yi-tian-tu-long-ji.json](./314545-xin-yi-tian-tu-long-ji.json) |
 | Xin Yuejian Hen | 78919 | [78919-xin-yuejian-hen.json](./78919-xin-yuejian-hen.json) |
@@ -723,7 +580,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xing Chess | 53100 | [53100-xing-chess.json](./53100-xing-chess.json) |
 | Xing Kakuro | 53099 | [53099-xing-kakuro.json](./53099-xing-kakuro.json) |
 | Xing: The Land Beyond | 36300 | [36300-xing-the-land-beyond.json](./36300-xing-the-land-beyond.json) |
-| Xìngcúnzhě Lèyuán | 165655 | [165655-xingcunzhe-leyuan.json](./165655-xingcunzhe-leyuan.json) |
 | Xion Leak | 216815 | [216815-xion-leak.json](./216815-xion-leak.json) |
 | Xióng Chuǎng Tiānxià | 325062 | [325062-xiong-chuang-tianxia.json](./325062-xiong-chuang-tianxia.json) |
 | Xiphos | 72242 | [72242-xiphos.json](./72242-xiphos.json) |
@@ -737,7 +593,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xīwàng zhī Xīng | 111242 | [111242-xiwang-zhi-xing.json](./111242-xiwang-zhi-xing.json) |
 | Xixit | 94532 | [94532-xixit.json](./94532-xixit.json) |
 | Xiyan | 312935 | [312935-xiyan.json](./312935-xiyan.json) |
-| Xīyóu Wàizhuàn | 166868 | [166868-xiyou-waizhuan.json](./166868-xiyou-waizhuan.json) |
 | Xjump | 291602 | [291602-xjump.json](./291602-xjump.json) |
 | xkcd: Garden | 113966 | [113966-xkcd-garden.json](./113966-xkcd-garden.json) |
 | xkcd: Hoverboard | 59459 | [59459-xkcd-hoverboard.json](./59459-xkcd-hoverboard.json) |
@@ -798,7 +653,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xotic | 15085 | [15085-xotic.json](./15085-xotic.json) |
 | XOXO Blood Droplets | 111606 | [111606-xoxo-blood-droplets.json](./111606-xoxo-blood-droplets.json) |
 | XOXO Droplets | 28678 | [28678-xoxo-droplets.json](./28678-xoxo-droplets.json) |
-| XOXO Droplets: Full Version Extension | 168203 | [168203-xoxo-droplets-full-version-extension.json](./168203-xoxo-droplets-full-version-extension.json) |
 | XP Racing | 289880 | [289880-xp-racing.json](./289880-xp-racing.json) |
 | XP8 | 15569 | [15569-xp8.json](./15569-xp8.json) |
 | Xpand Rally | 8034 | [8034-xpand-rally.json](./8034-xpand-rally.json) |
@@ -835,7 +689,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XS Junior League Soccer | 43945 | [43945-xs-junior-league-soccer.json](./43945-xs-junior-league-soccer.json) |
 | XS Moto | 49350 | [49350-xs-moto.json](./49350-xs-moto.json) |
 | Xscorch | 63240 | [63240-xscorch.json](./63240-xscorch.json) |
-| XSection | 163350 | [163350-xsection.json](./163350-xsection.json) |
 | XSpelunker | 360106 | [360106-xspelunker.json](./360106-xspelunker.json) |
 | XStoryPlayer | 79398 | [79398-xstoryplayer.json](./79398-xstoryplayer.json) |
 | XThrust | 130046 | [130046-xthrust.json](./130046-xthrust.json) |
@@ -880,7 +733,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xuan-Yuan Sword 5: A Sword Above the Clouds and the Sentiments of the World of Shanhai | 78050 | [78050-xuan-yuan-sword-5-a-sword-above-the-clouds-and-the-sentiments-of-the-world-of-shanhai.json](./78050-xuan-yuan-sword-5-a-sword-above-the-clouds-and-the-sentiments-of-the-world-of-shanhai.json) |
 | Xuan-Yuan Sword 6: The Phoenix Soars in the Sky among Millennial Clouds | 126039 | [126039-xuan-yuan-sword-6-the-phoenix-soars-in-the-sky-among-millennial-clouds.json](./126039-xuan-yuan-sword-6-the-phoenix-soars-in-the-sky-among-millennial-clouds.json) |
 | Xuan-Yuan Sword VII | 132675 | [132675-xuan-yuan-sword-vii.json](./132675-xuan-yuan-sword-vii.json) |
-| Xuan-Yuan Sword VII: Limited Edition | 167135 | [167135-xuan-yuan-sword-vii-limited-edition.json](./167135-xuan-yuan-sword-vii-limited-edition.json) |
 | Xuan-Yuan Sword: Dance of the Maple Leaves | 78056 | [78056-xuan-yuan-sword-dance-of-the-maple-leaves.json](./78056-xuan-yuan-sword-dance-of-the-maple-leaves.json) |
 | Xuan-Yuan Sword: Mists Beyond the Mountains | 336910 | [336910-xuan-yuan-sword-mists-beyond-the-mountains.json](./336910-xuan-yuan-sword-mists-beyond-the-mountains.json) |
 | Xuan-Yuan Sword: Mists Beyond the Mountains | 85727 | [85727-xuan-yuan-sword-mists-beyond-the-mountains.json](./85727-xuan-yuan-sword-mists-beyond-the-mountains.json) |
@@ -890,7 +742,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xuè zhī Jībàn | 433970 | [433970-xue-zhi-jiban.json](./433970-xue-zhi-jiban.json) |
 | Xuece Border | 112990 | [112990-xuece-border.json](./112990-xuece-border.json) |
 | Xuěgāo Māo | 157914 | [157914-xuegao-mao.json](./157914-xuegao-mao.json) |
-| Xuéyuàn Táoshēng | 164094 | [164094-xueyuan-taosheng.json](./164094-xueyuan-taosheng.json) |
 | Xulaph Kaizo World | 267926 | [267926-xulaph-kaizo-world.json](./267926-xulaph-kaizo-world.json) |
 | Xump 2: Back to Space | 311040 | [311040-xump-2-back-to-space.json](./311040-xump-2-back-to-space.json) |
 | Xump: The Final Run | 138434 | [138434-xump-the-final-run.json](./138434-xump-the-final-run.json) |
@@ -907,10 +758,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | xXx | 85941 | [85941-xxx.json](./85941-xxx.json) |
 | XXX | 273193 | [273193-xxx.json](./273193-xxx.json) |
 | XXX Puzzle | 103646 | [103646-xxx-puzzle.json](./103646-xxx-puzzle.json) |
-| XXX Puzzle: Expansion Pack 1 | 163511 | [163511-xxx-puzzle-expansion-pack-1.json](./163511-xxx-puzzle-expansion-pack-1.json) |
-| XXX Puzzle: Expansion Pack 2 | 163513 | [163513-xxx-puzzle-expansion-pack-2.json](./163513-xxx-puzzle-expansion-pack-2.json) |
-| XXX Puzzle: Expansion Pack 3 | 163512 | [163512-xxx-puzzle-expansion-pack-3.json](./163512-xxx-puzzle-expansion-pack-3.json) |
-| XXX Puzzle: Expansion Pack 4 | 163514 | [163514-xxx-puzzle-expansion-pack-4.json](./163514-xxx-puzzle-expansion-pack-4.json) |
 | XXX, I Want You to Keep Fighting | 294385 | [294385-xxx-i-want-you-to-keep-fighting.json](./294385-xxx-i-want-you-to-keep-fighting.json) |
 | XXZ | 55272 | [55272-xxz.json](./55272-xxz.json) |
 | XXZ 2 | 97177 | [97177-xxz-2.json](./97177-xxz-2.json) |
@@ -934,4 +781,3 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xyzolog | 41766 | [41766-xyzolog.json](./41766-xyzolog.json) |
 | XZ: XL | 102291 | [102291-xz-xl.json](./102291-xz-xl.json) |
 | XZR: Hakai no Guuzou | 70299 | [70299-xzr-hakai-no-guuzou.json](./70299-xzr-hakai-no-guuzou.json) |
-| X遊戲 | 163986 | [163986-x.json](./163986-x.json) |
