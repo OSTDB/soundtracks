@@ -666,7 +666,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Vapor dash | 255285 | [255285-vapor-dash.json](./255285-vapor-dash.json) |
 | Vapor Maze | 178543 | [178543-vapor-maze.json](./178543-vapor-maze.json) |
 | Vapor Music Tour | 160172 | [160172-vapor-music-tour.json](./160172-vapor-music-tour.json) |
-| Vapor Tanks | 261786 | [261786-vapor-tanks.json](./261786-vapor-tanks.json) |
 | Vapor Trail | 39996 | [39996-vapor-trail.json](./39996-vapor-trail.json) |
 | Vapor Trails | 177609 | [177609-vapor-trails.json](./177609-vapor-trails.json) |
 | Vapor TRX | 41075 | [41075-vapor-trx.json](./41075-vapor-trx.json) |
