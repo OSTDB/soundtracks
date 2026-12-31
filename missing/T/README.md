@@ -19855,7 +19855,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Tom Clancy's Ghost Recon: Wildlands - The Peruvian Connection | 26270 | [26270-tom-clancys-ghost-recon-wildlands-the-peruvian-connection.json](./26270-tom-clancys-ghost-recon-wildlands-the-peruvian-connection.json) |
 | Tom Clancy's Ghost Recon: Wildlands - Ultimate Edition | 119071 | [119071-tom-clancys-ghost-recon-wildlands-ultimate-edition.json](./119071-tom-clancys-ghost-recon-wildlands-ultimate-edition.json) |
 | Tom Clancy's Ghost Recon: Wildlands - Year 2 Gold Edition | 118900 | [118900-tom-clancys-ghost-recon-wildlands-year-2-gold-edition.json](./118900-tom-clancys-ghost-recon-wildlands-year-2-gold-edition.json) |
-| Tom Clancy's H.A.W.X | 264874 | [264874-tom-clancys-h-a-w-x.json](./264874-tom-clancys-h-a-w-x.json) |
 | Tom Clancy's H.A.W.X | 983 | [983-tom-clancys-h-a-w-x.json](./983-tom-clancys-h-a-w-x.json) |
 | Tom Clancy's H.A.W.X 2 | 984 | [984-tom-clancys-h-a-w-x-2.json](./984-tom-clancys-h-a-w-x-2.json) |
 | Tom Clancy's Origin Collection | 53803 | [53803-tom-clancys-origin-collection.json](./53803-tom-clancys-origin-collection.json) |
