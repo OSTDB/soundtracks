@@ -4581,7 +4581,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Server Tycoon | 16125 | [16125-server-tycoon.json](./16125-server-tycoon.json) |
 | Service Station Car Parking | 96924 | [96924-service-station-car-parking.json](./96924-service-station-car-parking.json) |
 | Service With a Shotgun | 356554 | [356554-service-with-a-shotgun.json](./356554-service-with-a-shotgun.json) |
-| Servonauts | 260339 | [260339-servonauts.json](./260339-servonauts.json) |
 | Sesame Street | 85858 | [85858-sesame-street.json](./85858-sesame-street.json) |
 | Sesame Street A B C | 70103 | [70103-sesame-street-a-b-c.json](./70103-sesame-street-a-b-c.json) |
 | Sesame Street ABC & 123 | 168540 | [168540-sesame-street-abc-and-123.json](./168540-sesame-street-abc-and-123.json) |
@@ -22151,7 +22150,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Subnet | 80545 | [80545-subnet.json](./80545-subnet.json) |
 | Subnodule | 79587 | [79587-subnodule.json](./79587-subnodule.json) |
 | Suboptimal | 300336 | [300336-suboptimal.json](./300336-suboptimal.json) |
-| Suborbital | 260386 | [260386-suborbital.json](./260386-suborbital.json) |
 | SuborWin 2000 | 309611 | [309611-suborwin-2000.json](./309611-suborwin-2000.json) |
 | Subpar Commander | 27808 | [27808-subpar-commander.json](./27808-subpar-commander.json) |
 | SubPixels | 339926 | [339926-subpixels.json](./339926-subpixels.json) |
