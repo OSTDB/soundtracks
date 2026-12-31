@@ -5341,7 +5341,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | The Blockheads | 39213 | [39213-the-blockheads.json](./39213-the-blockheads.json) |
 | The Blocks Cometh | 66103 | [66103-the-blocks-cometh.json](./66103-the-blocks-cometh.json) |
 | The Blocks Returneth | 298826 | [298826-the-blocks-returneth.json](./298826-the-blocks-returneth.json) |
-| The Blogger | 266018 | [266018-the-blogger.json](./266018-the-blogger.json) |
 | The Bloobles and the Quest for Chocolate | 107704 | [107704-the-bloobles-and-the-quest-for-chocolate.json](./107704-the-bloobles-and-the-quest-for-chocolate.json) |
 | The Blood Eclipse | 110826 | [110826-the-blood-eclipse.json](./110826-the-blood-eclipse.json) |
 | The Bloodline | 123930 | [123930-the-bloodline.json](./123930-the-bloodline.json) |
