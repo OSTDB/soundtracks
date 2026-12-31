@@ -1223,7 +1223,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Paper Mario: TTYD - Tower of Trials | 313077 | [313077-paper-mario-ttyd-tower-of-trials.json](./313077-paper-mario-ttyd-tower-of-trials.json) |
 | Paper Ninja | 66316 | [66316-paper-ninja.json](./66316-paper-ninja.json) |
 | Paper Nomad: Master Edition | 311733 | [311733-paper-nomad-master-edition.json](./311733-paper-nomad-master-edition.json) |
-| Paper Perjury | 262865 | [262865-paper-perjury.json](./262865-paper-perjury.json) |
 | Paper Pilgrim | 140629 | [140629-paper-pilgrim.json](./140629-paper-pilgrim.json) |
 | Paper Pilgrim: The Crystal Case | 181639 | [181639-paper-pilgrim-the-crystal-case.json](./181639-paper-pilgrim-the-crystal-case.json) |
 | Paper Pinball | 65588 | [65588-paper-pinball.json](./65588-paper-pinball.json) |
