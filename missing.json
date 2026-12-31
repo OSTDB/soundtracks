@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T00:36:55.230Z",
-  "total_missing": 206710,
+  "generated_at": "2026-12-31T00:47:10.121Z",
+  "total_missing": 206705,
   "games": [
     {
       "igdb_id": 176875,
@@ -70897,11 +70897,6 @@
       "file": "missing/B/3207-bandits-phoenix-rising.json"
     },
     {
-      "igdb_id": 271080,
-      "game_name": "Bane Murrain",
-      "file": "missing/B/271080-bane-murrain.json"
-    },
-    {
       "igdb_id": 27962,
       "game_name": "Bane of Asphodel",
       "file": "missing/B/27962-bane-of-asphodel.json"
@@ -79060,11 +79055,6 @@
       "igdb_id": 106556,
       "game_name": "Bean Battles",
       "file": "missing/B/106556-bean-battles.json"
-    },
-    {
-      "igdb_id": 271099,
-      "game_name": "Bean Beasts",
-      "file": "missing/B/271099-bean-beasts.json"
     },
     {
       "igdb_id": 138576,
@@ -566247,11 +566237,6 @@
       "file": "missing/P/436738-pelicook.json"
     },
     {
-      "igdb_id": 270965,
-      "game_name": "Pellet Packer: Cookie Crunch",
-      "file": "missing/P/270965-pellet-packer-cookie-crunch.json"
-    },
-    {
       "igdb_id": 270956,
       "game_name": "Pellet Packer: Micro Munch",
       "file": "missing/P/270956-pellet-packer-micro-munch.json"
@@ -679547,11 +679532,6 @@
       "file": "missing/S/10815-schrodingers-cat-and-the-raiders-of-the-lost-quark.json"
     },
     {
-      "igdb_id": 270929,
-      "game_name": "Schrodinger's Cat Burglar",
-      "file": "missing/S/270929-schrodingers-cat-burglar.json"
-    },
-    {
       "igdb_id": 127819,
       "game_name": "Schrodinger's cat simulator",
       "file": "missing/S/127819-schrodingers-cat-simulator.json"
@@ -783350,11 +783330,6 @@
       "igdb_id": 94949,
       "game_name": "Super 1 Karting Simulation",
       "file": "missing/S/94949-super-1-karting-simulation.json"
-    },
-    {
-      "igdb_id": 270885,
-      "game_name": "Super 10 Pin",
-      "file": "missing/S/270885-super-10-pin.json"
     },
     {
       "igdb_id": 300275,
