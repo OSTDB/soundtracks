@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T00:36:03.796Z",
-  "total_soundtracks": 5498,
+  "generated_at": "2026-12-31T00:46:13.585Z",
+  "total_soundtracks": 5503,
   "games": [
     {
       "igdb_id": 292844,
@@ -5094,6 +5094,19 @@
       ]
     },
     {
+      "igdb_id": 271080,
+      "game_name": "Bane Murrain",
+      "game_url": "https://ostdb.net/games/bane-murrain",
+      "albums": [
+        {
+          "album_name": "Bane Murrain, Vol. I (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2rPrvihzIk6O1r4Yrq9vkr",
+          "apple_music_url": "https://music.apple.com/us/album/bane-murrain-vol-i-original-game-soundtrack/1798969832",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 51472,
       "game_name": "Bang! Howdy",
       "game_url": "https://ostdb.net/games/bang-howdy",
@@ -5911,6 +5924,19 @@
           "album_name": "Beacon Pines (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6y7o9exRIYp0hqyUzFK6B1",
           "apple_music_url": "https://music.apple.com/us/album/beacon-pines-original-soundtrack/1646857670",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 271099,
+      "game_name": "Bean Beasts",
+      "game_url": "https://ostdb.net/games/bean-beasts",
+      "albums": [
+        {
+          "album_name": "Bean Beasts (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/371E5rlEGi57Tgz9SeyWKj",
+          "apple_music_url": "https://music.apple.com/us/album/bean-beasts-original-game-soundtrack/1887447226",
           "album_link_url": ""
         }
       ]
@@ -40631,6 +40657,19 @@
       ]
     },
     {
+      "igdb_id": 270965,
+      "game_name": "Pellet Packer: Cookie Crunch",
+      "game_url": "https://ostdb.net/games/pellet-packer-cookie-crunch",
+      "albums": [
+        {
+          "album_name": "Pellet Packer: Cookie Crunch (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2QShSJjqmwKTD5LwRGF8U3",
+          "apple_music_url": "https://music.apple.com/us/album/pellet-packer-cookie-crunch-original-game-soundtrack/1690137332",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 418629,
       "game_name": "Penis Bird",
       "game_url": "https://ostdb.net/games/penis-bird",
@@ -47490,6 +47529,19 @@
       ]
     },
     {
+      "igdb_id": 270929,
+      "game_name": "Schrodinger's Cat Burglar",
+      "game_url": "https://ostdb.net/games/schrodingers-cat-burglar",
+      "albums": [
+        {
+          "album_name": "Schrodinger's Cat Burglar (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/51S3ZmpJp2yhsHCuaj4H6U",
+          "apple_music_url": "https://music.apple.com/us/album/schrodingers-cat-burglar-original-game-soundtrack/6767664874",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 370891,
       "game_name": "Scopecreep",
       "game_url": "https://ostdb.net/games/scopecreep",
@@ -54029,6 +54081,19 @@
           "album_name": "Sunset Overdrive Original Soundtrack: Best of Sunset Overdrive Music",
           "spotify_url": "https://open.spotify.com/album/70kaIuCoHOZ11adVwGQroA",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 270885,
+      "game_name": "Super 10 Pin",
+      "game_url": "https://ostdb.net/games/super-10-pin",
+      "albums": [
+        {
+          "album_name": "Super 10 Pin (Songs from the Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7hiY5285O2zZBDdneEn2k0",
+          "apple_music_url": "https://music.apple.com/us/album/super-10-pin-songs-from-the-original-game-soundtrack/6805309575",
           "album_link_url": ""
         }
       ]
