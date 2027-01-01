@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T03:06:04.803Z",
-  "total_soundtracks": 5730,
+  "generated_at": "2027-01-01T03:16:12.485Z",
+  "total_soundtracks": 5735,
   "games": [
     {
       "igdb_id": 292844,
@@ -7528,6 +7528,19 @@
       ]
     },
     {
+      "igdb_id": 249404,
+      "game_name": "Bloobo",
+      "game_url": "https://ostdb.net/games/bloobo",
+      "albums": [
+        {
+          "album_name": "Bloobo (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3ZO4bVMgYlP12BhWb6he0J",
+          "apple_music_url": "https://music.apple.com/us/album/bloobo-original-soundtrack/1686436366",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 75242,
       "game_name": "Blood & Truth",
       "game_url": "https://ostdb.net/games/blood-and-truth",
@@ -8664,6 +8677,19 @@
           "album_name": "Broken Aperture Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1CKuLw2xFov2JZjY3MzsOs",
           "apple_music_url": "https://music.apple.com/us/album/broken-aperture-soundtrack/1843187147",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 249607,
+      "game_name": "Broken Minds",
+      "game_url": "https://ostdb.net/games/broken-minds",
+      "albums": [
+        {
+          "album_name": "Broken Minds (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2dpUw9ghttmNu6nLGPiwBq",
+          "apple_music_url": "https://music.apple.com/us/album/broken-minds-original-videogame-soundtrack/1778378381",
           "album_link_url": ""
         }
       ]
@@ -16937,6 +16963,19 @@
           "album_name": "Dread Templar (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1haVawi5MHtni5WrCIWoiY",
           "apple_music_url": "https://music.apple.com/us/album/dread-templar-original-game-soundtrack/1666924931",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 249334,
+      "game_name": "Dread Weight",
+      "game_url": "https://ostdb.net/games/dread-weight",
+      "albums": [
+        {
+          "album_name": "Dread Weight (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3ZnFyNs7iq1wsrSLVDbpYJ",
+          "apple_music_url": "https://music.apple.com/us/album/dread-weight-original-game-soundtrack/1802921874",
           "album_link_url": ""
         }
       ]
@@ -34564,6 +34603,19 @@
       ]
     },
     {
+      "igdb_id": 249359,
+      "game_name": "Manas",
+      "game_url": "https://ostdb.net/games/manas",
+      "albums": [
+        {
+          "album_name": "Manas (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/manas-original-game-soundtrack/1706151853",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 55804,
       "game_name": "Manifest 99",
       "game_url": "https://ostdb.net/games/manifest-99",
@@ -48675,6 +48727,19 @@
           "album_name": "Rosas are Red (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0Xijw4NIodv3yTJemtt7wt",
           "apple_music_url": "https://music.apple.com/us/album/rosas-are-red-original-game-soundtrack/1710936376",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 249623,
+      "game_name": "Rose From The Depths",
+      "game_url": "https://ostdb.net/games/rose-from-the-depths",
+      "albums": [
+        {
+          "album_name": "Rose From the Depths (Offical Visual Novel Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/35b6GPXrz5ukPqgbcXOomk",
+          "apple_music_url": "https://music.apple.com/us/album/rose-from-the-depths-offical-visual-novel-soundtrack/1688319013",
           "album_link_url": ""
         }
       ]
