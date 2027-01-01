@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T05:16:00.813Z",
-  "total_soundtracks": 5768,
+  "generated_at": "2027-01-01T05:35:57.921Z",
+  "total_soundtracks": 5770,
   "games": [
     {
       "igdb_id": 292844,
@@ -25543,6 +25543,19 @@
       ]
     },
     {
+      "igdb_id": 244758,
+      "game_name": "Guild Saga: Vanished Worlds",
+      "game_url": "https://ostdb.net/games/guild-saga-vanished-worlds",
+      "albums": [
+        {
+          "album_name": "Guild Saga: Vanished Worlds Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3Th4h9zKYqrglFlEPONWZD",
+          "apple_music_url": "https://music.apple.com/us/album/guild-saga-vanished-worlds-original-soundtrack/1776982408",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 1183,
       "game_name": "Guild Wars 2",
       "game_url": "https://ostdb.net/games/guild-wars-2",
@@ -28594,6 +28607,19 @@
           "album_name": "Hurling Herman (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1dTUmo6SjhQISmNnG3sWNP",
           "apple_music_url": "https://music.apple.com/us/album/hurling-herman-original-game-soundtrack/1807750758",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244826,
+      "game_name": "Hush Hush",
+      "game_url": "https://ostdb.net/games/hush-hush",
+      "albums": [
+        {
+          "album_name": "Hush Hush Original Game Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/5yLawEtAhTfDQlkl086aje",
+          "apple_music_url": "https://music.apple.com/us/album/hush-hush-original-game-soundtrack/1640539551",
           "album_link_url": ""
         }
       ]
