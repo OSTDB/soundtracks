@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T05:56:15.733Z",
-  "total_soundtracks": 5785,
+  "generated_at": "2027-01-01T06:06:14.790Z",
+  "total_soundtracks": 5791,
   "games": [
     {
       "igdb_id": 292844,
@@ -5809,6 +5809,19 @@
       ]
     },
     {
+      "igdb_id": 244184,
+      "game_name": "Battle Shapers",
+      "game_url": "https://ostdb.net/games/battle-shapers",
+      "albums": [
+        {
+          "album_name": "Battle Shapers (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5pc2CtNSRpUgPs9isvGUs6",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 305021,
       "game_name": "Battle Suit Aces",
       "game_url": "https://ostdb.net/games/battle-suit-aces",
@@ -6847,6 +6860,19 @@
           "album_name": "Beyond R: Rule Ripper (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1pC2bmw2pdRroPyHnIl9Zw",
           "apple_music_url": "https://music.apple.com/us/album/beyond-r-rule-ripper-original-soundtrack/1860738689",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244201,
+      "game_name": "Beyond the Mountains",
+      "game_url": "https://ostdb.net/games/beyond-the-mountains",
+      "albums": [
+        {
+          "album_name": "Beyond the Mountains (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3qynk93KdHGz8dAPjBWce6",
+          "apple_music_url": "https://music.apple.com/us/album/beyond-the-mountains-original-game-soundtrack/1678106688",
           "album_link_url": ""
         }
       ]
@@ -14535,6 +14561,19 @@
       ]
     },
     {
+      "igdb_id": 244133,
+      "game_name": "Death From Above",
+      "game_url": "https://ostdb.net/games/death-from-above",
+      "albums": [
+        {
+          "album_name": "Death From Above (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3xCf2TN1cwf6TREgLPzaAs",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 328347,
       "game_name": "Death Howl",
       "game_url": "https://ostdb.net/games/death-howl",
@@ -15756,6 +15795,19 @@
           "album_name": "DIEATHLON (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1G38xZqkUfuNh1otWVBdp3",
           "apple_music_url": "https://music.apple.com/us/album/dieathlon-original-game-soundtrack/6836953251",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244268,
+      "game_name": "Diets and Deities",
+      "game_url": "https://ostdb.net/games/diets-and-deities",
+      "albums": [
+        {
+          "album_name": "Diets and Deities: Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2X8GTEDTUsFVminozuyClO",
+          "apple_music_url": "https://music.apple.com/us/album/diets-and-deities-original-soundtrack/1728606306",
           "album_link_url": ""
         }
       ]
@@ -44009,6 +44061,19 @@
       ]
     },
     {
+      "igdb_id": 244169,
+      "game_name": "Planeta 55",
+      "game_url": "https://ostdb.net/games/planeta-55",
+      "albums": [
+        {
+          "album_name": "Planeta 55 Original Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/2soDVuG78QX4aXYn73lXtq",
+          "apple_music_url": "https://music.apple.com/us/album/planeta-55-original-soundtrack-ep/1677625195",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 2958,
       "game_name": "Planetary Annihilation",
       "game_url": "https://ostdb.net/games/planetary-annihilation",
@@ -63549,6 +63614,19 @@
           "album_name": "Timelie (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/41mCBin3gNQTsHHGUUrMUf",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244245,
+      "game_name": "Times Trials",
+      "game_url": "https://ostdb.net/games/times-trials",
+      "albums": [
+        {
+          "album_name": "Times Trials (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3Us79YQanHDl2AHIGJVqNA",
+          "apple_music_url": "https://music.apple.com/us/album/times-trials-original-game-soundtrack/1736811170",
           "album_link_url": ""
         }
       ]
