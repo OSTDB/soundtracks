@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T05:35:57.921Z",
-  "total_soundtracks": 5770,
+  "generated_at": "2027-01-01T05:46:40.617Z",
+  "total_soundtracks": 5778,
   "games": [
     {
       "igdb_id": 292844,
@@ -9689,6 +9689,19 @@
       ]
     },
     {
+      "igdb_id": 244544,
+      "game_name": "Captain Contraption's Chocolate Factory",
+      "game_url": "https://ostdb.net/games/captain-contraptions-chocolate-factory",
+      "albums": [
+        {
+          "album_name": "Captain Contraption's Chocolate Factory (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/09RGYbkvKRJx5hdfznRO9P",
+          "apple_music_url": "https://music.apple.com/us/album/captain-contraptions-chocolate-factory-original-game/1750931846",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 157712,
       "game_name": "Captain ToonHead vs. The Punks from Outer Space",
       "game_url": "https://ostdb.net/games/captain-toonhead-vs-the-punks-from-outer-space",
@@ -13652,6 +13665,19 @@
           "album_name": "DARIUSBURST CHRONICLE SAVIOURS ORIGINAL SOUNDTRACK",
           "spotify_url": "https://open.spotify.com/album/13ElXUoyXJkOUlUwLVITzf",
           "apple_music_url": "https://music.apple.com/us/album/dariusburst-chronicle-saviours-original-soundtrack/1066732098",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244648,
+      "game_name": "Dark Age Dinos",
+      "game_url": "https://ostdb.net/games/dark-age-dinos",
+      "albums": [
+        {
+          "album_name": "Dark Age Dinos (Demo Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2NRpD6kUXcI2pMeHCH3h6j",
+          "apple_music_url": "https://music.apple.com/us/album/dark-age-dinos-demo-original-soundtrack-ep/1832870342",
           "album_link_url": ""
         }
       ]
@@ -20773,6 +20799,19 @@
       ]
     },
     {
+      "igdb_id": 244320,
+      "game_name": "Feed the Deep",
+      "game_url": "https://ostdb.net/games/feed-the-deep",
+      "albums": [
+        {
+          "album_name": "Feed the Deep (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/222ThqPM0H3IKBsBGAjmD9",
+          "apple_music_url": "https://music.apple.com/us/album/feed-the-deep-original-game-soundtrack/1769956152",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 8449,
       "game_name": "Felix the Cat",
       "game_url": "https://ostdb.net/games/felix-the-cat",
@@ -25447,6 +25486,19 @@
           "album_name": "GRIME II (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5JIrIPlWmLGPJj5LmqTHMG",
           "apple_music_url": "https://music.apple.com/us/album/grime-ii-original-game-soundtrack/1887399201",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244553,
+      "game_name": "Grippy Golf",
+      "game_url": "https://ostdb.net/games/grippy-golf",
+      "albums": [
+        {
+          "album_name": "Grippy Golf (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5H8E6AF51jDbFFvjT6HWrX",
+          "apple_music_url": "https://music.apple.com/us/album/grippy-golf-original-game-soundtrack-ep/1731921833",
           "album_link_url": ""
         }
       ]
@@ -40822,6 +40874,19 @@
           "album_name": "Odin Sphere Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/0W6xAJVw7ndVrGxvYiNZYk",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244574,
+      "game_name": "Odinfall",
+      "game_url": "https://ostdb.net/games/odinfall",
+      "albums": [
+        {
+          "album_name": "ODINFALL (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/74eGAob8Te248FSoWbttah",
+          "apple_music_url": "https://music.apple.com/us/album/odinfall-original-game-soundtrack/1800928169",
           "album_link_url": ""
         }
       ]
@@ -63216,6 +63281,19 @@
       ]
     },
     {
+      "igdb_id": 244610,
+      "game_name": "Three Minutes to Eight",
+      "game_url": "https://ostdb.net/games/three-minutes-to-eight",
+      "albums": [
+        {
+          "album_name": "Three Minutes to Eight (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/16DEJhu29xZDwm7wMHWTyU",
+          "apple_music_url": "https://music.apple.com/us/album/three-minutes-to-eight-original-soundtrack/1716795985",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 380953,
       "game_name": "Thrifty Business",
       "game_url": "https://ostdb.net/games/thrifty-business",
@@ -67237,6 +67315,19 @@
       ]
     },
     {
+      "igdb_id": 244585,
+      "game_name": "Virballs",
+      "game_url": "https://ostdb.net/games/virballs",
+      "albums": [
+        {
+          "album_name": "Virballs (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/719yqkZVdCvrWEVXrgCWTH",
+          "apple_music_url": "https://music.apple.com/us/album/virballs-original-videogame-soundtrack/1802232778",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 35099,
       "game_name": "Viridi",
       "game_url": "https://ostdb.net/games/viridi",
@@ -69322,6 +69413,19 @@
           "album_name": "Wintermoor Tactics Club (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5XgNboXzfrUpaLXwh3jFFw",
           "apple_music_url": "https://music.apple.com/us/album/wintermoor-tactics-club-original-game-soundtrack/1543035203",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244690,
+      "game_name": "Wisp Catacombs",
+      "game_url": "https://ostdb.net/games/wisp-catacombs",
+      "albums": [
+        {
+          "album_name": "Wisp Catacombs (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/180R4VrkUlupbsKFvoMKVG",
+          "apple_music_url": "https://music.apple.com/us/album/wisp-catacombs-original-soundtrack/1793192573",
           "album_link_url": ""
         }
       ]
