@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T07:06:07.242Z",
-  "total_soundtracks": 5808,
+  "generated_at": "2027-01-01T07:16:11.444Z",
+  "total_soundtracks": 5813,
   "games": [
     {
       "igdb_id": 292844,
@@ -36950,6 +36950,19 @@
       ]
     },
     {
+      "igdb_id": 241787,
+      "game_name": "Mimi and Lisa",
+      "game_url": "https://ostdb.net/games/mimi-and-lisa",
+      "albums": [
+        {
+          "album_name": "Mimi & Lisa (Original Video Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/mimi-lisa-original-video-game-soundtrack/1674429710",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 286103,
       "game_name": "Mimic",
       "game_url": "https://ostdb.net/games/mimic",
@@ -43218,6 +43231,19 @@
       ]
     },
     {
+      "igdb_id": 241861,
+      "game_name": "Penny Larceny: Gig Economy Supervillain",
+      "game_url": "https://ostdb.net/games/penny-larceny-gig-economy-supervillain",
+      "albums": [
+        {
+          "album_name": "Penny Larceny: Gig Economy Supervillain (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2zSsx3Jr6t6subvuxuQtUU",
+          "apple_music_url": "https://music.apple.com/us/album/penny-larceny-gig-economy-supervillain-original-game/6813336821",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 254336,
       "game_name": "Penny's Big Breakaway",
       "game_url": "https://ostdb.net/games/pennys-big-breakaway",
@@ -43705,6 +43731,19 @@
           "album_name": "Photomaly (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1ylDeNif78f8br26qrRnYX",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 241282,
+      "game_name": "Physical Layer",
+      "game_url": "https://ostdb.net/games/physical-layer",
+      "albums": [
+        {
+          "album_name": "Physical Layer Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6LKYPuDCKhP2P0FQr7gTUy",
+          "apple_music_url": "https://music.apple.com/us/album/physical-layer-original-soundtrack/1745497146",
           "album_link_url": ""
         }
       ]
@@ -63476,6 +63515,19 @@
       ]
     },
     {
+      "igdb_id": 241752,
+      "game_name": "They Came from Another Planet",
+      "game_url": "https://ostdb.net/games/they-came-from-another-planet",
+      "albums": [
+        {
+          "album_name": "They Came from Another Planet (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5plOvqR6PlwZj32cJ1n6VR",
+          "apple_music_url": "https://music.apple.com/us/album/they-came-from-another-planet-original-soundtrack/1753153396",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 4,
       "game_name": "Thief",
       "game_url": "https://ostdb.net/games/thief",
@@ -65776,6 +65828,19 @@
           "album_name": "Turok: Dinosaur Hunter (Original N64 Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1a3rVoZwCn6jaU09UVAkZe",
           "apple_music_url": "https://music.apple.com/us/album/turok-dinosaur-hunter-original-n64-soundtrack/1553009876",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 241379,
+      "game_name": "Twell",
+      "game_url": "https://ostdb.net/games/twell",
+      "albums": [
+        {
+          "album_name": "Twell (Original Game Soundtrack Selections), Vol. 1",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/twell-original-game-soundtrack-selections-vol-1/1726746181",
           "album_link_url": ""
         }
       ]
