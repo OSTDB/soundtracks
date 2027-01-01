@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T02:46:41.162Z",
-  "total_soundtracks": 5722,
+  "generated_at": "2027-01-01T02:56:08.005Z",
+  "total_soundtracks": 5726,
   "games": [
     {
       "igdb_id": 292844,
@@ -8565,6 +8565,19 @@
       ]
     },
     {
+      "igdb_id": 249934,
+      "game_name": "Bread or Dead",
+      "game_url": "https://ostdb.net/games/bread-or-dead",
+      "albums": [
+        {
+          "album_name": "Bread or Dead (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1BJkC64jd9m3vRXWvrFt2G",
+          "apple_music_url": "https://music.apple.com/us/album/bread-or-dead-official-game-soundtrack/1746970757",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 265210,
       "game_name": "Break Arts III",
       "game_url": "https://ostdb.net/games/break-arts-iii",
@@ -9885,6 +9898,19 @@
           "album_name": "Castaway Station Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1bnoiycRLSRiuD4V3LCky7",
           "apple_music_url": "https://music.apple.com/us/album/castaway-station-original-soundtrack/1707656794",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 250250,
+      "game_name": "Castle Craft",
+      "game_url": "https://ostdb.net/games/castle-craft",
+      "albums": [
+        {
+          "album_name": "Castle Craft (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5cJcxjo68PDnvyInnmDS0A",
+          "apple_music_url": "https://music.apple.com/us/album/castle-craft-original-soundtrack/1815283829",
           "album_link_url": ""
         }
       ]
@@ -38387,6 +38413,19 @@
       ]
     },
     {
+      "igdb_id": 250111,
+      "game_name": "Nano Golf: Hole In One",
+      "game_url": "https://ostdb.net/games/nano-golf-hole-in-one",
+      "albums": [
+        {
+          "album_name": "Nano Golf: Hole in One (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6SnLEiapch3Ihayc8dUFAV",
+          "apple_music_url": "https://music.apple.com/us/album/nano-golf-hole-in-one-original-soundtrack/1450036402",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 21436,
       "game_name": "Nanostray",
       "game_url": "https://ostdb.net/games/nanostray",
@@ -52518,6 +52557,19 @@
           "album_name": "Snap & Print (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6kPiAZyExttPqGVBxNxLTj",
           "apple_music_url": "https://music.apple.com/us/album/snap-print-original-game-soundtrack-ep/6848154519",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 249933,
+      "game_name": "Sniper Killer",
+      "game_url": "https://ostdb.net/games/sniper-killer",
+      "albums": [
+        {
+          "album_name": "Sniper Killer (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1F2p20fhsiLUrr37LIV90h",
+          "apple_music_url": "https://music.apple.com/us/album/sniper-killer-original-game-soundtrack/1775840168",
           "album_link_url": ""
         }
       ]
