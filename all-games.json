@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T02:56:08.005Z",
-  "total_soundtracks": 5726,
+  "generated_at": "2027-01-01T03:06:04.803Z",
+  "total_soundtracks": 5730,
   "games": [
     {
       "igdb_id": 292844,
@@ -9795,6 +9795,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/carrion-original-game-soundtrack/1524271050?uo=4",
           "album_link_url": "https://album.link/i/1524271050"
+        }
+      ]
+    },
+    {
+      "igdb_id": 249787,
+      "game_name": "Carry Onward",
+      "game_url": "https://ostdb.net/games/carry-onward",
+      "albums": [
+        {
+          "album_name": "Carry Onward (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0gS6rvE6xNmCeHswIu5esa",
+          "apple_music_url": "https://music.apple.com/us/album/carry-onward-original-game-soundtrack-ep/1702067163",
+          "album_link_url": ""
         }
       ]
     },
@@ -27190,6 +27203,19 @@
       ]
     },
     {
+      "igdb_id": 250043,
+      "game_name": "Heritage: A Dragon's Tale",
+      "game_url": "https://ostdb.net/games/heritage-a-dragons-tale",
+      "albums": [
+        {
+          "album_name": "Heritage: A Dragon's Tale Original Soundtrack",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/heritage-a-dragons-tale-original-soundtrack/1778192083",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 299857,
       "game_name": "Hermano",
       "game_url": "https://ostdb.net/games/hermano",
@@ -36877,6 +36903,19 @@
       ]
     },
     {
+      "igdb_id": 249854,
+      "game_name": "Mirth Island",
+      "game_url": "https://ostdb.net/games/mirth-island",
+      "albums": [
+        {
+          "album_name": "Mirth Island (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3g3igdE1RwGfAo9cH2l2qp",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 138025,
       "game_name": "Misc. A Tiny Tale",
       "game_url": "https://ostdb.net/games/misc-a-tiny-tale",
@@ -42977,6 +43016,19 @@
           "album_name": "Pibcremental (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3gJ1LmHodo3jRxKD77ZSAH",
           "apple_music_url": "https://music.apple.com/us/album/pibcremental-original-game-soundtrack/6826467609",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 249714,
+      "game_name": "Picket Line",
+      "game_url": "https://ostdb.net/games/picket-line",
+      "albums": [
+        {
+          "album_name": "Picket Line (Original Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0CozuTBlFmiI4GMhAWAwXK",
+          "apple_music_url": "https://music.apple.com/us/album/picket-line-original-video-game-soundtrack-ep/1817535339",
           "album_link_url": ""
         }
       ]
