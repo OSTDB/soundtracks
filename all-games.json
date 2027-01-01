@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T06:36:01.498Z",
-  "total_soundtracks": 5799,
+  "generated_at": "2027-01-01T06:45:57.228Z",
+  "total_soundtracks": 5801,
   "games": [
     {
       "igdb_id": 292844,
@@ -8864,6 +8864,19 @@
       ]
     },
     {
+      "igdb_id": 242871,
+      "game_name": "Broken Spectre",
+      "game_url": "https://ostdb.net/games/broken-spectre",
+      "albums": [
+        {
+          "album_name": "Broken Spectre Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1sbLeJyAbcEphfAUTPKVu3",
+          "apple_music_url": "https://music.apple.com/us/album/broken-spectre-original-soundtrack/1696116325",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 235085,
       "game_name": "BrokenLore: Unfollow",
       "game_url": "https://ostdb.net/games/brokenlore-unfollow",
@@ -16398,6 +16411,19 @@
           "album_name": "Devil May Cry (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1FKr0dY4TzPeJ0m3V5u76k",
           "apple_music_url": "https://music.apple.com/us/album/devil-may-cry-original-game-soundtrack/1129246139",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 242667,
+      "game_name": "DNF Duel: Who's Next",
+      "game_url": "https://ostdb.net/games/dnf-duel-whos-next",
+      "albums": [
+        {
+          "album_name": "DNF Duel : Who's Next (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/12W91XSniyWVxHfI24i5cD",
+          "apple_music_url": "https://music.apple.com/us/album/dnf-duel-whos-next-original-game-soundtrack/1631082444",
           "album_link_url": ""
         }
       ]
