@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T00:16:08.113Z",
-  "total_soundtracks": 5650,
+  "generated_at": "2027-01-01T00:25:56.972Z",
+  "total_soundtracks": 5652,
   "games": [
     {
       "igdb_id": 292844,
@@ -29346,6 +29346,19 @@
       ]
     },
     {
+      "igdb_id": 257102,
+      "game_name": "Invincible: Guarding the Globe",
+      "game_url": "https://ostdb.net/games/invincible-guarding-the-globe",
+      "albums": [
+        {
+          "album_name": "Invincible: Guarding The Globe (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5Dwt8sIz2xNRv0beeAvdb1",
+          "apple_music_url": "https://music.apple.com/us/album/invincible-guarding-the-globe-original-game-soundtrack-ep/1733892655",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 6044,
       "game_name": "Invisible, Inc.",
       "game_url": "https://ostdb.net/games/invisible-inc",
@@ -40456,6 +40469,19 @@
           "album_name": "Opoona Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/670FcAOHQf4LbcBWK3Azj8",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 256927,
+      "game_name": "Oppidum",
+      "game_url": "https://ostdb.net/games/oppidum",
+      "albums": [
+        {
+          "album_name": "Oppidum (Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7vf2wW3j0gOGlmjTjJGBGv",
+          "apple_music_url": "https://music.apple.com/us/album/oppidum-videogame-soundtrack/1818303673",
           "album_link_url": ""
         }
       ]
