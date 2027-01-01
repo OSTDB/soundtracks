@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T00:25:56.972Z",
-  "total_soundtracks": 5652,
+  "generated_at": "2027-01-01T00:36:08.818Z",
+  "total_soundtracks": 5656,
   "games": [
     {
       "igdb_id": 292844,
@@ -32675,6 +32675,19 @@
       ]
     },
     {
+      "igdb_id": 256418,
+      "game_name": "Little Keepers",
+      "game_url": "https://ostdb.net/games/little-keepers",
+      "albums": [
+        {
+          "album_name": "Little Keepers (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0MUkD1Y61YV3E482CKifSP",
+          "apple_music_url": "https://music.apple.com/us/album/little-keepers-original-game-soundtrack-ep/6813824847",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 145937,
       "game_name": "Little Kitty, Big City",
       "game_url": "https://ostdb.net/games/little-kitty-big-city",
@@ -37680,6 +37693,19 @@
           "album_name": "My Memory of Us (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2NQ9b8hBx43M4AzhwQLfxv",
           "apple_music_url": "https://music.apple.com/us/album/my-memory-of-us-original-game-soundtrack/1436730569",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 256346,
+      "game_name": "My Mundane Life Is Threatened by the Tropes of an RPG!!!",
+      "game_url": "https://ostdb.net/games/my-mundane-life-is-threatened-by-the-tropes-of-an-rpg",
+      "albums": [
+        {
+          "album_name": "My Mundane Life is Threatened by the Tropes of an RPG!!! (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7bfKBlJb1Fduk9oPTg146Z",
+          "apple_music_url": "https://music.apple.com/us/album/my-mundane-life-is-threatened-by-the-tropes-of/1700463293",
           "album_link_url": ""
         }
       ]
@@ -51431,6 +51457,19 @@
       ]
     },
     {
+      "igdb_id": 256681,
+      "game_name": "Skylanders: Swap Force",
+      "game_url": "https://ostdb.net/games/skylanders-swap-force",
+      "albums": [
+        {
+          "album_name": "Skylanders SWAP Force (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4wC4J7nhVsFr1WgUKVTYV2",
+          "apple_music_url": "https://music.apple.com/us/album/skylanders-swap-force-original-game-soundtrack/1542621679",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 8509,
       "game_name": "Skylanders: Trap Team",
       "game_url": "https://ostdb.net/games/skylanders-trap-team",
@@ -64469,6 +64508,19 @@
           "album_name": "Underground Blossom (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5s1mzQBaSHFML4Nuljyn92",
           "apple_music_url": "https://music.apple.com/us/album/underground-blossom-original-game-soundtrack/1709865667",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 256119,
+      "game_name": "Underlevel",
+      "game_url": "https://ostdb.net/games/underlevel",
+      "albums": [
+        {
+          "album_name": "Underlevel (Official Video Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2XK4yYXGKqmWhAViMOj0dp",
+          "apple_music_url": "https://music.apple.com/us/album/underlevel-official-video-game-soundtrack-ep/6788326061",
           "album_link_url": ""
         }
       ]
