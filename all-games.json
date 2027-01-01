@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T06:56:13.699Z",
-  "total_soundtracks": 5804,
+  "generated_at": "2027-01-01T07:06:07.242Z",
+  "total_soundtracks": 5808,
   "games": [
     {
       "igdb_id": 292844,
@@ -50188,6 +50188,19 @@
       ]
     },
     {
+      "igdb_id": 242326,
+      "game_name": "Samurai Shodown",
+      "game_url": "https://ostdb.net/games/samurai-shodown",
+      "albums": [
+        {
+          "album_name": "Samurai Shodown (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/samurai-shodown-original-soundtrack/1436281326",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 252846,
       "game_name": "Sand: Raiders Of Sophie",
       "game_url": "https://ostdb.net/games/sand-raiders-of-sophie",
@@ -52616,6 +52629,19 @@
           "album_name": "Singularity",
           "spotify_url": "https://open.spotify.com/album/71jzI7W70aASd7bDIN2jxN",
           "apple_music_url": "https://music.apple.com/us/album/singularity/1766132162",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 242010,
+      "game_name": "Sinister Turmoil: Sewers",
+      "game_url": "https://ostdb.net/games/sinister-turmoil-sewers",
+      "albums": [
+        {
+          "album_name": "Sinister Turmoil: Sewers (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/24WMKHpxH1rbbJ19X1VOwu",
+          "apple_music_url": "https://music.apple.com/us/album/sinister-turmoil-sewers-original-soundtrack/6841809105",
           "album_link_url": ""
         }
       ]
@@ -55650,6 +55676,19 @@
           "album_name": "Star Wars: Tales from the Galaxy's Edge (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0nrW0u5Serdhb1GQmPQo72",
           "apple_music_url": "https://music.apple.com/us/album/star-wars-tales-from-the-galaxys-edge-original-soundtrack/1595997302",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 242221,
+      "game_name": "Starborne: Frontiers",
+      "game_url": "https://ostdb.net/games/starborne-frontiers",
+      "albums": [
+        {
+          "album_name": "Starborne: Frontiers (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/starborne-frontiers-original-game-soundtrack/1720540413",
           "album_link_url": ""
         }
       ]
@@ -63050,6 +63089,19 @@
           "album_name": "The Void Original Game Soundtrack",
           "spotify_url": "https://open.spotify.com/album/5bMQZk9fdCld3utbJ8n7m9",
           "apple_music_url": "https://music.apple.com/us/album/the-void-original-game-soundtrack/1736938011",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 241973,
+      "game_name": "The Wagadu Chronicles",
+      "game_url": "https://ostdb.net/games/the-wagadu-chronicles",
+      "albums": [
+        {
+          "album_name": "The Wagadu Chronicles (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2UQozQvsQucyLMbBDqku32",
+          "apple_music_url": "https://music.apple.com/us/album/the-wagadu-chronicles-original-game-soundtrack/1765211817",
           "album_link_url": ""
         }
       ]
