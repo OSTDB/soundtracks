@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T05:06:16.219Z",
-  "total_soundtracks": 5765,
+  "generated_at": "2027-01-01T05:16:00.813Z",
+  "total_soundtracks": 5768,
   "games": [
     {
       "igdb_id": 292844,
@@ -5038,6 +5038,19 @@
           "album_name": "Axiom Verge 2 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2R8t36OwDeDnCCGhUEcC9N",
           "apple_music_url": "https://music.apple.com/us/album/axiom-verge-2-original-soundtrack/1581056651",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 245624,
+      "game_name": "Axon TD: Uprising",
+      "game_url": "https://ostdb.net/games/axon-td-uprising",
+      "albums": [
+        {
+          "album_name": "Axon TD: Uprising Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0XEHXJhzGoJB33rCEGflxP",
+          "apple_music_url": "https://music.apple.com/us/album/axon-td-uprising-original-soundtrack/1786254026",
           "album_link_url": ""
         }
       ]
@@ -58355,6 +58368,19 @@
       ]
     },
     {
+      "igdb_id": 245919,
+      "game_name": "Tears Fall Low",
+      "game_url": "https://ostdb.net/games/tears-fall-low",
+      "albums": [
+        {
+          "album_name": "Tears Fall Low (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5Zz2Wi2GT0d0FFRz31wOor",
+          "apple_music_url": "https://music.apple.com/us/album/tears-fall-low-original-game-soundtrack/1691032125",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 319867,
       "game_name": "Techno Drive",
       "game_url": "https://ostdb.net/games/techno-drive",
@@ -68368,6 +68394,19 @@
           "album_name": "WaveTale (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6dXPJXdeFVqWyAmgrqTTGv",
           "apple_music_url": "https://music.apple.com/us/album/wavetale-original-game-soundtrack/1862719982",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 245723,
+      "game_name": "Way of the Bullet",
+      "game_url": "https://ostdb.net/games/way-of-the-bullet",
+      "albums": [
+        {
+          "album_name": "Way of the Bullet (Official Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/72fv128xdkYJPTLdL1Nhj9",
+          "apple_music_url": "https://music.apple.com/us/album/way-of-the-bullet-official-video-game-soundtrack/1778543227",
           "album_link_url": ""
         }
       ]
