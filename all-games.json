@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T05:46:40.617Z",
-  "total_soundtracks": 5778,
+  "generated_at": "2027-01-01T05:56:15.733Z",
+  "total_soundtracks": 5785,
   "games": [
     {
       "igdb_id": 292844,
@@ -1831,6 +1831,19 @@
           "album_name": "Airships: Conquer the Skies (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1bRwyopQizL80wADqJhvoQ",
           "apple_music_url": "https://music.apple.com/us/album/airships-conquer-the-skies-original-soundtrack/1425998667",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244353,
+      "game_name": "Airships: Heroes and Villains",
+      "game_url": "https://ostdb.net/games/airships-heroes-and-villains",
+      "albums": [
+        {
+          "album_name": "Airships Heroes and Villains (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4rfI6T56rvys5SNgEHJHwr",
+          "apple_music_url": "https://music.apple.com/us/album/airships-heroes-and-villains-original-game-soundtrack/1693430932",
           "album_link_url": ""
         }
       ]
@@ -7008,6 +7021,19 @@
       ]
     },
     {
+      "igdb_id": 244419,
+      "game_name": "Bish Bash Bots",
+      "game_url": "https://ostdb.net/games/bish-bash-bots",
+      "albums": [
+        {
+          "album_name": "Bish Bash Bots (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3I9TGcjmNJXbdivAqURdLP",
+          "apple_music_url": "https://music.apple.com/us/album/bish-bash-bots-original-videogame-soundtrack/1712622818",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 60772,
       "game_name": "Bit Dungeon",
       "game_url": "https://ostdb.net/games/bit-dungeon",
@@ -7328,6 +7354,19 @@
           "album_name": "Blade Kitten (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/65Rjk0SQfHHqgpOmvJkoo9",
           "apple_music_url": "https://music.apple.com/us/album/blade-kitten-original-game-soundtrack/435504256",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244382,
+      "game_name": "Blade Prince Academy",
+      "game_url": "https://ostdb.net/games/blade-prince-academy",
+      "albums": [
+        {
+          "album_name": "Blade Prince Academy Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0eMMVB7Kst0cEK1hioFijl",
+          "apple_music_url": "https://music.apple.com/us/album/blade-prince-academy-original-soundtrack/1757086407",
           "album_link_url": ""
         }
       ]
@@ -9228,6 +9267,19 @@
       ]
     },
     {
+      "igdb_id": 244391,
+      "game_name": "Call of Boba",
+      "game_url": "https://ostdb.net/games/call-of-boba",
+      "albums": [
+        {
+          "album_name": "Call of Boba (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7lN3kGH0986HxQHaXsaRtx",
+          "apple_music_url": "https://music.apple.com/us/album/call-of-boba-original-game-soundtrack/6769118272",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 6632,
       "game_name": "Call of Duty: Advanced Warfare",
       "game_url": "https://ostdb.net/games/call-of-duty-advanced-warfare",
@@ -11054,6 +11106,19 @@
           "album_name": "Chronology (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4RPvSwYDQnKjPplQxvomHk",
           "apple_music_url": "https://music.apple.com/us/album/chronology-original-soundtrack/1305485944",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244487,
+      "game_name": "Chronomon",
+      "game_url": "https://ostdb.net/games/chronomon",
+      "albums": [
+        {
+          "album_name": "Chronomon (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3vrRqmKEEFQrAGDE3ObF6k",
+          "apple_music_url": "https://music.apple.com/us/album/chronomon-original-game-soundtrack/6828144049",
           "album_link_url": ""
         }
       ]
@@ -31879,6 +31944,19 @@
           "album_name": "Kitaria Fables (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2pmP24FWGeJ7v2Sag7il5K",
           "apple_music_url": "https://music.apple.com/us/album/kitaria-fables-original-game-soundtrack/1607760541",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244384,
+      "game_name": "Kitchen Sync: Aloha!",
+      "game_url": "https://ostdb.net/games/kitchen-sync-aloha",
+      "albums": [
+        {
+          "album_name": "Kitchen Sync: Aloha (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7ptqDiXHXnSXiOM32C9qcR",
+          "apple_music_url": "https://music.apple.com/us/album/kitchen-sync-aloha-original-game-soundtrack/1804649332",
           "album_link_url": ""
         }
       ]
@@ -71061,6 +71139,19 @@
           "album_name": "YOUniverse (Original Game Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/3h8CcqRQLBJHYa9GogCZan",
           "apple_music_url": "https://music.apple.com/us/album/youniverse-original-game-soundtrack-ep/1632943693",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244426,
+      "game_name": "Your Average Bear",
+      "game_url": "https://ostdb.net/games/your-average-bear",
+      "albums": [
+        {
+          "album_name": "Your Average Bear (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7my0jnVZtU4es7261MYbte",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
