@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T02:06:03.109Z",
-  "total_soundtracks": 5694,
+  "generated_at": "2027-01-01T02:16:19.331Z",
+  "total_soundtracks": 5700,
   "games": [
     {
       "igdb_id": 292844,
@@ -13843,6 +13843,19 @@
       ]
     },
     {
+      "igdb_id": 251728,
+      "game_name": "Days of Doom",
+      "game_url": "https://ostdb.net/games/days-of-doom",
+      "albums": [
+        {
+          "album_name": "Days of Doom (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0ncW76eqDfX9Erc6jL4nDA",
+          "apple_music_url": "https://music.apple.com/us/album/days-of-doom-original-game-soundtrack/1684644911",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 18866,
       "game_name": "Dead by Daylight",
       "game_url": "https://ostdb.net/games/dead-by-daylight",
@@ -19246,6 +19259,19 @@
           "album_name": "Evergate (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0MpNB5FXEb22TNkYnRRZbv",
           "apple_music_url": "https://music.apple.com/us/album/evergate-original-game-soundtrack/1746360745",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 252108,
+      "game_name": "Everslaught Invasion",
+      "game_url": "https://ostdb.net/games/everslaught-invasion",
+      "albums": [
+        {
+          "album_name": "Everslaught Invasion (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0UrsaDSD0fxEOn5rA50Zfq",
+          "apple_music_url": "https://music.apple.com/us/album/everslaught-invasion-original-game-soundtrack/1780879316",
           "album_link_url": ""
         }
       ]
@@ -29341,6 +29367,19 @@
           "album_name": "Interstellar Rift (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/37RBsbKGme0rcFWpEU6mrL",
           "apple_music_url": "https://music.apple.com/us/album/interstellar-rift-original-game-soundtrack/6813370253",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 252027,
+      "game_name": "Interstellar Sentinel",
+      "game_url": "https://ostdb.net/games/interstellar-sentinel",
+      "albums": [
+        {
+          "album_name": "Interstellar Sentinel (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1RHm59TOxpCILQmoSTrMRW",
+          "apple_music_url": "https://music.apple.com/us/album/interstellar-sentinel-original-game-soundtrack/1745141692",
           "album_link_url": ""
         }
       ]
@@ -49963,6 +50002,19 @@
       ]
     },
     {
+      "igdb_id": 252012,
+      "game_name": "Serafina's Saga: Awakened",
+      "game_url": "https://ostdb.net/games/serafinas-saga-awakened",
+      "albums": [
+        {
+          "album_name": "Serafina's Saga: Awakened (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/38vhtiY9YadrRZvLbEgAii",
+          "apple_music_url": "https://music.apple.com/us/album/serafinas-saga-awakened-original-soundtrack/1743296271",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 27011,
       "game_name": "Serious Sam 4",
       "game_url": "https://ostdb.net/games/serious-sam-4",
@@ -51881,6 +51933,19 @@
           "album_name": "Skylanders Trap Team (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2qkJV8TkFHNN9BwaP1nGmZ",
           "apple_music_url": "https://music.apple.com/us/album/skylanders-trap-team-original-game-soundtrack/1542620153",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 251791,
+      "game_name": "Skystrider",
+      "game_url": "https://ostdb.net/games/skystrider",
+      "albums": [
+        {
+          "album_name": "Skystrider (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7o5qZdnv2a1w8humDE8NGw",
+          "apple_music_url": "https://music.apple.com/us/album/skystrider-original-game-soundtrack/1764377497",
           "album_link_url": ""
         }
       ]
@@ -62119,6 +62184,19 @@
           "album_name": "There's Always a Madman: Do Your Worst (Original Game Soundtrack) - Single",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/theres-always-a-madman-do-your-worst-original-game/1772990374",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 251710,
+      "game_name": "There's Always a Madman: Fight or Flight",
+      "game_url": "https://ostdb.net/games/theres-always-a-madman-fight-or-flight",
+      "albums": [
+        {
+          "album_name": "There's Always a Madman: Fight or Flight (There's Always a Hero) (Original Game Soundtrack) - Single",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/theres-always-a-madman-fight-or-flight-theres/1772172658",
           "album_link_url": ""
         }
       ]
