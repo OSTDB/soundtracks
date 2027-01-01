@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T03:45:54.851Z",
-  "total_soundtracks": 5742,
+  "generated_at": "2027-01-01T03:55:53.968Z",
+  "total_soundtracks": 5743,
   "games": [
     {
       "igdb_id": 292844,
@@ -32204,6 +32204,19 @@
           "album_name": "LawBreakers (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6JMhEu3PjQKCNwXn8fRn1u",
           "apple_music_url": "https://music.apple.com/us/album/lawbreakers-original-game-soundtrack/1269357077",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 248346,
+      "game_name": "Laya's Horizon",
+      "game_url": "https://ostdb.net/games/layas-horizon",
+      "albums": [
+        {
+          "album_name": "Laya's Horizon (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6iO4mrUFvt0tJggOyvMGDp",
+          "apple_music_url": "https://music.apple.com/us/album/layas-horizon-original-game-soundtrack/1712447793",
           "album_link_url": ""
         }
       ]
