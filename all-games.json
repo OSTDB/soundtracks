@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T00:45:56.664Z",
-  "total_soundtracks": 5658,
+  "generated_at": "2027-01-01T00:56:17.954Z",
+  "total_soundtracks": 5664,
   "games": [
     {
       "igdb_id": 292844,
@@ -1876,6 +1876,19 @@
           "album_name": "Alba: a Wildlife Adventure (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7h3dKgBjKgjg2wtU5RNWBF",
           "apple_music_url": "https://music.apple.com/us/album/alba-a-wildlife-adventure-original-game-soundtrack/1568790780",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 255084,
+      "game_name": "Albatroz",
+      "game_url": "https://ostdb.net/games/albatroz",
+      "albums": [
+        {
+          "album_name": "Albatroz (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0ZhMj3Z3bGXlb73PWeG7JL",
+          "apple_music_url": "https://music.apple.com/us/album/albatroz-original-soundtrack/1834245626",
           "album_link_url": ""
         }
       ]
@@ -30520,6 +30533,19 @@
       ]
     },
     {
+      "igdb_id": 255124,
+      "game_name": "Kill Crab",
+      "game_url": "https://ostdb.net/games/kill-crab",
+      "albums": [
+        {
+          "album_name": "KILL CRAB (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/66Y1dJJKWcpQHgV2E8nou5",
+          "apple_music_url": "https://music.apple.com/us/album/kill-crab-original-game-soundtrack/1693593087",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 130508,
       "game_name": "Kill It With Fire",
       "game_url": "https://ostdb.net/games/kill-it-with-fire",
@@ -34155,6 +34181,19 @@
           "album_name": "Marathon, Vol. II: They Are Waiting (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5fDpe41gXq2L5awuWlnrmL",
           "apple_music_url": "https://music.apple.com/us/album/marathon-vol-ii-they-are-waiting-original-game-soundtrack/1877959454",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 254994,
+      "game_name": "March of the Drunken Sailors",
+      "game_url": "https://ostdb.net/games/march-of-the-drunken-sailors",
+      "albums": [
+        {
+          "album_name": "March of the Drunken Sailors (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0YibkpI0guWydAtdA4tk3M",
+          "apple_music_url": "https://music.apple.com/us/album/march-of-the-drunken-sailors-original-game-soundtrack/1715776328",
           "album_link_url": ""
         }
       ]
@@ -39067,6 +39106,19 @@
       ]
     },
     {
+      "igdb_id": 254770,
+      "game_name": "Nine Realms: Revolt",
+      "game_url": "https://ostdb.net/games/nine-realms-revolt",
+      "albums": [
+        {
+          "album_name": "Nine Realms: Revolt (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/23RD6EgmsIzjKIdQtKMTRW",
+          "apple_music_url": "https://music.apple.com/us/album/nine-realms-revolt-original-game-soundtrack/1741304875",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 194821,
       "game_name": "Nine Sols",
       "game_url": "https://ostdb.net/games/nine-sols",
@@ -40053,6 +40105,19 @@
           "album_name": "Okami Original Soundtrack Vol. 5",
           "spotify_url": "https://open.spotify.com/album/5Gp8LYcaOfsCZFzaXfM3MH",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 254991,
+      "game_name": "Okashi Towers",
+      "game_url": "https://ostdb.net/games/okashi-towers",
+      "albums": [
+        {
+          "album_name": "Okashi Towers (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/57gplcy1B9FpuSbZET540Z",
+          "apple_music_url": "https://music.apple.com/us/album/okashi-towers-original-soundtrack/1729655416",
           "album_link_url": ""
         }
       ]
@@ -63671,6 +63736,19 @@
           "album_name": "Trine 4: The Nightmare Prince (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/75nJjVaDH6p2I2FqKvE9TD",
           "apple_music_url": "https://music.apple.com/us/album/trine-4-the-nightmare-prince-original-soundtrack/1482745450",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 255294,
+      "game_name": "Trolley",
+      "game_url": "https://ostdb.net/games/trolley",
+      "albums": [
+        {
+          "album_name": "Trolley Original Soundtrack",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/trolley-original-soundtrack/1704398383",
           "album_link_url": ""
         }
       ]
