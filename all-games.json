@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T02:36:34.306Z",
-  "total_soundtracks": 5714,
+  "generated_at": "2027-01-01T02:46:41.162Z",
+  "total_soundtracks": 5722,
   "games": [
     {
       "igdb_id": 292844,
@@ -9877,6 +9877,19 @@
       ]
     },
     {
+      "igdb_id": 250856,
+      "game_name": "Castaway Station",
+      "game_url": "https://ostdb.net/games/castaway-station",
+      "albums": [
+        {
+          "album_name": "Castaway Station Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/1bnoiycRLSRiuD4V3LCky7",
+          "apple_music_url": "https://music.apple.com/us/album/castaway-station-original-soundtrack/1707656794",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 3153,
       "game_name": "Castle Crashers",
       "game_url": "https://ostdb.net/games/castle-crashers",
@@ -14746,6 +14759,19 @@
           "album_name": "Demeter, The Asklepios Chronicles (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/30AqyfzZUrHhWoy7T0ejTN",
           "apple_music_url": "https://music.apple.com/us/album/demeter-the-asklepios-chronicles-original-game/1726036135",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 250969,
+      "game_name": "Demon Lord: Reincarnation",
+      "game_url": "https://ostdb.net/games/demon-lord-reincarnation",
+      "albums": [
+        {
+          "album_name": "Demon Lord Reincarnation (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7pO5oSNhd1nttyhEoqKqcW",
+          "apple_music_url": "https://music.apple.com/us/album/demon-lord-reincarnation-original-video-game-soundtrack/1713862459",
           "album_link_url": ""
         }
       ]
@@ -20227,6 +20253,19 @@
       ]
     },
     {
+      "igdb_id": 250901,
+      "game_name": "Farewell Avalon",
+      "game_url": "https://ostdb.net/games/farewell-avalon",
+      "albums": [
+        {
+          "album_name": "Farewell Avalon (Official Game Soundtrack), Vol. 1",
+          "spotify_url": "https://open.spotify.com/album/3LlEPdPBwBUHhIcFoNh5aj",
+          "apple_music_url": "https://music.apple.com/us/album/farewell-avalon-official-game-soundtrack-vol-1/1722840522",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 148788,
       "game_name": "Farewell North",
       "game_url": "https://ostdb.net/games/farewell-north",
@@ -20455,6 +20494,19 @@
         {
           "album_name": "Feather (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6TAwqh5dxxzm8HaHHVZJ72",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 250688,
+      "game_name": "Feather Party",
+      "game_url": "https://ostdb.net/games/feather-party",
+      "albums": [
+        {
+          "album_name": "Feather Party (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6MMokri7E9dEPh45tGhjF9",
           "apple_music_url": "",
           "album_link_url": ""
         }
@@ -21280,6 +21332,19 @@
       ]
     },
     {
+      "igdb_id": 250686,
+      "game_name": "Finesse",
+      "game_url": "https://ostdb.net/games/finesse",
+      "albums": [
+        {
+          "album_name": "Finesse (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2ipWPw5ASYl99rugZS1pVD",
+          "apple_music_url": "https://music.apple.com/us/album/finesse-original-game-soundtrack/1696908593",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 11742,
       "game_name": "Fingered",
       "game_url": "https://ostdb.net/games/fingered",
@@ -21587,6 +21652,19 @@
           "album_name": "Flesh Made Fear (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7vIlLzMw4A58s7MEc1gDZC",
           "apple_music_url": "https://music.apple.com/us/album/flesh-made-fear-original-video-game-soundtrack/1852527630",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 250762,
+      "game_name": "Flick Shot Rogues",
+      "game_url": "https://ostdb.net/games/flick-shot-rogues",
+      "albums": [
+        {
+          "album_name": "Flick Shot Rogues (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6cHQXrLqF8ot1hhnU1pKZo",
+          "apple_music_url": "https://music.apple.com/us/album/flick-shot-rogues-original-game-soundtrack/1840875707",
           "album_link_url": ""
         }
       ]
@@ -43864,6 +43942,19 @@
       ]
     },
     {
+      "igdb_id": 250606,
+      "game_name": "Popgoes: Lost Dreams",
+      "game_url": "https://ostdb.net/games/popgoes-lost-dreams",
+      "albums": [
+        {
+          "album_name": "POPGOES: Lost Dreams (Chapter 1) (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1X3uhHj8jCIYfXAZ7JjIZA",
+          "apple_music_url": "https://music.apple.com/us/album/popgoes-lost-dreams-chapter-1-original-game-soundtrack/1863485027",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 416964,
       "game_name": "Popgoes: Lost Love",
       "game_url": "https://ostdb.net/games/popgoes-lost-love",
@@ -57583,6 +57674,19 @@
           "album_name": "Taria and Como (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/57NnIXJ8xihvnC1iM4U3bN",
           "apple_music_url": "https://music.apple.com/us/album/taria-and-como-original-video-game-soundtrack/1809259009",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 250840,
+      "game_name": "Tarnished Blood",
+      "game_url": "https://ostdb.net/games/tarnished-blood",
+      "albums": [
+        {
+          "album_name": "Tarnished Blood (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1UHIqReQFwO9Qc3N8hXMYo",
+          "apple_music_url": "https://music.apple.com/us/album/tarnished-blood-original-game-soundtrack-ep/1777603566",
           "album_link_url": ""
         }
       ]
