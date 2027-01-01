@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T01:46:15.389Z",
-  "total_soundtracks": 5689,
+  "generated_at": "2027-01-01T01:55:58.152Z",
+  "total_soundtracks": 5691,
   "games": [
     {
       "igdb_id": 292844,
@@ -17487,6 +17487,19 @@
       ]
     },
     {
+      "igdb_id": 252348,
+      "game_name": "Dwarf Delve",
+      "game_url": "https://ostdb.net/games/dwarf-delve",
+      "albums": [
+        {
+          "album_name": "Dwarf Delve (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4sn1VbyeX5TINvyt33xZuS",
+          "apple_music_url": "https://music.apple.com/us/album/dwarf-delve-original-soundtrack/1787807740",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 6341,
       "game_name": "Dwarf Fortress",
       "game_url": "https://ostdb.net/games/dwarf-fortress",
@@ -19505,6 +19518,19 @@
           "album_name": "Exitus Soundtrack",
           "spotify_url": "https://open.spotify.com/album/0miohWN5lYJmf4qAEc5rS1",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 252862,
+      "game_name": "Exo Rally Championship",
+      "game_url": "https://ostdb.net/games/exo-rally-championship",
+      "albums": [
+        {
+          "album_name": "Exo Rally Championship (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5WK14StVSZWd3OinPTylwQ",
+          "apple_music_url": "https://music.apple.com/us/album/exo-rally-championship-original-game-soundtrack/6771834770",
           "album_link_url": ""
         }
       ]
