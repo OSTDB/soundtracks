@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T06:16:17.428Z",
-  "total_soundtracks": 5795,
+  "generated_at": "2027-01-01T06:25:53.362Z",
+  "total_soundtracks": 5796,
   "games": [
     {
       "igdb_id": 292844,
@@ -12987,6 +12987,19 @@
           "album_name": "Crusader Kings III: Khans of the Steppe (Original Deluxe Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1XQsZbSYA2rEwSbmmIa4NG",
           "apple_music_url": "https://music.apple.com/us/album/crusader-kings-iii-khans-of-the-steppe-original/1816185021",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 243857,
+      "game_name": "Crusader Kings III: Legacy of Persia",
+      "game_url": "https://ostdb.net/games/crusader-kings-iii-legacy-of-persia",
+      "albums": [
+        {
+          "album_name": "Crusader Kings III: Legacy of Persia (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2MFErPuNpoPHUBCMB86Qgj",
+          "apple_music_url": "https://music.apple.com/us/album/crusader-kings-iii-legacy-of-persia-original-game/1758245645",
           "album_link_url": ""
         }
       ]
