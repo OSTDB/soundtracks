@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/soulbind-tales-of-the-underworld"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8tmz.jpg" width="120" alt="" /></a><br /><sub><b>Soulbind: Tales of the Underworld</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/clonizer"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7ojp.jpg" width="120" alt="" /></a><br /><sub><b>Clonizer</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/let-them-come-onslaught"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/coatyj.jpg" width="120" alt="" /></a><br /><sub><b>Let Them Come: Onslaught</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/monochrome-heights"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co80wt.jpg" width="120" alt="" /></a><br /><sub><b>Monochrome Heights</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dont-drown"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8rcw.jpg" width="120" alt="" /></a><br /><sub><b>Don't Drown</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/witchhand"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6xx4.jpg" width="120" alt="" /></a><br /><sub><b>WitchHand</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/call-of-boba"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8u1a.jpg" width="120" alt="" /></a><br /><sub><b>Call of Boba</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kitchen-sync-aloha"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co9ht7.jpg" width="120" alt="" /></a><br /><sub><b>Kitchen Sync: Aloha!</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bish-bash-bots"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co70ks.jpg" width="120" alt="" /></a><br /><sub><b>Bish Bash Bots</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/your-average-bear"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6qmi.jpg" width="120" alt="" /></a><br /><sub><b>Your Average Bear</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/chronomon"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co87vh.jpg" width="120" alt="" /></a><br /><sub><b>Chronomon</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/airships-heroes-and-villains"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6x81.jpg" width="120" alt="" /></a><br /><sub><b>Airships: Heroes and Villains</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/par-for-the-dungeon"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co749r.jpg" width="120" alt="" /></a><br /><sub><b>Par for the Dungeon</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dungeons-anima"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6twg.jpg" width="120" alt="" /></a><br /><sub><b>Dungeon's Anima</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/parkour-labs"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7yd9.jpg" width="120" alt="" /></a><br /><sub><b>Parkour Labs</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/exorcizamuste"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8tmk.jpg" width="120" alt="" /></a><br /><sub><b>Exorcizamuste</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/heroes-suck"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co873s.jpg" width="120" alt="" /></a><br /><sub><b>Heroes Suck</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/arie-moonprayer"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cobsfu.jpg" width="120" alt="" /></a><br /><sub><b>Arie: Moonprayer</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/blade-prince-academy"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6hr0.jpg" width="120" alt="" /></a><br /><sub><b>Blade Prince Academy</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/three-minutes-to-eight"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6j01.jpg" width="120" alt="" /></a><br /><sub><b>Three Minutes to Eight</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dark-age-dinos"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6d3v.jpg" width="120" alt="" /></a><br /><sub><b>Dark Age Dinos</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/wisp-catacombs"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6d52.jpg" width="120" alt="" /></a><br /><sub><b>Wisp Catacombs</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/feed-the-deep"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8op2.jpg" width="120" alt="" /></a><br /><sub><b>Feed the Deep</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/captain-contraptions-chocolate-factory"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8los.jpg" width="120" alt="" /></a><br /><sub><b>Captain Contraption's Chocolate Factory</b></sub></td>
 </tr>
 </table>
 
@@ -105,4 +105,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,799 soundtracks &middot; last updated 2027-01-01T06:35:57.787Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,799 soundtracks &middot; last updated 2027-01-01T06:41:08.165Z</sub>
