@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 5,813" src="https://img.shields.io/badge/soundtracks-5%2C813-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 5,307" src="https://img.shields.io/badge/games-5%2C307-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 190,597" src="https://img.shields.io/badge/missing-190%2C597-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 177,381" src="https://img.shields.io/badge/missing-177%2C381-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/call-of-boba"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8u1a.jpg" width="120" alt="" /></a><br /><sub><b>Call of Boba</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/kitchen-sync-aloha"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co9ht7.jpg" width="120" alt="" /></a><br /><sub><b>Kitchen Sync: Aloha!</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/bish-bash-bots"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co70ks.jpg" width="120" alt="" /></a><br /><sub><b>Bish Bash Bots</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/your-average-bear"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6qmi.jpg" width="120" alt="" /></a><br /><sub><b>Your Average Bear</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/chronomon"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co87vh.jpg" width="120" alt="" /></a><br /><sub><b>Chronomon</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/airships-heroes-and-villains"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6x81.jpg" width="120" alt="" /></a><br /><sub><b>Airships: Heroes and Villains</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/physical-layer"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co690a.jpg" width="120" alt="" /></a><br /><sub><b>Physical Layer</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/twell"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6b28.jpg" width="120" alt="" /></a><br /><sub><b>Twell</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/penny-larceny-gig-economy-supervillain"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6dk1.jpg" width="120" alt="" /></a><br /><sub><b>Penny Larceny: Gig Economy Supervillain</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/they-came-from-another-planet"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co69es.jpg" width="120" alt="" /></a><br /><sub><b>They Came from Another Planet</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mimi-and-lisa"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6b4i.jpg" width="120" alt="" /></a><br /><sub><b>Mimi and Lisa</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-wagadu-chronicles"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co69oh.jpg" width="120" alt="" /></a><br /><sub><b>The Wagadu Chronicles</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/blade-prince-academy"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6hr0.jpg" width="120" alt="" /></a><br /><sub><b>Blade Prince Academy</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/three-minutes-to-eight"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6j01.jpg" width="120" alt="" /></a><br /><sub><b>Three Minutes to Eight</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/dark-age-dinos"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6d3v.jpg" width="120" alt="" /></a><br /><sub><b>Dark Age Dinos</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/wisp-catacombs"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6d52.jpg" width="120" alt="" /></a><br /><sub><b>Wisp Catacombs</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/feed-the-deep"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8op2.jpg" width="120" alt="" /></a><br /><sub><b>Feed the Deep</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/captain-contraptions-chocolate-factory"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8los.jpg" width="120" alt="" /></a><br /><sub><b>Captain Contraption's Chocolate Factory</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sinister-turmoil-sewers"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co69r3.jpg" width="120" alt="" /></a><br /><sub><b>Sinister Turmoil: Sewers</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/starborne-frontiers"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8ad2.jpg" width="120" alt="" /></a><br /><sub><b>Starborne: Frontiers</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/samurai-shodown"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6a7z.jpg" width="120" alt="" /></a><br /><sub><b>Samurai Shodown</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/anima-reprise"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7gjn.jpg" width="120" alt="" /></a><br /><sub><b>Anima Reprise</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/phantom-phantom-of-inferno"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cocmzp.jpg" width="120" alt="" /></a><br /><sub><b>Phantom: Phantom of Inferno</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/skullpogo"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8c7e.jpg" width="120" alt="" /></a><br /><sub><b>Skullpogo</b></sub></td>
 </tr>
 </table>
 
@@ -68,7 +68,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (190,597 games).
+More in **[missing/](missing/README.md)** (177,381 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -105,4 +105,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,813 soundtracks &middot; last updated 2027-01-01T07:16:06.758Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,813 soundtracks &middot; last updated 2027-01-01T12:41:08.484Z</sub>
