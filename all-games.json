@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T04:55:53.458Z",
-  "total_soundtracks": 5759,
+  "generated_at": "2027-01-01T05:06:16.219Z",
+  "total_soundtracks": 5765,
   "games": [
     {
       "igdb_id": 292844,
@@ -3167,6 +3167,19 @@
           "album_name": "Aphelion (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6gUHcjFXsRKs9CPPfVbVZd",
           "apple_music_url": "https://music.apple.com/us/album/aphelion-original-game-soundtrack/1893965851",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 245898,
+      "game_name": "Aphotic Descent",
+      "game_url": "https://ostdb.net/games/aphotic-descent",
+      "albums": [
+        {
+          "album_name": "Aphotic Descent (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0ZCvn0qbJhLFiECorYx1SP",
+          "apple_music_url": "https://music.apple.com/us/album/aphotic-descent-original-soundtrack/1686746712",
           "album_link_url": ""
         }
       ]
@@ -6379,6 +6392,19 @@
           "album_name": "Bedfellows Frenzy Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2bcxiRgQbFGEKPssYPIu61",
           "apple_music_url": "https://music.apple.com/us/album/bedfellows-frenzy-original-soundtrack/1450321729",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 245783,
+      "game_name": "BeDo",
+      "game_url": "https://ostdb.net/games/bedo",
+      "albums": [
+        {
+          "album_name": "BeDo (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5OZ2y5iKZpCYax9ZcpoFlG",
+          "apple_music_url": "https://music.apple.com/us/album/bedo-original-game-soundtrack/1817310400",
           "album_link_url": ""
         }
       ]
@@ -31209,6 +31235,19 @@
       ]
     },
     {
+      "igdb_id": 246064,
+      "game_name": "Killbug",
+      "game_url": "https://ostdb.net/games/killbug",
+      "albums": [
+        {
+          "album_name": "Killbug (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/66LAiARNKGqz71BF3Yu9Li",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 347643,
       "game_name": "Killer Inn",
       "game_url": "https://ostdb.net/games/killer-inn",
@@ -37373,6 +37412,19 @@
       ]
     },
     {
+      "igdb_id": 245750,
+      "game_name": "Model Eight",
+      "game_url": "https://ostdb.net/games/model-eight",
+      "albums": [
+        {
+          "album_name": "MODEL EIGHT (OFFICIAL VIDEOGAME SOUNDTRACK)",
+          "spotify_url": "https://open.spotify.com/album/49PMKSLgtlOQVJNPfo5x45",
+          "apple_music_url": "https://music.apple.com/us/album/model-eight-official-videogame-soundtrack/6774015477",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 314878,
       "game_name": "Model Style: Dress Up!",
       "game_url": "https://ostdb.net/games/model-style-dress-up",
@@ -39506,6 +39558,19 @@
           "album_name": "Neversong (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2LZp7yYYLht1h1yC7X2w1C",
           "apple_music_url": "https://music.apple.com/us/album/neversong-original-game-soundtrack/1550603768",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 246088,
+      "game_name": "New Club Penguin",
+      "game_url": "https://ostdb.net/games/new-club-penguin",
+      "albums": [
+        {
+          "album_name": "New Club Penguin (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6ilv4D4sn6DyG8d2iz7vF8",
+          "apple_music_url": "https://music.apple.com/us/album/new-club-penguin-original-video-game-soundtrack/6825056578",
           "album_link_url": ""
         }
       ]
@@ -51453,6 +51518,19 @@
           "album_name": "Shin Megami Tensei: Devil Survivor Overclocked Original SoundTrack",
           "spotify_url": "https://open.spotify.com/album/7v3zzoshkuibcTqvN1a2hW",
           "apple_music_url": "https://music.apple.com/us/album/shin-megami-tensei-devil-survivor-overclocked-original/1719755479",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 245912,
+      "game_name": "Shinehill",
+      "game_url": "https://ostdb.net/games/shinehill",
+      "albums": [
+        {
+          "album_name": "Shinehill (Vol. 1, OST \"Shinehill\")",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/shinehill-vol-1-ost-shinehill/1770035044",
           "album_link_url": ""
         }
       ]
