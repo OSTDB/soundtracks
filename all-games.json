@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T03:26:00.648Z",
-  "total_soundtracks": 5738,
+  "generated_at": "2027-01-01T03:36:00.519Z",
+  "total_soundtracks": 5741,
   "games": [
     {
       "igdb_id": 292844,
@@ -12110,6 +12110,19 @@
           "album_name": "Corsair Cove (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1u8LXGO99K2zUcvkWq4HvW",
           "apple_music_url": "https://music.apple.com/us/album/corsair-cove-original-soundtrack/6818074535",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 249032,
+      "game_name": "Cosmic Pebble",
+      "game_url": "https://ostdb.net/games/cosmic-pebble",
+      "albums": [
+        {
+          "album_name": "Cosmic Pebble (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6IewD5Thmci09NBVfYTkeS",
+          "apple_music_url": "https://music.apple.com/us/album/cosmic-pebble-original-soundtrack/1769440147",
           "album_link_url": ""
         }
       ]
@@ -29775,6 +29788,19 @@
       ]
     },
     {
+      "igdb_id": 249031,
+      "game_name": "Inukari: Fateful Detour",
+      "game_url": "https://ostdb.net/games/inukari-fateful-detour",
+      "albums": [
+        {
+          "album_name": "Inukari: Fateful detour (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3hem04UP9IMSI9YnAjDLTO",
+          "apple_music_url": "https://music.apple.com/us/album/inukari-fateful-detour-original-game-soundtrack/1713622675",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 113848,
       "game_name": "Invasher",
       "game_url": "https://ostdb.net/games/invasher",
@@ -30860,6 +30886,19 @@
           "album_name": "Kathy Rain 2: Soothsayer (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/60jaaMfhibs2eiaFfLmMWs",
           "apple_music_url": "https://music.apple.com/us/album/kathy-rain-2-soothsayer-original-game-soundtrack/1811753657",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 248438,
+      "game_name": "Katoa",
+      "game_url": "https://ostdb.net/games/katoa",
+      "albums": [
+        {
+          "album_name": "Katoa (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2zIJRFtzme7ahZvwD9JRax",
+          "apple_music_url": "https://music.apple.com/us/album/katoa-original-soundtrack-ep/1680258299",
           "album_link_url": ""
         }
       ]
