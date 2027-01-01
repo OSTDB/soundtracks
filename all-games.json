@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T04:35:58.417Z",
-  "total_soundtracks": 5756,
+  "generated_at": "2027-01-01T04:46:04.341Z",
+  "total_soundtracks": 5758,
   "games": [
     {
       "igdb_id": 292844,
@@ -16468,6 +16468,19 @@
       ]
     },
     {
+      "igdb_id": 246924,
+      "game_name": "Don't Take It Personally, I Just Don't Like You",
+      "game_url": "https://ostdb.net/games/dont-take-it-personally-i-just-dont-like-you",
+      "albums": [
+        {
+          "album_name": "Don't Take It Personally I Just Don't Like You (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5kbDJFA7hR7T188saFLaNc",
+          "apple_music_url": "https://music.apple.com/us/album/dont-take-it-personally-i-just-dont-like-you-original/1683951339",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 277185,
       "game_name": "Donny Donut 3",
       "game_url": "https://ostdb.net/games/donny-donut-3",
@@ -32269,6 +32282,19 @@
           "album_name": "Later Alligator (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5suc1mLHi5GxQeQoceAuub",
           "apple_music_url": "https://music.apple.com/us/album/later-alligator-original-video-game-soundtrack/1480867726",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 246413,
+      "game_name": "Launch The Baby",
+      "game_url": "https://ostdb.net/games/launch-the-baby",
+      "albums": [
+        {
+          "album_name": "Launch the Baby - Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4thdedRvbOxFADbZpATFXE",
+          "apple_music_url": "https://music.apple.com/us/album/launch-the-baby-original-soundtrack/1777986190",
           "album_link_url": ""
         }
       ]
