@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T00:56:17.954Z",
-  "total_soundtracks": 5664,
+  "generated_at": "2027-01-01T01:06:13.064Z",
+  "total_soundtracks": 5669,
   "games": [
     {
       "igdb_id": 292844,
@@ -7255,6 +7255,19 @@
       ]
     },
     {
+      "igdb_id": 254662,
+      "game_name": "Bladesong",
+      "game_url": "https://ostdb.net/games/bladesong",
+      "albums": [
+        {
+          "album_name": "Bladesong (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1lEZJZWUarIzilPdeF0G7S",
+          "apple_music_url": "https://music.apple.com/us/album/bladesong-original-soundtrack/1867181210",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 271672,
       "game_name": "Blagmoz",
       "game_url": "https://ostdb.net/games/blagmoz",
@@ -11123,6 +11136,19 @@
           "album_name": "Clockwork Cleanup (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5mtEn03SbjaUIooS5vpEo6",
           "apple_music_url": "https://music.apple.com/us/album/clockwork-cleanup-original-game-soundtrack/1871382277",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 254741,
+      "game_name": "Clone Armies",
+      "game_url": "https://ostdb.net/games/clone-armies",
+      "albums": [
+        {
+          "album_name": "Clone Armies (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/2I6ExcRCR4MpmRO1EuB5Pk",
+          "apple_music_url": "https://music.apple.com/us/album/clone-armies-original-soundtrack-ep/1557423313",
           "album_link_url": ""
         }
       ]
@@ -21717,6 +21743,19 @@
           "album_name": "Follow The Meaning (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5eZJjGjjTiM01ZPdgOvSn8",
           "apple_music_url": "https://music.apple.com/us/album/follow-the-meaning-original-game-soundtrack/1783452264",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 253946,
+      "game_name": "Folly Of The Wizards",
+      "game_url": "https://ostdb.net/games/folly-of-the-wizards",
+      "albums": [
+        {
+          "album_name": "Folly of the Wizards (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3QIPI0G7yJirJUTPo2ea2b",
+          "apple_music_url": "https://music.apple.com/us/album/folly-of-the-wizards-original-soundtrack/1833389696",
           "album_link_url": ""
         }
       ]
@@ -33228,6 +33267,19 @@
           "album_name": "Lost But Found (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/31zYfxxayCoJu3RNJ38V6s",
           "apple_music_url": "https://music.apple.com/us/album/lost-but-found-original-soundtrack-ep/1803497399",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 254371,
+      "game_name": "Lost Connections",
+      "game_url": "https://ostdb.net/games/lost-connections",
+      "albums": [
+        {
+          "album_name": "Lost Connections (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6bLyr4HjmtduzM6aJyh1Qv",
+          "apple_music_url": "https://music.apple.com/us/album/lost-connections-original-game-soundtrack/1692996369",
           "album_link_url": ""
         }
       ]
@@ -53203,6 +53255,19 @@
           "album_name": "SpaceVenture (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7IT1wkzo3eFmvsCY9MrIWT",
           "apple_music_url": "https://music.apple.com/us/album/spaceventure-original-soundtrack/6792829407",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 254526,
+      "game_name": "Spanky!",
+      "game_url": "https://ostdb.net/games/spanky",
+      "albums": [
+        {
+          "album_name": "Spanky! (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3LEKExJoy6op22HIfUirRr",
+          "apple_music_url": "https://music.apple.com/us/album/spanky-original-game-soundtrack-ep/1744934923",
           "album_link_url": ""
         }
       ]
