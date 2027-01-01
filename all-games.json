@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T00:06:21.428Z",
-  "total_soundtracks": 5646,
+  "generated_at": "2027-01-01T00:16:08.113Z",
+  "total_soundtracks": 5650,
   "games": [
     {
       "igdb_id": 292844,
@@ -18627,6 +18627,19 @@
       ]
     },
     {
+      "igdb_id": 256991,
+      "game_name": "EOS-503",
+      "game_url": "https://ostdb.net/games/eos-503",
+      "albums": [
+        {
+          "album_name": "EOS-503 Official OST",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/eos-503-official-ost/1632062126",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 372481,
       "game_name": "Epi-Derick",
       "game_url": "https://ostdb.net/games/epi-derick",
@@ -22019,6 +22032,19 @@
           "album_name": "FOX N Forests (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7LxxbdyMX0BUFT7Fsfr2NP",
           "apple_music_url": "https://music.apple.com/us/album/fox-n-forests-original-game-soundtrack/1484272841",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 256955,
+      "game_name": "Fractals of Destiny",
+      "game_url": "https://ostdb.net/games/fractals-of-destiny",
+      "albums": [
+        {
+          "album_name": "FRACTALS OF DESTINY (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1NiONvpk8PCuUVn4epC4aD",
+          "apple_music_url": "https://music.apple.com/us/album/fractals-of-destiny-original-game-soundtrack/1819891326",
           "album_link_url": ""
         }
       ]
@@ -28592,6 +28618,19 @@
           "album_name": "Impaler Gold (Original Game Soundtrack) Remastered",
           "spotify_url": "https://open.spotify.com/album/6IN3qFQEdO9ltnbCYFTwEe",
           "apple_music_url": "https://music.apple.com/us/album/impaler-gold-original-game-soundtrack-remastered/1760273103",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 257230,
+      "game_name": "Impulse",
+      "game_url": "https://ostdb.net/games/impulse",
+      "albums": [
+        {
+          "album_name": "Impulse (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4Ogr445JXyAOKhdUXGA0yX",
+          "apple_music_url": "https://music.apple.com/us/album/impulse-original-game-soundtrack/1706433514",
           "album_link_url": ""
         }
       ]
@@ -62353,6 +62392,19 @@
           "album_name": "TOEM 2 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0eBArhpbKYSnxWCxt6xg1D",
           "apple_music_url": "https://music.apple.com/us/album/toem-2-original-game-soundtrack/6814764448",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 256987,
+      "game_name": "Toga",
+      "game_url": "https://ostdb.net/games/toga",
+      "albums": [
+        {
+          "album_name": "TOGA (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3AeA9esCOChb328bN4TkOH",
+          "apple_music_url": "https://music.apple.com/us/album/toga-original-game-soundtrack/1649842437",
           "album_link_url": ""
         }
       ]
