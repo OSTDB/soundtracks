@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2026-12-31T07:26:30.688Z",
-  "total_soundtracks": 5638,
+  "generated_at": "2027-01-01T00:06:21.428Z",
+  "total_soundtracks": 5646,
   "games": [
     {
       "igdb_id": 292844,
@@ -1766,6 +1766,19 @@
           "album_name": "Airborne Kingdom (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0cKm5HIenBicoZZt7swQfR",
           "apple_music_url": "https://music.apple.com/us/album/airborne-kingdom-original-game-soundtrack/1549979170",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 257450,
+      "game_name": "Airframe Ultra",
+      "game_url": "https://ostdb.net/games/airframe-ultra",
+      "albums": [
+        {
+          "album_name": "Airframe Ultra (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1plpzUXLSjh9Fqc3uR5aix",
+          "apple_music_url": "https://music.apple.com/us/album/airframe-ultra-original-game-soundtrack/6830561685",
           "album_link_url": ""
         }
       ]
@@ -4753,6 +4766,19 @@
           "album_name": "Automaton Heart (Official Soundtrack) [Side-B]",
           "spotify_url": "https://open.spotify.com/album/6edwg1w2SAT7H1cVZ04oPJ",
           "apple_music_url": "https://music.apple.com/us/album/automaton-heart-official-soundtrack-side-b/6812507345",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 257431,
+      "game_name": "Autumn Hike",
+      "game_url": "https://ostdb.net/games/autumn-hike",
+      "albums": [
+        {
+          "album_name": "Autumn Hike (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/60igYUoYNNxDGeD9BaeNoa",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -19237,6 +19263,19 @@
       ]
     },
     {
+      "igdb_id": 257404,
+      "game_name": "EWorlds",
+      "game_url": "https://ostdb.net/games/eworlds",
+      "albums": [
+        {
+          "album_name": "eWorlds (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2BrqAeIZxopeUAFTVTcrzg",
+          "apple_music_url": "https://music.apple.com/us/album/eworlds-original-game-soundtrack/1776509066",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 346991,
       "game_name": "Exark",
       "game_url": "https://ostdb.net/games/exark",
@@ -23226,6 +23265,19 @@
           "album_name": "Gensou -Yumegokochi- (Illusion-Dreamlike-) Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7Iiy5Wi1ykyJvZm3mxWYqS",
           "apple_music_url": "https://music.apple.com/us/album/gensou-yumegokochi-illusion-dreamlike-original-soundtrack/1740717782",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 257471,
+      "game_name": "Geo Gods",
+      "game_url": "https://ostdb.net/games/geo-gods",
+      "albums": [
+        {
+          "album_name": "Geo Gods (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5Zh2tYjpmi3e7d4tvYrlJ3",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -40123,6 +40175,19 @@
       ]
     },
     {
+      "igdb_id": 257458,
+      "game_name": "One Deck Galaxy",
+      "game_url": "https://ostdb.net/games/one-deck-galaxy",
+      "albums": [
+        {
+          "album_name": "One Deck Galaxy (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0bBDDOCVuGHXe9wK8enql6",
+          "apple_music_url": "https://music.apple.com/us/album/one-deck-galaxy-original-game-soundtrack/1766687885",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 297172,
       "game_name": "One Fenix Down",
       "game_url": "https://ostdb.net/games/one-fenix-down",
@@ -43701,6 +43766,19 @@
           "album_name": "Project Android (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/349WNfhDVDDZDAWQUgIX5h",
           "apple_music_url": "https://music.apple.com/us/album/project-android-original-game-soundtrack-ep/1541175134",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 257651,
+      "game_name": "Project B-Fer",
+      "game_url": "https://ostdb.net/games/project-b-fer",
+      "albums": [
+        {
+          "album_name": "Project B-FER (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/33mSFx9L729WwXBHAKyVJB",
+          "apple_music_url": "https://music.apple.com/us/album/project-b-fer-original-game-soundtrack-ep/1699909525",
           "album_link_url": ""
         }
       ]
@@ -55477,6 +55555,19 @@
       ]
     },
     {
+      "igdb_id": 257737,
+      "game_name": "Super Buff HD",
+      "game_url": "https://ostdb.net/games/super-buff-hd",
+      "albums": [
+        {
+          "album_name": "Super Buff HD (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3JvhuAzYXqZvK7AMIvuC76",
+          "apple_music_url": "https://music.apple.com/us/album/super-buff-hd-original-game-soundtrack/1739507758",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 196819,
       "game_name": "Super Bullet Break",
       "game_url": "https://ostdb.net/games/super-bullet-break",
@@ -60009,6 +60100,19 @@
           "album_name": "The Miner Was Replaced (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/04mgE3rW6ujy09NEFfVC0a",
           "apple_music_url": "https://music.apple.com/us/album/the-miner-was-replaced-original-soundtrack/6829242213",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 257487,
+      "game_name": "The Moon Looks Beautiful Tonight",
+      "game_url": "https://ostdb.net/games/the-moon-looks-beautiful-tonight",
+      "albums": [
+        {
+          "album_name": "The Moon Looks Beautiful Tonight (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/44s7SKWw4V7S0GywwwHIuR",
+          "apple_music_url": "https://music.apple.com/us/album/the-moon-looks-beautiful-tonight-original-soundtrack-ep/1888010369",
           "album_link_url": ""
         }
       ]
