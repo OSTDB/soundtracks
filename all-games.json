@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T06:25:53.362Z",
-  "total_soundtracks": 5796,
+  "generated_at": "2027-01-01T06:36:01.498Z",
+  "total_soundtracks": 5799,
   "games": [
     {
       "igdb_id": 292844,
@@ -44594,6 +44594,19 @@
       ]
     },
     {
+      "igdb_id": 243400,
+      "game_name": "Poly Bridge 3",
+      "game_url": "https://ostdb.net/games/poly-bridge-3",
+      "albums": [
+        {
+          "album_name": "Poly Bridge 3 (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6RZ5TzkkMkFmgs87IaB2ej",
+          "apple_music_url": "https://music.apple.com/us/album/poly-bridge-3-original-soundtrack/1690921752",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 368216,
       "game_name": "Poly-Vinyl Pests!",
       "game_url": "https://ostdb.net/games/poly-vinyl-pests",
@@ -56569,6 +56582,19 @@
       ]
     },
     {
+      "igdb_id": 243237,
+      "game_name": "Street Fighter III: 3rd Strike",
+      "game_url": "https://ostdb.net/games/street-fighter-iii-3rd-strike",
+      "albums": [
+        {
+          "album_name": "Street Fighter III 3rd  Strike (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/street-fighter-iii-3rd-strike-original-soundtrack/1086829691",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 8258,
       "game_name": "Street Fighter V",
       "game_url": "https://ostdb.net/games/street-fighter-v",
@@ -65698,6 +65724,19 @@
           "album_name": "TwinCop (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4yy7VlpfThAtNDGddTHWHe",
           "apple_music_url": "https://music.apple.com/us/album/twincop-original-game-soundtrack/1470562867",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 243425,
+      "game_name": "Twisted Lovestruck",
+      "game_url": "https://ostdb.net/games/twisted-lovestruck",
+      "albums": [
+        {
+          "album_name": "Twisted Lovestruck (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7KuDvPSmtw0svADSusLm05",
+          "apple_music_url": "https://music.apple.com/us/album/twisted-lovestruck-original-game-soundtrack/1796735298",
           "album_link_url": ""
         }
       ]
