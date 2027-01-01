@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T04:06:04.783Z",
-  "total_soundtracks": 5747,
+  "generated_at": "2027-01-01T04:16:06.141Z",
+  "total_soundtracks": 5751,
   "games": [
     {
       "igdb_id": 292844,
@@ -190,6 +190,19 @@
           "album_name": "1979 Revolution: Black Friday (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0BOZkpHdIigF2gkWvGGJ5Q",
           "apple_music_url": "https://music.apple.com/us/album/1979-revolution-black-friday-original-video-game-soundtrack/1110571808",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 247611,
+      "game_name": "1984",
+      "game_url": "https://ostdb.net/games/1984",
+      "albums": [
+        {
+          "album_name": "1984 (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/1984-original-soundtrack/1591667393",
           "album_link_url": ""
         }
       ]
@@ -2167,6 +2180,19 @@
           "album_name": "All You Need Is Help Soundtrack",
           "spotify_url": "https://open.spotify.com/album/7B2rd1fOiF7XKRjJlq7z0z",
           "apple_music_url": "https://music.apple.com/us/album/all-you-need-is-help-soundtrack/1769168346",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 247931,
+      "game_name": "Alnico Smithery",
+      "game_url": "https://ostdb.net/games/alnico-smithery",
+      "albums": [
+        {
+          "album_name": "Alnico Smithery (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1f4wmGObvI2xJeSlOINSV1",
+          "apple_music_url": "https://music.apple.com/us/album/alnico-smithery-original-game-soundtrack/1808808463",
           "album_link_url": ""
         }
       ]
@@ -9937,6 +9963,19 @@
           "album_name": "Cassiculus (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0aJRq3hX42WbYubuoxJkU9",
           "apple_music_url": "https://music.apple.com/us/album/cassiculus-original-video-game-soundtrack/1755239831",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 247958,
+      "game_name": "Cast Out Colony",
+      "game_url": "https://ostdb.net/games/cast-out-colony",
+      "albums": [
+        {
+          "album_name": "Cast Out Colony (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6FYHE4sKx1l6wFdNVnZrCT",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -70230,6 +70269,19 @@
           "album_name": "XIII (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5a1UMoP88KL9OUttrD15zu",
           "apple_music_url": "https://music.apple.com/us/album/xiii-original-game-soundtrack/1592198863",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 247946,
+      "game_name": "Xon",
+      "game_url": "https://ostdb.net/games/xon",
+      "albums": [
+        {
+          "album_name": "Xon (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0RHEWuW69OwJl82QGJVkNG",
+          "apple_music_url": "https://music.apple.com/us/album/xon-original-soundtrack/656458694",
           "album_link_url": ""
         }
       ]
