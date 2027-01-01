@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T04:16:06.141Z",
-  "total_soundtracks": 5751,
+  "generated_at": "2027-01-01T04:26:09.132Z",
+  "total_soundtracks": 5754,
   "games": [
     {
       "igdb_id": 292844,
@@ -8872,6 +8872,19 @@
           "album_name": "Bubsy: Paws on Fire! (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3iTZC2QlYzD0JcqF0MfGmB",
           "apple_music_url": "https://music.apple.com/us/album/bubsy-paws-on-fire-original-game-soundtrack/6813282428",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 247389,
+      "game_name": "Buccaneers",
+      "game_url": "https://ostdb.net/games/buccaneers",
+      "albums": [
+        {
+          "album_name": "Buccaneers! (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/171gh6pmn2P5E1fkbuTja0",
+          "apple_music_url": "https://music.apple.com/us/album/buccaneers-original-soundtrack/1652393634",
           "album_link_url": ""
         }
       ]
@@ -28027,6 +28040,19 @@
       ]
     },
     {
+      "igdb_id": 247357,
+      "game_name": "Hookscrap",
+      "game_url": "https://ostdb.net/games/hookscrap",
+      "albums": [
+        {
+          "album_name": "Hookscrap (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6x95eQIb3EGFu5Rkq8Fosr",
+          "apple_music_url": "https://music.apple.com/us/album/hookscrap-original-game-soundtrack/1683484294",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 95130,
       "game_name": "Hoppenhelm",
       "game_url": "https://ostdb.net/games/hoppenhelm",
@@ -42732,6 +42758,19 @@
           "album_name": "Pellet Packer: Cookie Crunch (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2QShSJjqmwKTD5LwRGF8U3",
           "apple_music_url": "https://music.apple.com/us/album/pellet-packer-cookie-crunch-original-game-soundtrack/1690137332",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 247764,
+      "game_name": "Penguin Noir",
+      "game_url": "https://ostdb.net/games/penguin-noir",
+      "albums": [
+        {
+          "album_name": "Penguin Noir Official Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/6s9uLV1tT1JalDVeHFAvPG",
+          "apple_music_url": "https://music.apple.com/us/album/penguin-noir-official-soundtrack-ep/1686505090",
           "album_link_url": ""
         }
       ]
