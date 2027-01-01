@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T01:36:00.237Z",
-  "total_soundtracks": 5683,
+  "generated_at": "2027-01-01T01:46:15.389Z",
+  "total_soundtracks": 5689,
   "games": [
     {
       "igdb_id": 292844,
@@ -1753,6 +1753,19 @@
           "album_name": "Airborne (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2GABnJo8lE6InpRVtz6XTX",
           "apple_music_url": "https://music.apple.com/us/album/airborne-original-game-soundtrack/1724064510",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 252769,
+      "game_name": "Airborne Empire",
+      "game_url": "https://ostdb.net/games/airborne-empire",
+      "albums": [
+        {
+          "album_name": "Airborne Empire (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6pLMilhT88mIsmCnOR6bdB",
+          "apple_music_url": "https://music.apple.com/us/album/airborne-empire-original-game-soundtrack/1891169373",
           "album_link_url": ""
         }
       ]
@@ -30702,6 +30715,19 @@
       ]
     },
     {
+      "igdb_id": 252847,
+      "game_name": "Kill it with Fire 2",
+      "game_url": "https://ostdb.net/games/kill-it-with-fire-2",
+      "albums": [
+        {
+          "album_name": "KILL IT WITH FIRE 2 (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2dG9lbjTPsucPvWGIeVVod",
+          "apple_music_url": "https://music.apple.com/us/album/kill-it-with-fire-2-original-video-game-soundtrack/1855167284",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 15745,
       "game_name": "Kill the Plumber",
       "game_url": "https://ostdb.net/games/kill-the-plumber",
@@ -33163,6 +33189,19 @@
           "album_name": "Loddlenaut (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3HP55FmPitKADIpg52TO4x",
           "apple_music_url": "https://music.apple.com/us/album/loddlenaut-original-game-soundtrack/1727645376",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 252774,
+      "game_name": "Loftia",
+      "game_url": "https://ostdb.net/games/loftia",
+      "albums": [
+        {
+          "album_name": "Loftia (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1qDqcIXIZZKTCE3Tj7T6Bn",
+          "apple_music_url": "https://music.apple.com/us/album/loftia-original-soundtrack/6827912842",
           "album_link_url": ""
         }
       ]
@@ -41202,6 +41241,19 @@
           "album_name": "Outta Gas (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4YLWff5n7rrGnhkV41QSII",
           "apple_music_url": "https://music.apple.com/us/album/outta-gas-original-game-soundtrack/1504575715",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 253175,
+      "game_name": "Outta Hand",
+      "game_url": "https://ostdb.net/games/outta-hand",
+      "albums": [
+        {
+          "album_name": "Outta Hand (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1B1m96DRa7uil0H1ijO6ik",
+          "apple_music_url": "https://music.apple.com/us/album/outta-hand-original-video-game-soundtrack/1757096866",
           "album_link_url": ""
         }
       ]
@@ -57185,6 +57237,19 @@
       ]
     },
     {
+      "igdb_id": 252784,
+      "game_name": "Tall Trails",
+      "game_url": "https://ostdb.net/games/tall-trails",
+      "albums": [
+        {
+          "album_name": "Tall Trails (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5IwedTsSyJr64pehMWu347",
+          "apple_music_url": "https://music.apple.com/us/album/tall-trails-original-soundtrack/1833018877",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 305702,
       "game_name": "Tamer: King of Dinosaurs",
       "game_url": "https://ostdb.net/games/tamer-king-of-dinosaurs",
@@ -63438,6 +63503,19 @@
           "album_name": "Tower of Shades (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/68jKmoQYHrNRcYIJpfsxp7",
           "apple_music_url": "https://music.apple.com/us/album/tower-of-shades-original-soundtrack/1676145301",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 252839,
+      "game_name": "Towerborne",
+      "game_url": "https://ostdb.net/games/towerborne",
+      "albums": [
+        {
+          "album_name": "Towerborne Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7fggdrXa2OjwmKMciHGCPM",
+          "apple_music_url": "https://music.apple.com/us/album/towerborne-original-soundtrack/1807264180",
           "album_link_url": ""
         }
       ]
