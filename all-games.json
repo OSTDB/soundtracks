@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T02:26:33.457Z",
-  "total_soundtracks": 5707,
+  "generated_at": "2027-01-01T02:36:34.306Z",
+  "total_soundtracks": 5714,
   "games": [
     {
       "igdb_id": 292844,
@@ -12011,6 +12011,19 @@
       ]
     },
     {
+      "igdb_id": 250805,
+      "game_name": "Corpse Master",
+      "game_url": "https://ostdb.net/games/corpse-master",
+      "albums": [
+        {
+          "album_name": "Corpse Master (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3upLHA9W1YWnOusAIwk1Lj",
+          "apple_music_url": "https://music.apple.com/us/album/corpse-master-original-game-soundtrack/1690664315",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 398638,
       "game_name": "Corsair Cove",
       "game_url": "https://ostdb.net/games/corsair-cove",
@@ -13058,6 +13071,19 @@
           "album_name": "Curse At Twilight: Thief of Souls (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0rHpeqp55RP2jFVkdhMdW4",
           "apple_music_url": "https://music.apple.com/us/album/curse-at-twilight-thief-of-souls-original-soundtrack/631599256",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 251390,
+      "game_name": "Cursed to Golf",
+      "game_url": "https://ostdb.net/games/cursed-to-golf",
+      "albums": [
+        {
+          "album_name": "Cursed To Golf (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0bTlpEYJxtds3h9qo31J5O",
+          "apple_music_url": "https://music.apple.com/us/album/cursed-to-golf-original-soundtrack/1638921985",
           "album_link_url": ""
         }
       ]
@@ -32883,6 +32909,19 @@
       ]
     },
     {
+      "igdb_id": 250824,
+      "game_name": "Liminal Space",
+      "game_url": "https://ostdb.net/games/liminal-space",
+      "albums": [
+        {
+          "album_name": "Liminal Space (Original Soundtrack: Vol. 1)",
+          "spotify_url": "https://open.spotify.com/album/55x2k1NSJk6NdEuPfY0Dkh",
+          "apple_music_url": "https://music.apple.com/us/album/liminal-space-original-soundtrack-vol-1/1690636983",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 262827,
       "game_name": "Lindwyrm",
       "game_url": "https://ostdb.net/games/lindwyrm",
@@ -42982,6 +43021,19 @@
       ]
     },
     {
+      "igdb_id": 250826,
+      "game_name": "Pixel Cafe",
+      "game_url": "https://ostdb.net/games/pixel-cafe",
+      "albums": [
+        {
+          "album_name": "Pixel Cafe (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3ekQUJIUt33buw0eKdAMCP",
+          "apple_music_url": "https://music.apple.com/us/album/pixel-cafe-original-soundtrack/1737569084",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 349712,
       "game_name": "Pixel Par",
       "game_url": "https://ostdb.net/games/pixel-par",
@@ -49479,6 +49531,19 @@
       ]
     },
     {
+      "igdb_id": 250820,
+      "game_name": "Schrott",
+      "game_url": "https://ostdb.net/games/schrott",
+      "albums": [
+        {
+          "album_name": "Schrott (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7JYiZbH4KF9LeeUb2RJvHE",
+          "apple_music_url": "https://music.apple.com/us/album/schrott-original-game-soundtrack-ep/6816203072",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 370891,
       "game_name": "Scopecreep",
       "game_url": "https://ostdb.net/games/scopecreep",
@@ -51563,6 +51628,19 @@
           "album_name": "Singularity",
           "spotify_url": "https://open.spotify.com/album/71jzI7W70aASd7bDIN2jxN",
           "apple_music_url": "https://music.apple.com/us/album/singularity/1766132162",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 251176,
+      "game_name": "Sinking Iron",
+      "game_url": "https://ostdb.net/games/sinking-iron",
+      "albums": [
+        {
+          "album_name": "Sinking Iron (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1ZbMCxkhZLiMuzVhvDEVfK",
+          "apple_music_url": "https://music.apple.com/us/album/sinking-iron-original-game-soundtrack-ep/1688440178",
           "album_link_url": ""
         }
       ]
@@ -69956,6 +70034,19 @@
           "album_name": "Yoku's Island Express (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/79GClNopPgpgKspD3zIFx1",
           "apple_music_url": "https://music.apple.com/us/album/yokus-island-express-original-video-game-soundtrack/1442716756",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 250985,
+      "game_name": "Yolk Heroes: A Long Tamago",
+      "game_url": "https://ostdb.net/games/yolk-heroes-a-long-tamago",
+      "albums": [
+        {
+          "album_name": "Yolk Heroes: A Long Tamago (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7a12cziLsqIj2enIvcfIJb",
+          "apple_music_url": "https://music.apple.com/us/album/yolk-heroes-a-long-tamago-original-game-soundtrack/1755756292",
           "album_link_url": ""
         }
       ]
