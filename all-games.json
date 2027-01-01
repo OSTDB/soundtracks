@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T04:26:09.132Z",
-  "total_soundtracks": 5754,
+  "generated_at": "2027-01-01T04:35:58.417Z",
+  "total_soundtracks": 5756,
   "games": [
     {
       "igdb_id": 292844,
@@ -36625,6 +36625,19 @@
       ]
     },
     {
+      "igdb_id": 247310,
+      "game_name": "Mind Over Magnet",
+      "game_url": "https://ostdb.net/games/mind-over-magnet",
+      "albums": [
+        {
+          "album_name": "Mind over Magnet (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0aMK7gSHmlm3PLhrqXu4Qo",
+          "apple_music_url": "https://music.apple.com/us/album/mind-over-magnet-original-game-soundtrack/1783839002",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 275333,
       "game_name": "Mindlock: The Apartment",
       "game_url": "https://ostdb.net/games/mindlock-the-apartment",
@@ -51271,6 +51284,19 @@
           "album_name": "Sheol Inferno (Original Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/23lpQSNao25aXSkyEs4Vvf",
           "apple_music_url": "https://music.apple.com/us/album/sheol-inferno-original-soundtrack-ep/1852298053",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 246758,
+      "game_name": "Shepherd's Crossing",
+      "game_url": "https://ostdb.net/games/shepherds-crossing",
+      "albums": [
+        {
+          "album_name": "Shepherd's Crossing Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/7ndp6mOIe5hLgc9a2yc0Fs",
+          "apple_music_url": "https://music.apple.com/us/album/shepherds-crossing-original-soundtrack/1731863462",
           "album_link_url": ""
         }
       ]
