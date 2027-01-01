@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T06:45:57.228Z",
-  "total_soundtracks": 5801,
+  "generated_at": "2027-01-01T06:56:13.699Z",
+  "total_soundtracks": 5804,
   "games": [
     {
       "igdb_id": 292844,
@@ -2882,6 +2882,19 @@
           "album_name": "Shine Beyond the Sky (\"Aniimo\"The Game Awards Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5zcqhr2NN4TiVh2ydl8TP2",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 242542,
+      "game_name": "Anima Reprise",
+      "game_url": "https://ostdb.net/games/anima-reprise",
+      "albums": [
+        {
+          "album_name": "Anima Reprise (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/72yB0OwsmWyFB37Wp9jG7e",
+          "apple_music_url": "https://music.apple.com/us/album/anima-reprise-original-game-soundtrack/1692839992",
           "album_link_url": ""
         }
       ]
@@ -43632,6 +43645,19 @@
       ]
     },
     {
+      "igdb_id": 242388,
+      "game_name": "Phantom: Phantom of Inferno",
+      "game_url": "https://ostdb.net/games/phantom-phantom-of-inferno",
+      "albums": [
+        {
+          "album_name": "Phantom -Phantom of Inferno- (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3FCp9fxqdVQGX1z62qUCCa",
+          "apple_music_url": "https://music.apple.com/us/album/phantom-phantom-of-inferno-original-soundtrack/1554033728",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 136805,
       "game_name": "Phoenotopia: Awakening",
       "game_url": "https://ostdb.net/games/phoenotopia-awakening",
@@ -52895,6 +52921,19 @@
           "album_name": "Skull Island: Rise of Kong (Original Soundtrack from the Video Game)",
           "spotify_url": "https://open.spotify.com/album/4AmdDxTcjt7AAPYaUEnqn3",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 242471,
+      "game_name": "Skullpogo",
+      "game_url": "https://ostdb.net/games/skullpogo",
+      "albums": [
+        {
+          "album_name": "SkullPogo: Original Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/3TFAPE78HQ0ud8s5YoiSZb",
+          "apple_music_url": "https://music.apple.com/us/album/skullpogo-original-soundtrack-ep/1125562345",
           "album_link_url": ""
         }
       ]
