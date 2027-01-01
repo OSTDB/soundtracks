@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T01:06:13.064Z",
-  "total_soundtracks": 5669,
+  "generated_at": "2027-01-01T01:16:08.237Z",
+  "total_soundtracks": 5673,
   "games": [
     {
       "igdb_id": 292844,
@@ -26451,6 +26451,19 @@
       ]
     },
     {
+      "igdb_id": 253959,
+      "game_name": "Hearts of Iron IV: Arms Against Tyranny",
+      "game_url": "https://ostdb.net/games/hearts-of-iron-iv-arms-against-tyranny",
+      "albums": [
+        {
+          "album_name": "Hearts of Iron IV - Arms Against Tyranny (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/271WSrr8fgD7wsThzMaCTD",
+          "apple_music_url": "https://music.apple.com/us/album/hearts-of-iron-iv-arms-against-tyranny-original-game/1789925328",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 322161,
       "game_name": "Hearts of Iron IV: Götterdämmerung",
       "game_url": "https://ostdb.net/games/hearts-of-iron-iv-gotterdammerung",
@@ -41406,6 +41419,19 @@
       ]
     },
     {
+      "igdb_id": 253876,
+      "game_name": "Pale Coins",
+      "game_url": "https://ostdb.net/games/pale-coins",
+      "albums": [
+        {
+          "album_name": "Pale Coins (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1lYDHjskCFqHLZ77kUF5Oc",
+          "apple_music_url": "https://music.apple.com/us/album/pale-coins-original-video-game-soundtrack/1856666696",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 151467,
       "game_name": "Palia",
       "game_url": "https://ostdb.net/games/palia",
@@ -45781,6 +45807,19 @@
       ]
     },
     {
+      "igdb_id": 253860,
+      "game_name": "Red Ops: The First Infection",
+      "game_url": "https://ostdb.net/games/red-ops-the-first-infection",
+      "albums": [
+        {
+          "album_name": "Red Ops: The First Infection (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1u9x4opwAji0JyV6uQ23Tb",
+          "apple_music_url": "https://music.apple.com/us/album/red-ops-the-first-infection-official-soundtrack/1786190980",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 291178,
       "game_name": "Red Planet Rampage",
       "game_url": "https://ostdb.net/games/red-planet-rampage",
@@ -46774,6 +46813,19 @@
           "album_name": "Resultare (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/463z5OKfZYESsbhdPE6nso",
           "apple_music_url": "https://music.apple.com/us/album/resultare-original-game-soundtrack-ep/1882478232",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 253749,
+      "game_name": "Retrograde",
+      "game_url": "https://ostdb.net/games/retrograde",
+      "albums": [
+        {
+          "album_name": "Retrograde (Original Game Soundtrack) [Volumen 1]",
+          "spotify_url": "https://open.spotify.com/album/7pWz93n2OAzg8zYAFlgOse",
+          "apple_music_url": "https://music.apple.com/us/album/retrograde-original-game-soundtrack-volumen-1/6815375071",
           "album_link_url": ""
         }
       ]
