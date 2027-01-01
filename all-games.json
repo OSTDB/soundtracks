@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T00:36:08.818Z",
-  "total_soundtracks": 5656,
+  "generated_at": "2027-01-01T00:45:56.664Z",
+  "total_soundtracks": 5658,
   "games": [
     {
       "igdb_id": 292844,
@@ -18421,6 +18421,19 @@
           "album_name": "Endless Legend: Tempest (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1uKbWmL65wyBk7FxqtnZHq",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 255506,
+      "game_name": "Endless Space 2: Definitive Edition",
+      "game_url": "https://ostdb.net/games/endless-space-2-definitive-edition",
+      "albums": [
+        {
+          "album_name": "Endless Space 2: Definitive Edition (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2Wk6gYRas8mzBvy4LYWEPn",
+          "apple_music_url": "https://music.apple.com/us/album/endless-space-2-definitive-edition-original-game-soundtrack/1552448768",
           "album_link_url": ""
         }
       ]
@@ -43107,6 +43120,19 @@
           "album_name": "Poco (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3adjcyDlPxYCiAQ6PwkqED",
           "apple_music_url": "https://music.apple.com/us/album/poco-original-game-soundtrack/1819267421",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 255471,
+      "game_name": "Poetry in Purgatory",
+      "game_url": "https://ostdb.net/games/poetry-in-purgatory",
+      "albums": [
+        {
+          "album_name": "Poetry in Purgatory (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1i6SVedV74IBir48JpNhXC",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
