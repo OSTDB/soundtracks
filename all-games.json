@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T01:26:21.070Z",
-  "total_soundtracks": 5680,
+  "generated_at": "2027-01-01T01:36:00.237Z",
+  "total_soundtracks": 5683,
   "games": [
     {
       "igdb_id": 292844,
@@ -26781,6 +26781,19 @@
       ]
     },
     {
+      "igdb_id": 253440,
+      "game_name": "Hell Trigger",
+      "game_url": "https://ostdb.net/games/hell-trigger",
+      "albums": [
+        {
+          "album_name": "HELL TRIGGER (The Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/78h3Fv6LUJEn6RNsNGMuYE",
+          "apple_music_url": "https://music.apple.com/us/album/hell-trigger-the-official-soundtrack/1692386453",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 399052,
       "game_name": "Hell Wait",
       "game_url": "https://ostdb.net/games/hell-wait",
@@ -30509,6 +30522,19 @@
           "album_name": "Katanegai Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1RxALW70dzb4iXG3wRDzs0",
           "apple_music_url": "https://music.apple.com/us/album/katanegai-original-soundtrack/1874250368",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 253028,
+      "game_name": "Katanirvana",
+      "game_url": "https://ostdb.net/games/katanirvana",
+      "albums": [
+        {
+          "album_name": "Katanirvana (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3jPR5GyquspgJUA0oQvygD",
+          "apple_music_url": "https://music.apple.com/us/album/katanirvana-original-game-soundtrack-ep/1637344621",
           "album_link_url": ""
         }
       ]
@@ -63439,6 +63465,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/town-to-city-original-game-soundtrack/1835718039?uo=4",
           "album_link_url": "https://album.link/i/1835718039"
+        }
+      ]
+    },
+    {
+      "igdb_id": 253387,
+      "game_name": "Toy Shire",
+      "game_url": "https://ostdb.net/games/toy-shire",
+      "albums": [
+        {
+          "album_name": "Toy Shire (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/47kBXoZayenLx1m8dtlJ0y",
+          "apple_music_url": "https://music.apple.com/us/album/toy-shire-original-game-soundtrack/1770644944",
+          "album_link_url": ""
         }
       ]
     },
