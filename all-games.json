@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T01:16:08.237Z",
-  "total_soundtracks": 5673,
+  "generated_at": "2027-01-01T01:26:21.070Z",
+  "total_soundtracks": 5680,
   "games": [
     {
       "igdb_id": 292844,
@@ -4999,6 +4999,19 @@
           "album_name": "Azimuth (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4D1F5P5wxqPPqRDAy0Mss0",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 253641,
+      "game_name": "Azoove",
+      "game_url": "https://ostdb.net/games/azoove",
+      "albums": [
+        {
+          "album_name": "Azoove (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3qUogrSmczxpLHmGa36wFC",
+          "apple_music_url": "https://music.apple.com/us/album/azoove-original-video-game-soundtrack/1816458125",
           "album_link_url": ""
         }
       ]
@@ -13144,6 +13157,19 @@
       ]
     },
     {
+      "igdb_id": 253326,
+      "game_name": "CyberThreat",
+      "game_url": "https://ostdb.net/games/cyberthreat",
+      "albums": [
+        {
+          "album_name": "Cyberthreat (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/1qzJb29sXfmUQEVo1KjQe5",
+          "apple_music_url": "https://music.apple.com/us/album/cyberthreat-original-game-soundtrack-ep/1672818215",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 369840,
       "game_name": "D-topia",
       "game_url": "https://ostdb.net/games/d-topia",
@@ -15449,6 +15475,19 @@
       ]
     },
     {
+      "igdb_id": 253578,
+      "game_name": "Dimhaven: The Lost Source",
+      "game_url": "https://ostdb.net/games/dimhaven-the-lost-source",
+      "albums": [
+        {
+          "album_name": "Dimhaven: The Lost Source (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2eh6DIY6KA72fnGGU5iU8F",
+          "apple_music_url": "https://music.apple.com/us/album/dimhaven-the-lost-source-original-game-soundtrack/6784746197",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 3027,
       "game_name": "Dino Crisis",
       "game_url": "https://ostdb.net/games/dino-crisis",
@@ -17106,6 +17145,19 @@
           "album_name": "Duck Detective (The Secret Salami Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0s73kUkRzWLExSX7wQMIz9",
           "apple_music_url": "https://music.apple.com/us/album/duck-detective-the-secret-salami-original-soundtrack/1817553039",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 253309,
+      "game_name": "Duck Life 9: The Flock",
+      "game_url": "https://ostdb.net/games/duck-life-9-the-flock",
+      "albums": [
+        {
+          "album_name": "Duck Life 9: The Flock (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6B7SJ9y1NRT4lGfQJAzktK",
+          "apple_music_url": "https://music.apple.com/us/album/duck-life-9-the-flock-original-soundtrack/6829944905",
           "album_link_url": ""
         }
       ]
@@ -20300,6 +20352,19 @@
           "album_name": "Featherfall (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7H8sjdValBRajmuzk3l5ks",
           "apple_music_url": "https://music.apple.com/us/album/featherfall-original-game-soundtrack/1614943044",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 253636,
+      "game_name": "Feeble Light",
+      "game_url": "https://ostdb.net/games/feeble-light",
+      "albums": [
+        {
+          "album_name": "Feeble Light (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0fPb9uBMPp5ELwnX3jybye",
+          "apple_music_url": "https://music.apple.com/us/album/feeble-light-original-game-soundtrack/1695936253",
           "album_link_url": ""
         }
       ]
@@ -41181,6 +41246,19 @@
       ]
     },
     {
+      "igdb_id": 253599,
+      "game_name": "Overhours",
+      "game_url": "https://ostdb.net/games/overhours",
+      "albums": [
+        {
+          "album_name": "Overhours (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7hzY6ZtqBA2zzLT3Xcc2yP",
+          "apple_music_url": "https://music.apple.com/us/album/overhours-original-game-soundtrack-ep/6833848637",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 33363,
       "game_name": "Overload",
       "game_url": "https://ostdb.net/games/overload",
@@ -60399,6 +60477,19 @@
           "album_name": "The Mighty Quest for Epic Loot (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/73fjTSI7KOkMhAZRYcEiAI",
           "apple_music_url": "https://music.apple.com/us/album/the-mighty-quest-for-epic-loot-original-game-soundtrack/1593859658",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 253605,
+      "game_name": "The Mildew Children",
+      "game_url": "https://ostdb.net/games/the-mildew-children",
+      "albums": [
+        {
+          "album_name": "The Mildew Children (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1p8ovWPHbtZUBbZAedbIGH",
+          "apple_music_url": "https://music.apple.com/us/album/the-mildew-children-original-game-soundtrack/1745368368",
           "album_link_url": ""
         }
       ]
