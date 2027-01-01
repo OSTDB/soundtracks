@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T03:55:53.968Z",
-  "total_soundtracks": 5743,
+  "generated_at": "2027-01-01T04:06:04.783Z",
+  "total_soundtracks": 5747,
   "games": [
     {
       "igdb_id": 292844,
@@ -4766,6 +4766,19 @@
           "album_name": "Austen Translation (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/51nxyVu8SQwhDdWECJ09R1",
           "apple_music_url": "https://music.apple.com/us/album/austen-translation-original-game-soundtrack/1580635807",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 247788,
+      "game_name": "Autarkis",
+      "game_url": "https://ostdb.net/games/autarkis",
+      "albums": [
+        {
+          "album_name": "Autarkis (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6v8EWDREe4ASTdyeiZ6wWs",
+          "apple_music_url": "https://music.apple.com/us/album/autarkis-original-game-soundtrack/1812649583",
           "album_link_url": ""
         }
       ]
@@ -16898,6 +16911,19 @@
           "album_name": "DRAGON SPIRIT Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1wvA0HkdEdN5E5Jxyv0QNm",
           "apple_music_url": "https://music.apple.com/us/album/dragon-spirit-original-soundtrack/1706255048",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 247827,
+      "game_name": "Dragon Uprising Online",
+      "game_url": "https://ostdb.net/games/dragon-uprising-online",
+      "albums": [
+        {
+          "album_name": "DRAGON UPRISING ONLINE (Original Game Soundtrack, Vol.1)",
+          "spotify_url": "https://open.spotify.com/album/5IhIvzRJsqyC0mT82WXbfO",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -40877,6 +40903,19 @@
       ]
     },
     {
+      "igdb_id": 247864,
+      "game_name": "On the Wind's Breath",
+      "game_url": "https://ostdb.net/games/on-the-winds-breath",
+      "albums": [
+        {
+          "album_name": "On the Wind's Breath (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1tRse3b5S0FrLP6yOL2wrC",
+          "apple_music_url": "https://music.apple.com/us/album/on-the-winds-breath-original-game-soundtrack/1838473272",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 276507,
       "game_name": "On Your Tail",
       "game_url": "https://ostdb.net/games/on-your-tail",
@@ -41838,6 +41877,19 @@
           "album_name": "Overwatch Collector's Edition Soundtrack",
           "spotify_url": "https://open.spotify.com/album/73SENSYPOTAeBUy7LDvBtr",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 247790,
+      "game_name": "Owinka Shooter 2",
+      "game_url": "https://ostdb.net/games/owinka-shooter-2",
+      "albums": [
+        {
+          "album_name": "Owinka Shooter 2 (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7vtIQWIdsuBTUiUNiT6oSr",
+          "apple_music_url": "https://music.apple.com/us/album/owinka-shooter-2-original-game-soundtrack/1745704429",
           "album_link_url": ""
         }
       ]
