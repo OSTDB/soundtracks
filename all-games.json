@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T06:06:14.790Z",
-  "total_soundtracks": 5791,
+  "generated_at": "2027-01-01T06:16:17.428Z",
+  "total_soundtracks": 5795,
   "games": [
     {
       "igdb_id": 292844,
@@ -7016,6 +7016,19 @@
           "album_name": "BIRDCAGE Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1DJve6NFs8GSf8xXsD0QcW",
           "apple_music_url": "https://music.apple.com/us/album/birdcage-original-soundtrack/1846107649",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244074,
+      "game_name": "Birdie Wing: Golf Girls' Story",
+      "game_url": "https://ostdb.net/games/birdie-wing-golf-girls-story",
+      "albums": [
+        {
+          "album_name": "BIRDIE WING -Golf Girls’ Story- (ORIGINAL SOUNDTRACK) Vol.2",
+          "spotify_url": "https://open.spotify.com/album/5sqvF4oRgzQ8PAawVOkOUr",
+          "apple_music_url": "https://music.apple.com/us/album/birdie-wing-golf-girls-story-original-soundtrack-vol-2/1733450449",
           "album_link_url": ""
         }
       ]
@@ -15490,6 +15503,19 @@
           "album_name": "DEVIL MAY CRY 5 Original SoundTrack",
           "spotify_url": "https://open.spotify.com/album/57bqKQ5YarXCm4BB9dwBOW",
           "apple_music_url": "https://music.apple.com/us/album/devil-may-cry-5-original-soundtrack/1455566901",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244014,
+      "game_name": "Devil's Dive",
+      "game_url": "https://ostdb.net/games/devils-dive",
+      "albums": [
+        {
+          "album_name": "Devil's Dive (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6JzltNe6imStTgGGPjD3NC",
+          "apple_music_url": "https://music.apple.com/us/album/devils-dive-original-game-soundtrack/1696374223",
           "album_link_url": ""
         }
       ]
@@ -45019,6 +45045,19 @@
       ]
     },
     {
+      "igdb_id": 243924,
+      "game_name": "Primal Planet",
+      "game_url": "https://ostdb.net/games/primal-planet",
+      "albums": [
+        {
+          "album_name": "Primal Planet (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0sL1OwpXtyJP9GciDIDJIL",
+          "apple_music_url": "https://music.apple.com/us/album/primal-planet-original-soundtrack/1826910929",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 317541,
       "game_name": "Primordialis",
       "game_url": "https://ostdb.net/games/primordialis",
@@ -50920,6 +50959,19 @@
           "album_name": "Semblance (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0xGuiy6cKowH6e18bkkPXq",
           "apple_music_url": "https://music.apple.com/us/album/semblance-original-soundtrack/1438275956",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 244019,
+      "game_name": "Sentinels of Earth-Prime",
+      "game_url": "https://ostdb.net/games/sentinels-of-earth-prime",
+      "albums": [
+        {
+          "album_name": "Sentinels of Earth-Prime (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5JFzdfaougFKRrLq1rrxol",
+          "apple_music_url": "https://music.apple.com/us/album/sentinels-of-earth-prime-original-game-soundtrack/1769290542",
           "album_link_url": ""
         }
       ]
