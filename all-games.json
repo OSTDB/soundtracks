@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T02:16:19.331Z",
-  "total_soundtracks": 5700,
+  "generated_at": "2027-01-01T02:26:33.457Z",
+  "total_soundtracks": 5707,
   "games": [
     {
       "igdb_id": 292844,
@@ -11368,6 +11368,19 @@
       ]
     },
     {
+      "igdb_id": 251853,
+      "game_name": "Code Zodiac",
+      "game_url": "https://ostdb.net/games/code-zodiac",
+      "albums": [
+        {
+          "album_name": "Code Zodiac Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0Zvdi5gIb7C1ykBwgZKnuF",
+          "apple_music_url": "https://music.apple.com/us/album/code-zodiac-original-soundtrack/1733737904",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 56697,
       "game_name": "Coffee Crisis",
       "game_url": "https://ostdb.net/games/coffee-crisis",
@@ -18343,6 +18356,19 @@
           "album_name": "Embers of Mana (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7hE2Dp9p2UWY9JdaibOuSb",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 251268,
+      "game_name": "Emerald Wasp",
+      "game_url": "https://ostdb.net/games/emerald-wasp",
+      "albums": [
+        {
+          "album_name": "Emerald Wasp (Original Game Soundtrack) - EP",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/emerald-wasp-original-game-soundtrack-ep/1683102221",
           "album_link_url": ""
         }
       ]
@@ -28087,6 +28113,19 @@
           "album_name": "Hozy (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/466XBKuQlhq2gviZuhPC6N",
           "apple_music_url": "https://music.apple.com/us/album/hozy-original-game-soundtrack/6814505460",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 251534,
+      "game_name": "Human or Not?",
+      "game_url": "https://ostdb.net/games/human-or-not",
+      "albums": [
+        {
+          "album_name": "Human or Not? (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2EdjrouctCQdzWhfaQOfvV",
+          "apple_music_url": "https://music.apple.com/us/album/human-or-not-original-game-soundtrack/6841231311",
           "album_link_url": ""
         }
       ]
@@ -42839,6 +42878,19 @@
       ]
     },
     {
+      "igdb_id": 251865,
+      "game_name": "Pilo and the Holobook",
+      "game_url": "https://ostdb.net/games/pilo-and-the-holobook",
+      "albums": [
+        {
+          "album_name": "Pilo and the Holobook (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4y1rTidb3evL2kJLV1fXeo",
+          "apple_music_url": "https://music.apple.com/us/album/pilo-and-the-holobook-original-video-game-soundtrack/1803179682",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 278785,
       "game_name": "Pinball Spire",
       "game_url": "https://ostdb.net/games/pinball-spire",
@@ -45104,6 +45156,19 @@
           "album_name": "Rabi-Ribi Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1KmfnFZ52ZvNXnNh8RfVPT",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 251558,
+      "game_name": "Racket Club",
+      "game_url": "https://ostdb.net/games/racket-club",
+      "albums": [
+        {
+          "album_name": "Racket Club (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7f2ekuyete08ZFfhxA2c0M",
+          "apple_music_url": "https://music.apple.com/us/album/racket-club-original-game-soundtrack/1731022535",
           "album_link_url": ""
         }
       ]
@@ -61872,6 +61937,19 @@
       ]
     },
     {
+      "igdb_id": 251637,
+      "game_name": "The Wanderer: Frankenstein’s Creature",
+      "game_url": "https://ostdb.net/games/the-wanderer-frankenstein-s-creature",
+      "albums": [
+        {
+          "album_name": "The Wanderer: Frankenstein’s Creature (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5WXqZRQTpQUss2BgN2LdEF",
+          "apple_music_url": "https://music.apple.com/us/album/the-wanderer-frankensteins-creature-original-soundtrack/1530635822",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 140669,
       "game_name": "The Wandering Village",
       "game_url": "https://ostdb.net/games/the-wandering-village",
@@ -65854,6 +65932,19 @@
           "album_name": "Vampire: The Masquerade - Bloodlines 2 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4frosi4f327peOOCTIwX3F",
           "apple_music_url": "https://music.apple.com/us/album/vampire-the-masquerade-bloodlines-2-original-soundtrack/1846703170",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 251559,
+      "game_name": "Vampire: The Masquerade - Justice",
+      "game_url": "https://ostdb.net/games/vampire-the-masquerade-justice",
+      "albums": [
+        {
+          "album_name": "Vampire: The Masquerade Justice (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0RhTOhHfX5TvnCq662jDd2",
+          "apple_music_url": "https://music.apple.com/us/album/vampire-the-masquerade-justice-original-soundtrack/1737151593",
           "album_link_url": ""
         }
       ]
