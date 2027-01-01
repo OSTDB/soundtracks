@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T04:46:04.341Z",
-  "total_soundtracks": 5758,
+  "generated_at": "2027-01-01T04:55:53.458Z",
+  "total_soundtracks": 5759,
   "games": [
     {
       "igdb_id": 292844,
@@ -22834,6 +22834,19 @@
           "album_name": "Fright Train (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2gWiXU66862EDYWjMszLbx",
           "apple_music_url": "https://music.apple.com/us/album/fright-train-original-soundtrack/6817176634",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 246030,
+      "game_name": "Frog Island",
+      "game_url": "https://ostdb.net/games/frog-island",
+      "albums": [
+        {
+          "album_name": "Frog Island (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0c7mdSZ5MbnkuCm5eCTPDM",
+          "apple_music_url": "https://music.apple.com/us/album/frog-island-original-soundtrack/6801463429",
           "album_link_url": ""
         }
       ]
