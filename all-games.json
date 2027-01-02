@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T06:16:01.920Z",
-  "total_soundtracks": 5930,
+  "generated_at": "2027-01-02T06:31:12.452Z",
+  "total_soundtracks": 5936,
   "games": [
     {
       "igdb_id": 292844,
@@ -9072,6 +9072,19 @@
       ]
     },
     {
+      "igdb_id": 226014,
+      "game_name": "Broken Lens",
+      "game_url": "https://ostdb.net/games/broken-lens",
+      "albums": [
+        {
+          "album_name": "Broken Lens (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/42b03zwc08wfOWxNdgtv6U",
+          "apple_music_url": "https://music.apple.com/us/album/broken-lens-original-video-game-soundtrack/1762122474",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 249607,
       "game_name": "Broken Minds",
       "game_url": "https://ostdb.net/games/broken-minds",
@@ -15210,6 +15223,19 @@
           "album_name": "Deep Rock Galactic: Rogue Core (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7lrkyI2ucbtxYTdf1v8PZd",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 226011,
+      "game_name": "Deep Sleep: Labyrinth of the Forsaken",
+      "game_url": "https://ostdb.net/games/deep-sleep-labyrinth-of-the-forsaken",
+      "albums": [
+        {
+          "album_name": "Deep Sleep: Labyrinth of the Forsaken (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2WJJaetWmrWcbwR2RQPGbs",
+          "apple_music_url": "https://music.apple.com/us/album/deep-sleep-labyrinth-of-the-forsaken-original-video/1835006151",
           "album_link_url": ""
         }
       ]
@@ -41711,6 +41737,19 @@
       ]
     },
     {
+      "igdb_id": 226030,
+      "game_name": "Nuclear Option",
+      "game_url": "https://ostdb.net/games/nuclear-option",
+      "albums": [
+        {
+          "album_name": "Nuclear Option (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7pkGqpTf3CxjIMXTg123kz",
+          "apple_music_url": "https://music.apple.com/us/album/nuclear-option-original-video-game-soundtrack/1752946598",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 3227,
       "game_name": "Nuclear Throne",
       "game_url": "https://ostdb.net/games/nuclear-throne",
@@ -41784,6 +41823,19 @@
           "album_name": "NUTS (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/751xxVyu3rT1y0RJiB6dWP",
           "apple_music_url": "https://music.apple.com/us/album/nuts-original-video-game-soundtrack/1552903753",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 226129,
+      "game_name": "O2Jam Online",
+      "game_url": "https://ostdb.net/games/o2jam-online",
+      "albums": [
+        {
+          "album_name": "O2Jam Online (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3TButr8iGcxiLNRAu2kYaD",
+          "apple_music_url": "https://music.apple.com/us/album/o2jam-online-original-soundtrack/1835867193",
           "album_link_url": ""
         }
       ]
@@ -45718,6 +45770,19 @@
           "album_name": "Pop'n TwinBee (Original Game Soundtrack SNES)",
           "spotify_url": "https://open.spotify.com/album/42y2HEYCtyKf1yTkcW5LQ1",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 226021,
+      "game_name": "Popcorn Rocket",
+      "game_url": "https://ostdb.net/games/popcorn-rocket",
+      "albums": [
+        {
+          "album_name": "Popcorn Rocket (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7bPtNm8aOSX7D7rwuWh5ak",
+          "apple_music_url": "https://music.apple.com/us/album/popcorn-rocket-original-game-soundtrack/1706183953",
           "album_link_url": ""
         }
       ]
@@ -53338,6 +53403,19 @@
           "album_name": "Shrot soundtrack",
           "spotify_url": "https://open.spotify.com/album/357xltaXFjiPOMS73wZ52M",
           "apple_music_url": "https://music.apple.com/us/album/shrot-soundtrack/1752813298",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 226023,
+      "game_name": "Shuffle Tactics",
+      "game_url": "https://ostdb.net/games/shuffle-tactics",
+      "albums": [
+        {
+          "album_name": "Shuffle Tactics (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0FqGhe940pHMZZD5Bf8T9g",
+          "apple_music_url": "https://music.apple.com/us/album/shuffle-tactics-original-game-soundtrack/1844978211",
           "album_link_url": ""
         }
       ]
