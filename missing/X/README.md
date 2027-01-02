@@ -14,7 +14,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X Defense: Timing TD | 288436 | [288436-x-defense-timing-td.json](./288436-x-defense-timing-td.json) |
 | X Drive | 40537 | [40537-x-drive.json](./40537-x-drive.json) |
 | X Falling Sand | 152039 | [152039-x-falling-sand.json](./152039-x-falling-sand.json) |
-| X Games Snow Boarder | 125783 | [125783-x-games-snow-boarder.json](./125783-x-games-snow-boarder.json) |
 | X Japan - Virtual Shock 001 | 94710 | [94710-x-japan-virtual-shock-001.json](./94710-x-japan-virtual-shock-001.json) |
 | X Multiply | 12271 | [12271-x-multiply.json](./12271-x-multiply.json) |
 | X Mutation | 290924 | [290924-x-mutation.json](./290924-x-mutation.json) |
@@ -33,7 +32,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X Space | 435210 | [435210-x-space.json](./435210-x-space.json) |
 | X Stacking | 89545 | [89545-x-stacking.json](./89545-x-stacking.json) |
 | X the Hyper Ball | 73983 | [73983-x-the-hyper-ball.json](./73983-x-the-hyper-ball.json) |
-| X Wars Deluxe | 121554 | [121554-x-wars-deluxe.json](./121554-x-wars-deluxe.json) |
 | X_Purrsonline_X | 176734 | [176734-x-purrsonline-x.json](./176734-x-purrsonline-x.json) |
 | X-15 Alpha Mission | 40934 | [40934-x-15-alpha-mission.json](./40934-x-15-alpha-mission.json) |
 | X-Blades | 7256 | [7256-x-blades.json](./7256-x-blades.json) |
@@ -67,7 +65,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Men | 80408 | [80408-x-men.json](./80408-x-men.json) |
 | X-Men | 81251 | [81251-x-men.json](./81251-x-men.json) |
 | X-Men 2: Clone Wars | 9161 | [9161-x-men-2-clone-wars.json](./9161-x-men-2-clone-wars.json) |
-| X-Men Cartoon Maker | 130739 | [130739-x-men-cartoon-maker.json](./130739-x-men-cartoon-maker.json) |
 | X-Men II: The Fall of the Mutants | 50262 | [50262-x-men-ii-the-fall-of-the-mutants.json](./50262-x-men-ii-the-fall-of-the-mutants.json) |
 | X-Men Legends | 4575 | [4575-x-men-legends.json](./4575-x-men-legends.json) |
 | X-Men Legends II: Rise of Apocalypse | 44495 | [44495-x-men-legends-ii-rise-of-apocalypse.json](./44495-x-men-legends-ii-rise-of-apocalypse.json) |
@@ -172,9 +169,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Morph: Defense - Last Bastion | 170774 | [170774-x-morph-defense-last-bastion.json](./170774-x-morph-defense-last-bastion.json) |
 | X-Morph: Defense - Survival of the Fittest | 170775 | [170775-x-morph-defense-survival-of-the-fittest.json](./170775-x-morph-defense-survival-of-the-fittest.json) |
 | X-Morph: Defense Complete Edition | 111838 | [111838-x-morph-defense-complete-edition.json](./111838-x-morph-defense-complete-edition.json) |
-| X-Moto | 122757 | [122757-x-moto.json](./122757-x-moto.json) |
 | X-Motor Racing | 50110 | [50110-x-motor-racing.json](./50110-x-motor-racing.json) |
-| X-Noir | 124598 | [124598-x-noir.json](./124598-x-noir.json) |
 | X-Out | 12631 | [12631-x-out.json](./12631-x-out.json) |
 | X-Out: Resurfaced | 312309 | [312309-x-out-resurfaced.json](./312309-x-out-resurfaced.json) |
 | X-Perts | 46684 | [46684-x-perts.json](./46684-x-perts.json) |
@@ -218,14 +213,12 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X-Sports | 231105 | [231105-x-sports.json](./231105-x-sports.json) |
 | X-Squad | 19423 | [19423-x-squad.json](./19423-x-squad.json) |
 | X-Tactics | 19482 | [19482-x-tactics.json](./19482-x-tactics.json) |
-| X-Team | 127631 | [127631-x-team.json](./127631-x-team.json) |
 | X-Tension | 9317 | [9317-x-tension.json](./9317-x-tension.json) |
 | X-Town 3D game | 96124 | [96124-x-town-3d-game.json](./96124-x-town-3d-game.json) |
 | X-Treme Express | 44696 | [44696-x-treme-express.json](./44696-x-treme-express.json) |
 | X-treme Quads | 66924 | [66924-x-treme-quads.json](./66924-x-treme-quads.json) |
 | X-War | 312515 | [312515-x-war.json](./312515-x-war.json) |
 | X-war: Clash of Zombies | 101218 | [101218-x-war-clash-of-zombies.json](./101218-x-war-clash-of-zombies.json) |
-| X-Wars: Clash of Zombies | 124339 | [124339-x-wars-clash-of-zombies.json](./124339-x-wars-clash-of-zombies.json) |
 | X-Zero | 181210 | [181210-x-zero.json](./181210-x-zero.json) |
 | X-Zone | 42647 | [42647-x-zone.json](./42647-x-zone.json) |
 | X, y, zed | 179875 | [179875-x-y-zed.json](./179875-x-y-zed.json) |
@@ -233,8 +226,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X: Card of Fate | 37348 | [37348-x-card-of-fate.json](./37348-x-card-of-fate.json) |
 | X: Gold | 51776 | [51776-x-gold.json](./51776-x-gold.json) |
 | X.A.O.C Online | 81539 | [81539-x-a-o-c-online.json](./81539-x-a-o-c-online.json) |
-| X's & O's | 131129 | [131129-xs-and-os.json](./131129-xs-and-os.json) |
-| X*L*C*R: Squiggly Snake II | 128471 | [128471-x-l-c-r-squiggly-snake-ii.json](./128471-x-l-c-r-squiggly-snake-ii.json) |
 | X+X the game | 27061 | [27061-x-x-the-game.json](./27061-x-x-the-game.json) |
 | X10 | 307828 | [307828-x10.json](./307828-x10.json) |
 | X2 | 79811 | [79811-x2.json](./79811-x2.json) |
@@ -249,9 +240,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | X3: Terran Conflict | 9320 | [9320-x3-terran-conflict.json](./9320-x3-terran-conflict.json) |
 | X3: Terran War Pack | 155207 | [155207-x3-terran-war-pack.json](./155207-x3-terran-war-pack.json) |
 | X4: Cradle of Humanity | 155196 | [155196-x4-cradle-of-humanity.json](./155196-x4-cradle-of-humanity.json) |
-| X4: Foundations - Collector's Edition | 124803 | [124803-x4-foundations-collectors-edition.json](./124803-x4-foundations-collectors-edition.json) |
 | X4: Foundations - Diplomacy Update | 339616 | [339616-x4-foundations-diplomacy-update.json](./339616-x4-foundations-diplomacy-update.json) |
-| X4: Kingdom End | 230806 | [230806-x4-kingdom-end.json](./230806-x4-kingdom-end.json) |
 | X4: Split Vendetta | 124814 | [124814-x4-split-vendetta.json](./124814-x4-split-vendetta.json) |
 | X8: Japan Only Version | 277508 | [277508-x8-japan-only-version.json](./277508-x8-japan-only-version.json) |
 | XA: Contra Los Cuatreros Galácticos | 159012 | [159012-xa-contra-los-cuatreros-galacticos.json](./159012-xa-contra-los-cuatreros-galacticos.json) |
@@ -273,7 +262,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xanadu II | 37640 | [37640-xanadu-ii.json](./37640-xanadu-ii.json) |
 | Xanadu Next | 6296 | [6296-xanadu-next.json](./6296-xanadu-next.json) |
 | Xanadu Scenario II | 62583 | [62583-xanadu-scenario-ii.json](./62583-xanadu-scenario-ii.json) |
-| Xander the Monster Morpher: Universe Breaker | 120983 | [120983-xander-the-monster-morpher-universe-breaker.json](./120983-xander-the-monster-morpher-universe-breaker.json) |
 | Xander: 7-Shot | 337108 | [337108-xander-7-shot.json](./337108-xander-7-shot.json) |
 | Xangel | 181044 | [181044-xangel.json](./181044-xangel.json) |
 | Xanguito Aventura | 150763 | [150763-xanguito-aventura.json](./150763-xanguito-aventura.json) |
@@ -293,7 +281,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xatrom Command | 272711 | [272711-xatrom-command.json](./272711-xatrom-command.json) |
 | Xavian | 288456 | [288456-xavian.json](./288456-xavian.json) |
 | Xavier | 84959 | [84959-xavier.json](./84959-xavier.json) |
-| XaviX Baseball | 131489 | [131489-xavix-baseball.json](./131489-xavix-baseball.json) |
 | Xavix Bowling | 267372 | [267372-xavix-bowling.json](./267372-xavix-bowling.json) |
 | Xaxa Machine | 270503 | [270503-xaxa-machine.json](./270503-xaxa-machine.json) |
 | XBall | 337927 | [337927-xball.json](./337927-xball.json) |
@@ -327,7 +314,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XCX Recomp | 434922 | [434922-xcx-recomp.json](./434922-xcx-recomp.json) |
 | XD Town | 174926 | [174926-xd-town.json](./174926-xd-town.json) |
 | Xd1 | 327253 | [327253-xd1.json](./327253-xd1.json) |
-| xDasher | 132261 | [132261-xdasher.json](./132261-xdasher.json) |
 | XDefiant | 159029 | [159029-xdefiant.json](./159029-xdefiant.json) |
 | XDefiant: Season 2 - Highwayman | 317698 | [317698-xdefiant-season-2-highwayman.json](./317698-xdefiant-season-2-highwayman.json) |
 | XDR: X-Dazedly-Ray | 59760 | [59760-xdr-x-dazedly-ray.json](./59760-xdr-x-dazedly-ray.json) |
@@ -389,7 +375,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenocide | 34966 | [34966-xenocide.json](./34966-xenocide.json) |
 | Xenocider | 172814 | [172814-xenocider.json](./172814-xenocider.json) |
 | Xenocider | 57313 | [57313-xenocider.json](./57313-xenocider.json) |
-| Xenociders | 126240 | [126240-xenociders.json](./126240-xenociders.json) |
 | Xenocite Clad | 64694 | [64694-xenocite-clad.json](./64694-xenocite-clad.json) |
 | Xenocracy | 71646 | [71646-xenocracy.json](./71646-xenocracy.json) |
 | Xenocrystal TD | 312525 | [312525-xenocrystal-td.json](./312525-xenocrystal-td.json) |
@@ -419,7 +404,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenopods | 79492 | [79492-xenopods.json](./79492-xenopods.json) |
 | Xenopunch | 177990 | [177990-xenopunch.json](./177990-xenopunch.json) |
 | Xenoraid | 24028 | [24028-xenoraid.json](./24028-xenoraid.json) |
-| Xenos Defense | 121480 | [121480-xenos-defense.json](./121480-xenos-defense.json) |
 | Xenos: Cartoon Creature Catcher | 272890 | [272890-xenos-cartoon-creature-catcher.json](./272890-xenos-cartoon-creature-catcher.json) |
 | Xenosaga Episode I: Der Wille zur Macht | 1227 | [1227-xenosaga-episode-i-der-wille-zur-macht.json](./1227-xenosaga-episode-i-der-wille-zur-macht.json) |
 | Xenosaga Episode II: Jenseits von Gut und Böse | 1228 | [1228-xenosaga-episode-ii-jenseits-von-gut-und-bose.json](./1228-xenosaga-episode-ii-jenseits-von-gut-und-bose.json) |
@@ -428,7 +412,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenosaga I & II | 26805 | [26805-xenosaga-i-and-ii.json](./26805-xenosaga-i-and-ii.json) |
 | Xenosaga II to III: A Missing Year | 240497 | [240497-xenosaga-ii-to-iii-a-missing-year.json](./240497-xenosaga-ii-to-iii-a-missing-year.json) |
 | Xenosaga Pied Piper Recreation | 341010 | [341010-xenosaga-pied-piper-recreation.json](./341010-xenosaga-pied-piper-recreation.json) |
-| Xenosaga: Pied Piper | 127790 | [127790-xenosaga-pied-piper.json](./127790-xenosaga-pied-piper.json) |
 | Xenoscape | 27287 | [27287-xenoscape.json](./27287-xenoscape.json) |
 | Xenoscape Online | 276579 | [276579-xenoscape-online.json](./276579-xenoscape-online.json) |
 | XenoShyft | 33848 | [33848-xenoshyft.json](./33848-xenoshyft.json) |
@@ -449,11 +432,9 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xenowars | 312526 | [312526-xenowars.json](./312526-xenowars.json) |
 | Xenowars: Set Sail | 311927 | [311927-xenowars-set-sail.json](./311927-xenowars-set-sail.json) |
 | Xenowerk | 38931 | [38931-xenowerk.json](./38931-xenowerk.json) |
-| Xenowerk Tactics | 121253 | [121253-xenowerk-tactics.json](./121253-xenowerk-tactics.json) |
 | XenoWorld: The Rondeau of Astra | 236951 | [236951-xenoworld-the-rondeau-of-astra.json](./236951-xenoworld-the-rondeau-of-astra.json) |
 | Xenrai | 122960 | [122960-xenrai.json](./122960-xenrai.json) |
 | Xentra Station | 361056 | [361056-xentra-station.json](./361056-xentra-station.json) |
-| Xentripetal Force | 121466 | [121466-xentripetal-force.json](./121466-xentripetal-force.json) |
 | Xenture | 181096 | [181096-xenture.json](./181096-xenture.json) |
 | Xenus 2: White Gold | 30872 | [30872-xenus-2-white-gold.json](./30872-xenus-2-white-gold.json) |
 | Xeodrifter | 8506 | [8506-xeodrifter.json](./8506-xeodrifter.json) |
@@ -478,7 +459,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xevious: Fardraut Densetsu | 38074 | [38074-xevious-fardraut-densetsu.json](./38074-xevious-fardraut-densetsu.json) |
 | Xevious: Fardraut Saga | 68878 | [68878-xevious-fardraut-saga.json](./68878-xevious-fardraut-saga.json) |
 | Xevious: The Avenger | 288845 | [288845-xevious-the-avenger.json](./288845-xevious-the-avenger.json) |
-| Xevorel: The Way Of The Feather | 129215 | [129215-xevorel-the-way-of-the-feather.json](./129215-xevorel-the-way-of-the-feather.json) |
 | Xexex | 28052 | [28052-xexex.json](./28052-xexex.json) |
 | Xexis | 312903 | [312903-xexis.json](./312903-xexis.json) |
 | Xexyz | 14413 | [14413-xexyz.json](./14413-xexyz.json) |
@@ -505,7 +485,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xiama | 69813 | [69813-xiama.json](./69813-xiama.json) |
 | Xiáng de Duòluò Rénshēng | 115982 | [115982-xiang-de-duoluo-rensheng.json](./115982-xiang-de-duoluo-rensheng.json) |
 | Xiangqi: The Chinese Chess | 266301 | [266301-xiangqi-the-chinese-chess.json](./266301-xiangqi-the-chinese-chess.json) |
-| Xiāngshān 31 Hào | 120938 | [120938-xiangshan-31-hao.json](./120938-xiangshan-31-hao.json) |
 | Xiàngsù Nányǒu Yǔyīn: Wánzhěng Bǎn | 161382 | [161382-xiangsu-nanyou-yuyin-wanzheng-ban.json](./161382-xiangsu-nanyou-yuyin-wanzheng-ban.json) |
 | Xiàngzhe Xīngchén yǔ Shēnyuān | 269475 | [269475-xiangzhe-xingchen-yu-shenyuan.json](./269475-xiangzhe-xingchen-yu-shenyuan.json) |
 | Xiānjiànjué Wǎngluòbǎn | 161328 | [161328-xianjianjue-wangluoban.json](./161328-xianjianjue-wangluoban.json) |
@@ -527,7 +506,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xiaomei and the Flame Dragon's Fist | 242398 | [242398-xiaomei-and-the-flame-dragons-fist.json](./242398-xiaomei-and-the-flame-dragons-fist.json) |
 | Xiaoyao Kezhan | 279183 | [279183-xiaoyao-kezhan.json](./279183-xiaoyao-kezhan.json) |
 | Xiǎoyuán Kǒusuàn | 333446 | [333446-xiaoyuan-kousuan.json](./333446-xiaoyuan-kousuan.json) |
-| Xiǎozhèn Fàngzhì Xiūxiān | 129347 | [129347-xiaozhen-fangzhi-xiuxian.json](./129347-xiaozhen-fangzhi-xiuxian.json) |
 | Xiàyīzhàn Jiānghú II | 150380 | [150380-xiayizhan-jianghu-ii.json](./150380-xiayizhan-jianghu-ii.json) |
 | Xibalba | 61156 | [61156-xibalba.json](./61156-xibalba.json) |
 | Xìbāo Zhànzhēng | 116112 | [116112-xibao-zhanzheng.json](./116112-xibao-zhanzheng.json) |
@@ -539,10 +517,8 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XIII Century: Blood of Europe | 9311 | [9311-xiii-century-blood-of-europe.json](./9311-xiii-century-blood-of-europe.json) |
 | XIII Century: Gold Edition | 27847 | [27847-xiii-century-gold-edition.json](./27847-xiii-century-gold-edition.json) |
 | XIII: A Final Game of Tarot With Death | 337924 | [337924-xiii-a-final-game-of-tarot-with-death.json](./337924-xiii-a-final-game-of-tarot-with-death.json) |
-| XIII: Covert Identity | 130412 | [130412-xiii-covert-identity.json](./130412-xiii-covert-identity.json) |
 | XIII: Lost Identity | 53101 | [53101-xiii-lost-identity.json](./53101-xiii-lost-identity.json) |
 | Xile | 54731 | [54731-xile.json](./54731-xile.json) |
-| Xilost | 118354 | [118354-xilost.json](./118354-xilost.json) |
 | Ximen Lizhi Biography | 278639 | [278639-ximen-lizhi-biography.json](./278639-ximen-lizhi-biography.json) |
 | Xīn Dòuluó Dàlù: Dònghuà Kǎpái Xīn Bàzhǔ! | 172416 | [172416-xin-douluo-dalu-donghua-kapai-xin-bazhu.json](./172416-xin-douluo-dalu-donghua-kapai-xin-bazhu.json) |
 | Xīn Jiàn Xiá Qíngyuán | 350571 | [350571-xin-jian-xia-qingyuan.json](./350571-xin-jian-xia-qingyuan.json) |
@@ -562,7 +538,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xióng Chuǎng Tiānxià | 325062 | [325062-xiong-chuang-tianxia.json](./325062-xiong-chuang-tianxia.json) |
 | Xiphos | 72242 | [72242-xiphos.json](./72242-xiphos.json) |
 | Xite | 278477 | [278477-xite.json](./278477-xite.json) |
-| Xiu's SuperMarket | 119816 | [119816-xius-supermarket.json](./119816-xius-supermarket.json) |
 | Xiūzhēn Fēngyún Lù | 107381 | [107381-xiuzhen-fengyun-lu.json](./107381-xiuzhen-fengyun-lu.json) |
 | Xiuzhen Idle | 237480 | [237480-xiuzhen-idle.json](./237480-xiuzhen-idle.json) |
 | Xiuzhen World 2 | 312513 | [312513-xiuzhen-world-2.json](./312513-xiuzhen-world-2.json) |
@@ -601,7 +576,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xobox | 110934 | [110934-xobox.json](./110934-xobox.json) |
 | Xochi's Apothecary | 253486 | [253486-xochis-apothecary.json](./253486-xochis-apothecary.json) |
 | Xociety | 354214 | [354214-xociety.json](./354214-xociety.json) |
-| Xod.io | 130942 | [130942-xod-io.json](./130942-xod-io.json) |
 | xoEl Empire | 29542 | [29542-xoel-empire.json](./29542-xoel-empire.json) |
 | Xol | 155394 | [155394-xol.json](./155394-xol.json) |
 | XOL: Space Mech Wars | 356334 | [356334-xol-space-mech-wars.json](./356334-xol-space-mech-wars.json) |
@@ -616,7 +590,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xonix32 | 355988 | [355988-xonix32.json](./355988-xonix32.json) |
 | Xonotic | 9587 | [9587-xonotic.json](./9587-xonotic.json) |
 | Xonox - Robin Hood/Sir Lancelot | 40579 | [40579-xonox-robin-hood-sir-lancelot.json](./40579-xonox-robin-hood-sir-lancelot.json) |
-| Xonox Double Ender: Artillery Duel/Ghost Manor | 124302 | [124302-xonox-double-ender-artillery-duel-ghost-manor.json](./124302-xonox-double-ender-artillery-duel-ghost-manor.json) |
 | Xonox Double-Ender: Robin Hood & Sir Lancelot | 60937 | [60937-xonox-double-ender-robin-hood-and-sir-lancelot.json](./60937-xonox-double-ender-robin-hood-and-sir-lancelot.json) |
 | Xonox Double-Ender: Tomarc the Barbarian & Motocross Racer | 40743 | [40743-xonox-double-ender-tomarc-the-barbarian-and-motocross-racer.json](./40743-xonox-double-ender-tomarc-the-barbarian-and-motocross-racer.json) |
 | Xontainer Meta Space | 329156 | [329156-xontainer-meta-space.json](./329156-xontainer-meta-space.json) |
@@ -648,7 +621,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xposed Switched | 232562 | [232562-xposed-switched.json](./232562-xposed-switched.json) |
 | XQuest | 79503 | [79503-xquest.json](./79503-xquest.json) |
 | XR-35 | 55210 | [55210-xr-35.json](./55210-xr-35.json) |
-| XRacer 2: Evolution | 132472 | [132472-xracer-2-evolution.json](./132472-xracer-2-evolution.json) |
 | XRacing | 360123 | [360123-xracing.json](./360123-xracing.json) |
 | XraYe | 250079 | [250079-xraye.json](./250079-xraye.json) |
 | XRick | 289883 | [289883-xrick.json](./289883-xrick.json) |
@@ -663,7 +635,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xscorch | 63240 | [63240-xscorch.json](./63240-xscorch.json) |
 | XSpelunker | 360106 | [360106-xspelunker.json](./360106-xspelunker.json) |
 | XStoryPlayer | 79398 | [79398-xstoryplayer.json](./79398-xstoryplayer.json) |
-| XThrust | 130046 | [130046-xthrust.json](./130046-xthrust.json) |
 | Xtodie | 62991 | [62991-xtodie.json](./62991-xtodie.json) |
 | Xtom 3D | 45978 | [45978-xtom-3d.json](./45978-xtom-3d.json) |
 | Xtract | 277966 | [277966-xtract.json](./277966-xtract.json) |
@@ -673,7 +644,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xtreme Air Racing | 61165 | [61165-xtreme-air-racing.json](./61165-xtreme-air-racing.json) |
 | Xtreme Air Racing 2 | 24110 | [24110-xtreme-air-racing-2.json](./24110-xtreme-air-racing-2.json) |
 | Xtreme Break Chain Rivals | 96319 | [96319-xtreme-break-chain-rivals.json](./96319-xtreme-break-chain-rivals.json) |
-| Xtreme Club Racing | 117960 | [117960-xtreme-club-racing.json](./117960-xtreme-club-racing.json) |
 | Xtreme Garage: Drifter | 234329 | [234329-xtreme-garage-drifter.json](./234329-xtreme-garage-drifter.json) |
 | Xtreme Golf 2003 | 181708 | [181708-xtreme-golf-2003.json](./181708-xtreme-golf-2003.json) |
 | Xtreme Hover | 103741 | [103741-xtreme-hover.json](./103741-xtreme-hover.json) |
@@ -684,7 +654,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | XTreme Racing | 94272 | [94272-xtreme-racing.json](./94272-xtreme-racing.json) |
 | Xtreme Rally | 28136 | [28136-xtreme-rally.json](./28136-xtreme-rally.json) |
 | Xtreme Speed | 43259 | [43259-xtreme-speed.json](./43259-xtreme-speed.json) |
-| Xtreme Sports | 127512 | [127512-xtreme-sports.json](./127512-xtreme-sports.json) |
 | Xtreme Sports | 49869 | [49869-xtreme-sports.json](./49869-xtreme-sports.json) |
 | Xtreme Tankz Madness II | 71831 | [71831-xtreme-tankz-madness-ii.json](./71831-xtreme-tankz-madness-ii.json) |
 | Xtreme Typing | 150660 | [150660-xtreme-typing.json](./150660-xtreme-typing.json) |
@@ -693,9 +662,7 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xtrike | 55318 | [55318-xtrike.json](./55318-xtrike.json) |
 | Xtris | 330842 | [330842-xtris.json](./330842-xtris.json) |
 | xTypeVersus | 154016 | [154016-xtypeversus.json](./154016-xtypeversus.json) |
-| Xuán Chén Xiāntú | 130928 | [130928-xuan-chen-xiantu.json](./130928-xuan-chen-xiantu.json) |
 | Xuan Dou Zhi Wang | 93555 | [93555-xuan-dou-zhi-wang.json](./93555-xuan-dou-zhi-wang.json) |
-| Xuan Yuan Fú Mó Lu | 124643 | [124643-xuan-yuan-fu-mo-lu.json](./124643-xuan-yuan-fu-mo-lu.json) |
 | Xuan Yuan Sword: The Gate of Firmament | 90974 | [90974-xuan-yuan-sword-the-gate-of-firmament.json](./90974-xuan-yuan-sword-the-gate-of-firmament.json) |
 | Xuan-Yuan Jiàn Wàizhuàn: Cāng zhī Tāo | 86029 | [86029-xuan-yuan-jian-waizhuan-cang-zhi-tao.json](./86029-xuan-yuan-jian-waizhuan-cang-zhi-tao.json) |
 | Xuan-Yuan Sword | 93064 | [93064-xuan-yuan-sword.json](./93064-xuan-yuan-sword.json) |
@@ -703,13 +670,11 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xuan-Yuan Sword 3: The Scar of the Sky | 106678 | [106678-xuan-yuan-sword-3-the-scar-of-the-sky.json](./106678-xuan-yuan-sword-3-the-scar-of-the-sky.json) |
 | Xuan-Yuan Sword 4: The Black Dragon Dances as the Storm Rages | 81534 | [81534-xuan-yuan-sword-4-the-black-dragon-dances-as-the-storm-rages.json](./81534-xuan-yuan-sword-4-the-black-dragon-dances-as-the-storm-rages.json) |
 | Xuan-Yuan Sword 5: A Sword Above the Clouds and the Sentiments of the World of Shanhai | 78050 | [78050-xuan-yuan-sword-5-a-sword-above-the-clouds-and-the-sentiments-of-the-world-of-shanhai.json](./78050-xuan-yuan-sword-5-a-sword-above-the-clouds-and-the-sentiments-of-the-world-of-shanhai.json) |
-| Xuan-Yuan Sword 6: The Phoenix Soars in the Sky among Millennial Clouds | 126039 | [126039-xuan-yuan-sword-6-the-phoenix-soars-in-the-sky-among-millennial-clouds.json](./126039-xuan-yuan-sword-6-the-phoenix-soars-in-the-sky-among-millennial-clouds.json) |
 | Xuan-Yuan Sword VII | 132675 | [132675-xuan-yuan-sword-vii.json](./132675-xuan-yuan-sword-vii.json) |
 | Xuan-Yuan Sword: Dance of the Maple Leaves | 78056 | [78056-xuan-yuan-sword-dance-of-the-maple-leaves.json](./78056-xuan-yuan-sword-dance-of-the-maple-leaves.json) |
 | Xuan-Yuan Sword: Mists Beyond the Mountains | 336910 | [336910-xuan-yuan-sword-mists-beyond-the-mountains.json](./336910-xuan-yuan-sword-mists-beyond-the-mountains.json) |
 | Xuan-Yuan Sword: Mists Beyond the Mountains | 85727 | [85727-xuan-yuan-sword-mists-beyond-the-mountains.json](./85727-xuan-yuan-sword-mists-beyond-the-mountains.json) |
 | Xuan-Yuan Sword: Mists Beyond the Mountains -1999 Origin Version | 336911 | [336911-xuan-yuan-sword-mists-beyond-the-mountains-1999-origin-version.json](./336911-xuan-yuan-sword-mists-beyond-the-mountains-1999-origin-version.json) |
-| Xuan-Yuan Sword: The Clouds Faraway | 126038 | [126038-xuan-yuan-sword-the-clouds-faraway.json](./126038-xuan-yuan-sword-the-clouds-faraway.json) |
 | Xuan-Yuan Sword: The Han Clouds | 79218 | [79218-xuan-yuan-sword-the-han-clouds.json](./79218-xuan-yuan-sword-the-han-clouds.json) |
 | Xuè zhī Jībàn | 433970 | [433970-xue-zhi-jiban.json](./433970-xue-zhi-jiban.json) |
 | Xuece Border | 112990 | [112990-xuece-border.json](./112990-xuece-border.json) |
@@ -742,7 +707,6 @@ Each file below is a placeholder submission. Fill it in and open a pull request 
 | Xyanide Resurrection | 43342 | [43342-xyanide-resurrection.json](./43342-xyanide-resurrection.json) |
 | Xybots | 12370 | [12370-xybots.json](./12370-xybots.json) |
 | Xydonia | 176521 | [176521-xydonia.json](./176521-xydonia.json) |
-| Xyla and the 'Shrooms of Doom | 129696 | [129696-xyla-and-the-shrooms-of-doom.json](./129696-xyla-and-the-shrooms-of-doom.json) |
 | Xylith | 130102 | [130102-xylith.json](./130102-xylith.json) |
 | Xyonix | 39807 | [39807-xyonix.json](./39807-xyonix.json) |
 | Xyphoe’s Nightmare | 354587 | [354587-xyphoe-s-nightmare.json](./354587-xyphoe-s-nightmare.json) |
