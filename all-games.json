@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T02:21:09.543Z",
-  "total_soundtracks": 5861,
+  "generated_at": "2027-01-02T02:26:14.823Z",
+  "total_soundtracks": 5867,
   "games": [
     {
       "igdb_id": 292844,
@@ -2622,6 +2622,19 @@
           "album_name": "An Eternity Gone by (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/099i3SfdoxkTfJiU732eXF",
           "apple_music_url": "https://music.apple.com/us/album/an-eternity-gone-by-original-soundtrack/1805390257",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 235642,
+      "game_name": "An Everyday Story",
+      "game_url": "https://ostdb.net/games/an-everyday-story",
+      "albums": [
+        {
+          "album_name": "An Everyday Story (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/38hauLpmpVs0aJETATgl2O",
+          "apple_music_url": "https://music.apple.com/us/album/an-everyday-story-original-soundtrack/1772572404",
           "album_link_url": ""
         }
       ]
@@ -40614,6 +40627,19 @@
       ]
     },
     {
+      "igdb_id": 235676,
+      "game_name": "Ninano: Dream Ranch",
+      "game_url": "https://ostdb.net/games/ninano-dream-ranch",
+      "albums": [
+        {
+          "album_name": "Ninano: Dream Ranch (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2UX5GecEzm8fmzfeMmpyXt",
+          "apple_music_url": "https://music.apple.com/us/album/ninano-dream-ranch-original-soundtrack/6851358291",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 23330,
       "game_name": "Nine Parchments",
       "game_url": "https://ostdb.net/games/nine-parchments",
@@ -45838,6 +45864,19 @@
       ]
     },
     {
+      "igdb_id": 235578,
+      "game_name": "Project Tower",
+      "game_url": "https://ostdb.net/games/project-tower",
+      "albums": [
+        {
+          "album_name": "Project Tower (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4aQyZRtG4QNb6j5PjD1lxP",
+          "apple_music_url": "https://music.apple.com/us/album/project-tower-original-game-soundtrack/1784763096",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 56859,
       "game_name": "Project Wingman",
       "game_url": "https://ostdb.net/games/project-wingman",
@@ -46300,6 +46339,19 @@
           "album_name": "Puzzles of the World (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/46rSuMGvgaSm56vQmrtW3m",
           "apple_music_url": "https://music.apple.com/us/album/puzzles-of-the-world-original-game-soundtrack/6785011957",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 235652,
+      "game_name": "Pyramis",
+      "game_url": "https://ostdb.net/games/pyramis",
+      "albums": [
+        {
+          "album_name": "Pyramis (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5pxhN1desY7fJGsE5g81jR",
+          "apple_music_url": "https://music.apple.com/us/album/pyramis-original-game-soundtrack/1715051376",
           "album_link_url": ""
         }
       ]
@@ -54757,6 +54809,19 @@
       ]
     },
     {
+      "igdb_id": 235736,
+      "game_name": "Soul Stalker",
+      "game_url": "https://ostdb.net/games/soul-stalker",
+      "albums": [
+        {
+          "album_name": "Soul Stalker Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6qgZtcaYhsw6e1P8vSMc53",
+          "apple_music_url": "https://music.apple.com/us/album/soul-stalker-original-soundtrack/1775748666",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 278614,
       "game_name": "Soul's Remnant",
       "game_url": "https://ostdb.net/games/souls-remnant",
@@ -58675,6 +58740,19 @@
           "album_name": "Synergy Strike Soundtrack",
           "spotify_url": "https://open.spotify.com/album/4dshJ5ugnHea4RPXJTGiZf",
           "apple_music_url": "https://music.apple.com/us/album/synergy-strike-soundtrack/6793590287",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 235759,
+      "game_name": "Synth Pong",
+      "game_url": "https://ostdb.net/games/synth-pong",
+      "albums": [
+        {
+          "album_name": "Synth Pong (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7fjYIxkDZwjduBhZDY2MPm",
+          "apple_music_url": "https://music.apple.com/us/album/synth-pong-original-soundtrack/1691188071",
           "album_link_url": ""
         }
       ]
