@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T04:16:03.399Z",
-  "total_soundtracks": 5894,
+  "generated_at": "2027-01-02T04:36:01.810Z",
+  "total_soundtracks": 5897,
   "games": [
     {
       "igdb_id": 292844,
@@ -3524,6 +3524,19 @@
           "album_name": "ARGO (Original Game Soundtrack) - Single",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/argo-original-game-soundtrack-single/1652240240",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 229807,
+      "game_name": "Argol: Kronoss' Castle",
+      "game_url": "https://ostdb.net/games/argol-kronoss-castle",
+      "albums": [
+        {
+          "album_name": "Argol : Kronoss' Castle (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4U6dqNcUsRv59us27eb8sK",
+          "apple_music_url": "https://music.apple.com/us/album/argol-kronoss-castle-original-soundtrack/1729594817",
           "album_link_url": ""
         }
       ]
@@ -7406,6 +7419,19 @@
           "album_name": "Black Mesa Soundtrack",
           "spotify_url": "https://open.spotify.com/album/1muCc0xAE42hkbwhnu4ALc",
           "apple_music_url": "https://music.apple.com/us/album/black-mesa-original-video-game-soundtrack/559599676",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 229858,
+      "game_name": "Black Mesa: Xen",
+      "game_url": "https://ostdb.net/games/black-mesa-xen",
+      "albums": [
+        {
+          "album_name": "Black Mesa: Xen (Definitive Edition) [Original Game Soundtrack]",
+          "spotify_url": "https://open.spotify.com/album/7ersifFBiwqKfQZbaDXbO5",
+          "apple_music_url": "https://music.apple.com/us/album/black-mesa-xen-definitive-edition-original-game-soundtrack/1490653777",
           "album_link_url": ""
         }
       ]
@@ -42905,6 +42931,19 @@
           "album_name": "Overcooked! 2: Night of the Hangry Horde Soundtrack (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/35PJMy5zRKNrbfD7bmzSp6",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 229559,
+      "game_name": "Overgrowth",
+      "game_url": "https://ostdb.net/games/overgrowth",
+      "albums": [
+        {
+          "album_name": "Overgrowth (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2EEdau0da0jskLnRviGMhQ",
+          "apple_music_url": "https://music.apple.com/us/album/overgrowth-original-game-soundtrack/1370168286",
           "album_link_url": ""
         }
       ]
