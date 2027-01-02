@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T05:55:52.290Z",
-  "total_soundtracks": 5922,
+  "generated_at": "2027-01-02T06:06:07.584Z",
+  "total_soundtracks": 5927,
   "games": [
     {
       "igdb_id": 292844,
@@ -19115,6 +19115,19 @@
       ]
     },
     {
+      "igdb_id": 226378,
+      "game_name": "Elixir",
+      "game_url": "https://ostdb.net/games/elixir",
+      "albums": [
+        {
+          "album_name": "Elixir (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/7LFx1AKK5pZGwfinABSHMa",
+          "apple_music_url": "https://music.apple.com/us/album/elixir-original-soundtrack-ep/1758231206",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 92919,
       "game_name": "Eliza",
       "game_url": "https://ostdb.net/games/eliza",
@@ -34248,6 +34261,19 @@
       ]
     },
     {
+      "igdb_id": 226369,
+      "game_name": "Liminus: The Silent Guard",
+      "game_url": "https://ostdb.net/games/liminus-the-silent-guard",
+      "albums": [
+        {
+          "album_name": "Liminus: The Silent Guard (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5Q3hO66ybjuwAi7UkQ6pnM",
+          "apple_music_url": "https://music.apple.com/us/album/liminus-the-silent-guard-original-soundtrack/1802728190",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 262827,
       "game_name": "Lindwyrm",
       "game_url": "https://ostdb.net/games/lindwyrm",
@@ -46163,6 +46189,19 @@
       ]
     },
     {
+      "igdb_id": 226729,
+      "game_name": "Prison City",
+      "game_url": "https://ostdb.net/games/prison-city",
+      "albums": [
+        {
+          "album_name": "Prison City Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6xpXHCHlM3illGJaqUzxca",
+          "apple_music_url": "https://music.apple.com/us/album/prison-city-original-soundtrack/1702939774",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 358539,
       "game_name": "Pritto Prisoner",
       "game_url": "https://ostdb.net/games/pritto-prisoner",
@@ -50573,6 +50612,19 @@
           "album_name": "Rubinite (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3Zfenk9PG0MyDHlNoB0F5T",
           "apple_music_url": "https://music.apple.com/us/album/rubinite-original-video-game-soundtrack/6787692507",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 226631,
+      "game_name": "Ruins of Istanbul",
+      "game_url": "https://ostdb.net/games/ruins-of-istanbul",
+      "albums": [
+        {
+          "album_name": "Ruins of Istanbul (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/28Ymw5xlhDRA3ikzzRK8Zo",
+          "apple_music_url": "https://music.apple.com/us/album/ruins-of-istanbul-original-game-soundtrack-ep/1668863890",
           "album_link_url": ""
         }
       ]
@@ -56541,6 +56593,19 @@
           "album_name": "Title Screen (From \"Star Fox 64 GMB Cinematic Soundtrack\")",
           "spotify_url": "https://open.spotify.com/album/67aJlqf9iBYS4p9XzJYJif",
           "apple_music_url": null,
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 226385,
+      "game_name": "Star Leaping Story",
+      "game_url": "https://ostdb.net/games/star-leaping-story",
+      "albums": [
+        {
+          "album_name": "Star Leaping Story (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/03UCQm4pyDMXRZJ7CQuxIH",
+          "apple_music_url": "https://music.apple.com/us/album/star-leaping-story-original-game-soundtrack/1737477040",
           "album_link_url": ""
         }
       ]
