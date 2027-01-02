@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T01:35:58.729Z",
-  "total_soundtracks": 5841,
+  "generated_at": "2027-01-02T01:46:36.319Z",
+  "total_soundtracks": 5848,
   "games": [
     {
       "igdb_id": 292844,
@@ -20812,6 +20812,19 @@
       ]
     },
     {
+      "igdb_id": 236859,
+      "game_name": "Farlands",
+      "game_url": "https://ostdb.net/games/farlands",
+      "albums": [
+        {
+          "album_name": "Farlands (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3GE1IBt0Gx3WqFDSJCojkN",
+          "apple_music_url": "https://music.apple.com/us/album/farlands-original-soundtrack/1139018288",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 414305,
       "game_name": "Farm & Feast",
       "game_url": "https://ostdb.net/games/farm-and-feast",
@@ -32166,6 +32179,19 @@
           "spotify_url": "https://open.spotify.com/album/6K7C3iYb8G8UEVcwhAaJ4G",
           "apple_music_url": "https://music.apple.com/us/album/kingdoms-of-amalur-reckoning-original-game-soundtrack/1484888625",
           "album_link_url": "https://album.link/i/1484888625"
+        }
+      ]
+    },
+    {
+      "igdb_id": 237073,
+      "game_name": "Kings Shire",
+      "game_url": "https://ostdb.net/games/kings-shire",
+      "albums": [
+        {
+          "album_name": "Kings Shire, Vol. 1 (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7KCNRKTl2hcIPKktQ8fkBP",
+          "apple_music_url": "",
+          "album_link_url": ""
         }
       ]
     },
@@ -45279,6 +45305,19 @@
       ]
     },
     {
+      "igdb_id": 236781,
+      "game_name": "Power Sink",
+      "game_url": "https://ostdb.net/games/power-sink",
+      "albums": [
+        {
+          "album_name": "Power Sink (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4pAz8F9LSjUKK3jF174jIP",
+          "apple_music_url": "https://music.apple.com/us/album/power-sink-original-game-soundtrack/1815662686",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 134612,
       "game_name": "Pragmata",
       "game_url": "https://ostdb.net/games/pragmata",
@@ -45612,6 +45651,19 @@
           "album_name": "PROJECT P.I.T.T (Original Soundtrack)",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/project-p-i-t-t-original-soundtrack/6797856224",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 236793,
+      "game_name": "Project Regolith",
+      "game_url": "https://ostdb.net/games/project-regolith",
+      "albums": [
+        {
+          "album_name": "Project Regolith Official (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5QXjFriOqr6Vz5zDf1gy5j",
+          "apple_music_url": "https://music.apple.com/us/album/project-regolith-official-original-game-soundtrack/1721360591",
           "album_link_url": ""
         }
       ]
@@ -53823,6 +53875,19 @@
       ]
     },
     {
+      "igdb_id": 236803,
+      "game_name": "Soar",
+      "game_url": "https://ostdb.net/games/soar",
+      "albums": [
+        {
+          "album_name": "Soar: Music Of Tasneem (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/soar-music-of-tasneem-original-game-soundtrack/1812843185",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 122712,
       "game_name": "Soda Dungeon 2",
       "game_url": "https://ostdb.net/games/soda-dungeon-2",
@@ -57266,6 +57331,19 @@
           "album_name": "Stuck in the Present (Original Game Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/4fJydyTe9l5J40boZ9CsNv",
           "apple_music_url": "https://music.apple.com/us/album/stuck-in-the-present-original-game-soundtrack-ep/1847775822",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 236848,
+      "game_name": "Stuffo the Puzzle Bot",
+      "game_url": "https://ostdb.net/games/stuffo-the-puzzle-bot",
+      "albums": [
+        {
+          "album_name": "Stuffo the Puzzle Bot (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7kVg1o22aOHBP1cWfpXebJ",
+          "apple_music_url": "https://music.apple.com/us/album/stuffo-the-puzzle-bot-original-soundtrack/1682578733",
           "album_link_url": ""
         }
       ]
@@ -66114,6 +66192,19 @@
           "album_name": "Tunnel Vision (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0otaGjnWNZ9YdWcYUoW4Zw",
           "apple_music_url": "https://music.apple.com/us/album/tunnel-vision-original-game-soundtrack/1773622133",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 236872,
+      "game_name": "Turbo Fat",
+      "game_url": "https://ostdb.net/games/turbo-fat",
+      "albums": [
+        {
+          "album_name": "Turbo Fat Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3BVTqpaBY8sJnwcWUVHRyA",
+          "apple_music_url": "https://music.apple.com/us/album/turbo-fat-original-soundtrack/1774864852",
           "album_link_url": ""
         }
       ]
