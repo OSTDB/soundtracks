@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T00:25:59.313Z",
-  "total_soundtracks": 5823,
+  "generated_at": "2027-01-02T00:36:11.919Z",
+  "total_soundtracks": 5828,
   "games": [
     {
       "igdb_id": 292844,
@@ -4625,6 +4625,19 @@
           "album_name": "Athena Crisis (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0MDkbUi9WmZNG1qCxgckkG",
           "apple_music_url": "https://music.apple.com/us/album/athena-crisis/1730753728",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 239772,
+      "game_name": "Athenian Rhapsody: Thunder Goober's Personality Dungeon",
+      "game_url": "https://ostdb.net/games/athenian-rhapsody-thunder-goobers-personality-dungeon",
+      "albums": [
+        {
+          "album_name": "Athenian Rhapsody: Thunder Goober's Personality Dungeon Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6rNDJ6MneRKHMltlPruo2m",
+          "apple_music_url": "https://music.apple.com/us/album/athenian-rhapsody-thunder-goobers-personality-dungeon/1680559621",
           "album_link_url": ""
         }
       ]
@@ -12045,6 +12058,19 @@
           "album_name": "Company of Heroes 3 (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7vr3DmmAevzvyzwEIFuHc6",
           "apple_music_url": "https://music.apple.com/us/album/company-of-heroes-3-original-video-game-soundtrack/6807260708",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 239794,
+      "game_name": "Compass of the Destiny: Istanbul",
+      "game_url": "https://ostdb.net/games/compass-of-the-destiny-istanbul",
+      "albums": [
+        {
+          "album_name": "Compass of the Destiny: Istanbul (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7vcYL5hapAYRRqJ7UAxNbl",
+          "apple_music_url": "https://music.apple.com/us/album/compass-of-the-destiny-istanbul-original-game-soundtrack/1707497574",
           "album_link_url": ""
         }
       ]
@@ -51952,6 +51978,19 @@
       ]
     },
     {
+      "igdb_id": 239534,
+      "game_name": "Shield Blast",
+      "game_url": "https://ostdb.net/games/shield-blast",
+      "albums": [
+        {
+          "album_name": "Shield Blast Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0Txz2kLfCeYKOIHx9NX4dm",
+          "apple_music_url": "https://music.apple.com/us/album/shield-blast-soundtrack/1340615406",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 11250,
       "game_name": "Shift Happens",
       "game_url": "https://ostdb.net/games/shift-happens",
@@ -56491,6 +56530,19 @@
       ]
     },
     {
+      "igdb_id": 239909,
+      "game_name": "Stick War: Legacy",
+      "game_url": "https://ostdb.net/games/stick-war-legacy",
+      "albums": [
+        {
+          "album_name": "Stick War Legacy (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2tyY0ysyOnJDKpYjUktPYT",
+          "apple_music_url": "https://music.apple.com/us/album/stick-war-legacy-original-game-soundtrack/1802021153",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 347781,
       "game_name": "Stickman Adventures",
       "game_url": "https://ostdb.net/games/stickman-adventures",
@@ -59471,6 +59523,19 @@
           "album_name": "Terraria: Otherworld (Official Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4V9VF252QFPNN7nb0Fveq5",
           "apple_music_url": "https://music.apple.com/us/album/terraria-otherworld-official-soundtrack/1524347956",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 239642,
+      "game_name": "TerraScape",
+      "game_url": "https://ostdb.net/games/terrascape",
+      "albums": [
+        {
+          "album_name": "TerraScape (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6EBKujtf4yjs0t9w3z961K",
+          "apple_music_url": "https://music.apple.com/us/album/terrascape-original-game-soundtrack/1745805744",
           "album_link_url": ""
         }
       ]
