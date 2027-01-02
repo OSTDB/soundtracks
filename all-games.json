@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T04:56:03.609Z",
-  "total_soundtracks": 5901,
+  "generated_at": "2027-01-02T05:06:02.201Z",
+  "total_soundtracks": 5904,
   "games": [
     {
       "igdb_id": 292844,
@@ -13828,6 +13828,19 @@
           "album_name": "Cyberthreat (Original Game Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/1qzJb29sXfmUQEVo1KjQe5",
           "apple_music_url": "https://music.apple.com/us/album/cyberthreat-original-game-soundtrack-ep/1672818215",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 228913,
+      "game_name": "Cygnus Enterprises",
+      "game_url": "https://ostdb.net/games/cygnus-enterprises",
+      "albums": [
+        {
+          "album_name": "Cygnus Enterprises (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6S4D5EnPPKXOuX3riaF37G",
+          "apple_music_url": "https://music.apple.com/us/album/cygnus-enterprises-original-video-game-soundtrack/1765345139",
           "album_link_url": ""
         }
       ]
@@ -34243,6 +34256,19 @@
           "album_name": "Little Fairy Dress Up (Original Videogame Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/4FBHqyRdtfFGzI5Q8SHa4F",
           "apple_music_url": "https://music.apple.com/us/album/little-fairy-dress-up-original-videogame-soundtrack-ep/1783780311",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 229057,
+      "game_name": "Little Frog Game",
+      "game_url": "https://ostdb.net/games/little-frog-game",
+      "albums": [
+        {
+          "album_name": "Little Frog Game: Original Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/2q4S3eqWl2LsbCxMKz5lmV",
+          "apple_music_url": "https://music.apple.com/us/album/little-frog-game-original-soundtrack-ep/1620095011",
           "album_link_url": ""
         }
       ]
@@ -63960,6 +63986,19 @@
           "album_name": "The Swindle (Original Soundtrack) [Tatty Monkery Edition]",
           "spotify_url": "https://open.spotify.com/album/1vXLceVrVWHnOjwXeUO8Bi",
           "apple_music_url": "https://music.apple.com/us/album/the-swindle-original-soundtrack-tatty-monkery-edition/1255731588",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 228984,
+      "game_name": "The Symbiant",
+      "game_url": "https://ostdb.net/games/the-symbiant",
+      "albums": [
+        {
+          "album_name": "The Symbiant (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4PRqCZ76caH0rYbi36In5T",
+          "apple_music_url": "https://music.apple.com/us/album/the-symbiant-official-soundtrack/1661366657",
           "album_link_url": ""
         }
       ]
