@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T04:36:01.810Z",
-  "total_soundtracks": 5897,
+  "generated_at": "2027-01-02T04:56:03.609Z",
+  "total_soundtracks": 5901,
   "games": [
     {
       "igdb_id": 292844,
@@ -20885,6 +20885,19 @@
       ]
     },
     {
+      "igdb_id": 229133,
+      "game_name": "Fantavision 202X",
+      "game_url": "https://ostdb.net/games/fantavision-202x",
+      "albums": [
+        {
+          "album_name": "Fantavision 202x Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6dz2IIgLSKdo8CEbnNyzm6",
+          "apple_music_url": "https://music.apple.com/us/album/fantavision-202x-original-soundtrack/1670270978",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 361,
       "game_name": "Far Cry 2",
       "game_url": "https://ostdb.net/games/far-cry-2",
@@ -38330,6 +38343,19 @@
           "album_name": "Mombo Combo Legacy (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/789JRtgkIwEIeziDuACnZn",
           "apple_music_url": "https://music.apple.com/us/album/mombo-combo-legacy-original-game-soundtrack/1814261377",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 229248,
+      "game_name": "Moment to Midnight",
+      "game_url": "https://ostdb.net/games/moment-to-midnight",
+      "albums": [
+        {
+          "album_name": "Moment to Midnight (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3wbViBq0ZrYrP4mV90lZCh",
+          "apple_music_url": "https://music.apple.com/us/album/moment-to-midnight-original-soundtrack-ep/1747405413",
           "album_link_url": ""
         }
       ]
@@ -63394,6 +63420,19 @@
       ]
     },
     {
+      "igdb_id": 229144,
+      "game_name": "The Punchuin",
+      "game_url": "https://ostdb.net/games/the-punchuin",
+      "albums": [
+        {
+          "album_name": "The Punchuin (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1XsBCYYAa4w1vInh8UissC",
+          "apple_music_url": "https://music.apple.com/us/album/the-punchuin-original-soundtrack/1668579956",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 194404,
       "game_name": "The Quarry",
       "game_url": "https://ostdb.net/games/the-quarry",
@@ -68909,6 +68948,19 @@
           "album_name": "Viviette (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/57Qo0OswcWlJYg2u3HOEaw",
           "apple_music_url": "https://music.apple.com/us/album/viviette-original-game-soundtrack/1830221443",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 229264,
+      "game_name": "Vocaless",
+      "game_url": "https://ostdb.net/games/vocaless",
+      "albums": [
+        {
+          "album_name": "Vocaless (Demo Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/14Oq45O6ylCejrSRLI6O14",
+          "apple_music_url": "https://music.apple.com/us/album/vocaless-demo-soundtrack/1849212112",
           "album_link_url": ""
         }
       ]
