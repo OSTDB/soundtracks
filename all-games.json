@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T07:16:09.996Z",
-  "total_soundtracks": 5945,
+  "generated_at": "2027-01-02T07:26:09.399Z",
+  "total_soundtracks": 5950,
   "games": [
     {
       "igdb_id": 292844,
@@ -507,6 +507,19 @@
           "album_name": "A Killer Chat! Christmas (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/63AB8eQwKLbbwGK57MgvSB",
           "apple_music_url": "https://music.apple.com/us/album/a-killer-chat-christmas-original-soundtrack/1864012369",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 223352,
+      "game_name": "A Knight in the Attic",
+      "game_url": "https://ostdb.net/games/a-knight-in-the-attic",
+      "albums": [
+        {
+          "album_name": "A Knight in the Attic (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5tYD1HwSPB3vbaN01GiKH9",
+          "apple_music_url": "https://music.apple.com/us/album/a-knight-in-the-attic-original-video-game-soundtrack/1683603990",
           "album_link_url": ""
         }
       ]
@@ -12609,6 +12622,19 @@
       ]
     },
     {
+      "igdb_id": 223514,
+      "game_name": "Corgi Cove",
+      "game_url": "https://ostdb.net/games/corgi-cove",
+      "albums": [
+        {
+          "album_name": "Corgi Cove (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4OWMpR6KfPsUKuOs1QBvQK",
+          "apple_music_url": "https://music.apple.com/us/album/corgi-cove-original-game-soundtrack/1701188430",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 237054,
       "game_name": "Cornucopia",
       "game_url": "https://ostdb.net/games/cornucopia",
@@ -23124,6 +23150,19 @@
           "album_name": "For The King II (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/23Iz8HZbcRRdEIQMMWCjJC",
           "apple_music_url": "https://music.apple.com/us/album/for-the-king-ii-original-game-soundtrack/1713874874",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 223273,
+      "game_name": "Forbidden Escape",
+      "game_url": "https://ostdb.net/games/forbidden-escape",
+      "albums": [
+        {
+          "album_name": "Forbidden Escape Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0suNaRr3hcdZYg6MLpLxSM",
+          "apple_music_url": "https://music.apple.com/us/album/forbidden-escape-original-soundtrack/1774414770",
           "album_link_url": ""
         }
       ]
@@ -67302,6 +67341,19 @@
       ]
     },
     {
+      "igdb_id": 223316,
+      "game_name": "Truer than You",
+      "game_url": "https://ostdb.net/games/truer-than-you",
+      "albums": [
+        {
+          "album_name": "Truer Than You (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2jHHnsA8r7S1EDpLjxQ2Bv",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 344661,
       "game_name": "Truth Scrapper",
       "game_url": "https://ostdb.net/games/truth-scrapper",
@@ -73557,6 +73609,19 @@
           "album_name": "ZombiU (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1pnC0NQYQwPZz9bNqeNt5A",
           "apple_music_url": "https://music.apple.com/us/album/zombiu-original-game-soundtrack/577486810",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 223526,
+      "game_name": "Zoonomaly",
+      "game_url": "https://ostdb.net/games/zoonomaly",
+      "albums": [
+        {
+          "album_name": "Zoonomaly (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7D9H8eLADPInpSJOO1F1ck",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
