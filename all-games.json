@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T05:26:29.865Z",
-  "total_soundtracks": 5914,
+  "generated_at": "2027-01-02T05:36:01.428Z",
+  "total_soundtracks": 5917,
   "games": [
     {
       "igdb_id": 292844,
@@ -20057,6 +20057,19 @@
       ]
     },
     {
+      "igdb_id": 227861,
+      "game_name": "Europa Universalis IV: Songs of Regency",
+      "game_url": "https://ostdb.net/games/europa-universalis-iv-songs-of-regency",
+      "albums": [
+        {
+          "album_name": "Europa Universalis IV: Songs of Regency (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/6YQVkRmWxq5fVmL2pPLBTb",
+          "apple_music_url": "https://music.apple.com/us/album/europa-universalis-iv-songs-of-regency-original-game/1482150616",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 285108,
       "game_name": "Europa Universalis IV: Utopia Holy Roman Empire Music Pack",
       "game_url": "https://ostdb.net/games/europa-universalis-iv-utopia-holy-roman-empire-music-pack",
@@ -35729,6 +35742,19 @@
           "album_name": "Make Sail (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1FPfd0JZEucgDrp4qpZMnW",
           "apple_music_url": "https://music.apple.com/us/album/make-sail-original-soundtrack/1364733976",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 227820,
+      "game_name": "Malasombra",
+      "game_url": "https://ostdb.net/games/malasombra",
+      "albums": [
+        {
+          "album_name": "Malasombra (Original NES Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/02dYRfDIEenXcPqolqf9kC",
+          "apple_music_url": "https://music.apple.com/us/album/malasombra-original-nes-soundtrack/6852873777",
           "album_link_url": ""
         }
       ]
@@ -56180,6 +56206,19 @@
           "album_name": "SPRAWL zero (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6d0L9efGVefHtiPcDcP6Ao",
           "apple_music_url": "https://music.apple.com/us/album/sprawl-zero-original-game-soundtrack/6793210949",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 227857,
+      "game_name": "Springblades",
+      "game_url": "https://ostdb.net/games/springblades",
+      "albums": [
+        {
+          "album_name": "Springblades (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1Nds17dLgcoDpNZSb50ZL1",
+          "apple_music_url": "https://music.apple.com/us/album/springblades-original-game-soundtrack/1726694162",
           "album_link_url": ""
         }
       ]
