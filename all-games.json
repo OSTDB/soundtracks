@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-01T07:16:11.444Z",
-  "total_soundtracks": 5813,
+  "generated_at": "2027-01-02T00:05:57.941Z",
+  "total_soundtracks": 5815,
   "games": [
     {
       "igdb_id": 292844,
@@ -13057,6 +13057,19 @@
       ]
     },
     {
+      "igdb_id": 240894,
+      "game_name": "Crusader Kings III: Tours and Tournaments",
+      "game_url": "https://ostdb.net/games/crusader-kings-iii-tours-and-tournaments",
+      "albums": [
+        {
+          "album_name": "Crusader Kings III: Tours and Tournaments (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6ITfcB6kxehJKiMR7B5Eoe",
+          "apple_music_url": "https://music.apple.com/us/album/crusader-kings-iii-tours-and-tournaments-original/1758245759",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 17027,
       "game_name": "Crush Your Enemies",
       "game_url": "https://ostdb.net/games/crush-your-enemies",
@@ -19701,6 +19714,19 @@
           "album_name": "Etherium (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6beCHg0h1gaTi1bpQ1vPHh",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 240892,
+      "game_name": "Europa Universalis IV: Domination",
+      "game_url": "https://ostdb.net/games/europa-universalis-iv-domination",
+      "albums": [
+        {
+          "album_name": "Europa Universalis IV: Domination (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3yPaR2T8yv2t0Nynm1shY0",
+          "apple_music_url": "https://music.apple.com/us/album/europa-universalis-iv-domination-original-game-soundtrack/1756455621",
           "album_link_url": ""
         }
       ]
