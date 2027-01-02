@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T07:35:56.217Z",
-  "total_soundtracks": 5952,
+  "generated_at": "2027-01-02T07:51:00.552Z",
+  "total_soundtracks": 5956,
   "games": [
     {
       "igdb_id": 292844,
@@ -1104,6 +1104,19 @@
           "album_name": "Ad Shoot Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/6y1aeL6oJ1gcsbDmouVd5X",
           "apple_music_url": "https://music.apple.com/us/album/ad-shoot-original-soundtrack/1817782248",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 222870,
+      "game_name": "Adaptory",
+      "game_url": "https://ostdb.net/games/adaptory",
+      "albums": [
+        {
+          "album_name": "Adaptory (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3Jdnxn0FifLcWx0j9ZTQtg",
+          "apple_music_url": "https://music.apple.com/us/album/adaptory-original-game-soundtrack/1872162532",
           "album_link_url": ""
         }
       ]
@@ -24392,6 +24405,19 @@
       ]
     },
     {
+      "igdb_id": 222906,
+      "game_name": "Gatekeeper",
+      "game_url": "https://ostdb.net/games/gatekeeper",
+      "albums": [
+        {
+          "album_name": "Gatekeeper (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2VoWF4Hy3MLvFnlW8dwPLh",
+          "apple_music_url": "https://music.apple.com/us/album/gatekeeper-original-soundtrack/1785330235",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 35590,
       "game_name": "Gathering Sky",
       "game_url": "https://ostdb.net/games/gathering-sky",
@@ -27441,6 +27467,19 @@
           "album_name": "Hand of Fate (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0v5WURE15pAe8RBMVM5S4S",
           "apple_music_url": "https://music.apple.com/us/album/hand-of-fate-original-soundtrack/971792361",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 222901,
+      "game_name": "Haneda Girl",
+      "game_url": "https://ostdb.net/games/haneda-girl",
+      "albums": [
+        {
+          "album_name": "Haneda Girl Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/25itsNNrYFxKfrlarMDSrc",
+          "apple_music_url": "https://music.apple.com/us/album/haneda-girl-original-soundtrack/1808968965",
           "album_link_url": ""
         }
       ]
@@ -64715,6 +64754,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/the-turing-test-original-game-soundtrack/1149057891?uo=4",
           "album_link_url": "https://album.link/i/1149057891"
+        }
+      ]
+    },
+    {
+      "igdb_id": 223163,
+      "game_name": "The Unfettered",
+      "game_url": "https://ostdb.net/games/the-unfettered",
+      "albums": [
+        {
+          "album_name": "The Unfettered (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/28aDnhmopB2hQEOpzAiCjF",
+          "apple_music_url": "https://music.apple.com/us/album/the-unfettered-original-game-soundtrack/1689194490",
+          "album_link_url": ""
         }
       ]
     },
