@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T02:26:14.823Z",
-  "total_soundtracks": 5867,
+  "generated_at": "2027-01-02T02:36:09.550Z",
+  "total_soundtracks": 5872,
   "games": [
     {
       "igdb_id": 292844,
@@ -7567,6 +7567,19 @@
       ]
     },
     {
+      "igdb_id": 235288,
+      "game_name": "Blast Beats",
+      "game_url": "https://ostdb.net/games/blast-beats",
+      "albums": [
+        {
+          "album_name": "Blast Beats (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5T7WPIo3TO3PQgy4A6MHe0",
+          "apple_music_url": "https://music.apple.com/us/album/blast-beats-original-game-soundtrack-ep/1559831251",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 414844,
       "game_name": "Blasterbug: Last Bug Standing",
       "game_url": "https://ostdb.net/games/blasterbug-last-bug-standing",
@@ -13378,6 +13391,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/cthulhu-the-cosmic-abyss-original-soundtrack-feat-tina-guo/1894271902?uo=4",
           "album_link_url": "https://album.link/i/1894271902"
+        }
+      ]
+    },
+    {
+      "igdb_id": 235448,
+      "game_name": "Cthuloot",
+      "game_url": "https://ostdb.net/games/cthuloot",
+      "albums": [
+        {
+          "album_name": "CTHULOOT (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7hPAHW0HLMLUxVwrQHfObO",
+          "apple_music_url": "https://music.apple.com/us/album/cthuloot-original-video-game-soundtrack/1807358213",
+          "album_link_url": ""
         }
       ]
     },
@@ -41620,6 +41646,19 @@
       ]
     },
     {
+      "igdb_id": 235379,
+      "game_name": "Ojiv",
+      "game_url": "https://ostdb.net/games/ojiv",
+      "albums": [
+        {
+          "album_name": "Ojiv (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2xi0o6El6uCx9vxrFlNrSG",
+          "apple_music_url": "https://music.apple.com/us/album/ojiv-official-soundtrack/1749948261",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 431116,
       "game_name": "Ojol The Game",
       "game_url": "https://ostdb.net/games/ojol-the-game",
@@ -62302,6 +62341,19 @@
       ]
     },
     {
+      "igdb_id": 235177,
+      "game_name": "The Last Werewolf",
+      "game_url": "https://ostdb.net/games/the-last-werewolf",
+      "albums": [
+        {
+          "album_name": "The Last Werewolf (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7JmOWuY97Od11gkOtZEBHk",
+          "apple_music_url": "https://music.apple.com/us/album/the-last-werewolf-original-game-soundtrack/1814813117",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 418575,
       "game_name": "The Last Zeppelin",
       "game_url": "https://ostdb.net/games/the-last-zeppelin",
@@ -63778,6 +63830,19 @@
           "album_name": "The Void Original Game Soundtrack",
           "spotify_url": "https://open.spotify.com/album/5bMQZk9fdCld3utbJ8n7m9",
           "apple_music_url": "https://music.apple.com/us/album/the-void-original-game-soundtrack/1736938011",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 235342,
+      "game_name": "The VTuber Summit",
+      "game_url": "https://ostdb.net/games/the-vtuber-summit",
+      "albums": [
+        {
+          "album_name": "The Vtuber Summit Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4Jh4NQl29lCc1LR4bp602B",
+          "apple_music_url": "https://music.apple.com/us/album/the-vtuber-summit-original-soundtrack/1710279526",
           "album_link_url": ""
         }
       ]
