@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T01:56:05.540Z",
-  "total_soundtracks": 5852,
+  "generated_at": "2027-01-02T02:06:05.834Z",
+  "total_soundtracks": 5856,
   "games": [
     {
       "igdb_id": 292844,
@@ -19167,6 +19167,19 @@
       ]
     },
     {
+      "igdb_id": 236360,
+      "game_name": "Endless Monday: Dreams and Deadlines",
+      "game_url": "https://ostdb.net/games/endless-monday-dreams-and-deadlines",
+      "albums": [
+        {
+          "album_name": "Endless Monday: Dreams and Deadlines (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3Hq1KifBeB9Ffi1ezJJkOd",
+          "apple_music_url": "https://music.apple.com/us/album/endless-monday-dreams-and-deadlines-original-game/1688280053",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 255506,
       "game_name": "Endless Space 2: Definitive Edition",
       "game_url": "https://ostdb.net/games/endless-space-2-definitive-edition",
@@ -24532,6 +24545,19 @@
           "album_name": "Giggly's Park Original Score",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/gigglys-park-original-score/1510705307",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 236528,
+      "game_name": "Gilded Destiny",
+      "game_url": "https://ostdb.net/games/gilded-destiny",
+      "albums": [
+        {
+          "album_name": "Gilded Destiny (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4gUnRIxF1X1hRDzsC6G5RH",
+          "apple_music_url": "https://music.apple.com/us/album/gilded-destiny-original-game-soundtrack/1819020219",
           "album_link_url": ""
         }
       ]
@@ -36245,6 +36271,19 @@
           "album_name": "MECCHA CHAMELEON Soundtrack (Theme Songs Music Playlist)",
           "spotify_url": "https://open.spotify.com/album/6FoqbIii6LVoXrc4q6BS6P",
           "apple_music_url": "https://music.apple.com/us/album/meccha-chameleon-soundtrack-theme-songs-music-playlist/6784880435",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 236036,
+      "game_name": "Mecha Blade",
+      "game_url": "https://ostdb.net/games/mecha-blade",
+      "albums": [
+        {
+          "album_name": "Mecha Blade (Original Game Soundtrack) Volume 1",
+          "spotify_url": "https://open.spotify.com/album/61yeM5cj4OvPCOJwfho1k7",
+          "apple_music_url": "https://music.apple.com/us/album/mecha-blade-original-game-soundtrack-volume-1/1660168379",
           "album_link_url": ""
         }
       ]
@@ -51739,6 +51778,19 @@
           "album_name": "Shadow Gambit: The Cursed Crew (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1oSzBHROcxr9CE9QH7BCgd",
           "apple_music_url": "https://music.apple.com/us/album/shadow-gambit-the-cursed-crew-original-game-soundtrack/1696121348",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 236223,
+      "game_name": "Shadow Hold",
+      "game_url": "https://ostdb.net/games/shadow-hold",
+      "albums": [
+        {
+          "album_name": "Shadow Hold (Mini Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3Pa6woHy0E275uNo4uK7Jw",
+          "apple_music_url": "https://music.apple.com/us/album/shadow-hold-mini-game-soundtrack-ep/1755803179",
           "album_link_url": ""
         }
       ]
