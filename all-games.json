@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T02:36:09.550Z",
-  "total_soundtracks": 5872,
+  "generated_at": "2027-01-02T02:45:51.937Z",
+  "total_soundtracks": 5873,
   "games": [
     {
       "igdb_id": 292844,
@@ -4450,6 +4450,19 @@
           "album_name": "Astra Bestiary (Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0ypBw9JTk6NZ0IDCcYVCgA",
           "apple_music_url": "https://music.apple.com/us/album/astra-bestiary-video-game-soundtrack/6833331021",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 234543,
+      "game_name": "Astra's Garden",
+      "game_url": "https://ostdb.net/games/astras-garden",
+      "albums": [
+        {
+          "album_name": "Astra's Garden (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/0qZoebNFeL4qTqvsHrU4o9",
+          "apple_music_url": "https://music.apple.com/us/album/astras-garden-original-soundtrack-ep/1727602857",
           "album_link_url": ""
         }
       ]
