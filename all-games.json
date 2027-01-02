@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T00:16:12.932Z",
-  "total_soundtracks": 5820,
+  "generated_at": "2027-01-02T00:25:59.313Z",
+  "total_soundtracks": 5823,
   "games": [
     {
       "igdb_id": 292844,
@@ -29767,6 +29767,19 @@
       ]
     },
     {
+      "igdb_id": 240618,
+      "game_name": "Infernal Elements",
+      "game_url": "https://ostdb.net/games/infernal-elements",
+      "albums": [
+        {
+          "album_name": "Infernal Elements (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3ZBljvrs023riABXpQGG5m",
+          "apple_music_url": "https://music.apple.com/us/album/infernal-elements-original-soundtrack/1747930820",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 298280,
       "game_name": "Infinicrypt",
       "game_url": "https://ostdb.net/games/infinicrypt",
@@ -32404,6 +32417,19 @@
       ]
     },
     {
+      "igdb_id": 240579,
+      "game_name": "Lachesis or Atropos",
+      "game_url": "https://ostdb.net/games/lachesis-or-atropos",
+      "albums": [
+        {
+          "album_name": "Lachesis or Atropos (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/17w1Eg80kjZTKZMQ7r448Z",
+          "apple_music_url": "https://music.apple.com/us/album/lachesis-or-atropos-original-game-soundtrack/1698817890",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 146088,
       "game_name": "Laika: Aged Through Blood",
       "game_url": "https://ostdb.net/games/laika-aged-through-blood",
@@ -34392,6 +34418,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/lost-in-random-the-eternal-die-official-soundtrack/1820923645?uo=4",
           "album_link_url": "https://album.link/i/1820923645"
+        }
+      ]
+    },
+    {
+      "igdb_id": 240625,
+      "game_name": "Lost in the Void",
+      "game_url": "https://ostdb.net/games/lost-in-the-void",
+      "albums": [
+        {
+          "album_name": "Lost in the Void (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1RK90c4GoK38tGzustAKzJ",
+          "apple_music_url": "https://music.apple.com/us/album/lost-in-the-void-original-game-soundtrack/1679660378",
+          "album_link_url": ""
         }
       ]
     },
