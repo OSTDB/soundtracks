@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T03:15:54.238Z",
-  "total_soundtracks": 5882,
+  "generated_at": "2027-01-02T03:26:00.789Z",
+  "total_soundtracks": 5885,
   "games": [
     {
       "igdb_id": 292844,
@@ -44594,6 +44594,19 @@
       ]
     },
     {
+      "igdb_id": 232731,
+      "game_name": "Pixelmon",
+      "game_url": "https://ostdb.net/games/pixelmon",
+      "albums": [
+        {
+          "album_name": "Pixelmon (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2Zwj8nb8HRbu3IACn2gsH6",
+          "apple_music_url": "https://music.apple.com/us/album/pixelmon-original-game-soundtrack/1496189422",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 304233,
       "game_name": "Pizz'Amore",
       "game_url": "https://ostdb.net/games/pizzamore",
@@ -54965,6 +54978,19 @@
       ]
     },
     {
+      "igdb_id": 232974,
+      "game_name": "Soul's Spectrum",
+      "game_url": "https://ostdb.net/games/souls-spectrum",
+      "albums": [
+        {
+          "album_name": "Soul's Spectrum (Original Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/souls-spectrum-original-game-soundtrack/1712767458",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 257866,
       "game_name": "Soulbind: Tales of the Underworld",
       "game_url": "https://ostdb.net/games/soulbind-tales-of-the-underworld",
@@ -57019,6 +57045,19 @@
           "album_name": "Stellaris: Willpower (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/25vYxja0dbg5RZ5Tr05C7s",
           "apple_music_url": "https://music.apple.com/us/album/stellaris-willpower-original-game-soundtrack-ep/6841502054",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 232818,
+      "game_name": "Stelloop",
+      "game_url": "https://ostdb.net/games/stelloop",
+      "albums": [
+        {
+          "album_name": "Stelloop (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/3xzkRs9Ru76XbW7qsygWas",
+          "apple_music_url": "https://music.apple.com/us/album/stelloop-original-soundtrack-ep/1716088314",
           "album_link_url": ""
         }
       ]
