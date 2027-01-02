@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T05:06:02.201Z",
-  "total_soundtracks": 5904,
+  "generated_at": "2027-01-02T05:16:04.053Z",
+  "total_soundtracks": 5908,
   "games": [
     {
       "igdb_id": 292844,
@@ -8768,6 +8768,19 @@
           "album_name": "Boyfriend Dungeon (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3RFz8CC8bnSs61QbkRrmUT",
           "apple_music_url": "https://music.apple.com/us/album/boyfriend-dungeon-original-game-soundtrack/1579971296",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 228681,
+      "game_name": "Boyfriend Dungeon: Secret Weapons",
+      "game_url": "https://ostdb.net/games/boyfriend-dungeon-secret-weapons",
+      "albums": [
+        {
+          "album_name": "Boyfriend Dungeon: Secret Weapons (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3ByXZCGcmmlIXsCrjF1vpa",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -32560,6 +32573,19 @@
       ]
     },
     {
+      "igdb_id": 228634,
+      "game_name": "Kit's Quest",
+      "game_url": "https://ostdb.net/games/kits-quest",
+      "albums": [
+        {
+          "album_name": "Kit's Quest (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/48XXlM7XYGRjKP5kIyQSBo",
+          "apple_music_url": "https://music.apple.com/us/album/kits-quest-original-video-game-soundtrack/1879290296",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 144542,
       "game_name": "Kitaria Fables",
       "game_url": "https://ostdb.net/games/kitaria-fables",
@@ -46846,6 +46872,19 @@
           "album_name": "Quest Giver (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4zvoOIG4Fg0Poh8jIZlgKL",
           "apple_music_url": "https://music.apple.com/us/album/quest-giver-original-game-soundtrack/1744079190",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 228793,
+      "game_name": "Quilts and Cats of Calico",
+      "game_url": "https://ostdb.net/games/quilts-and-cats-of-calico",
+      "albums": [
+        {
+          "album_name": "Quilts and Cats of Calico (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2VRjmTMMmXBokRD2S0OjAn",
+          "apple_music_url": "https://music.apple.com/us/album/quilts-and-cats-of-calico-original-video-game-soundtrack/6836462358",
           "album_link_url": ""
         }
       ]
@@ -66959,6 +66998,19 @@
           "album_name": "Turok: Dinosaur Hunter (Original N64 Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1a3rVoZwCn6jaU09UVAkZe",
           "apple_music_url": "https://music.apple.com/us/album/turok-dinosaur-hunter-original-n64-soundtrack/1553009876",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 228789,
+      "game_name": "Turrican",
+      "game_url": "https://ostdb.net/games/turrican",
+      "albums": [
+        {
+          "album_name": "Turrican (Original Video Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/turrican-original-video-game-soundtrack/262178312",
           "album_link_url": ""
         }
       ]
