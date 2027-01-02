@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T03:46:02.519Z",
-  "total_soundtracks": 5889,
+  "generated_at": "2027-01-02T04:05:52.521Z",
+  "total_soundtracks": 5890,
   "games": [
     {
       "igdb_id": 292844,
@@ -29562,6 +29562,19 @@
           "album_name": "iago (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2wGP7qqHShmcO1Vp1jqV6D",
           "apple_music_url": "https://music.apple.com/us/album/iago-original-soundtrack/1805963693",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 231149,
+      "game_name": "Iaijutsu",
+      "game_url": "https://ostdb.net/games/iaijutsu",
+      "albums": [
+        {
+          "album_name": "Iaijutsu (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2Ejdz3z51CwE97PNl12LYJ",
+          "apple_music_url": "https://music.apple.com/us/album/iaijutsu-original-game-soundtrack/1563097523",
           "album_link_url": ""
         }
       ]
