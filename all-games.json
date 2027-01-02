@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T00:45:56.271Z",
-  "total_soundtracks": 5830,
+  "generated_at": "2027-01-02T01:05:56.891Z",
+  "total_soundtracks": 5832,
   "games": [
     {
       "igdb_id": 292844,
@@ -48274,6 +48274,19 @@
       ]
     },
     {
+      "igdb_id": 238772,
+      "game_name": "Retropolis 2: Never Say Goodbye",
+      "game_url": "https://ostdb.net/games/retropolis-2-never-say-goodbye",
+      "albums": [
+        {
+          "album_name": "Retropolis 2: Never Say Goodbye (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0G448b54O9XzbrG5WsHegF",
+          "apple_music_url": "https://music.apple.com/us/album/retropolis-2-never-say-goodbye-original-soundtrack/1728156201",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 231488,
       "game_name": "RetroSpace",
       "game_url": "https://ostdb.net/games/retrospace",
@@ -65076,6 +65089,19 @@
           "album_name": "Touhou Danmaku Maze (Official Game Soundtrack, Side A)",
           "spotify_url": "https://open.spotify.com/album/6dU7iLlxfF1FYi3uYAHr2F",
           "apple_music_url": "https://music.apple.com/us/album/touhou-danmaku-maze-official-game-soundtrack-side-a/1815947228",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 238468,
+      "game_name": "Touhou Fractured Transience",
+      "game_url": "https://ostdb.net/games/touhou-fractured-transience",
+      "albums": [
+        {
+          "album_name": "Touhou Fractured Transience Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/0aQV1OPeQcKFNGcoJTdsRA",
+          "apple_music_url": "https://music.apple.com/us/album/touhou-fractured-transience-original-soundtrack/1874863780",
           "album_link_url": ""
         }
       ]
