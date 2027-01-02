@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T02:16:04.694Z",
-  "total_soundtracks": 5858,
+  "generated_at": "2027-01-02T02:21:09.543Z",
+  "total_soundtracks": 5861,
   "games": [
     {
       "igdb_id": 292844,
@@ -2167,6 +2167,19 @@
           "album_name": "Aliens: Fireteam Elite 2 (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3JIMgIgKxQzj6AkjUZk0of",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 235814,
+      "game_name": "Alight in the Dark",
+      "game_url": "https://ostdb.net/games/alight-in-the-dark",
+      "albums": [
+        {
+          "album_name": "Alight in the Dark (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/alight-in-the-dark-original-soundtrack/1705822049",
           "album_link_url": ""
         }
       ]
@@ -11935,6 +11948,19 @@
           "album_name": "Colossal Kickoff (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5pO2yGjGYJUJbxjNnCsd94",
           "apple_music_url": "https://music.apple.com/us/album/colossal-kickoff-original-soundtrack/1817885105",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 235830,
+      "game_name": "Colourblind",
+      "game_url": "https://ostdb.net/games/colourblind",
+      "albums": [
+        {
+          "album_name": "Colourblind (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/37xbEOdVSS1lernV5DFga8",
+          "apple_music_url": "https://music.apple.com/us/album/colourblind-original-game-soundtrack/1839792077",
           "album_link_url": ""
         }
       ]
@@ -39032,6 +39058,19 @@
           "album_name": "Muscle March Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/57t6gEWodU4RMcMfceKuA8",
           "apple_music_url": "https://music.apple.com/us/album/muscle-march-original-soundtrack/1775132786",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 235785,
+      "game_name": "Museum of Monoliths",
+      "game_url": "https://ostdb.net/games/museum-of-monoliths",
+      "albums": [
+        {
+          "album_name": "Museum of Monoliths (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6vCmNgiggFsgmx6ZfYlrn7",
+          "apple_music_url": "https://music.apple.com/us/album/museum-of-monoliths-original-game-soundtrack/1677541322",
           "album_link_url": ""
         }
       ]
