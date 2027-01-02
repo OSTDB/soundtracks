@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T03:06:02.794Z",
-  "total_soundtracks": 5881,
+  "generated_at": "2027-01-02T03:15:54.238Z",
+  "total_soundtracks": 5882,
   "games": [
     {
       "igdb_id": 292844,
@@ -61348,6 +61348,19 @@
           "album_name": "The Elder Scrolls Online: High Isle (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0woxy63cFK6HfmFSGxYndV",
           "apple_music_url": "https://music.apple.com/us/album/the-elder-scrolls-online-high-isle-original-game/6833992196",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 233587,
+      "game_name": "The Elder Scrolls Online: Necrom",
+      "game_url": "https://ostdb.net/games/the-elder-scrolls-online-necrom",
+      "albums": [
+        {
+          "album_name": "The Elder Scrolls Online: Necrom (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5k3Zq7NdfqMO8QtQXNGn7j",
+          "apple_music_url": "https://music.apple.com/us/album/the-elder-scrolls-online-necrom-original-game-soundtrack/6833998969",
           "album_link_url": ""
         }
       ]
