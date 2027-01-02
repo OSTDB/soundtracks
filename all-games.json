@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T07:05:51.804Z",
-  "total_soundtracks": 5942,
+  "generated_at": "2027-01-02T07:16:09.996Z",
+  "total_soundtracks": 5945,
   "games": [
     {
       "igdb_id": 292844,
@@ -39219,6 +39219,19 @@
       ]
     },
     {
+      "igdb_id": 223730,
+      "game_name": "Morkull: Ragast's Rage",
+      "game_url": "https://ostdb.net/games/morkull-ragasts-rage",
+      "albums": [
+        {
+          "album_name": "Morkull Ragast's Rage Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/4SBqpE2Tu8u5BjwM0y2VfQ",
+          "apple_music_url": "https://music.apple.com/us/album/morkull-ragasts-rage-original-soundtrack/1812223918",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 329809,
       "game_name": "Morsomnia:0",
       "game_url": "https://ostdb.net/games/morsomnia-0",
@@ -39396,6 +39409,19 @@
           "album_name": "Moss: The Forgotten Relic (Original Game Soundtrack) [Expanded & Remastered]",
           "spotify_url": "https://open.spotify.com/album/0OxASfUudbEhS6bFGQ19EX",
           "apple_music_url": "https://music.apple.com/us/album/moss-the-forgotten-relic-original-game-soundtrack/6813229200",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 223731,
+      "game_name": "Motherboard Under Attack",
+      "game_url": "https://ostdb.net/games/motherboard-under-attack",
+      "albums": [
+        {
+          "album_name": "Motherboard Under Attack Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6JdbkYJsdcnYQNpqiAQVSz",
+          "apple_music_url": "https://music.apple.com/us/album/motherboard-under-attack-soundtrack/1687873529",
           "album_link_url": ""
         }
       ]
@@ -43334,6 +43360,19 @@
           "album_name": "Overhours (Original Game Soundtrack) - EP",
           "spotify_url": "https://open.spotify.com/album/7hzY6ZtqBA2zzLT3Xcc2yP",
           "apple_music_url": "https://music.apple.com/us/album/overhours-original-game-soundtrack-ep/6833848637",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 223980,
+      "game_name": "Overknight Dungeon",
+      "game_url": "https://ostdb.net/games/overknight-dungeon",
+      "albums": [
+        {
+          "album_name": "Overknight Dungeon (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5ltZfJ8SCekfPMfd6kOIZy",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
