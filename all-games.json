@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T05:16:04.053Z",
-  "total_soundtracks": 5908,
+  "generated_at": "2027-01-02T05:26:29.865Z",
+  "total_soundtracks": 5914,
   "games": [
     {
       "igdb_id": 292844,
@@ -21033,6 +21033,19 @@
       ]
     },
     {
+      "igdb_id": 228591,
+      "game_name": "Far Cry 6: Lost Between Worlds",
+      "game_url": "https://ostdb.net/games/far-cry-6-lost-between-worlds",
+      "albums": [
+        {
+          "album_name": "Far Cry 6: Lost Between Worlds (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3WflqFgvo4bHg3MG8yCKoi",
+          "apple_music_url": "https://music.apple.com/us/album/far-cry-6-lost-between-worlds-original-game-soundtrack/1656987646",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 113111,
       "game_name": "Far Cry New Dawn",
       "game_url": "https://ostdb.net/games/far-cry-new-dawn",
@@ -39245,6 +39258,19 @@
       ]
     },
     {
+      "igdb_id": 228357,
+      "game_name": "Mr. Saitou",
+      "game_url": "https://ostdb.net/games/mr-saitou",
+      "albums": [
+        {
+          "album_name": "Mr. Saitou (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5F0Uj6llSvQdxrTs25MsiG",
+          "apple_music_url": "https://music.apple.com/us/album/mr-saitou-original-video-game-soundtrack/1676471031",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 277456,
       "game_name": "Mr. Sanna Clozz",
       "game_url": "https://ostdb.net/games/mr-sanna-clozz",
@@ -42029,6 +42055,19 @@
           "album_name": "OLOID (Original Soundtrack of the OLOID)",
           "spotify_url": "https://open.spotify.com/album/2GsBiSpALEbV1hM3qMtHT8",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 228398,
+      "game_name": "Omega Horizon",
+      "game_url": "https://ostdb.net/games/omega-horizon",
+      "albums": [
+        {
+          "album_name": "Omega Horizon (Official Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2iNKvjaTLtFBIC0iUH6L4m",
+          "apple_music_url": "https://music.apple.com/us/album/omega-horizon-official-game-soundtrack/1741891862",
           "album_link_url": ""
         }
       ]
@@ -51437,6 +51476,19 @@
           "album_name": "SCP: Blackout Original Soundtrack, Vol. 1 (Game)",
           "spotify_url": "https://open.spotify.com/album/14OFWtliTzFaz1fzmJ0xFT",
           "apple_music_url": "https://music.apple.com/us/album/scp-blackout-original-soundtrack-vol-1-game/1582729929",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 228377,
+      "game_name": "SCP: The Endurance",
+      "game_url": "https://ostdb.net/games/scp-the-endurance",
+      "albums": [
+        {
+          "album_name": "SCP: The Endurance (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/3rnHcSvJjWFH7a4COV2Xsp",
+          "apple_music_url": "https://music.apple.com/us/album/scp-the-endurance-original-game-soundtrack/1656487394",
           "album_link_url": ""
         }
       ]
@@ -62952,6 +63004,19 @@
       ]
     },
     {
+      "igdb_id": 228510,
+      "game_name": "The Mayor of Sanctuary",
+      "game_url": "https://ostdb.net/games/the-mayor-of-sanctuary",
+      "albums": [
+        {
+          "album_name": "The Mayor of Sanctuary (Original Soundtrack [Arranged Version])",
+          "spotify_url": "https://open.spotify.com/album/7hx9qh9KlXzf2eoMUFrtMP",
+          "apple_music_url": "https://music.apple.com/us/album/the-mayor-of-sanctuary-original-soundtrack/1705480400",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 133308,
       "game_name": "The Medium",
       "game_url": "https://ostdb.net/games/the-medium",
@@ -63824,6 +63889,19 @@
           "album_name": "The Sims 3 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3syY41k4hVl9Y0tsKAcPop",
           "apple_music_url": "https://music.apple.com/us/album/the-sims-3-original-soundtrack/1516370524",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 228496,
+      "game_name": "The Sims 3: Pets",
+      "game_url": "https://ostdb.net/games/the-sims-3-pets",
+      "albums": [
+        {
+          "album_name": "The Sims 3 Pets (Original Video Game Score)",
+          "spotify_url": "https://open.spotify.com/album/7oWiL83nI4J1n1Q9SAwuZF",
+          "apple_music_url": "https://music.apple.com/us/album/the-sims-3-pets-original-video-game-score/1518691336",
           "album_link_url": ""
         }
       ]
