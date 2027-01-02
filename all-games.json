@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T01:46:36.319Z",
-  "total_soundtracks": 5848,
+  "generated_at": "2027-01-02T01:56:05.540Z",
+  "total_soundtracks": 5852,
   "games": [
     {
       "igdb_id": 292844,
@@ -935,6 +935,19 @@
           "album_name": "ACE COMBAT ASSAULT HORIZON LEGACY Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2XPhZxHXhGc8H2OOmcgwoM",
           "apple_music_url": "https://music.apple.com/us/album/ace-combat-assault-horizon-legacy-original-soundtrack/1883606841",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 236386,
+      "game_name": "Ace of Spades",
+      "game_url": "https://ostdb.net/games/ace-of-spades",
+      "albums": [
+        {
+          "album_name": "Ace of Spades Game Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2YH0bYhnP7qAMNlMSDVf1v",
+          "apple_music_url": "https://music.apple.com/us/album/ace-of-spades-game-soundtrack/1093149290",
           "album_link_url": ""
         }
       ]
@@ -8976,6 +8989,19 @@
           "album_name": "Brutal Legend Original Soundtrack",
           "spotify_url": "https://open.spotify.com/album/2GzGAZj81x56d6Jsvyukre",
           "apple_music_url": "https://music.apple.com/us/album/brutal-legend-original-soundtrack/957029820",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 236740,
+      "game_name": "Bryce Tiles",
+      "game_url": "https://ostdb.net/games/bryce-tiles",
+      "albums": [
+        {
+          "album_name": "Bryce Tiles (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2tDGDq5CzT14QyKq48cnIY",
+          "apple_music_url": "https://music.apple.com/us/album/bryce-tiles-original-game-soundtrack/1809797299",
           "album_link_url": ""
         }
       ]
@@ -23104,6 +23130,19 @@
           "album_name": "Freedom Finger (Music from the Game)",
           "spotify_url": "https://open.spotify.com/album/3egs3PeULuaZ753GSJqIk2",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 236646,
+      "game_name": "Freedom's Twilight",
+      "game_url": "https://ostdb.net/games/freedoms-twilight",
+      "albums": [
+        {
+          "album_name": "Freedom's Twilight (Original Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/freedoms-twilight-original-soundtrack/1683562870",
           "album_link_url": ""
         }
       ]
@@ -37574,6 +37613,19 @@
           "album_name": "Mini Bash Volume I (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/1Fjxi8TYwGADpLOsdbvTQV",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 236571,
+      "game_name": "Mini Knight's Journey",
+      "game_url": "https://ostdb.net/games/mini-knights-journey",
+      "albums": [
+        {
+          "album_name": "Mini Knight's Journey - Original Game Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/3TFnLqzyEuL65oxQOqPhTs",
+          "apple_music_url": "https://music.apple.com/us/album/mini-knights-journey-original-game-soundtrack/1767406592",
           "album_link_url": ""
         }
       ]
