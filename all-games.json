@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T02:06:05.834Z",
-  "total_soundtracks": 5856,
+  "generated_at": "2027-01-02T02:16:04.694Z",
+  "total_soundtracks": 5858,
   "games": [
     {
       "igdb_id": 292844,
@@ -18557,6 +18557,19 @@
       ]
     },
     {
+      "igdb_id": 235937,
+      "game_name": "Edenfall: Legacy of the First Wardens",
+      "game_url": "https://ostdb.net/games/edenfall-legacy-of-the-first-wardens",
+      "albums": [
+        {
+          "album_name": "Edenfall: Legacy of the First Wardens (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/68X53xgLT1LwZ9rvhMcw0X",
+          "apple_music_url": "https://music.apple.com/us/album/edenfall-legacy-of-the-first-wardens-original/6845930126",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 8392,
       "game_name": "Edge",
       "game_url": "https://ostdb.net/games/edge",
@@ -28140,6 +28153,19 @@
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%87%E3%83%B3%E3%81%AE%E5%91%BC%E3%81%B3%E5%A3%B0-highguard-original-soundtrack-ost-japanese/1873365267?uo=4",
           "album_link_url": "https://album.link/i/1873365267"
+        }
+      ]
+    },
+    {
+      "igdb_id": 235885,
+      "game_name": "Highrollers",
+      "game_url": "https://ostdb.net/games/highrollers",
+      "albums": [
+        {
+          "album_name": "HighRollers (Official Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6Nh7RTvAxZNQ4Y5srraKXx",
+          "apple_music_url": "https://music.apple.com/us/album/highrollers-official-soundtrack/1115632384",
+          "album_link_url": ""
         }
       ]
     },
