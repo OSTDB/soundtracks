@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T07:26:09.399Z",
-  "total_soundtracks": 5950,
+  "generated_at": "2027-01-02T07:35:56.217Z",
+  "total_soundtracks": 5952,
   "games": [
     {
       "igdb_id": 292844,
@@ -17834,6 +17834,19 @@
           "album_name": "Dreamstones (The Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/22Xl9YkAqTYqdyLsav7E5j",
           "apple_music_url": "https://music.apple.com/us/album/dreamstones-the-soundtrack/1488267012",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 223094,
+      "game_name": "Dreamwild",
+      "game_url": "https://ostdb.net/games/dreamwild",
+      "albums": [
+        {
+          "album_name": "DreamWild Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/2dXJn4XMF23rE71W2JZb20",
+          "apple_music_url": "https://music.apple.com/us/album/dreamwild-original-soundtrack/1859046371",
           "album_link_url": ""
         }
       ]
@@ -40072,6 +40085,19 @@
           "album_name": "Mythical Party (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2KXHwl5d5Rcv1xsBhU2nil",
           "apple_music_url": "https://music.apple.com/us/album/mythical-party-original-game-soundtrack/6791861690",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 223097,
+      "game_name": "Mythwrecked: Ambrosia Island",
+      "game_url": "https://ostdb.net/games/mythwrecked-ambrosia-island",
+      "albums": [
+        {
+          "album_name": "Mythwrecked: Ambrosia Island (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0Bhg58PzKiYnTXYeFwd7h1",
+          "apple_music_url": "https://music.apple.com/us/album/mythwrecked-ambrosia-island-original-game-soundtrack/6813225669",
           "album_link_url": ""
         }
       ]
