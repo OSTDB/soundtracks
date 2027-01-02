@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T00:05:57.941Z",
-  "total_soundtracks": 5815,
+  "generated_at": "2027-01-02T00:16:12.932Z",
+  "total_soundtracks": 5820,
   "games": [
     {
       "igdb_id": 292844,
@@ -21964,6 +21964,19 @@
           "album_name": "Fish out of Water (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4d8CmSIYD2OROVOpptSUDK",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 240761,
+      "game_name": "Fish Simulator: Agonik Lake",
+      "game_url": "https://ostdb.net/games/fish-simulator-agonik-lake",
+      "albums": [
+        {
+          "album_name": "Fish simulator: Agonik Lake (original game soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1Y2sFEuWlxO95JoQnxECWk",
+          "apple_music_url": "https://music.apple.com/us/album/fish-simulator-agonik-lake-original-game-soundtrack/1695966639",
           "album_link_url": ""
         }
       ]
@@ -48667,6 +48680,19 @@
       ]
     },
     {
+      "igdb_id": 240753,
+      "game_name": "Ringlorn Saga Gaiden",
+      "game_url": "https://ostdb.net/games/ringlorn-saga-gaiden",
+      "albums": [
+        {
+          "album_name": "Ringlorn Saga Gaiden (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1dQHtwBoJpfv3sPypbTAHw",
+          "apple_music_url": "https://music.apple.com/us/album/ringlorn-saga-gaiden-original-video-game-soundtrack/1763533346",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 335973,
       "game_name": "Rios de Lluvia",
       "game_url": "https://ostdb.net/games/rios-de-lluvia",
@@ -59863,6 +59889,19 @@
       ]
     },
     {
+      "igdb_id": 240548,
+      "game_name": "The Beauty of Poppies",
+      "game_url": "https://ostdb.net/games/the-beauty-of-poppies",
+      "albums": [
+        {
+          "album_name": "The Beauty of Poppies (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/17Ao6Vs0ywfVEWc1VOXMtz",
+          "apple_music_url": "https://music.apple.com/us/album/the-beauty-of-poppies-original-game-soundtrack/1463281418",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 13212,
       "game_name": "The Beginner's Guide",
       "game_url": "https://ostdb.net/games/the-beginners-guide",
@@ -65211,6 +65250,19 @@
       ]
     },
     {
+      "igdb_id": 240790,
+      "game_name": "Tranquil Isle",
+      "game_url": "https://ostdb.net/games/tranquil-isle",
+      "albums": [
+        {
+          "album_name": "Tranquil Isle (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4DmLOGvQDotBgmpaFsOWUS",
+          "apple_music_url": "https://music.apple.com/us/album/tranquil-isle-original-game-soundtrack/1807539563",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 5243,
       "game_name": "Transformers: Dark of the Moon",
       "game_url": "https://ostdb.net/games/transformers-dark-of-the-moon",
@@ -69492,6 +69544,19 @@
           "album_name": "Which hand? (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/0OQ3i0mSLBCas6boTr4gi5",
           "apple_music_url": "https://music.apple.com/us/album/which-hand-original-game-soundtrack/6773641582",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 240762,
+      "game_name": "Which Way Up: Galaxy Games",
+      "game_url": "https://ostdb.net/games/which-way-up-galaxy-games",
+      "albums": [
+        {
+          "album_name": "Which Way Up: Galaxy Games (Original Game Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5uOysMQDlwGuKylRjp7q8E",
+          "apple_music_url": "https://music.apple.com/us/album/which-way-up-galaxy-games-original-game-soundtrack-ep/1804721010",
           "album_link_url": ""
         }
       ]
