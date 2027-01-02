@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T01:05:56.891Z",
-  "total_soundtracks": 5832,
+  "generated_at": "2027-01-02T01:16:03.016Z",
+  "total_soundtracks": 5835,
   "games": [
     {
       "igdb_id": 292844,
@@ -48657,6 +48657,19 @@
       ]
     },
     {
+      "igdb_id": 238600,
+      "game_name": "Right and Down and Dice",
+      "game_url": "https://ostdb.net/games/right-and-down-and-dice",
+      "albums": [
+        {
+          "album_name": "Right & Down & Dice (Original Video Game Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/right-down-dice-original-video-game-soundtrack/1776132205",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 16382,
       "game_name": "Rigonauts",
       "game_url": "https://ostdb.net/games/rigonauts",
@@ -58784,6 +58797,19 @@
       ]
     },
     {
+      "igdb_id": 238649,
+      "game_name": "Tales of: Sena",
+      "game_url": "https://ostdb.net/games/tales-of-sena",
+      "albums": [
+        {
+          "album_name": "Tales of: Sena (Legacy) - Original Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/6nwnuSkrJ3Cy9xr0zsLM9L",
+          "apple_music_url": "https://music.apple.com/us/album/tales-of-sena-legacy-original-soundtrack/6805410684",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 252784,
       "game_name": "Tall Trails",
       "game_url": "https://ostdb.net/games/tall-trails",
@@ -58922,6 +58948,19 @@
           "album_name": "Tasty Ramen (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6NbUsuSg9CQk6Exs0KtZkV",
           "apple_music_url": "https://music.apple.com/us/album/tasty-ramen-original-video-game-soundtrack-ep/1784363040",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 238488,
+      "game_name": "Tavern Talk",
+      "game_url": "https://ostdb.net/games/tavern-talk",
+      "albums": [
+        {
+          "album_name": "Tavern Talk (Original Game Soundtrack) Extended Edition",
+          "spotify_url": "https://open.spotify.com/album/5Su0AxcqjzhFGR7sTMNm1b",
+          "apple_music_url": "https://music.apple.com/us/album/tavern-talk-original-game-soundtrack-extended-edition/1750942037",
           "album_link_url": ""
         }
       ]
