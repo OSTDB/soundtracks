@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T06:56:04.725Z",
-  "total_soundtracks": 5941,
+  "generated_at": "2027-01-02T07:05:51.804Z",
+  "total_soundtracks": 5942,
   "games": [
     {
       "igdb_id": 292844,
@@ -20234,6 +20234,19 @@
           "album_name": "Evacuation (Original Game Addon Soundtrack)",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/evacuation-original-game-addon-soundtrack/1752789656",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 224623,
+      "game_name": "Eve of Calamity",
+      "game_url": "https://ostdb.net/games/eve-of-calamity",
+      "albums": [
+        {
+          "album_name": "Eve of Calamity (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/6y5ZEHzyQLPlSuIcRDewyZ",
+          "apple_music_url": "https://music.apple.com/us/album/eve-of-calamity-original-game-soundtrack/1794568204",
           "album_link_url": ""
         }
       ]
