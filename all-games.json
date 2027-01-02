@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T06:35:58.814Z",
-  "total_soundtracks": 5937,
+  "generated_at": "2027-01-02T06:56:04.725Z",
+  "total_soundtracks": 5941,
   "games": [
     {
       "igdb_id": 292844,
@@ -24830,6 +24830,19 @@
       ]
     },
     {
+      "igdb_id": 224600,
+      "game_name": "Ghostboy",
+      "game_url": "https://ostdb.net/games/ghostboy",
+      "albums": [
+        {
+          "album_name": "Ghostboy (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5yEmHPYuvWwemtgQxeTTqF",
+          "apple_music_url": "https://music.apple.com/us/album/ghostboy-original-game-soundtrack/1755728134",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 121752,
       "game_name": "Ghostrunner",
       "game_url": "https://ostdb.net/games/ghostrunner",
@@ -33943,6 +33956,19 @@
       ]
     },
     {
+      "igdb_id": 224565,
+      "game_name": "Letters to Arralla",
+      "game_url": "https://ostdb.net/games/letters-to-arralla",
+      "albums": [
+        {
+          "album_name": "Letters to Arralla (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4U14B7v3YS2L5fqsCpANkz",
+          "apple_music_url": "https://music.apple.com/us/album/letters-to-arralla-original-game-soundtrack/1840030137",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 279687,
       "game_name": "Level Devil",
       "game_url": "https://ostdb.net/games/level-devil",
@@ -35177,6 +35203,19 @@
           "album_name": "LOUD: My Road To Fame (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7nT8DC7cdCpWcozBXugh0n",
           "apple_music_url": "https://music.apple.com/us/album/loud-my-road-to-fame-original-game-soundtrack/1681825631",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 224506,
+      "game_name": "Love and Passion",
+      "game_url": "https://ostdb.net/games/love-and-passion",
+      "albums": [
+        {
+          "album_name": "Love and Passion (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5PqvWG0gYbAsaOqjdlqv76",
+          "apple_music_url": "https://music.apple.com/us/album/love-and-passion-original-videogame-soundtrack/1678538468",
           "album_link_url": ""
         }
       ]
@@ -62338,6 +62377,19 @@
           "album_name": "The Game of Life 2 (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/38BW5cJfUBwIMx1601rrzs",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 224585,
+      "game_name": "The Ghost and The Phoenix",
+      "game_url": "https://ostdb.net/games/the-ghost-and-the-phoenix",
+      "albums": [
+        {
+          "album_name": "The Ghost and the Phoenix (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5g3miHtN2yDG2loD6glrRK",
+          "apple_music_url": "https://music.apple.com/us/album/the-ghost-and-the-phoenix-original-soundtrack/6826439412",
           "album_link_url": ""
         }
       ]
