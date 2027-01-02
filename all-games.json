@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T01:16:03.016Z",
-  "total_soundtracks": 5835,
+  "generated_at": "2027-01-02T01:26:03.664Z",
+  "total_soundtracks": 5839,
   "games": [
     {
       "igdb_id": 292844,
@@ -22138,6 +22138,19 @@
       ]
     },
     {
+      "igdb_id": 237217,
+      "game_name": "Fiz and the Rainbow Planet",
+      "game_url": "https://ostdb.net/games/fiz-and-the-rainbow-planet",
+      "albums": [
+        {
+          "album_name": "Fiz and the Rainbow Planet Soundtrack (Nostalgic)",
+          "spotify_url": "https://open.spotify.com/album/6XG70UifmWeyt0LoNTnaFd",
+          "apple_music_url": "https://music.apple.com/us/album/fiz-and-the-rainbow-planet-soundtrack-nostalgic/6789435716",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 400219,
       "game_name": "Flaghead",
       "game_url": "https://ostdb.net/games/flaghead",
@@ -25091,6 +25104,19 @@
           "album_name": "Golgalian Soundtrack - EP",
           "spotify_url": "https://open.spotify.com/album/5ZrA6gMEi2DVm813DFra7c",
           "apple_music_url": "https://music.apple.com/us/album/golgalian-soundtrack-ep/1843481411",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 237749,
+      "game_name": "Golgotha",
+      "game_url": "https://ostdb.net/games/golgotha",
+      "albums": [
+        {
+          "album_name": "Golgotha (Original Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4DYZgU8L0JudFIuACt04aU",
+          "apple_music_url": "https://music.apple.com/us/album/golgotha-original-video-game-soundtrack/1756020928",
           "album_link_url": ""
         }
       ]
@@ -38387,6 +38413,19 @@
       ]
     },
     {
+      "igdb_id": 237772,
+      "game_name": "Morbid: The Lords of Ire",
+      "game_url": "https://ostdb.net/games/morbid-the-lords-of-ire",
+      "albums": [
+        {
+          "album_name": "Morbid: The Lords of Ire (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4Z7KhXoQYTM0JnHFBy2GxL",
+          "apple_music_url": "https://music.apple.com/us/album/morbid-the-lords-of-ire-original-soundtrack/1731265089",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 134817,
       "game_name": "Morbid: The Seven Acolytes",
       "game_url": "https://ostdb.net/games/morbid-the-seven-acolytes",
@@ -46455,6 +46494,19 @@
           "album_name": "Ragnarok Online BGM, Pt.2 (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7BDoHwSZD324g4na77mPog",
           "apple_music_url": "https://music.apple.com/us/album/ragnarok-online-bgm-pt-2-original-soundtrack/1887773798",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 237209,
+      "game_name": "Ragnarök TD",
+      "game_url": "https://ostdb.net/games/ragnarok-td",
+      "albums": [
+        {
+          "album_name": "Ragnarök TD (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4nL3coqSTEH3IBvEnT7qVu",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
