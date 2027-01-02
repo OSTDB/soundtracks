@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T04:05:52.521Z",
-  "total_soundtracks": 5890,
+  "generated_at": "2027-01-02T04:16:03.399Z",
+  "total_soundtracks": 5894,
   "games": [
     {
       "igdb_id": 292844,
@@ -9210,6 +9210,19 @@
           "album_name": "Bugger Off! (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/3sx8TVuOUjtWQAFfnQWnvX",
           "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 230797,
+      "game_name": "Bugscraper",
+      "game_url": "https://ostdb.net/games/bugscraper",
+      "albums": [
+        {
+          "album_name": "Bugscraper (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/58cyd5zDxR3NaGEIWXcqkj",
+          "apple_music_url": "https://music.apple.com/us/album/bugscraper-original-soundtrack/6790564035",
           "album_link_url": ""
         }
       ]
@@ -20039,6 +20052,19 @@
           "album_name": "Europa Universalis V: Fate of the Phoenix (Official Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7mWyuTQM5AYCY6F2NS0zKE",
           "apple_music_url": "https://music.apple.com/us/album/europa-universalis-v-fate-of-the-phoenix-official/1889878085",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 230493,
+      "game_name": "Evacuation",
+      "game_url": "https://ostdb.net/games/evacuation",
+      "albums": [
+        {
+          "album_name": "Evacuation (Original Game Addon Soundtrack)",
+          "spotify_url": "",
+          "apple_music_url": "https://music.apple.com/us/album/evacuation-original-game-addon-soundtrack/1752789656",
           "album_link_url": ""
         }
       ]
@@ -69797,6 +69823,19 @@
       ]
     },
     {
+      "igdb_id": 230528,
+      "game_name": "Warside",
+      "game_url": "https://ostdb.net/games/warside",
+      "albums": [
+        {
+          "album_name": "Warside Soundtrack",
+          "spotify_url": "https://open.spotify.com/album/16xtUajxrz4D7DU0aR9IEH",
+          "apple_music_url": "",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 18185,
       "game_name": "Wartile",
       "game_url": "https://ostdb.net/games/wartile",
@@ -71894,6 +71933,19 @@
           "album_name": "X4: Hyperion Pack (Original Video Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5LLK7v2R484bKK15xbmA3y",
           "apple_music_url": "https://music.apple.com/us/album/x4-hyperion-pack-original-video-game-soundtrack/1798946070",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 230806,
+      "game_name": "X4: Kingdom End",
+      "game_url": "https://ostdb.net/games/x4-kingdom-end",
+      "albums": [
+        {
+          "album_name": "X4: Kingdom End (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4UFFQsQaQ6hAfhFBsqHZJw",
+          "apple_music_url": "https://music.apple.com/us/album/x4-kingdom-end-original-soundtrack/1680347406",
           "album_link_url": ""
         }
       ]
