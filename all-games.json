@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T03:35:54.752Z",
-  "total_soundtracks": 5886,
+  "generated_at": "2027-01-02T03:46:02.519Z",
+  "total_soundtracks": 5889,
   "games": [
     {
       "igdb_id": 292844,
@@ -5402,6 +5402,19 @@
           "album_name": "Bad Piggies (Original Game Soundtrack) [Extended Edition]",
           "spotify_url": "https://open.spotify.com/album/550M5MVMWxao6M40K2xZlS",
           "apple_music_url": "https://music.apple.com/us/album/bad-piggies-original-game-soundtrack-extended-edition/1391633990",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 231483,
+      "game_name": "Bad Pixels",
+      "game_url": "https://ostdb.net/games/bad-pixels",
+      "albums": [
+        {
+          "album_name": "Bad Pixels (Video Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5tAYgKAMVOuOxFuM7BuKid",
+          "apple_music_url": "https://music.apple.com/us/album/bad-pixels-video-game-soundtrack/6806439596",
           "album_link_url": ""
         }
       ]
@@ -35013,6 +35026,19 @@
       ]
     },
     {
+      "igdb_id": 231484,
+      "game_name": "LumenTale: Memories of Trey",
+      "game_url": "https://ostdb.net/games/lumentale-memories-of-trey",
+      "albums": [
+        {
+          "album_name": "Lumentale: Memories of Trey (Original Demo Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/7mSGOfC1YSEGzT23OHCD73",
+          "apple_music_url": "https://music.apple.com/us/album/lumentale-memories-of-trey-original-demo-soundtrack/1670571858",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 289829,
       "game_name": "Lumina Rush",
       "game_url": "https://ostdb.net/games/lumina-rush",
@@ -62726,6 +62752,19 @@
           "album_name": "The Mailroom (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/7ikfP9smGE8jpf4QCr0w0v",
           "apple_music_url": "https://music.apple.com/us/album/the-mailroom-original-soundtrack/6825188833",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 231666,
+      "game_name": "The Mansion of Evil",
+      "game_url": "https://ostdb.net/games/the-mansion-of-evil",
+      "albums": [
+        {
+          "album_name": "The Mansion of Evil (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0knIpM1Co5rQ50eUnAdgKu",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
