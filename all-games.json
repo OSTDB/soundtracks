@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T02:45:51.937Z",
-  "total_soundtracks": 5873,
+  "generated_at": "2027-01-02T02:56:09.722Z",
+  "total_soundtracks": 5878,
   "games": [
     {
       "igdb_id": 292844,
@@ -3446,6 +3446,19 @@
           "album_name": "Archons (Official Soundtrack) [Original Game Soundtrack]",
           "spotify_url": "https://open.spotify.com/album/193lq4K7v3FOTkjUYXqTbC",
           "apple_music_url": "https://music.apple.com/us/album/archons-official-soundtrack-original-game-soundtrack/1792832794",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 234681,
+      "game_name": "ArcSine",
+      "game_url": "https://ostdb.net/games/arcsine",
+      "albums": [
+        {
+          "album_name": "ArcSine (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5nGcHkp0oICbqDoZ0o2jpf",
+          "apple_music_url": "https://music.apple.com/us/album/arcsine-original-soundtrack/1731381087",
           "album_link_url": ""
         }
       ]
@@ -11327,6 +11340,19 @@
           "album_name": "Circus Electrique (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/6T15OJrSyY8fkVc3RnRHvI",
           "apple_music_url": "https://music.apple.com/us/album/circus-electrique-original-soundtrack/1744032892",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 234583,
+      "game_name": "Citadale Resurrection",
+      "game_url": "https://ostdb.net/games/citadale-resurrection",
+      "albums": [
+        {
+          "album_name": "Citadale Resurrection (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/0F8pTT6oKu8g3tZOaJbRsk",
+          "apple_music_url": "https://music.apple.com/us/album/citadale-resurrection-original-game-soundtrack/1748293059",
           "album_link_url": ""
         }
       ]
@@ -33858,6 +33884,19 @@
       ]
     },
     {
+      "igdb_id": 234201,
+      "game_name": "LightFall",
+      "game_url": "https://ostdb.net/games/lightfall",
+      "albums": [
+        {
+          "album_name": "Lightfall (Original Soundtrack) - EP",
+          "spotify_url": "https://open.spotify.com/album/5xTMH60wjNnmadbddew4IG",
+          "apple_music_url": "https://music.apple.com/us/album/lightfall-original-soundtrack-ep/1694438277",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 113150,
       "game_name": "Lightmatter",
       "game_url": "https://ostdb.net/games/lightmatter",
@@ -38213,6 +38252,19 @@
           "album_name": "Moncage (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4vvG4zRrK21lPJ5ZqWcRMd",
           "apple_music_url": "https://music.apple.com/us/album/moncage-original-game-soundtrack/1590832888",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 234551,
+      "game_name": "Monkey Doo",
+      "game_url": "https://ostdb.net/games/monkey-doo",
+      "albums": [
+        {
+          "album_name": "Monkey Doo (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/2scTstOBAM26SN4Pb2JyCi",
+          "apple_music_url": "https://music.apple.com/us/album/monkey-doo-original-game-soundtrack/1733080363",
           "album_link_url": ""
         }
       ]
@@ -62700,6 +62752,19 @@
           "album_name": "The Miner Was Replaced (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/04mgE3rW6ujy09NEFfVC0a",
           "apple_music_url": "https://music.apple.com/us/album/the-miner-was-replaced-original-soundtrack/6829242213",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 234641,
+      "game_name": "The Mistcaller",
+      "game_url": "https://ostdb.net/games/the-mistcaller",
+      "albums": [
+        {
+          "album_name": "The Mistcaller (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4Un97VaL6evCzPwIcJRSc3",
+          "apple_music_url": "https://music.apple.com/us/album/the-mistcaller-original-game-soundtrack/1695963742",
           "album_link_url": ""
         }
       ]
