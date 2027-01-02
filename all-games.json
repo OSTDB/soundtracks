@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T06:06:07.584Z",
-  "total_soundtracks": 5927,
+  "generated_at": "2027-01-02T06:16:01.920Z",
+  "total_soundtracks": 5930,
   "games": [
     {
       "igdb_id": 292844,
@@ -3075,6 +3075,19 @@
       ]
     },
     {
+      "igdb_id": 226235,
+      "game_name": "Anomalistic Revolution",
+      "game_url": "https://ostdb.net/games/anomalistic-revolution",
+      "albums": [
+        {
+          "album_name": "Anomalistic Revolution (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5pbhh27TaJmOJZSnJqsRLR",
+          "apple_music_url": "https://music.apple.com/us/album/anomalistic-revolution-original-soundtrack/1855315710",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 249084,
       "game_name": "Anomaly Agent",
       "game_url": "https://ostdb.net/games/anomaly-agent",
@@ -3801,6 +3814,19 @@
           "album_name": "Army of Two: The Devil's Cartel (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5o1yVIt9uwAlb4mUkrNHO5",
           "apple_music_url": "https://music.apple.com/us/album/army-of-two-the-devils-cartel-original-soundtrack/1501427247",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 226231,
+      "game_name": "Aroma",
+      "game_url": "https://ostdb.net/games/aroma",
+      "albums": [
+        {
+          "album_name": "Aroma (Original Videogame Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5M38yiBabxX7EQaf87zQ3f",
+          "apple_music_url": "https://music.apple.com/us/album/aroma-original-videogame-soundtrack/1674588916",
           "album_link_url": ""
         }
       ]
@@ -34100,6 +34126,19 @@
           "album_name": "Lifeless Planet (Original Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/4AUAWvX8XmiLUehe96QosF",
           "apple_music_url": "https://music.apple.com/us/album/lifeless-planet-original-soundtrack/1145646045",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 226482,
+      "game_name": "Lifespace Traveler",
+      "game_url": "https://ostdb.net/games/lifespace-traveler",
+      "albums": [
+        {
+          "album_name": "Lifespace Traveler (Original Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/1jnwQ9c44C5dwCcqKqFa4B",
+          "apple_music_url": "https://music.apple.com/us/album/lifespace-traveler-original-soundtrack/1688534734",
           "album_link_url": ""
         }
       ]
