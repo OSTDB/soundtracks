@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T05:46:05.705Z",
-  "total_soundtracks": 5921,
+  "generated_at": "2027-01-02T05:55:52.290Z",
+  "total_soundtracks": 5922,
   "games": [
     {
       "igdb_id": 292844,
@@ -35216,6 +35216,19 @@
           "album_name": "Luhor's Memory (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/5yJfXbgDkgGkBeKV8bbEMo",
           "apple_music_url": "https://music.apple.com/us/album/luhors-memory-original-game-soundtrack/1878941673",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 226876,
+      "game_name": "Lumba: Hangover",
+      "game_url": "https://ostdb.net/games/lumba-hangover",
+      "albums": [
+        {
+          "album_name": "LUMbA: HANGOVER (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/44sAblc9cksOyf5HjUGgM6",
+          "apple_music_url": "https://music.apple.com/us/album/lumba-hangover-original-game-soundtrack/1693460691",
           "album_link_url": ""
         }
       ]
