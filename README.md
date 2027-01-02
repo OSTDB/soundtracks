@@ -8,7 +8,7 @@
 <p align="center">
 <a href="https://ostdb.net"><img alt="soundtracks: 5,937" src="https://img.shields.io/badge/soundtracks-5%2C937-E2B714?style=for-the-badge&labelColor=161718" /></a>
 <a href="games/README.md"><img alt="games: 5,431" src="https://img.shields.io/badge/games-5%2C431-ECECEE?style=for-the-badge&labelColor=161718" /></a>
-<a href="missing/README.md"><img alt="missing: 170,889" src="https://img.shields.io/badge/missing-170%2C889-F0827A?style=for-the-badge&labelColor=161718" /></a>
+<a href="missing/README.md"><img alt="missing: 159,323" src="https://img.shields.io/badge/missing-159%2C323-F0827A?style=for-the-badge&labelColor=161718" /></a>
 <a href="SUBMITTING.md"><img alt="PRs: welcome" src="https://img.shields.io/badge/PRs-welcome-1DB954?style=for-the-badge&labelColor=161718&logo=github&logoColor=white" /></a>
 <a href="LICENSE"><img alt="data: CC BY-SA 4.0" src="https://img.shields.io/badge/data-CC%20BY--SA%204.0-6366F1?style=for-the-badge&labelColor=161718" /></a>
 </p>
@@ -27,20 +27,20 @@
 
 <table>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/physical-layer"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co690a.jpg" width="120" alt="" /></a><br /><sub><b>Physical Layer</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/twell"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6b28.jpg" width="120" alt="" /></a><br /><sub><b>Twell</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/penny-larceny-gig-economy-supervillain"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6dk1.jpg" width="120" alt="" /></a><br /><sub><b>Penny Larceny: Gig Economy Supervillain</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/they-came-from-another-planet"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co69es.jpg" width="120" alt="" /></a><br /><sub><b>They Came from Another Planet</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mimi-and-lisa"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6b4i.jpg" width="120" alt="" /></a><br /><sub><b>Mimi and Lisa</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/the-wagadu-chronicles"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co69oh.jpg" width="120" alt="" /></a><br /><sub><b>The Wagadu Chronicles</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/lumba-hangover"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co5t32.jpg" width="120" alt="" /></a><br /><sub><b>Lumba: Hangover</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/an-average-day-at-the-cat-cafe"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co5tqn.jpg" width="120" alt="" /></a><br /><sub><b>An Average Day at the Cat Cafe</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/deducto-2"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co633e.jpg" width="120" alt="" /></a><br /><sub><b>Deducto 2</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/my-heart-your-soul"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co5yro.jpg" width="120" alt="" /></a><br /><sub><b>My Heart Your Soul</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/boat-train"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co5u4t.jpg" width="120" alt="" /></a><br /><sub><b>Boat Train</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/malasombra"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/coc1hy.jpg" width="120" alt="" /></a><br /><sub><b>Malasombra</b></sub></td>
 </tr>
 <tr>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/sinister-turmoil-sewers"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co69r3.jpg" width="120" alt="" /></a><br /><sub><b>Sinister Turmoil: Sewers</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/starborne-frontiers"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8ad2.jpg" width="120" alt="" /></a><br /><sub><b>Starborne: Frontiers</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/samurai-shodown"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co6a7z.jpg" width="120" alt="" /></a><br /><sub><b>Samurai Shodown</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/anima-reprise"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co7gjn.jpg" width="120" alt="" /></a><br /><sub><b>Anima Reprise</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/phantom-phantom-of-inferno"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cocmzp.jpg" width="120" alt="" /></a><br /><sub><b>Phantom: Phantom of Inferno</b></sub></td>
-<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/skullpogo"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co8c7e.jpg" width="120" alt="" /></a><br /><sub><b>Skullpogo</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/springblades"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co5u5t.jpg" width="120" alt="" /></a><br /><sub><b>Springblades</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/europa-universalis-iv-songs-of-regency"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co5u4e.jpg" width="120" alt="" /></a><br /><sub><b>Europa Universalis IV: Songs of Regency</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/mr-saitou"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co629h.jpg" width="120" alt="" /></a><br /><sub><b>Mr. Saitou</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/far-cry-6-lost-between-worlds"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co5vd9.jpg" width="120" alt="" /></a><br /><sub><b>Far Cry 6: Lost Between Worlds</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/omega-horizon"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/cobx68.jpg" width="120" alt="" /></a><br /><sub><b>Omega Horizon</b></sub></td>
+<td align="center" valign="top" width="16%"><a href="https://ostdb.net/games/scp-the-endurance"><img src="https://images.igdb.com/igdb/image/upload/t_cover_big/co5uze.jpg" width="120" alt="" /></a><br /><sub><b>SCP: The Endurance</b></sub></td>
 </tr>
 </table>
 
@@ -68,7 +68,7 @@ The most popular games that still have no soundtrack on OSTDB. Find the official
 | 14 | **Counter-Strike: Condition Zero** | [🔎 Find on Spotify](https://open.spotify.com/search/Counter-Strike%3A%20Condition%20Zero%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/C/297-counter-strike-condition-zero.json) |
 | 15 | **Resident Evil: Revelations 2** | [🔎 Find on Spotify](https://open.spotify.com/search/Resident%20Evil%3A%20Revelations%202%20soundtrack) | [✏️ Add it](https://github.com/OSTDB/soundtracks/edit/main/missing/R/7725-resident-evil-revelations-2.json) |
 
-More in **[missing/](missing/README.md)** (170,889 games).
+More in **[missing/](missing/README.md)** (159,323 games).
 
 ## 🎵 Add a soundtrack in 2 minutes
 
@@ -105,4 +105,4 @@ Album art, game art and IGDB metadata are not covered and belong to their owners
 
 ---
 
-<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,937 soundtracks &middot; last updated 2027-01-02T06:35:54.377Z</sub>
+<sub>Generated by <a href="https://github.com/OSTDB/soundtracks-sync">ostdbbot</a> &middot; 5,937 soundtracks &middot; last updated 2027-01-02T06:41:08.354Z</sub>
