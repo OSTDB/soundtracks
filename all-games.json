@@ -3,8 +3,8 @@
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
   "attribution": "Data from OSTDB (ostdb.net) - https://ostdb.net",
   "notice": "Commercial use allowed; credit OSTDB with a link and share alike. Album art, game art and IGDB metadata are not covered. See https://github.com/OSTDB/soundtracks/blob/main/NOTICE.md",
-  "generated_at": "2027-01-02T02:56:09.722Z",
-  "total_soundtracks": 5878,
+  "generated_at": "2027-01-02T03:06:02.794Z",
+  "total_soundtracks": 5881,
   "games": [
     {
       "igdb_id": 292844,
@@ -19810,6 +19810,19 @@
       ]
     },
     {
+      "igdb_id": 233691,
+      "game_name": "Espada de Sheris",
+      "game_url": "https://ostdb.net/games/espada-de-sheris",
+      "albums": [
+        {
+          "album_name": "Espada de Sheris Soundtrack - EP",
+          "spotify_url": "https://open.spotify.com/album/5QmfDOXAL6fOUYCzoHRf14",
+          "apple_music_url": "https://music.apple.com/us/album/espada-de-sheris-soundtrack-ep/1669117768",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
       "igdb_id": 32492,
       "game_name": "Essence",
       "game_url": "https://ostdb.net/games/essence",
@@ -31705,6 +31718,19 @@
           "album_name": "KAZ (Original Game Soundtrack)",
           "spotify_url": "",
           "apple_music_url": "https://music.apple.com/us/album/kaz-original-game-soundtrack/6816747227",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 234227,
+      "game_name": "Keeper of the Valley",
+      "game_url": "https://ostdb.net/games/keeper-of-the-valley",
+      "albums": [
+        {
+          "album_name": "Keeper of the Valley (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/4Meej5smMfntNGMYufDZSo",
+          "apple_music_url": "",
           "album_link_url": ""
         }
       ]
@@ -58389,6 +58415,19 @@
           "album_name": "Super Nova (Original Game Soundtrack)",
           "spotify_url": "https://open.spotify.com/album/2xOkNbgHH2vvaPqQYc4lrD",
           "apple_music_url": "https://music.apple.com/us/album/super-nova-original-game-soundtrack/1770747534",
+          "album_link_url": ""
+        }
+      ]
+    },
+    {
+      "igdb_id": 233704,
+      "game_name": "Super Raft Boat Together",
+      "game_url": "https://ostdb.net/games/super-raft-boat-together",
+      "albums": [
+        {
+          "album_name": "Super Raft Boat Together (Original Game Soundtrack)",
+          "spotify_url": "https://open.spotify.com/album/5y8XvRK0fa8DxIDDl2nAZV",
+          "apple_music_url": "https://music.apple.com/us/album/super-raft-boat-together-original-game-soundtrack/1755300228",
           "album_link_url": ""
         }
       ]
